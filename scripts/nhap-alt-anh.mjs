@@ -1,10 +1,11 @@
 // Nhập alt/chú thích viết tay cho ảnh quán vào content/data.json, gỡ ảnh sai quán, đưa ảnh toàn cảnh lên đầu.
 //
-//   node scripts/nhap-alt-anh.mjs [--thu] [--sao-luu <thư mục>] [--go <csv>] [--len-dau <csv>] [--giu <tên quán>]… <alt.csv> [<alt.csv> …]
+//   node scripts/nhap-alt-anh.mjs [--thu] [--sao-luu <thư mục>] [--go <csv>] [--len-dau <csv>] [--sua <csv>] [--giu <tên quán>]… <alt.csv> [<alt.csv> …]
 //
 //   alt.csv   cột src, alt, chu_thich, co_van_de. Dòng có co_van_de: bỏ qua.
 //   --go      csv có cột src: bỏ ảnh khỏi images và imageSeo của quán (tệp ảnh vẫn nằm trong kho).
 //   --len-dau csv có cột src: đưa ảnh đó lên vị trí 1 trong images và imageSeo.
+//   --sua     csv cột src, alt, chu_thich đã qua chấm chéo: ghi đè cả alt mô tả đang có, chạy sau các tệp alt.csv.
 //   --giu     quán để nguyên, không nhận alt mới (dùng nhiều lần được).
 //   --sao-luu chép data.json hiện tại vào thư mục này trước khi ghi (bắt buộc khi có thay đổi).
 //   --thu     chỉ báo, không ghi.
@@ -21,7 +22,7 @@ const opt = { alt: [], giu: [] }, argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === '--thu') opt.thu = true;
   else if (argv[i] === '--giu') opt.giu.push(argv[++i]);
-  else if (/^--(sao-luu|go|len-dau)$/.test(argv[i])) opt[argv[i].slice(2)] = argv[++i];
+  else if (/^--(sao-luu|go|len-dau|sua)$/.test(argv[i])) opt[argv[i].slice(2)] = argv[++i];
   else opt.alt.push(argv[i]);
 }
 const die = m => { console.error('LỖI: ' + m); process.exit(1); };
@@ -49,7 +50,7 @@ const ENT = [...data.bars.map(e => [e, 'bar']), ...data.ktv.map(e => [e, 'ktv'])
 const bySrc = new Map();
 for (const [e, kind] of ENT) for (const src of e.images || []) { if (bySrc.has(src)) die(`ảnh nằm ở hai quán: ${src}`); bySrc.set(src, { e, kind }); }
 for (const g of opt.giu) if (!ENT.some(([e]) => e.name === g)) die(`--giu: không có quán tên "${g}"`);
-const touched = new Set(), n = { go: 0, dau: 0, alt: 0, giu: 0, boQua: 0, khongCo: 0, nhuCu: 0, quanGiu: 0 };
+const touched = new Set(), n = { go: 0, dau: 0, alt: 0, sua: 0, giu: 0, boQua: 0, khongCo: 0, nhuCu: 0, quanGiu: 0 };
 const NUM = /ảnh \d+\/\d+/;
 const khop = e => (e.imageSeo || []).length === e.images.length && e.imageSeo.every((m, i) => m.src === e.images[i]);
 // Sau khi gỡ/đổi thứ tự: chữ đánh số "ảnh 3/7" còn lại phải theo vị trí mới.
@@ -69,8 +70,10 @@ if (opt['len-dau']) for (const r of csv(opt['len-dau'])) {
   for (const k of ['images', 'imageSeo']) o.e[k].unshift(...o.e[k].splice(i, 1));
   danhSo(o.e); touched.add(o.e); n.dau++;
 }
-const daCo = new Map();
-for (const f of opt.alt) for (const r of csv(f)) {
+const daCo = new Map(), daSua = opt.sua ? csv(opt.sua) : [], srcSua = new Set(daSua.map(r => r.src));
+const dong = [...opt.alt.flatMap(csv).filter(r => !srcSua.has(r.src)), ...daSua];
+for (const r of dong) {
+  const sua = srcSua.has(r.src);
   if (r.co_van_de) { n.boQua++; continue; }
   const o = bySrc.get(r.src); if (!o) { n.khongCo++; continue; }
   if (opt.giu.includes(o.e.name)) { n.quanGiu++; continue; }
@@ -80,14 +83,14 @@ for (const f of opt.alt) for (const r of csv(f)) {
   daCo.set(r.alt, r.src);
   const m = (o.e.imageSeo || []).find(x => x.src === r.src); if (!m) die(`${o.e.name}: ảnh chưa có imageSeo: ${r.src}`);
   // Alt cũ không đánh số, không phải mẫu "không gian quán": người trước đã nhìn ảnh mà viết, giữ.
-  if (m.alt && m.alt !== r.alt && !NUM.test(m.alt) && !/: không gian quán$/i.test(m.alt)) { n.giu++; continue; }
+  if (!sua && m.alt && m.alt !== r.alt && !NUM.test(m.alt) && !/: không gian quán$/i.test(m.alt)) { n.giu++; continue; }
   const moi = { alt: r.alt, title: String(m.title || o.e.name).replace(/\s*\|\s*TopChill\s*$/, '').replace(/\s*[–-]\s*ảnh \d+\/\d+\s*$/, ''),
     caption: (/^ảnh tham khảo/i.test(m.caption || '') ? 'Ảnh tham khảo: ' : '') + r.chu_thich };
   if (Object.keys(moi).every(k => m[k] === moi[k])) { n.nhuCu++; continue; }
-  Object.assign(m, moi); touched.add(o.e); n.alt++;
+  Object.assign(m, moi); touched.add(o.e); n[sua ? 'sua' : 'alt']++;
 }
 
-console.log(`Ảnh gỡ: ${n.go}. Ảnh đưa lên đầu: ${n.dau}. Alt đã thay: ${n.alt}. Đã đúng từ trước: ${n.nhuCu}. Giữ alt mô tả cũ: ${n.giu}. Bỏ qua vì co_van_de: ${n.boQua}. Thuộc quán để nguyên: ${n.quanGiu}. Ảnh không có trong data.json: ${n.khongCo}. Quán có đổi: ${touched.size}.`);
+console.log(`Ảnh gỡ: ${n.go}. Ảnh đưa lên đầu: ${n.dau}. Alt đã thay: ${n.alt}. Sửa theo chấm chéo: ${n.sua}. Đã đúng từ trước: ${n.nhuCu}. Giữ alt mô tả cũ: ${n.giu}. Bỏ qua vì co_van_de: ${n.boQua}. Thuộc quán để nguyên: ${n.quanGiu}. Ảnh không có trong data.json: ${n.khongCo}. Quán có đổi: ${touched.size}.`);
 const out = JSON.stringify(data, null, 2) + '\n';
 if (opt.thu || out === raw) { console.log(out === raw ? 'data.json không đổi.' : 'Chạy thử, không ghi.'); process.exit(0); }
 if (!opt['sao-luu']) die('có thay đổi nhưng thiếu --sao-luu <thư mục>, chưa ghi gì.');
