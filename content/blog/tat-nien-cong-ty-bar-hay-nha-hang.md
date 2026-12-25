@@ -66,9 +66,9 @@ Người về muộn cần đường về an toàn. Uống có trách nhiệm, c
 
 ## Ăn trước, sang bar sau
 
-Nhiều công ty chia buổi: ăn tối ở nhà hàng, ai muốn ở lại thì chuyển sang bar. Cách này hợp khi nhóm đông và có người không uống cồn. Cần hai thứ: bar gần nhà hàng, và ước chừng trước số người sang bar để giữ bàn.
+Nhiều công ty chia buổi: ăn tối ở nhà hàng, ai muốn ở lại thì chuyển sang bar. Cách này hợp khi nhóm đông và có người không uống cồn. Cần hai thứ: bar gần nhà hàng, và ước chừng trước số người sang bar để giữ bàn. Nhóm ở Hà Nội thích hát hơn nghe nhạc thì đổi chặng sau thành [phòng karaoke](/blog/karaoke-ha-noi/).
 
-Ngày tất niên cần chốt sớm. Mùng Một Tết Đinh Mùi là 06/02/2027. Theo [VTC News](https://vtcnews.vn/lich-nghi-tet-duong-lich-2027-ar1053190.html), cán bộ, công chức nghỉ Tết từ 4/2, còn doanh nghiệp được chọn một trong ba phương án, nên lịch công ty bạn có thể khác. Hỏi lại phòng nhân sự rồi mới gọi quán.
+Ngày tất niên cần chốt sớm. Mùng Một Tết Đinh Mùi là 06/02/2027. Theo [VTC News](https://vtcnews.vn/lich-nghi-tet-duong-lich-2027-ar1053190.html), cán bộ, công chức nghỉ Tết từ 4/2, còn doanh nghiệp được chọn một trong ba phương án, nên lịch công ty bạn có thể khác. Hỏi lại phòng nhân sự rồi mới gọi quán. Không gom đủ người trước Tết thì tính sang [tiệc tân niên](/blog/tiec-tan-nien-bar-lounge-khac-tat-nien/).
 
 :::cta
 Giữ bàn tất niên cho công ty

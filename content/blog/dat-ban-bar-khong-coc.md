@@ -61,7 +61,7 @@ Mỗi quán có loại bàn và mức chi riêng, nên chỉ đọc lựa chọn
 
 **Chi phí:** mức chi tính cho mỗi người hay cả bàn, giá đã gồm thuế và phí phục vụ chưa, đêm bạn đến có vé sự kiện hay phụ phí nào không.
 
-**Thay đổi kế hoạch:** đến trễ, đổi số khách hay hủy thì báo qua kênh nào, trước mấy giờ. Hỏi ngay khi xác nhận bàn và lưu tin nhắn lại để đối chiếu.
+**Thay đổi kế hoạch:** đến trễ, đổi số khách hay hủy thì báo qua kênh nào, trước mấy giờ. Hỏi ngay khi xác nhận bàn và lưu tin nhắn lại để đối chiếu. Riêng chuyện trễ giờ, xem [đặt bàn mà đến muộn](/blog/dat-ban-bar-den-muon/).
 
 Nếu nhận được yêu cầu chuyển tiền cọc khi đặt qua TopChill, hãy liên hệ lại đúng số công khai trên website để làm rõ: chính sách không cọc áp dụng cho toàn bộ quán trên nền tảng.
 

@@ -33,7 +33,7 @@ Một ví dụ **giả định** để thấy cách tính ngược:
 | Thay đồ nếu cần, di chuyển | khoảng 30 đến 45 phút |
 | Giờ nên hẹn ở bar | sau 22:30, báo quán là có thể trễ |
 
-Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là báo quán giờ đến dự kiến và giờ nhóm có thể đến muộn, để quán không giữ bàn theo một giờ cứng rồi cả hai bên cùng lúng túng. Cũng nên hỏi quán nhận khách đến mấy giờ và ngày hôm đó có sự kiện nào khiến không gian đông hơn bình thường không.
+Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là báo quán giờ đến dự kiến và giờ nhóm có thể đến muộn, để quán không giữ bàn theo một giờ cứng rồi cả hai bên cùng lúng túng. Cũng nên hỏi quán nhận khách đến mấy giờ và ngày hôm đó có sự kiện nào khiến không gian đông hơn bình thường không. Mẫu tin báo trễ có trong bài [đặt bàn bar đến muộn](/blog/dat-ban-bar-den-muon/).
 
 ![The Enigma Mansion, cocktail bar ở Sài Gòn: dãy ghế da có vách ngăn, bàn tròn thắp nến](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 

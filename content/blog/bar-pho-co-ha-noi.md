@@ -127,7 +127,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 5. **Mang CCCD,** club kiểm tra tuổi ở cửa.
 6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Hát karaoke sau khi đi bar? Xem [karaoke Hà Nội](/karaoke-ha-noi/).
+Hát karaoke sau khi đi bar? Xem [karaoke Hà Nội](/karaoke-ha-noi/). Chưa biết chọn phòng nào thì đọc [quán karaoke Hà Nội đẹp](/blog/karaoke-ha-noi/).
 
 ## Câu hỏi thường gặp
 

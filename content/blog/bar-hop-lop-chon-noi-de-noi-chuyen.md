@@ -32,7 +32,7 @@ Họp lớp khác tiệc công ty ở đúng chỗ này. Người vừa tan làm
 
 - **Tách "giờ mở bàn" với "giờ đủ người".** Ghi luôn trong lời mời: "Bàn mở từ 18:00, dự kiến đông đủ khoảng 20:00". Đó là mốc của người tổ chức, quán không cam kết gì.
 - **Có một người ngồi bàn từ đầu.** Người này nhận tên, chỉ chỗ cho người đến sau, và giữ danh sách ai đã trả tiền.
-- **Hỏi quán giữ bàn đến mấy giờ** nếu nhóm đến muộn. Quán nào cũng một lệ riêng, đừng đoán.
+- **Hỏi quán giữ bàn đến mấy giờ** nếu nhóm đến muộn. Quán nào cũng một lệ riêng, đừng đoán. Cách báo giờ mới có ở bài [đến muộn thì báo quán thế nào](/blog/dat-ban-bar-den-muon/).
 - **Chọn quán mở sớm** nếu muốn có người ngồi trước. Giờ mở chênh nhau nhiều: có pub mở từ 11:00, có speakeasy 17:00 hoặc muộn hơn mới mở, đến sớm quá là đứng ngoài chờ.
 - **Cho phép ở lại ngắn.** Bàn gần cửa hoặc khu dễ ra vào để ai ghé một lát khỏi phải băng qua cả quán.
 
