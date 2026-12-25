@@ -416,7 +416,9 @@ function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = ''
    hero  .phero toàn chiều ngang.
    bar   ảnh đầu trang quán: hero và ảnh gallery đầu dùng chung một bộ srcset + sizes nên trình duyệt chỉ tải 1 tệp
          (điện thoại ẩn hero, gallery rộng 84%).
-   card  .card-ph 16:9.   fs  .fs-ph 16:10.
+   card  .card-ph 16:9. Điện thoại: ô thật ~100vw trừ lề (calc(100vw - 53px)); máy từ 2,5 dppx (3x) ghi 55vw để lấy bản 800 thay vì ảnh gốc, máy 2x vẫn lấy 800 như cũ.
+         Chuỗi sizes có dấu phẩy và ngoặc: chỉ ghép nguyên chuỗi vào thuộc tính, không tách theo dấu phẩy.
+   fs  .fs-ph 16:10.
    list  .bitem-ph: máy tính rộng 300px; điện thoại rộng 104px, cao ~160px, ảnh phủ khung nên cần ~228px chiều ngang.
    Ảnh Unsplash: lấy cỡ qua tham số w (widths). Ảnh tự host (content/img/bars|ktv, .webp): build sinh bằng sharp 2 bản rộng 400 và 800px
    dùng chung cho mọi khung (LOCAL_W, để repo không phình), ảnh gốc là cỡ lớn nhất. Riêng ảnh dọc/gần vuông trong khung cố định tỉ lệ
@@ -426,7 +428,7 @@ function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = ''
 const IMGSET = {
   hero: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
   bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
-  card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) 100vw, (max-width:900px) 50vw, 360px' },
+  card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) and (min-resolution:2.5dppx) 55vw, (max-width:720px) calc(100vw - 53px), (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
   list: { widths: [400, 800], sizes: '(max-width:720px) 132px, 400px' },
   // ảnh chính trang karaoke .kv-dt .kv-img.big: dưới 860px rộng hết màn hình, từ 860px là cột 1.1fr của .kv-head (~560px).
