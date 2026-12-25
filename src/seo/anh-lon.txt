@@ -358,3 +358,12 @@ blog/bar-ha-long/
 blog/bar-vung-tau/
 blog/rooftop-bar-ha-noi/
 blog/bar-view-bien-nha-trang/
+# 25/12/2026: 8 quán trong 30 trang quán nhiều lượt hiển thị nhất, có ảnh sạch sau ngày lập danh sách.
+bar/track-42/
+bar/volume-club/
+bar/1900-le-theatre/
+bar/gemination-eatery-va-bar/
+bar/natra-beer-garden/
+bar/noah-beer/
+bar/omega/
+bar/room-mate-saigon/
