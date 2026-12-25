@@ -113,4 +113,4 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên bạn hãy
 
 ### Muốn nhảy qua nửa đêm ở Sài Gòn thì chọn quán nào?
 
-Theo dữ liệu TopChill, CINÉ Saigon, Canalis Club và D-Rave Club SGN mở từ 20:30–22:00 và đóng 03:00–04:00 vào ngày thường. Chương trình đêm 31/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi.
+Theo dữ liệu TopChill, CINÉ Saigon, Canalis Club và D-Rave Club SGN mở từ 20:30–22:00 và đóng 03:00–04:00 vào ngày thường. Chương trình đêm 31/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [ăn tối trước countdown](/blog/an-toi-truoc-countdown/).

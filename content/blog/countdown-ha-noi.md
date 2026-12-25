@@ -156,4 +156,4 @@ Chúng tôi không có số liệu, nên không thể nói chắc cần đặt t
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-Theo dữ liệu TopChill, APLUS HANOI (21:30–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chúng tôi chưa thấy nguồn nêu chương trình đêm 31/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.
+Theo dữ liệu TopChill, APLUS HANOI (21:30–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chúng tôi chưa thấy nguồn nêu chương trình đêm 31/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).
