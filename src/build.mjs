@@ -426,8 +426,10 @@ function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = ''
 /* 23/12/2026: trên điện thoại sizes ghi nhỏ hơn ô thật (hero/bar/ktv 66vw, list 132px) để máy màn hình 3x lấy bản 800 cho ảnh lớn và bản 400 cho ảnh nhỏ
    trong danh sách, thay vì tải ảnh gốc 1200–1440px. Độ nét còn khoảng 1,7–2,2 điểm ảnh cho mỗi điểm hiển thị. */
 const IMGSET = {
-  hero: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
-  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
+  // Máy tính: ô ảnh đầu trang rộng tối đa 1088px (.wrap 1120px trừ lề 2x16px; đo 25/12/2026 ở 1440 và 1920px trên trang quán, thành phố, bài viết), không phải 100vw.
+  // big: bản 1200 chỉ cho ảnh tự host rộng hơn 1200 và nặng hơn 150KB (Unsplash đã có 1200); bản này phải nhẹ hơn ảnh gốc ít nhất 15%, không thì giữ nguyên ảnh gốc (xem makeThumbs).
+  hero: { widths: [480, 800, 1200], big: 1200, sizes: '(max-width:720px) 66vw, min(100vw, 1088px)' },
+  bar: { widths: [480, 800, 1200], big: 1200, sizes: '(max-width:720px) 66vw, min(100vw, 1088px)' },
   card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) and (min-resolution:2.5dppx) 55vw, (max-width:720px) calc(100vw - 53px), (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
   list: { widths: [400, 800], sizes: '(max-width:720px) 132px, 400px' },
@@ -468,6 +470,11 @@ function imgSet(u, kind, maxW = 1400) {
     THUMBS.set(t, { src: rel, w, h: Math.round(w * ch / cw), crop });
     cand.set(w, pre + t);
   }
+  if (S.big && !crop && W > S.big && fs.statSync(path.join(ROOT, 'content', rel)).size > 150 * 1024) { // bản 1200 cho ảnh đầu trang nặng
+    const t = rel.replace(/\.webp$/i, `-w${S.big}.webp`);
+    THUMBS.set(t, { src: rel, w: S.big, h: Math.round(S.big * H / W), crop: null, min15: true });
+    cand.set(S.big, pre + t);
+  }
   if (!crop) cand.set(W, s); // không cắt: ảnh gốc là cỡ lớn nhất
   if (!cand.size || (!crop && cand.size < 2)) return null;
   return { srcset: [...cand].sort((a, b) => a[0] - b[0]).map(([w, x]) => `${x} ${w}w`).join(', '), sizes: S.sizes };
@@ -489,7 +496,7 @@ for (const key of ['const BARS=', 'const KTV=']) {
 async function makeThumbs() {
   if (!sharp || !THUMBS.size) return;
   const t0 = Date.now(), jobs = [...THUMBS];
-  let k = 0, made = 0, bad = 0, bytes = 0;
+  let k = 0, made = 0, bad = 0, bytes = 0, big1200 = 0, keepOrig = 0, bigBytes = 0, bigOrig = 0;
   const run = async () => {
     while (k < jobs.length) {
       const [t, j] = jobs[k++], dst = path.join(OUT, t), src = path.join(ROOT, 'content', j.src);
@@ -506,7 +513,8 @@ async function makeThumbs() {
           if (j.crop) p = p.extract({ left: j.crop[0], top: j.crop[1], width: j.crop[2], height: j.crop[3] });
           p = p.resize(j.w, j.h);
         }
-        const buf = await p.keepMetadata().webp(j.q ? { quality: j.q, effort: 6 } : { quality: 75, effort: 4 }).toBuffer();
+        let buf = await p.keepMetadata().webp(j.q ? { quality: j.q, effort: 6 } : { quality: 75, effort: 4 }).toBuffer();
+        if (j.min15) { big1200++; if (buf.length > inp.length * 0.85) { buf = inp; keepOrig++; } bigBytes += buf.length; bigOrig += inp.length; } // bản 1200 không nhẹ hơn ảnh gốc 15%: dùng chính ảnh gốc
         fs.mkdirSync(path.dirname(dst), { recursive: true });
         fs.writeFileSync(dst, buf); made++; bytes += buf.length;
       } catch (e) {
@@ -518,6 +526,7 @@ async function makeThumbs() {
   };
   await Promise.all(Array.from({ length: 6 }, run));
   console.log(`Ảnh nhỏ (srcset): ${made} tệp, ${(bytes / 1048576).toFixed(1)} MB, ${bad} lỗi (đã chép ảnh gốc thay), ${Math.round((Date.now() - t0) / 1000)} giây.`);
+  if (big1200) console.log(`Bản 1200 ảnh đầu trang: ${big1200} tệp, ${(bigBytes / 1048576).toFixed(1)} MB (ảnh gốc tương ứng ${(bigOrig / 1048576).toFixed(1)} MB), ${keepOrig} ảnh giữ nguyên ảnh gốc vì không nhẹ hơn 15%.`);
 }
 
 /* ---------- 2. Markdown tối giản ---------- */
