@@ -59,7 +59,7 @@ Với nhóm này, hãy hỏi:
 - Có yêu cầu đặt bàn trước hoặc chi tiêu tối thiểu cho ngày đó không?
 - Nếu quán là một phần của nhà hàng khách sạn, nhận món cuối lúc mấy giờ?
 
-![Bàn ăn bày ly pha lê trong nhà hàng Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp)
+![Bàn cao, ghế da xanh và tủ rượu sáng đèn trong Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp)
 
 ### Với quán nhỏ phố cổ
 

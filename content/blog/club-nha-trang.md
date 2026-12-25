@@ -4,8 +4,8 @@ description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana
 keyword: "club nha trang"
 date: 2026-12-03
 updated: 2026-12-24
-cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-03-topchill.webp
-coverAlt: "Sailing Club, beach club ven biển Nha Trang về đêm"
+cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-02-topchill.webp
+coverAlt: "Bàn ghế trên cát trước nhà mái lá của Sailing Club, beach club ven biển Nha Trang"
 tags: [Nha Trang, Club, Đi chơi khuya]
 city: nt
 bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club]

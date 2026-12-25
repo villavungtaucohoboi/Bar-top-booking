@@ -5,7 +5,7 @@ keyword: "giá bàn vip club sài gòn"
 date: 2026-12-03
 updated: 2026-12-03
 cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
+coverAlt: "Fetti Social Club Sài Gòn: đám đông giơ tay trên sàn, chùm cầu gương ánh hồng treo ở giữa trần"
 tags: [Sài Gòn, Club, Giá bàn VIP]
 city: sg
 bars: [weeknd-sgn, khu-13-sai-gon, fetti-social-club, district-k, cine-saigon, d-rave-club-sgn]

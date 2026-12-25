@@ -4,8 +4,8 @@ description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, spe
 keyword: "bar sài gòn"
 date: 2026-11-14
 updated: 2026-12-24
-cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
+cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
+coverAlt: "Bar Sài Gòn: quầy bar và bàn ghế gỗ của Saigon Saigon Rooftop Bar, Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
 city: sg
 bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, blank-lounge, rooftop-garden-bar-rex-hotel, 2-lam-son, stir, snuffbox-speakeasy, the-enigma-mansion, drinking-va-healing, firkin-bar, carmen-bar, apocalypse-now, heart-of-darkness-craft-brewery]
@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+![Sân thượng Saigon Saigon Rooftop Bar lúc hoàng hôn, khách sạn Caravelle, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 *Sân thượng của Saigon Saigon Rooftop Bar.*
 
 ### Chill Skybar

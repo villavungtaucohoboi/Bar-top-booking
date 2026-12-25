@@ -38,6 +38,7 @@ const url = p => SITE + '/' + p.replace(/^\//, '');          // URL tuyệt đ�
    - sitemap-anh-bo.txt: ảnh không đưa vào image:image của sitemap.xml; file ảnh và ảnh trên trang giữ nguyên. */
 const seoList = f => { const p = path.join(ROOT, 'src/seo', f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : []; };
 const NOINDEX_FOLLOW = new Set(seoList('noindex-s3.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '').replace(/^\//, '')));
+const KHONG_ANH = new Set(seoList('khong-anh-dau.txt')), ANH_CHO = '/img/bars/dang-cho-anh-quan.webp';
 const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '')));
 /* Title/meta viết tay cho trang quán (src/seo/bar-title-meta.json, khoá = slug): thay title/meta tự sinh ở <title>, og:title,
    meta description, og:description; không cắt bớt, chỉ cảnh báo khi title > 65 hoặc meta > 160 ký tự. H1, slug, tên quán trong JSON-LD giữ nguyên.
@@ -102,6 +103,7 @@ function write(rel, html) {
    Mã băm khác lần trước thì ngày = hôm nay. Bài blog vẫn dùng `updated`. Build trên GitHub commit lại tệp này.
    Sửa giao diện trang quán mà muốn báo Google đọc lại: tăng LASTMOD_REV. Mốc ban đầu: scripts/lastmod-seed.mjs. */
 const LASTMOD_FILE = path.join(ROOT, 'src/seo/lastmod.json');
+const ALT_DOI_FILE = path.join(ROOT, 'src/seo/alt-doi.json'); // {"bar:<id>": "yyyy-mm-dd"}: ngày alt/chú thích ảnh của quán đổi, do scripts/nhap-alt-anh.mjs ghi
 const LASTMOD_REV = 1;
 const LM_SIG = new Map(), LM_VKEY = new Map(), LM_HASH = new Map(), LM_INFO = process.env.LASTMOD_INFO ? {} : null;
 const h12 = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
@@ -243,6 +245,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
     if (x.hoursKnown !== true) x.hoursKnown = false;
     // Tốc độ trang chủ: app không đọc facts/verify/stockImage; khung quán chỉ cần 6 ảnh đầu (trang quán vẫn đủ ảnh).
     delete x.facts; delete x.guide; delete x.verify; delete x.stockImage;
+    if (KHONG_ANH.has('bar:' + b.id)) x.images = [ANH_CHO];
     if (Array.isArray(x.images) && x.images.length > 6) x.images = x.images.slice(0, 6);
     return x;
   };
@@ -393,7 +396,9 @@ const TODAY_VN = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
 const EVENTS = (DATA.events || []).map(e => ({ ...e, bar: BARS.find(b => b.id === e.barId) }))
   .filter(e => e.bar && e.date >= TODAY_VN && e.name)
   .sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
-const barImgs = b => { if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
+/* Quán chưa có ảnh chắc chắn đúng quán (src/seo/khong-anh-dau.txt): ảnh đầu, thẻ danh sách, og:image dùng khung chờ, không lấy ảnh 9Life hay Unsplash. */
+const choAnh = b => KHONG_ANH.has((/^karaoke\//.test(b.path) ? 'ktv:' : 'bar:') + b.id);
+const barImgs = b => { if (choAnh(b)) return [ANH_CHO]; if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
 const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
@@ -1327,7 +1332,7 @@ const isIllus = m => /minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) 
 const realImgs = (b, minW = 1200, minR = 1.25) => (b.imageSeo || []).map((m, i) => ({ ...m, src: (b.images || [])[i] || m.src, b }))
   .filter(m => m.src && /^\//.test(m.src) && !isIllus(m) && !/9\s*life/i.test(m.credit || '') && !SITEMAP_IMG_SKIP.has(m.src.replace(/^\/+/, '/')) && (d => !!d && d[0] >= minW && d[0] / d[1] >= minR)(imgDim(m.src)));
 /* Ảnh chính trang quán/karaoke (19/12/2026): ảnh sạch đầu tiên, kể cả khi ảnh đầu trong data là ảnh 9Life. Không có ảnh sạch: null, trang giữ như cũ. */
-const mainImg = b => realImgs(b, 0, 0)[0] || null;
+const mainImg = b => choAnh(b) ? null : realImgs(b, 0, 0)[0] || null;
 /* Ảnh chính trang tổng hợp: ưu tiên ảnh ngang ≥1200px, rồi ảnh ≥800px (ngang, vuông, dọc) của quán xếp đầu, chưa làm ảnh chính trang khác
    và không phải ảnh chính của trang quán. Hết thì cho dùng lại ảnh chính trang quán, rồi ảnh sạch bất kỳ. Không có ảnh sạch nào: null. */
 const HERO_TIERS = [[1200, 1.25], [800, 1.25], [800, 1], [800, 0]];
@@ -1351,17 +1356,27 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel),
   hero = tidy(hero);
   const gal = [];
   const used = new Set([hero && hero.src, ...HUB_BO]);
+  /* Một trang không để hai ảnh khác nhau cùng alt (25/12/2026). Mỗi quán: ưu tiên ảnh có alt chưa dùng trong trang, rồi ảnh có alt viết tay
+     (không phải mẫu "không gian ảnh 2/5"); bằng nhau thì theo thứ tự ảnh của quán. */
+  const usedAlt = new Set([hero && hero.alt]);
+  const altMoi = m => !usedAlt.has(tidy(m).alt);
+  const altTay = m => !/: không gian (ảnh \d+\/\d+|quán)(,[^,]*)?\s*$/i.test(m.alt || '');
+  const conLai = (b, minR) => realImgs(b, 800, minR).filter(x => !used.has(x.src)).sort((x, y) => (altMoi(y) - altMoi(x)) || (altTay(y) - altTay(x)));
+  const lay = m => { gal.push(m); used.add(m.src); usedAlt.add(tidy(m).alt); };
   // Bộ ảnh chỉ lấy quán chắc còn mở.
   bars = bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug));
   if (gallery) {
     // Ảnh chọn tay (chon) đứng trước, vẫn qua đủ bộ lọc; ảnh nào không còn hợp lệ thì các vòng dưới lấy ảnh khác bù vào.
-    for (const s of chon) for (const b of bars) { const m = realImgs(b, 800).find(x => x.src === s && !used.has(s)); if (m) { gal.push(m); used.add(s); break; } }
-    for (const b of bars) { if (gal.length >= 5) break; if ((hero && b === hero.b) || gal.some(m => m.b === b)) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+    for (const s of chon) for (const b of bars) { const m = realImgs(b, 800).find(x => x.src === s && !used.has(s)); if (m) { lay(m); break; } }
+    for (const b of bars) { if (gal.length >= 5) break; if ((hero && b === hero.b) || gal.some(m => m.b === b)) continue; const m = conLai(b)[0]; if (m) lay(m); }
     // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
-    for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+    // Lượt đầu chỉ lấy ảnh có alt chưa dùng; thiếu mới lấy ảnh còn lại.
+    for (const trung of [false, true]) for (const b of bars) { for (let m; gal.length < 5 && (m = conLai(b)[0]) && (trung || altMoi(m));) lay(m); }
     // Vẫn dưới 3 ảnh ngang: nhận thêm ảnh vuông, ảnh dọc rộng ≥800px, mỗi quán một ảnh trước.
-    if (gal.length < 3) for (let v = 0; v < 3; v++) for (const b of bars) { if (gal.length >= 5) break; const m = realImgs(b, 800, 0.7).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
-    gal.splice(0, gal.length, ...gal.map(tidy));
+    if (gal.length < 3) for (let v = 0; v < 3; v++) for (const b of bars) { if (gal.length >= 5) break; const m = conLai(b, 0.7)[0]; if (m) lay(m); }
+    // Alt sau khi gọn mà vẫn trùng ảnh trước: giữ nguyên chữ của trang quán ("không gian ảnh 2/5"), khác nhau và không bịa mô tả.
+    const daHien = new Set([hero && hero.alt]);
+    gal.splice(0, gal.length, ...gal.map(m => { const t = tidy(m), x = daHien.has(t.alt) ? m : t; if (daHien.has(x.alt)) console.warn(`Alt trùng trên /${pathRel}: ${x.alt} (${x.src})`); daHien.add(x.alt); return x; }));
   }
   const crops = hero && crop ? ratioCrops(hero.src) : [];
   // Sitemap ảnh của trang: 3 bản cắt + ảnh chính + ảnh thân bài.
@@ -1431,7 +1446,7 @@ const hubPageLd = (pathRel, name, H, type = 'CollectionPage') => !H.hero ? null 
 const heroImg = (H, fbIds, fbAlt) => H.hero ? img([H.hero.src, ...[].concat(fbIds)], 1400, H.hero.alt || fbAlt, { eager: true, title: H.hero.title || '', set: 'hero' }) : img(fbIds, 1400, fbAlt, { eager: true, set: 'hero' });
 const hubGallery = (H, heading) => H.show.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.show.map(m => m.src), i => ({ alt: H.show[i].alt, title: H.show[i].title, caption: H.show[i].caption }), heading, true, { lead: false })}</div></section>`;
 const ktvPh = (k, w = 640, opt = {}) => {
-  if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
+  if (!k.images || !k.images.length || choAnh(k)) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
   return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title, set: 'list', ...opt });
 };
@@ -1506,9 +1521,9 @@ function ktvPage(k) {
   const main = mainImg(k), ord = mainFirst(k, main), capK = `${k.name} – karaoke ${k.area}, Hà Nội`;
   const kv = main ? { ...k, images: ord.map(i => k.images[i]), imageSeo: ord.map(i => (k.imageSeo || [])[i] || imageSeo(k, i, `${k.name} – ảnh ${i + 1}`)) } : k;
   const kCrops = main && ANH_LON.has(k.path) ? ratioCrops(main.src) : [];
-  const ldImages = main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
+  const ldImages = choAnh(k) ? [] : main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
   const ldReal = ldImages.filter(x => !/unsplash/i.test(x.creditText || ''));
-  HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(k.imageSeo || [])]);
+  HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(choAnh(k) ? [] : k.imageSeo || [])]);
   const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), ...(ldReal.length ? { image: ldReal } : {}), address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }, faqLd(faq)];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
@@ -1766,7 +1781,7 @@ function barPage(b) {
     <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.</small></div></div></div>`;
   // Ảnh chính = ảnh sạch đầu tiên (hero, ảnh đầu gallery, og:image, primaryImageOfPage, phần tử đầu JSON-LD image). Quán không có ảnh sạch giữ thứ tự data.
   const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
-  const heroImageMeta = imageSeo(b, ord.length ? ord[0] : 0, capB);
+  const heroImageMeta = choAnh(b) ? { alt: `${b.name}: đang chờ ảnh quán`, title: b.name } : imageSeo(b, ord.length ? ord[0] : 0, capB);
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
   <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
@@ -1809,11 +1824,11 @@ function barPage(b) {
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
   const barCrops = main && ANH_LON.has(b.path) ? ratioCrops(main.src) : [];
-  const bizImages = main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
-  HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
+  const bizImages = choAnh(b) ? [] : main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
+  HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(choAnh(b) ? [] : b.imageSeo || [])]);
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
   const bizReal = GIU_TITLE.has(b.slug) ? bizImages : bizImages.filter(x => !/unsplash/i.test(x.creditText || ''));   // ảnh minh hoạ không khai là ảnh của quán
-  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), ...(choAnh(b) ? {} : { image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200) }),
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
@@ -2206,11 +2221,14 @@ function lastmodMap(pages) {
   let old = {};
   try { old = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch { old = {}; }
   const next = {};
+  let doi = {}; try { doi = JSON.parse(fs.readFileSync(ALT_DOI_FILE, 'utf8')); } catch { doi = {}; }
   let kept = 0, fresh = 0;
   for (const p of pages) {
     if (p.lastmod || !LM_HASH.has(p.path)) continue;
     const h = LM_HASH.get(p.path), o = old[p.path];
-    const d = Array.isArray(o) && o[1] === h && /^\d{4}-\d{2}-\d{2}$/.test(o[0]) && o[0] <= TODAY_VN ? o[0] : TODAY_VN;
+    let d = Array.isArray(o) && o[1] === h && /^\d{4}-\d{2}-\d{2}$/.test(o[0]) && o[0] <= TODAY_VN ? o[0] : TODAY_VN;
+    const a = doi[LM_VKEY.get(p.path)]; // chữ ảnh của quán vừa đổi: chữ ký trang quán không tính imageSeo nên lấy ngày ở đây
+    if (a > d && a <= TODAY_VN) d = a;
     if (d === TODAY_VN) fresh++; else kept++;
     next[p.path] = [d, h];
   }

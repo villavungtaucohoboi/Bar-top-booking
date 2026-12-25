@@ -5,7 +5,7 @@ keyword: "dress code đi bar"
 date: 2026-12-03
 updated: 2026-12-03
 cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
+coverAlt: "Fetti Social Club Sài Gòn: phòng tối ánh đỏ và tím với đèn neon trên vách, ghế bành và sofa quanh bàn thấp"
 tags: [Kinh nghiệm, Club, Toàn quốc]
 bars: [cine-saigon, district-k, fetti-social-club, khu-13-sai-gon, d-rave-club-sgn, aplus-hanoi]
 author: "Ban biên tập TopChill"

@@ -12,3 +12,12 @@
 /img/bars/ql/350-sixteen-saloon/sixteen-saloon-ha-long-pub-ha-long-khong-gian-11-topchill.webp
 /img/bars/dn/251-bunny-bar-va-lounge-2/bunny-bar-va-lounge-2-lounge-da-nang-khong-gian-07-topchill.webp
 /img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-04-topchill.webp
+# 25/12/2026: logo nguồn khác, bảng giá, poster, ảnh dựng: giữ ở trang quán, không làm ảnh đại diện
+/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
+/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
+/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp
+/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp
+/img/bars/vt/207-la-sirena-bar-grill/la-sirena-bar-grill-pub-vung-tau-khong-gian-03-topchill.webp
+/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-beer-pub-binh-duong-khong-gian-01-topchill.webp
+/img/bars/hp/109-oasis-bar-cat-ba/oasis-bar-cat-ba-pub-hai-phong-khong-gian-01-topchill.webp
+/img/bars/sg/310-millionaire-club-va-lounge/millionaire-club-va-lounge-lounge-sai-gon-khong-gian-01-topchill.webp
