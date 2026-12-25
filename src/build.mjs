@@ -132,6 +132,9 @@ const HIDE_ADDR = CFG.hideAddress !== false;
 const AN_LOG = process.env.AN_SO_NHA_LOG ? [] : null;
 /* Ô bảng blog chỉ ghi địa chỉ: thay bằng "phường, khu vực" của quán cùng hàng (tìm theo tên hoặc link), không thấy thì "—". */
 let CELL_MAP = null;
+/* Quán đổi tên hiển thị nhưng giữ URL cũ (id quán trong data.json: slug). Square Bar trước đây ghi là New Square Bar. */
+const SLUG_GIU = { 163: 'new-square-bar' };
+const slugOf = b => SLUG_GIU[b.id] && (DATA.bars || []).some(x => x.id === b.id && x.name === b.name) ? SLUG_GIU[b.id] : slugify(b.name);
 const cellKey = t => String(t).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const cellLoc = row => {
   if (!CELL_MAP) {
@@ -139,7 +142,7 @@ const cellLoc = row => {
     const add = (k, v) => { if (k) CELL_MAP.set(k, CELL_MAP.has(k) && CELL_MAP.get(k) !== v ? '' : v); };
     for (const b of [...(DATA.bars || []), ...(DATA.ktv || [])].filter(x => !x.hidden)) {
       const v = [b.ward, String(b.area || '').replace(/\s*\(.*?\)/, '')].filter(Boolean).join(', ');
-      add(cellKey(b.name), v); add('/' + slugify(b.name) + '/', v);
+      add(cellKey(b.name), v); add('/' + slugOf(b) + '/', v);
     }
   }
   const href = row.match(/href="(?:https?:\/\/[^/"]+)?\/(?:bar|karaoke)(\/[a-z0-9-]+\/)"/);
@@ -336,7 +339,7 @@ for (const b of ALL_BARS) {
   if (!P(b)) { b.deal = 0; b.gpct = 0; b.bonus = ''; b.rating = null; b.reviews = 0; }
   const o = +b.hours.slice(0, 2); let c = +b.hours.slice(8, 10); if (c <= o) c += 24;
   b.gLabel = `${pad(o)}:00–${pad((o + 2) % 24)}:00`;
-  b.slug = slugify(b.name);
+  b.slug = slugOf(b);
   b.path = `bar/${b.slug}/`;
 }
 for (const c of CITIES) { c.n = BARS.filter(b => b.city === c.id).length; c.slug = 'bar-' + slugify(c.name); c.path = c.slug + '/'; c.seo = CITY_SEO[c.id] || {}; }
@@ -884,7 +887,9 @@ const CHUA_CHAC = new Set(['pavo-cuisine-va-mixology', 'habana-colorful-beach-ba
   'booze-cruise-sports-bar-va-grill', 'the-escape-bar-va-cafe', 'anchor-bar-thuy-van', 'tgt-disco-club', 'fleur-d-or-maison-bar', 'the-mine-bar', 'b21-bar', 'heyla-cocktail-bar', 'eywa-cocktail-va-eatery', 'legi-cocktails-va-dining', 'hiraeth-cocktail-bar-va-kitchen', 'royal-disco', 'cat-ba-sky-bar', 'barlab', 'teatro-club', 'sky21-bar-va-lounge', 'fom-club', 'van-cocktail-bar', 'xk-club', 'inu-beer-club-va-lounge',
   'the-black-sheep', 'the-fog-bar', 'brothers-pub', 'funky-bar-halong', 'mode-dj-lounge', 'leon-bar', 'chill-pub', 'hot-pub-cafe-va-lounge', 'pineapple-beach-bar', 'envy-lounge-bar', 'oasis-bar-va-restaurant', 'the-s-hookah', 'nep-bar', 'rumor-lounge',
   // địa chỉ trên web nay là quán khác, hoặc hồ sơ gần đúng đã ghi đóng
-  'golf-club', 'karma-night-club-da-nang', 'century-pub-va-beer-garden', 'imperial-dragon-lounge', 'ocean-bar-va-lounge', 'top-beach-club', 'the-grand-anan-hotel-nightclub', 'oasis-bar', 'sax-n-art-jazz-club', 'vita-club', 'tiem-bia-nha-an']);
+  'golf-club', 'karma-night-club-da-nang', 'century-pub-va-beer-garden', 'imperial-dragon-lounge', 'ocean-bar-va-lounge', 'top-beach-club', 'the-grand-anan-hotel-nightclub', 'oasis-bar', 'sax-n-art-jazz-club', 'vita-club', 'tiem-bia-nha-an',
+  // 25/12/2026: Kaizen Maps ghi đóng vĩnh viễn; 110 Pasteur nay là The Clubhouse; quầy bar Holiday One chưa có nguồn năm 2026
+  'kaizen-club', 'millionaire-club-va-lounge', 'holiday-one-sky-bar']);
 /* Kèm ngày mở cửa nếu quán không mở cả tuần (vd Weeknd Hanoi: Thứ Năm – Chủ nhật). */
 const gioNgay = b => b.facts?.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
 const gioDong = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0) + +b.hours.slice(11, 13) / 60;
