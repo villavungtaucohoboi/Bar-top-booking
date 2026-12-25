@@ -46,7 +46,7 @@ Dưới đây là 5 gợi ý kèm khu vực, gu nhạc và mức chi tham khảo
 
 [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/) là bar sân thượng của khách sạn Caravelle, Quận 1, gần Nhà hát Thành phố. Quán hoạt động từ năm 1959 và từng là nơi tụ họp quen thuộc của phóng viên chiến trường thời chiến tranh. Hiện bar có ban nhạc thường trú biểu diễn nhạc sống, cocktail signature gắn với lịch sử khách sạn.
 
-![Không gian Saigon Saigon Rooftop Bar, sân thượng khách sạn Caravelle, Quận 1, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+![Sân thượng Saigon Saigon Rooftop Bar nhìn ra trung tâm thành phố lúc hoàng hôn, khách sạn Caravelle, Quận 1, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
 - Khu vực: Quận 1
 - Nhạc: nhạc sống với ban nhạc thường trú

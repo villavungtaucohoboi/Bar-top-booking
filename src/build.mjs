@@ -38,6 +38,7 @@ const url = p => SITE + '/' + p.replace(/^\//, '');          // URL tuyệt đ�
    - sitemap-anh-bo.txt: ảnh không đưa vào image:image của sitemap.xml; file ảnh và ảnh trên trang giữ nguyên. */
 const seoList = f => { const p = path.join(ROOT, 'src/seo', f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : []; };
 const NOINDEX_FOLLOW = new Set(seoList('noindex-s3.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '').replace(/^\//, '')));
+const KHONG_ANH = new Set(seoList('khong-anh-dau.txt')), ANH_CHO = '/img/bars/dang-cho-anh-quan.webp';
 const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '')));
 /* Title/meta viết tay cho trang quán (src/seo/bar-title-meta.json, khoá = slug): thay title/meta tự sinh ở <title>, og:title,
    meta description, og:description; không cắt bớt, chỉ cảnh báo khi title > 65 hoặc meta > 160 ký tự. H1, slug, tên quán trong JSON-LD giữ nguyên.
@@ -244,6 +245,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
     if (x.hoursKnown !== true) x.hoursKnown = false;
     // Tốc độ trang chủ: app không đọc facts/verify/stockImage; khung quán chỉ cần 6 ảnh đầu (trang quán vẫn đủ ảnh).
     delete x.facts; delete x.guide; delete x.verify; delete x.stockImage;
+    if (KHONG_ANH.has('bar:' + b.id)) x.images = [ANH_CHO];
     if (Array.isArray(x.images) && x.images.length > 6) x.images = x.images.slice(0, 6);
     return x;
   };
@@ -394,7 +396,9 @@ const TODAY_VN = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
 const EVENTS = (DATA.events || []).map(e => ({ ...e, bar: BARS.find(b => b.id === e.barId) }))
   .filter(e => e.bar && e.date >= TODAY_VN && e.name)
   .sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
-const barImgs = b => { if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
+/* Quán chưa có ảnh chắc chắn đúng quán (src/seo/khong-anh-dau.txt): ảnh đầu, thẻ danh sách, og:image dùng khung chờ, không lấy ảnh 9Life hay Unsplash. */
+const choAnh = b => KHONG_ANH.has((/^karaoke\//.test(b.path) ? 'ktv:' : 'bar:') + b.id);
+const barImgs = b => { if (choAnh(b)) return [ANH_CHO]; if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
 const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
@@ -1328,7 +1332,7 @@ const isIllus = m => /minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) 
 const realImgs = (b, minW = 1200, minR = 1.25) => (b.imageSeo || []).map((m, i) => ({ ...m, src: (b.images || [])[i] || m.src, b }))
   .filter(m => m.src && /^\//.test(m.src) && !isIllus(m) && !/9\s*life/i.test(m.credit || '') && !SITEMAP_IMG_SKIP.has(m.src.replace(/^\/+/, '/')) && (d => !!d && d[0] >= minW && d[0] / d[1] >= minR)(imgDim(m.src)));
 /* Ảnh chính trang quán/karaoke (19/12/2026): ảnh sạch đầu tiên, kể cả khi ảnh đầu trong data là ảnh 9Life. Không có ảnh sạch: null, trang giữ như cũ. */
-const mainImg = b => realImgs(b, 0, 0)[0] || null;
+const mainImg = b => choAnh(b) ? null : realImgs(b, 0, 0)[0] || null;
 /* Ảnh chính trang tổng hợp: ưu tiên ảnh ngang ≥1200px, rồi ảnh ≥800px (ngang, vuông, dọc) của quán xếp đầu, chưa làm ảnh chính trang khác
    và không phải ảnh chính của trang quán. Hết thì cho dùng lại ảnh chính trang quán, rồi ảnh sạch bất kỳ. Không có ảnh sạch nào: null. */
 const HERO_TIERS = [[1200, 1.25], [800, 1.25], [800, 1], [800, 0]];
@@ -1442,7 +1446,7 @@ const hubPageLd = (pathRel, name, H, type = 'CollectionPage') => !H.hero ? null 
 const heroImg = (H, fbIds, fbAlt) => H.hero ? img([H.hero.src, ...[].concat(fbIds)], 1400, H.hero.alt || fbAlt, { eager: true, title: H.hero.title || '', set: 'hero' }) : img(fbIds, 1400, fbAlt, { eager: true, set: 'hero' });
 const hubGallery = (H, heading) => H.show.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.show.map(m => m.src), i => ({ alt: H.show[i].alt, title: H.show[i].title, caption: H.show[i].caption }), heading, true, { lead: false })}</div></section>`;
 const ktvPh = (k, w = 640, opt = {}) => {
-  if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
+  if (!k.images || !k.images.length || choAnh(k)) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
   return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title, set: 'list', ...opt });
 };
@@ -1777,7 +1781,7 @@ function barPage(b) {
     <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.</small></div></div></div>`;
   // Ảnh chính = ảnh sạch đầu tiên (hero, ảnh đầu gallery, og:image, primaryImageOfPage, phần tử đầu JSON-LD image). Quán không có ảnh sạch giữ thứ tự data.
   const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
-  const heroImageMeta = imageSeo(b, ord.length ? ord[0] : 0, capB);
+  const heroImageMeta = choAnh(b) ? { alt: `${b.name}: đang chờ ảnh quán`, title: b.name } : imageSeo(b, ord.length ? ord[0] : 0, capB);
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
   <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}

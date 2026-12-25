@@ -1,11 +1,12 @@
 // Nhập alt/chú thích viết tay cho ảnh quán vào content/data.json, gỡ ảnh sai quán, đưa ảnh toàn cảnh lên đầu.
 //
-//   node scripts/nhap-alt-anh.mjs [--thu] [--sao-luu <thư mục>] [--go <csv>] [--len-dau <csv>] [--sua <csv>] [--giu <tên quán>]… <alt.csv> [<alt.csv> …]
+//   node scripts/nhap-alt-anh.mjs [--thu] [--sao-luu <thư mục>] [--go <csv>] [--len-dau <csv>] [--sua <csv>] [--cham <alt.csv> <chấm.csv>]… [--giu <tên quán>]… <alt.csv> [<alt.csv> …]
 //
-//   alt.csv   cột src, alt, chu_thich, co_van_de. Dòng có co_van_de: bỏ qua.
+//   alt.csv   cột so, src, alt, chu_thich, co_van_de. co_van_de chỉ là ghi chú; dòng alt trống thì bỏ qua.
 //   --go      csv có cột src: bỏ ảnh khỏi images và imageSeo của quán (tệp ảnh vẫn nằm trong kho).
 //   --len-dau csv có cột src: đưa ảnh đó lên vị trí 1 trong images và imageSeo.
 //   --sua     csv cột src, alt, chu_thich đã qua chấm chéo: ghi đè cả alt mô tả đang có, chạy sau các tệp alt.csv.
+//   --cham    tệp alt và tệp chấm của chính nó (cột so, dat), khớp theo so: dòng "khong" thì bỏ qua, trừ khi ảnh đó có trong --sua.
 //   --giu     quán để nguyên, không nhận alt mới (dùng nhiều lần được).
 //   --sao-luu chép data.json hiện tại vào thư mục này trước khi ghi (bắt buộc khi có thay đổi).
 //   --thu     chỉ báo, không ghi.
@@ -18,10 +19,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = path.join(ROOT, 'content/data.json'), DOI = path.join(ROOT, 'src/seo/alt-doi.json');
-const opt = { alt: [], giu: [] }, argv = process.argv.slice(2);
+const opt = { alt: [], giu: [], cham: [] }, argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === '--thu') opt.thu = true;
   else if (argv[i] === '--giu') opt.giu.push(argv[++i]);
+  else if (argv[i] === '--cham') opt.cham.push([argv[++i], argv[++i]]);
   else if (/^--(sao-luu|go|len-dau|sua)$/.test(argv[i])) opt[argv[i].slice(2)] = argv[++i];
   else opt.alt.push(argv[i]);
 }
@@ -71,13 +73,17 @@ if (opt['len-dau']) for (const r of csv(opt['len-dau'])) {
   danhSo(o.e); touched.add(o.e); n.dau++;
 }
 const daCo = new Map(), daSua = opt.sua ? csv(opt.sua) : [], srcSua = new Set(daSua.map(r => r.src));
+const khongDat = new Set(opt.cham.flatMap(([alt, cham]) => {
+  const kq = new Map(csv(cham).map(r => [r.so, r.dat]));
+  return csv(alt).filter(r => /^kh[oô]ng$/i.test(kq.get(r.so) || '')).map(r => r.src);
+}));
 const dong = [...opt.alt.flatMap(csv).filter(r => !srcSua.has(r.src)), ...daSua];
 for (const r of dong) {
   const sua = srcSua.has(r.src);
-  if (r.co_van_de) { n.boQua++; continue; }
+  if (!r.alt || (!sua && khongDat.has(r.src))) { n.boQua++; continue; }
   const o = bySrc.get(r.src); if (!o) { n.khongCo++; continue; }
   if (opt.giu.includes(o.e.name)) { n.quanGiu++; continue; }
-  if (!r.alt || !r.chu_thich) die(`thiếu alt hoặc chú thích: ${r.src}`);
+  if (!r.chu_thich) die(`thiếu chú thích: ${r.src}`);
   if (daCo.has(r.alt)) die(`hai ảnh cùng alt: ${r.src} và ${daCo.get(r.alt)}`);
   if (/minh h[oọ]a/i.test(r.alt + r.chu_thich)) die(`chữ "minh hoạ" sẽ làm ảnh bị coi là ảnh kho: ${r.src}`);
   daCo.set(r.alt, r.src);
@@ -90,7 +96,7 @@ for (const r of dong) {
   Object.assign(m, moi); touched.add(o.e); n[sua ? 'sua' : 'alt']++;
 }
 
-console.log(`Ảnh gỡ: ${n.go}. Ảnh đưa lên đầu: ${n.dau}. Alt đã thay: ${n.alt}. Sửa theo chấm chéo: ${n.sua}. Đã đúng từ trước: ${n.nhuCu}. Giữ alt mô tả cũ: ${n.giu}. Bỏ qua vì co_van_de: ${n.boQua}. Thuộc quán để nguyên: ${n.quanGiu}. Ảnh không có trong data.json: ${n.khongCo}. Quán có đổi: ${touched.size}.`);
+console.log(`Ảnh gỡ: ${n.go}. Ảnh đưa lên đầu: ${n.dau}. Alt đã thay: ${n.alt}. Sửa theo chấm chéo: ${n.sua}. Đã đúng từ trước: ${n.nhuCu}. Giữ alt mô tả cũ: ${n.giu}. Bỏ qua (alt trống hoặc chấm không đạt): ${n.boQua}. Thuộc quán để nguyên: ${n.quanGiu}. Ảnh không có trong data.json: ${n.khongCo}. Quán có đổi: ${touched.size}.`);
 const out = JSON.stringify(data, null, 2) + '\n';
 if (opt.thu || out === raw) { console.log(out === raw ? 'data.json không đổi.' : 'Chạy thử, không ghi.'); process.exit(0); }
 if (!opt['sao-luu']) die('có thay đổi nhưng thiếu --sao-luu <thư mục>, chưa ghi gì.');

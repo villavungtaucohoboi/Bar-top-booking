@@ -4,8 +4,8 @@ description: "Bar Đà Lạt nào đáng đi? 8 quán cocktail, speakeasy, pub v
 keyword: "bar đà lạt"
 date: 2026-11-09
 updated: 2026-12-24
-cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
-coverAlt: "On The Rocks, quán cocktail bar Đà Lạt ấm cúng về đêm"
+cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp
+coverAlt: "Quầy bar và biển tên phát sáng của On The Rocks, quán cocktail bar Đà Lạt"
 tags: [Đà Lạt, Cocktail bar, Nhạc sống]
 city: dl
 bars: [on-the-rocks-cocktail-bar, gemination-eatery-va-bar, the-balcony-speakeasy-bar, fox-s-den, woody-classic-bar, maze-bar-100-roofs-cafe, monaco-bar-restaurant, rain-night-club]
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 - Phù hợp: hẹn hò, nhóm bạn
 - Mức chi tham khảo: từ 300.000đ/người
 
-![On The Rocks Cocktail Bar trên đường Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
+![Quầy bar On The Rocks Cocktail Bar trên đường Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
 ### Gemination Eatery & Bar
 

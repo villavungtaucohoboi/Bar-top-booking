@@ -1,0 +1,8 @@
+# Quán chưa có ảnh nào chắc chắn chụp đúng quán (xem bằng mắt 25/12/2026).
+# Vị trí ảnh đầu, thẻ danh sách và og:image hiện khung "Đang chờ ảnh quán", không lấy ảnh nguồn 9Life hay ảnh kho thay vào.
+# Có ảnh thật thì thêm vào content/data.json rồi xoá dòng tương ứng ở đây.
+bar:358   # The Fate Bar
+bar:367   # TOP BEACH Club
+bar:310   # Millionaire Club & Lounge: chỉ có ảnh dựng 3D
+ktv:51    # Karaoke Blue Flash - Yên Xá
+ktv:155   # Karaoke Vol 1

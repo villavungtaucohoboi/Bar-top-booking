@@ -4,7 +4,7 @@ description: "Cocktail bar Đà Lạt nào chill? Gemination, On The Rocks, Fox'
 keyword: "cocktail bar đà lạt"
 date: 2026-11-30
 updated: 2026-12-24
-cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
+cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp
 coverAlt: "Quầy bar On The Rocks, cocktail bar ở trung tâm Đà Lạt"
 tags: [Đà Lạt, Cocktail bar, Speakeasy]
 city: dl
@@ -31,7 +31,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar dưới hầm On The Rocks Cocktail Bar, Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
+![Quầy bar và kệ rượu sáng đèn ở On The Rocks Cocktail Bar, Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
 ## Speakeasy, quán ẩn
 
