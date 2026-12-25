@@ -102,6 +102,7 @@ function write(rel, html) {
    Mã băm khác lần trước thì ngày = hôm nay. Bài blog vẫn dùng `updated`. Build trên GitHub commit lại tệp này.
    Sửa giao diện trang quán mà muốn báo Google đọc lại: tăng LASTMOD_REV. Mốc ban đầu: scripts/lastmod-seed.mjs. */
 const LASTMOD_FILE = path.join(ROOT, 'src/seo/lastmod.json');
+const ALT_DOI_FILE = path.join(ROOT, 'src/seo/alt-doi.json'); // {"bar:<id>": "yyyy-mm-dd"}: ngày alt/chú thích ảnh của quán đổi, do scripts/nhap-alt-anh.mjs ghi
 const LASTMOD_REV = 1;
 const LM_SIG = new Map(), LM_VKEY = new Map(), LM_HASH = new Map(), LM_INFO = process.env.LASTMOD_INFO ? {} : null;
 const h12 = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
@@ -1351,17 +1352,27 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel),
   hero = tidy(hero);
   const gal = [];
   const used = new Set([hero && hero.src, ...HUB_BO]);
+  /* Một trang không để hai ảnh khác nhau cùng alt (25/12/2026). Mỗi quán: ưu tiên ảnh có alt chưa dùng trong trang, rồi ảnh có alt viết tay
+     (không phải mẫu "không gian ảnh 2/5"); bằng nhau thì theo thứ tự ảnh của quán. */
+  const usedAlt = new Set([hero && hero.alt]);
+  const altMoi = m => !usedAlt.has(tidy(m).alt);
+  const altTay = m => !/: không gian (ảnh \d+\/\d+|quán)(,[^,]*)?\s*$/i.test(m.alt || '');
+  const conLai = (b, minR) => realImgs(b, 800, minR).filter(x => !used.has(x.src)).sort((x, y) => (altMoi(y) - altMoi(x)) || (altTay(y) - altTay(x)));
+  const lay = m => { gal.push(m); used.add(m.src); usedAlt.add(tidy(m).alt); };
   // Bộ ảnh chỉ lấy quán chắc còn mở.
   bars = bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug));
   if (gallery) {
     // Ảnh chọn tay (chon) đứng trước, vẫn qua đủ bộ lọc; ảnh nào không còn hợp lệ thì các vòng dưới lấy ảnh khác bù vào.
-    for (const s of chon) for (const b of bars) { const m = realImgs(b, 800).find(x => x.src === s && !used.has(s)); if (m) { gal.push(m); used.add(s); break; } }
-    for (const b of bars) { if (gal.length >= 5) break; if ((hero && b === hero.b) || gal.some(m => m.b === b)) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+    for (const s of chon) for (const b of bars) { const m = realImgs(b, 800).find(x => x.src === s && !used.has(s)); if (m) { lay(m); break; } }
+    for (const b of bars) { if (gal.length >= 5) break; if ((hero && b === hero.b) || gal.some(m => m.b === b)) continue; const m = conLai(b)[0]; if (m) lay(m); }
     // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
-    for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+    // Lượt đầu chỉ lấy ảnh có alt chưa dùng; thiếu mới lấy ảnh còn lại.
+    for (const trung of [false, true]) for (const b of bars) { for (let m; gal.length < 5 && (m = conLai(b)[0]) && (trung || altMoi(m));) lay(m); }
     // Vẫn dưới 3 ảnh ngang: nhận thêm ảnh vuông, ảnh dọc rộng ≥800px, mỗi quán một ảnh trước.
-    if (gal.length < 3) for (let v = 0; v < 3; v++) for (const b of bars) { if (gal.length >= 5) break; const m = realImgs(b, 800, 0.7).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
-    gal.splice(0, gal.length, ...gal.map(tidy));
+    if (gal.length < 3) for (let v = 0; v < 3; v++) for (const b of bars) { if (gal.length >= 5) break; const m = conLai(b, 0.7)[0]; if (m) lay(m); }
+    // Alt sau khi gọn mà vẫn trùng ảnh trước: giữ nguyên chữ của trang quán ("không gian ảnh 2/5"), khác nhau và không bịa mô tả.
+    const daHien = new Set([hero && hero.alt]);
+    gal.splice(0, gal.length, ...gal.map(m => { const t = tidy(m), x = daHien.has(t.alt) ? m : t; if (daHien.has(x.alt)) console.warn(`Alt trùng trên /${pathRel}: ${x.alt} (${x.src})`); daHien.add(x.alt); return x; }));
   }
   const crops = hero && crop ? ratioCrops(hero.src) : [];
   // Sitemap ảnh của trang: 3 bản cắt + ảnh chính + ảnh thân bài.
@@ -2204,11 +2215,14 @@ function lastmodMap(pages) {
   let old = {};
   try { old = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch { old = {}; }
   const next = {};
+  let doi = {}; try { doi = JSON.parse(fs.readFileSync(ALT_DOI_FILE, 'utf8')); } catch { doi = {}; }
   let kept = 0, fresh = 0;
   for (const p of pages) {
     if (p.lastmod || !LM_HASH.has(p.path)) continue;
     const h = LM_HASH.get(p.path), o = old[p.path];
-    const d = Array.isArray(o) && o[1] === h && /^\d{4}-\d{2}-\d{2}$/.test(o[0]) && o[0] <= TODAY_VN ? o[0] : TODAY_VN;
+    let d = Array.isArray(o) && o[1] === h && /^\d{4}-\d{2}-\d{2}$/.test(o[0]) && o[0] <= TODAY_VN ? o[0] : TODAY_VN;
+    const a = doi[LM_VKEY.get(p.path)]; // chữ ảnh của quán vừa đổi: chữ ký trang quán không tính imageSeo nên lấy ngày ở đây
+    if (a > d && a <= TODAY_VN) d = a;
     if (d === TODAY_VN) fresh++; else kept++;
     next[p.path] = [d, h];
   }
