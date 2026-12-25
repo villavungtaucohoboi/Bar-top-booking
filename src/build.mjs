@@ -740,7 +740,7 @@ const HEAD_SCRIPT = `<script>var t='dark';try{t=localStorage.getItem('topchill-t
 document.addEventListener('error',function(e){var el=e.target;if(!el||el.tagName!=='IMG'||!el.dataset||el.dataset.c===undefined||el.classList.contains('ph'))return;var r=el.dataset.c.split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.removeAttribute('srcset');el.removeAttribute('sizes');el.src=/^https?:/.test(r[0])?r[0]:'https://images.unsplash.com/photo-'+r[0]+'?auto=format&fit=crop&w='+el.dataset.w+'&q=70'}else{el.style.visibility='hidden'}},true);</script>`;
 
 function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, ld = [], preload = '' }) {
-  const robots = (!INDEX || noindex) ? 'noindex, nofollow' : NOINDEX_FOLLOW.has(pathRel) ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+  const robots = (!INDEX || (noindex && noindex !== 'follow')) ? 'noindex, nofollow' : noindex === 'follow' ? 'noindex, follow' : NOINDEX_FOLLOW.has(pathRel) ? 'noindex, follow' : 'index, follow, max-image-preview:large';
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
@@ -1601,7 +1601,7 @@ function eventsPage() {
   <aside class="ctabox"><b>Chủ bar muốn đăng sự kiện?</b><p>Gửi lịch DJ, đêm nhạc, khuyến mãi theo dịp cho tổng đài ${esc(CFG.hotline)}, TopChill đăng miễn phí.</p><a class="btn btn-gold" href="${href('chu-bar/')}">Dành cho chủ bar</a></aside>
 </div>`;
   const ld = [breadcrumbLd(crumbs), ...EVENTS.map(eventLd)];
-  write('su-kien/index.html', page({ title: 'Sự kiện bar, club & lịch DJ sắp tới | TopChill', desc: 'Lịch sự kiện, đêm nhạc, DJ tại bar, club Hà Nội, Sài Gòn, Đà Nẵng và các thành phố. Xem lịch và giữ bàn không cần cọc qua TopChill.', pathRel: 'su-kien/', ld, noindex: !EVENTS.length }, body));
+  write('su-kien/index.html', page({ title: 'Sự kiện bar, club & lịch DJ sắp tới | TopChill', desc: 'Lịch sự kiện, đêm nhạc, DJ tại bar, club Hà Nội, Sài Gòn, Đà Nẵng và các thành phố. Xem lịch và giữ bàn không cần cọc qua TopChill.', pathRel: 'su-kien/', ld, noindex: EVENTS.length ? false : 'follow' }, body));
   return !EVENTS.length;
 }
 
