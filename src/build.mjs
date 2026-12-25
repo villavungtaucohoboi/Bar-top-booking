@@ -1521,9 +1521,9 @@ function ktvPage(k) {
   const main = mainImg(k), ord = mainFirst(k, main), capK = `${k.name} – karaoke ${k.area}, Hà Nội`;
   const kv = main ? { ...k, images: ord.map(i => k.images[i]), imageSeo: ord.map(i => (k.imageSeo || [])[i] || imageSeo(k, i, `${k.name} – ảnh ${i + 1}`)) } : k;
   const kCrops = main && ANH_LON.has(k.path) ? ratioCrops(main.src) : [];
-  const ldImages = main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
+  const ldImages = choAnh(k) ? [] : main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
   const ldReal = ldImages.filter(x => !/unsplash/i.test(x.creditText || ''));
-  HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(k.imageSeo || [])]);
+  HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(choAnh(k) ? [] : k.imageSeo || [])]);
   const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), ...(ldReal.length ? { image: ldReal } : {}), address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }, faqLd(faq)];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
@@ -1824,11 +1824,11 @@ function barPage(b) {
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
   const barCrops = main && ANH_LON.has(b.path) ? ratioCrops(main.src) : [];
-  const bizImages = main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
-  HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
+  const bizImages = choAnh(b) ? [] : main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
+  HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(choAnh(b) ? [] : b.imageSeo || [])]);
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
   const bizReal = GIU_TITLE.has(b.slug) ? bizImages : bizImages.filter(x => !/unsplash/i.test(x.creditText || ''));   // ảnh minh hoạ không khai là ảnh của quán
-  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), ...(choAnh(b) ? {} : { image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200) }),
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
