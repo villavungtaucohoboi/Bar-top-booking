@@ -109,7 +109,7 @@ Beer club là quán bia kết hợp không khí club: đồ uống chính là bi
 
 ### Beer club khác pub thế nào?
 
-Pub thiên về ngồi uống bia, trò chuyện, xem thể thao với nhạc nền. Beer club ồn hơn, có DJ, ca sĩ hoặc vũ công, giống club nhưng uống bia là chính. Ở Sài Gòn, chỗ xem trận nằm trong bài [sports bar Sài Gòn](/blog/sports-bar-sai-gon/).
+Pub thiên về ngồi uống bia, trò chuyện, xem thể thao với nhạc nền. Beer club ồn hơn, có DJ, ca sĩ hoặc vũ công, giống club nhưng uống bia là chính. Muốn tìm chỗ xem trận ở Sài Gòn thì đọc bài [sports bar Sài Gòn](/blog/sports-bar-sai-gon/).
 
 ### Đi beer club hết bao nhiêu tiền?
 
