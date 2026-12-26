@@ -79,7 +79,7 @@ Quán có không gian yên, bàn dễ ngồi chung giúp bạn để mắt đế
 ![Không gian ấm cúng với bàn nến ở Carmen Bar, Quận 1, Sài Gòn](/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp)
 *Carmen Bar, Sài Gòn: gác gỗ, tường gạch và ánh nến.*
 
-[Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở Quận 3 có bàn cao và ghế bành, ngồi nhóm nhỏ thoải mái, mức chi tham khảo 450.000–1.350.000đ mỗi người. Quán nằm trên tầng cao nên tính sẵn đường xuống và chỗ đón xe.
+[Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở Quận 3 có bàn cao và ghế bành, ngồi nhóm nhỏ thoải mái, mức chi tham khảo 450.000–1.350.000đ mỗi người. Quán nằm trên tầng cao nên tính sẵn đường xuống và chỗ đón xe. Muốn tìm quán khác ở khu này thì xem bài [đi bar ở Quận 3](/blog/bar-quan-3/).
 
 ![Sân thượng đông khách cạnh hồ bơi ở Social Club Rooftop Bar, Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
 *Social Club Rooftop Bar, Sài Gòn: sân thượng cạnh hồ bơi, nhìn ra thành phố về đêm.*

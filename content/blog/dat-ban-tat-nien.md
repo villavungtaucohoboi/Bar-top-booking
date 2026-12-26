@@ -114,7 +114,7 @@ Mùa tất niên nhiều công ty cùng chọn một khung thời gian, nên bà
 
 Chốt số người trước vì nó quyết định loại bàn. Chưa chắc chắn thì cứ nói khoảng dao động, ví dụ 12–15 người, tổng đài sẽ tư vấn. Rồi lấy mức chi ở bảng làm mốc ngân sách mỗi người, và hỏi lại mức chi tối thiểu theo loại bàn.
 
-Tiệc công ty có phát biểu hay trao thưởng thì hỏi quán có màn hình, micro không; có sẵn hay không là tuỳ từng quán. Cần hoá đơn cho công ty cũng hỏi trước khi đến.
+Tiệc công ty có phát biểu hay trao thưởng thì hỏi quán có màn hình, micro không; có sẵn hay không là tuỳ từng quán. Cần hoá đơn cho công ty cũng hỏi trước khi đến. Thông tin phải gửi quán có ở bài [lấy hoá đơn VAT cho công ty](/blog/hoa-don-vat-di-bar-cong-ty/).
 
 Nội dung này dành cho người từ đủ 18 tuổi, nhớ mang giấy tờ tùy thân. Uống có trách nhiệm, về bằng taxi hoặc xe công nghệ, không lái xe sau khi uống rượu bia.
 

@@ -40,7 +40,7 @@ Mốc 04/02 là ngày cán bộ, công chức bắt đầu nghỉ Tết Đinh M�
 
 **Nhóm có người về quê sớm.** Lấy ngày người đầu tiên rời thành phố làm mốc rồi lùi lại. Chỉ còn buổi 01–04/02 nghĩa là phải chốt danh sách trước, chấp nhận buổi gặp gọn và hỏi quán lịch phục vụ riêng.
 
-Mình đoán các tối cuối tuần nửa cuối tháng 1 có thể khó có chỗ hơn, vì nhiều nhóm cùng muốn gặp trước Tết. Đoán thế thôi, không phải số liệu lượng khách hay thông báo hết bàn của quán.
+Mình đoán các tối cuối tuần nửa cuối tháng 1 có thể khó có chỗ hơn, vì nhiều nhóm cùng muốn gặp trước Tết. Đoán thế thôi, không phải số liệu lượng khách hay thông báo hết bàn của quán. Lịch kẹt quá thì dời hẳn sang [tân niên sau Tết](/blog/tiec-tan-nien-bar-lounge-khac-tat-nien/) cũng ổn.
 
 ## Ngày đã chốt, ngồi ở đâu?
 

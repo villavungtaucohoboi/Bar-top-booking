@@ -10,7 +10,7 @@ tags: [Kinh nghiệm, Người mới]
 bars: [aplus-hanoi, hero-club, track-42, top-of-hanoi, lighthouse-sky-bar, chill-skybar, social-club-rooftop-bar, sky36, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro]
 author: "Ban biên tập TopChill"
 ---
-Cả nhóm tối đó muốn làm gì: nói chuyện, nghe nhạc, ngắm thành phố hay nhảy? Chốt được câu này là phần còn lại dễ đi. Đây là **kinh nghiệm đi bar lần đầu** chia theo từng bước, dùng được ở [Hà Nội](#ha-noi), [Sài Gòn](#sai-gon) hay [Đà Nẵng](#da-nang).
+Cả nhóm tối đó muốn làm gì: nói chuyện, nghe nhạc, ngắm thành phố hay nhảy? Chốt được câu này là phần còn lại dễ đi. Đây là **kinh nghiệm đi bar lần đầu** chia theo từng bước, dùng được ở [Hà Nội](#ha-noi-chon-nhac-va-khu-vuc-hen-truoc), [Sài Gòn](#sai-gon-xac-dinh-kieu-khong-gian-va-duong-den-quan) hay [Đà Nẵng](#da-nang-phan-biet-view-song-view-bien-va-khong-gian-trong-nha).
 
 Quán nào được nhắc tên bên dưới chỉ là chỗ để bạn bắt đầu tìm hiểu, không xếp hạng gì cả.
 

@@ -44,7 +44,7 @@ Bảng chỉ nhân tiền ăn uống theo đầu người. Con số 20 hay 30 ng
 
 **Phí phục vụ.** Hỏi giá trên menu đã gồm khoản này chưa. Nếu có, xin quán ghi tỷ lệ và cách tính. Đừng coi tiền tip là khoản thay thế; xem cách phân biệt [tip và phí phục vụ ở bar](/blog/tien-tip-phi-phuc-vu-di-bar/).
 
-**VAT.** Hỏi báo giá đã gồm thuế chưa và hóa đơn cần thông tin gì. Đừng tự cộng một tỷ lệ cố định cho mọi món. Quán gửi tổng xong, kiểm xem thuế tính trên khoản nào, kẻo cộng hai lần.
+**VAT.** Hỏi báo giá đã gồm thuế chưa và hóa đơn cần thông tin gì. Đừng tự cộng một tỷ lệ cố định cho mọi món. Quán gửi tổng xong, kiểm xem thuế tính trên khoản nào, kẻo cộng hai lần. Giấy tờ cần chuẩn bị xem ở bài [xuất hoá đơn VAT khi đi bar](/blog/hoa-don-vat-di-bar-cong-ty/).
 
 **Xe về.** Thống nhất công ty chi hay mỗi người tự trả. Ai cùng hướng có thể đi chung. Tách khoản này ra riêng, để người không uống rượu bia cũng biết phần mình phải trả.
 

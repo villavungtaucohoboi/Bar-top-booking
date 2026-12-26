@@ -46,7 +46,7 @@ Bốn quán dưới đây ở phố Tây hoặc sát đó. Mức chi là con s�
 
 *Khu bàn cao của The View Rooftop Bar, phía sau là đèn lồng đỏ kết hình trái tim.*
 
-Để xem bóng, nghe nhạc mà ngồi trong nhà, bạn ghé [Station Sport Bar](/bar/station-sport-bar/) ở khu phố đi bộ Bùi Viện. Có trận bóng chiếu trực tiếp, và ban nhạc chơi rock, acoustic vào một số buổi trong tuần. Cuối tuần quán thường đông. Mức chi và giờ mở cửa bạn gọi 0838 000 222 hỏi.
+Để xem bóng, nghe nhạc mà ngồi trong nhà, bạn ghé [Station Sport Bar](/bar/station-sport-bar/) ở khu phố đi bộ Bùi Viện. Có trận bóng chiếu trực tiếp, và ban nhạc chơi rock, acoustic vào một số buổi trong tuần. Cuối tuần quán thường đông. Mức chi và giờ mở cửa bạn gọi 0838 000 222 hỏi. Muốn so thêm quán chiếu bóng thì đọc [các sports bar ở Sài Gòn](/blog/sports-bar-sai-gon/).
 
 ![Station Sport Bar Sài Gòn: màn hình lớn chiếu bóng đá, tay guitar chơi dưới đèn tím, khách ngồi kín dãy bàn gỗ](/img/bars/sg/353-station-sport-bar/station-sport-bar-club-sai-gon-khong-gian-09-topchill.webp)
 
