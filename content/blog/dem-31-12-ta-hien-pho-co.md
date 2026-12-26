@@ -3,7 +3,7 @@ title: "Tạ Hiện đêm 31/12: vào phố cổ lúc nào, ngồi đâu, về s
 description: "Đêm 31/12 Tạ Hiện và phố cổ Hà Nội: vào lúc nào, ngồi vỉa hè, rooftop hay cocktail bar, gửi xe thế nào, ra về ra sao. Có mốc năm ngoái làm tham khảo."
 keyword: "đêm 31/12 tạ hiện"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Sofa kẻ sọc và bàn tròn trên sân thượng Cloud Sky Bar, Hà Nội"
 tags: [Đêm 31/12, Hà Nội, Phố cổ]
@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, cloud-sky-bar, binh-minh-jazz-club, cosmos-club, moonlight-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, polite-va-co]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Còn năm nay, tính đến sáng 25/12/2026, Hà Nội chưa công bố cấm đường, sáng 31/12 bạn xem lại tin.
+> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược từ 20 giờ bên hồ Hoàn Kiếm, còn đường cấm thì tới tối 26/12 chưa công bố, sáng 31/12 bạn xem lại tin.
 
 Muốn đêm 31/12 ở Tạ Hiện không biến thành buổi đứng chờ thì quyết trước ba việc: vào lúc nào, ngồi đâu, về bằng gì. Chương trình từng quán xem ở [countdown Hà Nội](/blog/countdown-ha-noi/). Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -88,7 +88,7 @@ Uống có trách nhiệm, không lái xe sau khi uống.
 
 ### Đêm 31/12 năm nay có cấm đường quanh Tạ Hiện không?
 
-Chưa biết, đến giờ vẫn chưa có thông báo. Nhưng năm ngoái có cấm, nên mình khuyên cứ tính như năm nay cũng cấm, rồi sáng 31/12 xem lại tin.
+Tới tối 26/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm từ 20 giờ ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), năm ngoái cũng cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
 
 ### Quán nào ở phố cổ có tiệc đêm 31/12?
 

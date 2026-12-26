@@ -3,7 +3,7 @@ title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
 description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
 coverAlt: "Canalis Club Sài Gòn: sân khấu tròn dưới dàn laser nhiều màu, bàn khách vây quanh và bàn DJ phía sau"
 tags: [Đêm 31/12, Đi lại, An toàn]
@@ -69,7 +69,7 @@ Quán có tiệc đêm đó, xem theo từng thành phố: [Hà Nội](/blog/cou
 
 ## Đường nào có thể bị cấm?
 
-Năm nay cả Hà Nội lẫn Sài Gòn mình đều chưa thấy công bố. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+Tới tối 26/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Riêng Hà Nội đã chốt chương trình đếm ngược từ 20 giờ ở Quảng trường phía Đông hồ Hoàn Kiếm ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), nên quanh hồ gần như chắc chắn khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
 
 **Hà Nội** cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
 
