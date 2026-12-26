@@ -11,7 +11,7 @@ city: hn
 bars: [standing-bar, turtle-lake-brewing-company, lighthouse-sky-bar, gallery-bespoke-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chọn taproom bia thủ công ở Hà Nội theo bốn thứ: dàn vòi, đồ ăn, kiểu ngồi và số người. Standing Bar bên hồ Trúc Bạch hợp nhóm nhỏ thích đổi bia. Turtle Lake ở Tây Hồ hợp nhóm đông, uống bia tự nấu và gọi thêm đồ ăn. Quán này đã đổi chỗ, nên gọi 0838 000 222 hỏi trước khi đi.
+> **Trả lời nhanh:** Chọn taproom bia thủ công ở Hà Nội theo bốn thứ: dàn vòi, đồ ăn, kiểu ngồi và số người. Standing Bar bên hồ Trúc Bạch hợp nhóm nhỏ thích đổi bia. Turtle Lake ở Tây Hồ hợp nhóm đông, uống bia tự nấu và gọi thêm đồ ăn. Nhớ gọi 0838 000 222 hỏi chỗ trước khi đi.
 
 Taproom là quán lấy bia làm chính: quầy có dãy vòi, bạn gọi theo vòi chứ không xem menu cocktail. Trong các quán TopChill giới thiệu ở Hà Nội, hai quán đúng kiểu này là Standing Bar và Turtle Lake Brewing Company. Hai quán khác nhau cả về dàn vòi, đồ ăn lẫn số người đi, nên chọn đúng chỗ sẽ thoải mái hơn nhiều. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -26,7 +26,7 @@ Chỗ ngồi chia hai kiểu. Tầng quầy có vài bàn đứng, hợp ghé ng
 
 ## Đi đông, muốn ngồi lâu và ăn luôn thì sao?
 
-Vậy [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) hợp hơn. Đây là brewpub: nấu bia ngay tại quán và bán luôn ở đó, dòng chính là IPA, pale ale, stout và lager. Đồ ăn nghiêng về món Âu Mỹ: cánh gà nhiều vị, burger, khoai tây chiên tỏi, đủ cho một bàn đông ăn tối luôn tại chỗ. Nhóm sáu người trở lên thì mình nghiêng về quán này, vì Standing Bar chỉ có vài bàn đứng với ban công.
+Vậy [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) hợp hơn. Đây là brewpub bán bia tự nấu, dòng chính là IPA, pale ale, stout và lager. Đồ ăn nghiêng về món Âu Mỹ: cánh gà nhiều vị, burger, khoai tây chiên tỏi, đủ cho một bàn đông ăn tối luôn tại chỗ. Nhóm sáu người trở lên thì mình nghiêng về quán này, vì Standing Bar chỉ có vài bàn đứng với ban công.
 
 Mỗi người khoảng 350.000–650.000đ. Cả hai mức chi này là ước tính của TopChill, chưa phải bảng giá của quán. Turtle Lake vẫn ở Tây Hồ nhưng đã dời sang chỗ mới, mở 11:00 – 00:00. Trước khi đi, gọi 0838 000 222 hỏi đường và chỗ ngồi cho nhóm mình.
 

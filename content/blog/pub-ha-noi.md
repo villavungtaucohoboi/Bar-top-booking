@@ -71,7 +71,7 @@ Dân văn phòng khu Trung Hoà – Nhân Chính tan làm ghé [Memories Pub](/b
 | Ben's Pub | Hai Bà Trưng | Gần trung tâm, yên hơn phố cổ | Gọi hỏi |
 | Memories Pub | Trung Hoà, Cầu Giấy | Tiện dân văn phòng | Gọi hỏi |
 
-Hai mức chi trong bảng là **giá tham khảo** TopChill ước tính, có thể thay đổi. Giờ mở cửa của cả năm quán, bạn gọi 0838 000 222 hỏi trước khi đi.
+Hai mức chi trong bảng là **giá tham khảo** TopChill ước tính, có thể thay đổi. Quán nào chưa ghi giờ mở cửa, bạn gọi 0838 000 222 hỏi trước khi đi.
 
 :::cta
 Giữ bàn pub Hà Nội tối nay

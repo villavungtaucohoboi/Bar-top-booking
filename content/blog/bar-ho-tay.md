@@ -16,7 +16,7 @@ author: "Ban biên tập TopChill"
 ## Bar quanh Hồ Tây tập trung ở đâu?
 
 - **Ba Đình, phía đông hồ:** lounge và rooftop trên tầng cao khách sạn, nhìn ra hồ.
-- **Quảng An (Tây Hồ):** cocktail bar và brewpub yên tĩnh, nhiều khách nước ngoài.
+- **Quảng An (Tây Hồ):** cocktail bar yên tĩnh, nhiều khách nước ngoài.
 - **Trúc Bạch:** quán bia thủ công có ban công nhìn hồ.
 - **Phố Yên Phụ:** club lớn nằm sát nhau, đi bộ đổi quán được.
 

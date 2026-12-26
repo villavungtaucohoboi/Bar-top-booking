@@ -35,7 +35,7 @@ Quán mở 15:00 – 00:00, thứ Sáu và thứ Bảy đến 01:00, nên đi t�
 
 ### CoCo Dining – quầy whisky riêng trong khu ẩm thực
 
-[CoCo Dining](/bar/coco-dining/) thuộc khu ẩm thực CoCo Saigon, gồm phòng ăn với quầy bếp mở, biệt thự tiệc riêng và một quầy whisky riêng. Bếp trưởng làm ẩm thực Việt đương đại, dùng kỹ thuật hiện đại và lên men. Quầy whisky kín đáo, hợp cặp đôi hoặc nhóm nhỏ muốn nhâm nhi trước hay sau bữa tối. Mức chi khoảng 300.000đ – 1.200.000đ một người. Giờ mở cửa gọi 0838 000 222 hỏi.
+[CoCo Dining](/bar/coco-dining/) thuộc khu ẩm thực CoCo Saigon, gồm phòng ăn với quầy bếp mở, biệt thự tiệc riêng và một quầy whisky riêng. Bếp trưởng làm ẩm thực Việt đương đại, dùng kỹ thuật hiện đại và lên men. Quầy whisky kín đáo, hợp cặp đôi hoặc nhóm nhỏ muốn nhâm nhi trước hay sau bữa tối. Mức chi khoảng 300.000đ – 1.200.000đ một người. Quán mở 18:00 – 01:00.
 
 ![Quầy bar sàn gỗ đèn vàng, mặt quầy in tên các dòng whisky tại CoCo Dining, Quận 3 Sài Gòn](/img/bars/sg/188-coco-dining/coco-dining-whisky-bar-sai-gon-khong-gian-05-topchill.webp)
 
