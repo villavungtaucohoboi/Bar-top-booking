@@ -3,7 +3,7 @@ title: "Chụp ảnh trong bar: flash, người lạ, quay dịch vụ"
 description: "Chụp ảnh trong bar có được không? Quy định công bố của một số quán, luật về hình ảnh cá nhân, chuyện flash, chụp người khác và quay dịch vụ xin phép ai."
 keyword: "chụp ảnh trong bar"
 date: 2026-12-31
-updated: 2026-12-27
+updated: 2026-12-31
 cover: /img/bars/hn/288-house-of-barbaard-hanoi/house-of-barbaard-hanoi-club-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Phòng lounge tối của House of Barbaard Hà Nội với ghế sofa da, đàn piano, đèn chùm và rèm gỗ, lounge Ba Đình, Hà Nội, TopChill"
 tags: [Chụp ảnh, Quay phim, Phép lịch sự, Luật]
