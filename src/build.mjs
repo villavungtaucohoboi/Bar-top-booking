@@ -97,6 +97,9 @@ const linkAn = (rel, html) => {
    không chạm JSON-LD, title, meta. Câu không còn khớp (vd. giờ mở đổi) hoặc trang đích không có: chỉ cảnh báo, không làm hỏng lượt dựng. */
 const LINK_DM = (() => { const p = path.join(ROOT, 'src/seo/link-trang-danh-muc.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : []; })();
 const LINK_DM_DONE = new Set();
+/* Câu hỏi thêm cho trang theo nhu cầu (src/seo/faq-trang-nhu-cau.json: { "<đường dẫn>/": [{q, a}] }), 27/12/2026. Nối vào cuối faq, bỏ câu trùng q. Tệp thiếu thì chạy như cũ. */
+const FAQ_NC = (() => { const p = path.join(ROOT, 'src/seo/faq-trang-nhu-cau.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
+const FAQ_NC_DONE = new Set();
 function linkDanhMuc(rel, html) {
   const pg = rel.replace(/index\.html$/, '');
   if (!/(^|\/)index\.html$/.test(rel)) return html;
@@ -439,6 +442,8 @@ const EVENTS = (DATA.events || []).map(e => ({ ...e, bar: BARS.find(b => b.id ==
   .filter(e => e.bar && e.date >= TODAY_VN && e.name)
   .sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
 const barImgs = b => { if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
+/* Quán chưa có ảnh thật (images rỗng) dùng ảnh minh hoạ theo loại hình: alt, title ghi rõ không phải ảnh của quán (27/12/2026). Trả về chuỗi, hoặc null khi quán có ảnh thật. */
+const stockAlt = b => (b.images || []).length ? null : `Ảnh minh họa ${String(b.type || 'quán').toLowerCase()}, không phải ảnh của ${b.name}`;
 const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
@@ -932,7 +937,7 @@ function hubPostsHtml(H) {
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
-  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { set: 'card' })}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
+  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, stockAlt(b) || `${b.name} – ${b.type} ${c.name}`, { set: 'card' })}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
 }
 
 /* ---------- 6. Trang thành phố ---------- */
@@ -1124,6 +1129,7 @@ function needPage(N) {
     ...(lo ? [{ q: `Đi ${N.label.toLowerCase()} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người, chưa tính bàn VIP có mức chi tối thiểu riêng.` }] : []),
     { q: `Đặt ${N.label.toLowerCase()} qua TopChill có cần cọc không?`, a: `Không. Gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số trên web, tổng đài gọi lại xác nhận bàn, số khách và giờ đến.` },
   ];
+  for (const h of FAQ_NC[N.path] || []) { FAQ_NC_DONE.add(N.path); if (h && h.q && h.a && !faq.some(x => x.q === h.q)) faq.push({ q: h.q, a: h.a }); }
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, barImgs(top), `${N.name}: ${top.name}`)}
@@ -1645,7 +1651,7 @@ function eventsPage() {
 
 function bitems(bars, c) {
   return bars.map((b, i) => `<li class="bitem ${b.boost === 'top' ? 'top' : ''}">
-    <div class="bitem-ph">${img(barImgs(b), 600, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: i === 0, set: 'list' })}<span class="rk">#${i + 1}</span></div>
+    <div class="bitem-ph">${img(barImgs(b), 600, stockAlt(b) || `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: i === 0, set: 'list' })}<span class="rk">#${i + 1}</span></div>
     <div class="bitem-b">
       <span class="meta">${tcBadge(b)}<span>${esc(b.area)}</span><span>${esc(b.type)}</span></span>
       <h3><a href="${href(b.path)}">${esc(b.name)}</a></h3>
@@ -1660,7 +1666,7 @@ function bitems(bars, c) {
 const FS_JS = `<script>(function(){var g=${JSON.stringify(PROMO.golden)}.match(/(\\d{1,2}):\\d{2}\\D+(\\d{1,2}):\\d{2}/)||[0,19,21],a=+g[1]*3600,z=+g[2]*3600;function p(v){return(v<10?'0':'')+v}function t(){var d=Math.floor((Date.now()/1000+25200)%86400),s,l,live=0;if(d<a){s=a-d;l='Giờ vàng bắt đầu sau'}else if(d<z){s=z-d;l='Giờ vàng kết thúc sau';live=1}else{s=86400-d+a;l='Giờ vàng tối mai bắt đầu sau'}document.querySelectorAll('[data-fscd]').forEach(function(e){e.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;e.querySelector('[data-fsclk]').innerHTML='<i>'+p(Math.floor(s/3600))+'</i><i>'+p(Math.floor(s%3600/60))+'</i><i>'+p(s%60)+'</i>'})}t();setInterval(t,1000)})();</script>`;
 function flashBlock(c, bars) {
   const top = bars.slice(0, 5); if (!top.length) return '';
-  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10], set: 'fs' })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
+  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, stockAlt(b) || `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10], set: 'fs' })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
   <div class="fs-b"><h3><a href="${href(b.path)}">${esc(b.name)}</a></h3><div class="fs-ad">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area].filter(Boolean).join(', '))}</div>
   <a class="fs-call" href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> GỌI GIỮ ƯU ĐÃI</a><a class="fs-bk" href="${bookHref(b)}">hoặc đặt bàn online</a></div></article>`).join('');
   return `<section class="flash" aria-label="Flash sale bar ${esc(c.name)}"><div class="wrap">
@@ -1758,7 +1764,7 @@ function offBarPage(b) {
   const links = AREAS.filter(A => A.city === b.city && new RegExp(A.pat, 'i').test(`${b.area} ${b.addr}`));
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
-  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, hero.alt, { eager: true, title: hero.title, set: (b.images || []).length ? 'bar' : 'hero' })}
+  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, stockAlt(b) || hero.alt, { eager: true, title: stockAlt(b) || hero.title, set: (b.images || []).length ? 'bar' : 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}</span>
       <h1>${esc(h1)}</h1>
@@ -1835,7 +1841,7 @@ function barPage(b) {
   const nut = `<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>`;
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
-  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
+  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, stockAlt(b) || heroImageMeta.alt, { eager: true, title: stockAlt(b) || heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
       <h1>${ov && ov.h1 ? h1Tay(ov.h1) : esc(h1Name(b, c))}</h1>${moHtml(ov && ov.mo, nut)}
@@ -1879,7 +1885,8 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
   HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
   const bizReal = GIU_TITLE.has(b.slug) ? bizImages : bizImages.filter(x => !/unsplash/i.test(x.creditText || ''));   // ảnh minh hoạ không khai là ảnh của quán
-  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), ...((b.images || []).length ? { image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200) } : {}),   // quán chưa có ảnh thật: không khai image (ảnh minh hoạ không phải ảnh của quán)
+   
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
@@ -2328,6 +2335,8 @@ function misc(pages) {
   const LM = lastmodMap(pages);
   LINK_DM.forEach((r, i) => { if (LINK_DM_DONE.has(i) && !fs.existsSync(path.join(OUT, r.den.replace(/^\//, ''), 'index.html'))) console.warn(`link-trang-danh-muc.json #${i + 1}: trang đích ${r.den} không có trong bản dựng (link đã chèn, cần xem lại).`); });
   console.log(`Link trang danh mục: chèn ${LINK_DM_DONE.size}/${LINK_DM.length} dòng.`);
+  for (const k of Object.keys(FAQ_NC)) if (!FAQ_NC_DONE.has(k) || !fs.existsSync(path.join(OUT, k, 'index.html'))) console.warn(`faq-trang-nhu-cau.json: không có trang ${k} trong bản dựng`);
+  console.log(`Hỏi đáp trang theo nhu cầu: thêm cho ${FAQ_NC_DONE.size}/${Object.keys(FAQ_NC).length} trang.`);
   const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);
   const lmOf = p => p.lastmod || LM[p.path] || TODAY_VN;
   const urlTag = p => {

@@ -3,7 +3,7 @@ title: "Uống rượu hôm trước hôm sau lái xe: sáng 1/1 được chưa?
 description: "Uống đêm 31/12, sáng 1/1 đã lái xe được chưa? Đọc quy định nồng độ cồn, mức phạt và vì sao ngủ một đêm không bảo đảm đã hết cồn."
 keyword: "uống rượu hôm trước hôm sau lái xe"
 date: 2026-12-29
-updated: 2026-12-25
+updated: 2026-12-29
 cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-05-topchill.webp
 coverAlt: "Quầy dài, sofa da và tường treo tranh ở Gallery Bespoke Cocktail Bar, Hà Nội"
 tags: ["An toàn","Nồng độ cồn","Năm mới"]

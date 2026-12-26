@@ -5147,7 +5147,7 @@
         "faq": [
           {
             "q": "On The Radio Bar có nhạc sống tối nào?",
-            "a": "Tối nào quán mở cũng xếp ban nhạc, thường chơi khoảng 20:30 đến 23:00, sau đó là DJ. Ngày thường nghiêng về indie, pop, cuối tuần rock nhiều hơn. Lịch từng đêm quán hay đổi, nên gọi 0838 000 222 hỏi đúng đêm bạn định đi."
+            "a": "Tối nào quán mở cũng xếp ban nhạc, thường chơi khoảng 20:30 đến 23:00, sau đó là DJ. Ngày thường nghiêng về indie, pop, cuối tuần rock nhiều hơn. Đêm Halloween 31/10/2026 quán giới thiệu hai ban là Radio Band và Brainwave Band. Lịch từng đêm quán hay đổi, nên gọi 0838 000 222 hỏi đúng đêm bạn định đi."
           },
           {
             "q": "On The Radio chơi nhạc gì?",
@@ -18353,8 +18353,8 @@
       "area": "TP. Vũng Tàu",
       "addr": "",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:30 – 01:30",
+      "hoursKnown": true,
       "price": [
         100,
         300
@@ -18430,11 +18430,11 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "mia.vn và vietmaptravel.vn ghi 18:30–01:30, TopChill chưa xác nhận được với quán",
+        "checked": "2026-12-26",
         "notes": [
           "Anora là hidden bar nhỏ, ánh sáng tối, có quầy dài và ghế cao, vừa cho hai người hoặc nhóm bốn, năm bạn. Ngày thường khá yên để trò chuyện; tối thứ Sáu đến Chủ nhật có DJ nên nhạc lớn hơn.",
-          "Ngoài món trong thực đơn, có khách kể bartender nhận pha theo khẩu vị. Bạn nói trước vị mình thích (chua, ngọt, đậm rượu) để dễ chọn."
+          "Ngoài món trong thực đơn, có khách kể bartender nhận pha theo khẩu vị. Bạn nói trước vị mình thích (chua, ngọt, đậm rượu) để dễ chọn.",
+          "Giờ 18:30 – 01:30 là theo Google Maps, trùng với mia.vn và Vietmap Travel. Quán chưa đăng giờ Tết, nên đi dịp lễ thì gọi hỏi trước."
         ],
         "price": "Vietmap Travel ghi khoảng 100.000đ–200.000đ, vungtau.travel ghi 200.000đ–300.000đ mỗi người. Đây không phải bảng giá của quán.",
         "faq": [
@@ -21100,7 +21100,7 @@
       "priceKnown": false,
       "music": "Vinahouse, EDM, Hip-hop",
       "dress": "",
-      "desc": "A9 Club là club tại 37 Nguyễn Hoàng, Phường Mỹ Đình, Quận Nam Từ Liêm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "A9 Club ở phường Mỹ Đình, quận Nam Từ Liêm, Hà Nội, chơi Vinahouse, EDM và hip-hop. Sàn nằm dưới vòm đèn neon tím và trần đèn ô lưới, phía sân khấu có màn LED, quanh đó là sofa da và bàn đứng. Đi để nhảy thì hợp, còn cần chỗ yên thì nên chọn quán khác.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -21118,7 +21118,6 @@
         "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-12-topchill.webp",
         "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-02-topchill.webp",
-        "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-06-topchill.webp",
         "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-08-topchill.webp"
       ],
@@ -21166,39 +21165,31 @@
         },
         {
           "src": "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 1/5",
-          "title": "A9 Club – Club Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 1/5"
+          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 1/4",
+          "title": "A9 Club – Club Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 1/4"
         },
         {
           "src": "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 2/5",
-          "title": "A9 Club – Club Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/a9-club-37-nguyen-hoang"
-        },
-        {
-          "src": "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 3/5",
-          "title": "A9 Club – Club Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 3/5",
+          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 2/4",
+          "title": "A9 Club – Club Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/a9-club-37-nguyen-hoang"
         },
         {
           "src": "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 4/5",
-          "title": "A9 Club – Club Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 4/5",
+          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 3/4",
+          "title": "A9 Club – Club Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/a9-club-37-nguyen-hoang"
         },
         {
           "src": "/img/bars/hn/229-a9-club/a9-club-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 5/5",
-          "title": "A9 Club – Club Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 5/5",
+          "alt": "A9 Club – Club Nam Từ Liêm, Hà Nội: không gian ảnh 4/4",
+          "title": "A9 Club – Club Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian A9 Club, club ở Nam Từ Liêm, Hà Nội – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/a9-club-37-nguyen-hoang"
         }
@@ -23183,7 +23174,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Block là club tại 46 Mã Mây, Phường Hàng Buồm, Quận Hoàn Kiếm, TP. Hà Nội, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Block là quán hẹp và dài ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội, có quầy DJ màu đỏ in chữ BLK đặt giữa phòng. Một mảng tường là kệ bìa đĩa than hip-hop, pop, góc khác kê sofa nhung tím với đèn bàn nhỏ. Khách hay đứng quanh quầy DJ, ai muốn ngồi thì giữ sofa trước.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -23416,7 +23407,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Boss Club là club tại 50 Nhổn, Phường Nhổn, Quận Bắc Từ Liêm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Boss Club là quán bia có sân khấu ở phường Nhổn, quận Bắc Từ Liêm, Hà Nội. Mặt tiền treo biển Beer Boss Club chữ vàng cỡ lớn, cạnh lối vào có tượng chiến binh. Bên trong kê bàn gỗ trước tường vẽ tranh, khách lên nhảy ngay trên sân khấu.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -23430,9 +23421,7 @@
       "images": [
         "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-09-topchill.webp",
         "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-10-topchill.webp",
-        "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-11-topchill.webp",
-        "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-06-topchill.webp",
-        "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-08-topchill.webp"
+        "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-11-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -23467,22 +23456,6 @@
           "caption": "Mặt tiền ban đêm với biển BEER BOSS CLUB đèn vàng, tượng chiến binh và lối vào đèn đỏ – Boss Club, Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/BOSS+BEER+CLUB/@21.0553735,105.731592,17z/data=!3m1!4b1!4m6!3m5!1s0x313455af2b49f5bd:0x7eaa2b6e633c4fb!8m2!3d21.0553735!4d105.731592!16s%2Fg%2F11l6gmjnyx"
-        },
-        {
-          "src": "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "Boss Club – Club Bắc Từ Liêm, Hà Nội: không gian ảnh 1/2",
-          "title": "Boss Club – Club Hà Nội – ảnh 1/2 | TopChill",
-          "caption": "Không gian Boss Club, club ở Bắc Từ Liêm, Hà Nội – ảnh 1/2",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/boss-club-50-pho-nhon"
-        },
-        {
-          "src": "/img/bars/hn/249-boss-club/boss-club-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "Boss Club – Club Bắc Từ Liêm, Hà Nội: không gian ảnh 2/2",
-          "title": "Boss Club – Club Hà Nội – ảnh 2/2 | TopChill",
-          "caption": "Không gian Boss Club, club ở Bắc Từ Liêm, Hà Nội – ảnh 2/2",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/boss-club-50-pho-nhon"
         }
       ]
     },
@@ -23502,7 +23475,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "BUNNY Bar & Lounge 1 là lounge tại 55B Nguyễn Chí Thanh, Phường Thạch Thang, Quận Hải Châu, Đà Nẵng. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "BUNNY Bar & Lounge 1 ở phường Thạch Thang, quận Hải Châu, Đà Nẵng, có quầy bar viền neon hồng với màn hình tròn ở giữa. Ngoài khu quầy còn có phòng riêng tông đỏ cam, sofa da dài. Nhóm muốn ngồi kín thì hỏi phòng này khi đặt.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -24023,7 +23996,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Cartier Lounge là lounge tại 136A Nguyễn Thiện Thuật, Phường Lộc Thọ, TP. Nha Trang, Khánh Hòa, Nha Trang. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Quầy bar dài uốn cong viền đèn tím xanh, sau lưng là kệ rượu hình tổ ong bày whisky và gin. Đó là góc chính của Cartier Lounge ở phường Lộc Thọ, Nha Trang. Khách thường ngồi dọc quầy, nên đi một hai người rất tiện.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -24334,7 +24307,7 @@
       "priceKnown": false,
       "music": "EDM, Vinahouse, Hip-hop",
       "dress": "",
-      "desc": "CICI Lounge là lounge tại 25 Tạ Hiện, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "CICI Lounge ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội, chơi EDM, Vinahouse và hip-hop. Bàn DJ có logo CICI phát sáng, phía sau là màn LED; chỗ ngồi gồm sofa trắng, sofa họa tiết đen trắng và bàn tròn phát sáng. Muốn nghe DJ mà vẫn có chỗ ngồi thì quán này hợp.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -25878,7 +25851,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "FEIN là club tại Tầng 1, 44 Mã Mây, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "FEIN là club ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội, cả phòng phủ ánh tím. DJ đứng trong một khung đèn neon hình hộp, khách quây kín phía trước. Quanh phòng là bàn đứng chân kim loại, hợp người thích đứng nghe nhạc sát bàn DJ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -25962,7 +25935,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "For You Club là club tại 52 55 Trần Văn Trứ, Phường Hòa Thuận Đông, Quận Hải Châu, Đà Nẵng. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Sàn nhảy của For You Club nằm dưới giàn đèn beam, quanh sàn là bàn đứng, phía sau có màn LED lớn, có đêm diễn múa lụa trên không. Club ở phường Hòa Thuận Đông, quận Hải Châu, Đà Nẵng. Đi để đứng nhảy thì đúng chỗ, còn muốn nói chuyện thì khó.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -26653,7 +26626,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Havana Pub là pub tại 1B Mã Mây, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Tường gạch sơn xanh, cam vẽ tay, đèn chùm sừng hươu, kệ rượu sắt gắn bánh răng: Havana Pub nằm ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội. Có hôm ban nhạc hát mộc ngay cạnh quầy bar gỗ. Chỗ ngồi là ghế bar và bàn tròn, vừa cho nhóm nhỏ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -26773,7 +26746,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "HK Beer là club tại 104 Ngụy Như Kon Tum, Phường Nhân Chính, Quận Thanh Xuân, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "HK Beer Thanh Xuân là nhà hàng bia ở phường Nhân Chính, quận Thanh Xuân, Hà Nội. Sảnh rộng kê nhiều bàn gỗ dài, ghế da nâu, vách kính nhìn ra cây xanh, trong phòng có sân khấu màn LED và có hôm diễn múa. Bàn dài tiện cho cơ quan hoặc nhóm đông.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -27490,9 +27463,9 @@
       "city": "hn",
       "area": "Quận Ba Đình",
       "addr": "Tầng 8, Office East, Tiến Bộ Plaza, 175 Nguyễn Thái Học, Quận Ba Đình",
-      "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "type": "Lounge",
+      "hours": "09:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -27500,7 +27473,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "House of Barbaard Hanoi là club tại Tầng 8, Office East, Tiến Bộ Plaza, 175 Nguyễn Thái Học, Quận Ba Đình, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "House of Barbaard Hanoi là tiệm cắt tóc nam gốc Hà Lan có lounge bar đi kèm, ở quận Ba Đình, Hà Nội. Lối vào là khung cửa két sắt tròn viền đồng, bên trong có quầy bar cong, ghế nhung xanh và một ban công nhiều cây. Lounge bar pha cocktail cổ điển, có món nhẹ, mở tới 01:00 và nghỉ thứ Hai.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -27531,7 +27504,7 @@
         {
           "src": "/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-09-topchill.webp",
           "alt": "House of Barbaard Hanoi Hà Nội: quầy bar cong viền đồng với ghế nhung xanh thêu logo, trần gỗ ô vuông phát sáng và bàn đứng đèn xanh lá",
-          "title": "House of Barbaard Hanoi – Club Hà Nội",
+          "title": "House of Barbaard Hanoi – Lounge Hà Nội",
           "caption": "Quầy bar cong viền đồng với ghế nhung xanh thêu logo, trần gỗ ô vuông phát sáng và bàn đứng đèn xanh lá – House of Barbaard Hanoi, Hà Nội",
           "credit": "Google Maps - Level 8 House of Barbaard Bar",
           "source": "https://www.google.com/maps/place/Level+8+-+House+of+Barbaard+Bar/@21.0314104,105.8310818,17z/data=!3m1!4b1!4m6!3m5!1s0x3135ab0bb3081de5:0xd5a9d08567afe072!8m2!3d21.0314104!4d105.8310818!16s%2Fg%2F11stcpmybr"
@@ -27539,7 +27512,7 @@
         {
           "src": "/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-10-topchill.webp",
           "alt": "House of Barbaard Hanoi Hà Nội: lối vào hình cửa két sắt tròn khổng lồ viền đồng, sàn đá cẩm thạch, bên trong là không gian bar sáng",
-          "title": "House of Barbaard Hanoi – Club Hà Nội",
+          "title": "House of Barbaard Hanoi – Lounge Hà Nội",
           "caption": "Lối vào hình cửa két sắt tròn khổng lồ viền đồng, sàn đá cẩm thạch, bên trong là không gian bar sáng – House of Barbaard Hanoi, Hà Nội",
           "credit": "Google Maps - Level 8 House of Barbaard Bar",
           "source": "https://www.google.com/maps/place/Level+8+-+House+of+Barbaard+Bar/@21.0314104,105.8310818,17z/data=!3m1!4b1!4m6!3m5!1s0x3135ab0bb3081de5:0xd5a9d08567afe072!8m2!3d21.0314104!4d105.8310818!16s%2Fg%2F11stcpmybr"
@@ -27547,7 +27520,7 @@
         {
           "src": "/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-11-topchill.webp",
           "alt": "House of Barbaard Hanoi Hà Nội: ban công rooftop ban đêm với ghế mây, bàn đá đen, đèn bàn nhỏ và nhiều cây xanh nhìn ra nhà cao tầng",
-          "title": "House of Barbaard Hanoi – Club Hà Nội",
+          "title": "House of Barbaard Hanoi – Lounge Hà Nội",
           "caption": "Ban công rooftop ban đêm với ghế mây, bàn đá đen, đèn bàn nhỏ và nhiều cây xanh nhìn ra nhà cao tầng – House of Barbaard Hanoi, Hà Nội",
           "credit": "Google Maps - Level 8 House of Barbaard Bar",
           "source": "https://www.google.com/maps/place/Level+8+-+House+of+Barbaard+Bar/@21.0314104,105.8310818,17z/data=!3m1!4b1!4m6!3m5!1s0x3135ab0bb3081de5:0xd5a9d08567afe072!8m2!3d21.0314104!4d105.8310818!16s%2Fg%2F11stcpmybr"
@@ -27555,20 +27528,52 @@
         {
           "src": "/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-12-topchill.webp",
           "alt": "House of Barbaard Hanoi Hà Nội: hai ly cocktail đỏ hồng trang trí hoa và cam cùng đĩa thịt nguội, bánh quy trên quầy đá xanh dưới đèn chao",
-          "title": "House of Barbaard Hanoi – Club Hà Nội",
+          "title": "House of Barbaard Hanoi – Lounge Hà Nội",
           "caption": "Hai ly cocktail đỏ hồng trang trí hoa và cam cùng đĩa thịt nguội, bánh quy trên quầy đá xanh dưới đèn chao – House of Barbaard Hanoi, Hà Nội",
           "credit": "Google Maps - Level 8 House of Barbaard Bar",
           "source": "https://www.google.com/maps/place/Level+8+-+House+of+Barbaard+Bar/@21.0314104,105.8310818,17z/data=!3m1!4b1!4m6!3m5!1s0x3135ab0bb3081de5:0xd5a9d08567afe072!8m2!3d21.0314104!4d105.8310818!16s%2Fg%2F11stcpmybr"
         },
         {
           "src": "/img/bars/hn/288-house-of-barbaard-hanoi/house-of-barbaard-hanoi-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "House of Barbaard Hanoi – Club Ba Đình, Hà Nội: không gian ảnh 1/1",
-          "title": "House of Barbaard Hanoi – Club Hà Nội – ảnh 1/1 | TopChill",
-          "caption": "Không gian House of Barbaard Hanoi, club ở Ba Đình, Hà Nội – ảnh 1/1",
+          "alt": "Phòng lounge có đàn piano, đèn chùm và ghế sofa da, House of Barbaard Hanoi",
+          "title": "House of Barbaard Hanoi – Lounge Hà Nội – ảnh 1/1 | TopChill",
+          "caption": "Phòng lounge có đàn piano, đèn chùm và ghế sofa da, House of Barbaard Hanoi",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/house-of-barbaard-hanoi-175-nguyen-thai-hoc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://barbaard.com/locations/hanoi"
+        ],
+        "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai",
+        "ld": "Tu-Su 09:00-01:00"
+      },
+      "guide": {
+        "checked": "2026-12-26",
+        "notes": [
+          "Quán có hai phòng riêng: Bordeaux ngồi tối đa 9 người, Geneva tối đa 14 người, nối lại được khoảng 23 người. Phòng chỉ dành cho hội viên có quyền dùng phòng và tính chi tiêu tối thiểu theo khung giờ.",
+          "Khu cắt tóc đóng cửa lúc 21:00, lounge bar mở tiếp tới 01:00."
+        ],
+        "price": "TopChill chưa có bảng giá đồ uống của quán. Khi gọi giữ chỗ, bạn hỏi luôn giá, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "House of Barbaard Hanoi có phòng riêng không?",
+            "a": "Có hai phòng, Bordeaux cho tối đa 9 người và Geneva cho tối đa 14 người. Theo trang của quán, phòng dành cho hội viên có quyền dùng phòng, nên khách lẻ thường ngồi ở khu lounge bar."
+          }
+        ],
+        "src": [
+          {
+            "n": "House of Barbaard, cơ sở Hà Nội",
+            "u": "https://barbaard.com/locations/hanoi"
+          },
+          {
+            "n": "House of Barbaard, phòng riêng",
+            "u": "https://barbaard.com/private-rooms"
+          }
+        ]
+      }
     },
     {
       "id": 289,
@@ -28612,7 +28617,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "La Chambre Cocktail Bar là cocktail bar tại Ngõ 59 Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Rèm nhung đỏ, ghế quầy bọc da đỏ và tường rượu cao tới trần, La Chambre Cocktail Bar nằm trong một ngõ ở phường Ô Chợ Dừa, quận Đống Đa, Hà Nội. Cocktail hay trang trí trái cây sấy. Hai người ngồi sát quầy xem pha là vừa đẹp.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -28825,7 +28830,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "LOCO Complex là cocktail bar tại 11 Nam Quốc Cang, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "LOCO Complex là cocktail bar có sàn nhạc ở phường Phạm Ngũ Lão, Quận 1, Sài Gòn. Lối vào là cầu thang thép, bên trong nhiều đèn neon xanh đỏ, có đợt quán trang trí theo chủ đề kinh dị. Bàn DJ nhìn thẳng ra sàn dưới những vòng đèn đỏ, đêm đông thì khách đứng kín.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -29245,7 +29250,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "M5 + Beer là club tại 08 Ô Chợ Dừa, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "M5 + Beer ở phường Ô Chợ Dừa, quận Đống Đa, Hà Nội, giống nhà hàng bia hơn là club; biển trong quán ghi M5+ Restaurant. Sảnh kê bàn ghế gỗ sáng màu, có màn hình lớn và dãy cửa kính. Quán có phòng riêng bàn dài với TV và loa, tiện liên hoan.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -30545,7 +30550,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Natra Beer Garden là club tại 6 Lê Trọng Tấn, Phường Tây Thạnh, Quận Tân Phú, TP. Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Natra Beer Garden là beer club dạng hội trường ở phường Tây Thạnh, quận Tân Phú, Sài Gòn. Bục DJ hình tròn đặt giữa phòng, phía trên treo khối màn LED tam giác và vòng đèn lớn, quanh đó là các dãy bàn dài. Chỗ rộng, hợp nhóm đông thích ngồi bàn uống bia mà vẫn gần sân khấu.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -30594,9 +30599,9 @@
         },
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-09-topchill.webp",
-          "alt": "Natra Beer Garden Sài Gòn: hội trường beer club rộng mờ khói với chữ NATRA phát sáng, bục DJ cánh thiên thần và dãy bàn tròn",
+          "alt": "Natra Beer Garden Sài Gòn: hội trường beer club rộng mờ khói với chữ NATRA phát sáng, bục DJ cánh thiên thần và sân khấu tròn",
           "title": "Natra Beer Garden – Club Sài Gòn",
-          "caption": "Hội trường beer club rộng mờ khói với chữ NATRA phát sáng, bục DJ cánh thiên thần và dãy bàn tròn – Natra Beer Garden, Sài Gòn",
+          "caption": "Hội trường beer club rộng mờ khói với chữ NATRA phát sáng, bục DJ cánh thiên thần và sân khấu tròn – Natra Beer Garden, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x317529e8cb1e85f9:0x82698f372fc86280"
         },
@@ -30880,7 +30885,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "New HAVEN Club là club tại 2 Hoàng Văn Thụ, Phường Minh Khai, Quận Hồng Bàng, Hải Phòng. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "New HAVEN Club ở phường Minh Khai, quận Hồng Bàng, Hải Phòng, dễ nhận ra nhờ bậc thềm đá và cổng đèn LED hình nan quạt. Bên trong là sàn nhạc trần cao, tường chạy các dải đèn dọc, khách đứng quanh bàn hướng về sân khấu.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -30898,8 +30903,7 @@
         "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-04-topchill.webp",
-        "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-06-topchill.webp",
-        "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-08-topchill.webp"
+        "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -30937,39 +30941,31 @@
         },
         {
           "src": "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 1/5",
-          "title": "New HAVEN Club – Club Hải Phòng – ảnh 1/5 | TopChill",
-          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 1/5"
+          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 1/4",
+          "title": "New HAVEN Club – Club Hải Phòng – ảnh 1/4 | TopChill",
+          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 1/4"
         },
         {
           "src": "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-02-topchill.webp",
-          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 2/5",
-          "title": "New HAVEN Club – Club Hải Phòng – ảnh 2/5 | TopChill",
-          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 2/5",
+          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 2/4",
+          "title": "New HAVEN Club – Club Hải Phòng – ảnh 2/4 | TopChill",
+          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-haven-club-2-hoang-van-thu"
         },
         {
           "src": "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-04-topchill.webp",
-          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 3/5",
-          "title": "New HAVEN Club – Club Hải Phòng – ảnh 3/5 | TopChill",
-          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 3/5",
+          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 3/4",
+          "title": "New HAVEN Club – Club Hải Phòng – ảnh 3/4 | TopChill",
+          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-haven-club-2-hoang-van-thu"
         },
         {
           "src": "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-06-topchill.webp",
-          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 4/5",
-          "title": "New HAVEN Club – Club Hải Phòng – ảnh 4/5 | TopChill",
-          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 4/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/new-haven-club-2-hoang-van-thu"
-        },
-        {
-          "src": "/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-08-topchill.webp",
-          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 5/5",
-          "title": "New HAVEN Club – Club Hải Phòng – ảnh 5/5 | TopChill",
-          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 5/5",
+          "alt": "New HAVEN Club – Club Hồng Bàng, Hải Phòng: không gian ảnh 4/4",
+          "title": "New HAVEN Club – Club Hải Phòng – ảnh 4/4 | TopChill",
+          "caption": "Không gian New HAVEN Club, club ở Hồng Bàng, Hải Phòng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-haven-club-2-hoang-van-thu"
         }
@@ -31192,7 +31188,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "NOAh BEER là club tại 159 Thái Hà, Phường Láng Hạ, Quận Đống Đa, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "NOAh BEER là quán bia rộng ở phường Láng Hạ, quận Đống Đa, Hà Nội, kê dãy bàn dài với ghế nhung hồng, tím dưới trần LED nhiều màu. Sảnh có sân khấu kiểu đường băng, một bên là cửa kính nhìn ra cây xanh. Bia rót cốc vại, ăn kèm đồ nhắm.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -31854,12 +31850,7 @@
       "boost": null,
       "hue": 343,
       "menu": [],
-      "images": [
-        "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-06-topchill.webp",
-        "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-08-topchill.webp"
-      ],
+      "images": [],
       "hidden": false,
       "partner": true,
       "sources": [
@@ -31869,40 +31860,13 @@
         "https://cdn.hstatic.net/products/1000268128/khong-gian-cua-club_88864cfa46a34d5fb671633ea8f9e696.jpg"
       ],
       "source9lifeId": "1076237464",
-      "imageSeo": [
-        {
-          "src": "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Pharaon Beer Club – Club Quận 7, Sài Gòn: không gian ảnh 1/4",
-          "title": "Pharaon Beer Club – Club Sài Gòn – ảnh 1/4 | TopChill",
-          "caption": "Không gian Pharaon Beer Club, club ở Quận 7, Sài Gòn – ảnh 1/4",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/pharaon-beer-club-01-nguyen-van-linh"
-        },
-        {
-          "src": "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Pharaon Beer Club – Club Quận 7, Sài Gòn: không gian ảnh 2/4",
-          "title": "Pharaon Beer Club – Club Sài Gòn – ảnh 2/4 | TopChill",
-          "caption": "Không gian Pharaon Beer Club, club ở Quận 7, Sài Gòn – ảnh 2/4",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/pharaon-beer-club-01-nguyen-van-linh"
-        },
-        {
-          "src": "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Pharaon Beer Club – Club Quận 7, Sài Gòn: không gian ảnh 3/4",
-          "title": "Pharaon Beer Club – Club Sài Gòn – ảnh 3/4 | TopChill",
-          "caption": "Không gian Pharaon Beer Club, club ở Quận 7, Sài Gòn – ảnh 3/4",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/pharaon-beer-club-01-nguyen-van-linh"
-        },
-        {
-          "src": "/img/bars/sg/329-pharaon-beer-club/pharaon-beer-club-club-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Pharaon Beer Club – Club Quận 7, Sài Gòn: không gian ảnh 4/4",
-          "title": "Pharaon Beer Club – Club Sài Gòn – ảnh 4/4 | TopChill",
-          "caption": "Không gian Pharaon Beer Club, club ở Quận 7, Sài Gòn – ảnh 4/4",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/pharaon-beer-club-01-nguyen-van-linh"
-        }
-      ]
+      "imageSeo": [],
+      "stockImage": {
+        "sourceId": "1566417713940-fe7c737a9ef2",
+        "source": "https://unsplash.com/s/photos/club",
+        "credit": "Unsplash",
+        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
+      }
     },
     {
       "id": 330,
@@ -32164,7 +32128,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "QUẬN 1 là club tại 6 Võ Thị Sáu, Phường Phú Hội, Thành phố Huế, Thừa Thiên Huế, Huế. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "QUẬN 1 là quán bia có sân khấu ở phường Phú Hội, Huế, trong sảnh trần cao treo bảng neon kiểu viễn Tây nước Mỹ. Khách ngồi bàn hướng lên sân khấu có đèn beam và quả cầu disco, gọi bia với đồ nhắm như sườn, rau cải. Cổng vòm đèn neon nhiều màu ngoài mặt tiền rất dễ nhận ra.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -32197,9 +32161,9 @@
       "imageSeo": [
         {
           "src": "/img/bars/hue/332-quan-1/quan-1-club-hue-khong-gian-09-topchill.webp",
-          "alt": "QUẬN 1 Huế: khu bàn beer garden đông khách hướng về sân khấu đèn beam, quả cầu disco và bảng neon phong cách miền Tây",
+          "alt": "QUẬN 1 Huế: khu bàn đông khách hướng về sân khấu đèn beam, quả cầu disco và bảng neon phong cách viễn Tây",
           "title": "QUẬN 1 – Club Huế",
-          "caption": "Khu bàn beer garden đông khách hướng về sân khấu đèn beam, quả cầu disco và bảng neon phong cách miền Tây – QUẬN 1, Huế",
+          "caption": "Khu bàn đông khách hướng về sân khấu đèn beam, quả cầu disco và bảng neon phong cách viễn Tây – QUẬN 1, Huế",
           "credit": "Google Maps - Quận 1 - Beer Garden, Huế",
           "source": "https://www.google.com/maps/place/Qu%E1%BA%ADn+1+-+Beer+Garden/@16.4689075,102.717743,7z/data=!4m10!1m2!2m1!1zUXXhuq1uIDEgY2x1YiA2IFbDtSBUaOG7iyBTw6F1IEh14bq_!3m6!1s0x3141a131439ad83b:0xd335a09280132738!8m2!3d16.4689075!4d107.5956727!15sCiRRdeG6rW4gMSBjbHViIDYgVsO1IFRo4buLIFPDoXUgSHXhur9aJiIkcXXhuq1uIDEgY2x1YiA2IHbDtSB0aOG7iyBzw6F1IGh14bq_kgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11vm5p_46z"
         },
@@ -32800,7 +32764,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Room Mate Saigon là cocktail bar tại 125 Hai Bà Trưng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Room Mate Saigon là cocktail bar ở phường Bến Nghé, Quận 1, Sài Gòn. Quầy bar dài phát sáng xanh ngọc, sau quầy là biển neon Room Mate và màn chiếu lớn; khu sofa da kê cạnh dãy cửa kính khung đen nhìn ra hàng cây. Đi hai người thì ngồi quầy xem pha chế, nhóm nhỏ thì lấy sofa.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -32920,7 +32884,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Ruby Soho Bar là club tại S52, 1 Phạm Văn Nghị, Phường Tân Phong, Quận 7, Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Tường đỏ phủ kín khung ảnh và poster âm nhạc là thứ thấy đầu tiên khi vào Ruby Soho Bar, phường Tân Phong, Quận 7, Sài Gòn. Quán có phòng bi-a, bia tươi, cocktail và góc sofa da dưới cầu thang. Nhóm bạn ghé đánh bi-a, uống bia thì vui hơn là tìm sàn nhảy.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -33733,7 +33697,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sicily Chamber Bar là club tại 9 Ấu Triệu, Phường Hàng Trống, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Quầy dài mặt đá hoa cương, trần vẽ mây tối, kệ rượu ba khung vòm viền đồng: Sicily Chamber Bar là kiểu bar để ngồi quầy, ở phường Hàng Trống, quận Hoàn Kiếm, Hà Nội. Ngoài cocktail, quán có rượu vang, có lúc làm vang nóng với cam và quế.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -34057,7 +34021,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sixteen Saloon là pub ở Phường Hồng Hải, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối.",
+      "desc": "Sixteen Saloon là pub kiểu viễn Tây ở phường Hồng Hải, Hạ Long, với quầy bar gỗ, thùng gỗ và biển chữ Saloon. Trên bàn thường là bia chai, khay shot, trái cây và đồ nhắm khô. Hợp nhóm bạn ngồi uống bia nói chuyện.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -34073,8 +34037,6 @@
         "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-ha-long-pub-ha-long-khong-gian-10-topchill.webp",
         "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-ha-long-pub-ha-long-khong-gian-11-topchill.webp",
         "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-01-topchill.webp",
-        "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-02-topchill.webp",
-        "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-04-topchill.webp",
         "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-06-topchill.webp",
         "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-08-topchill.webp"
       ],
@@ -34090,9 +34052,9 @@
       "imageSeo": [
         {
           "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-ha-long-pub-ha-long-khong-gian-09-topchill.webp",
-          "alt": "Sixteen Saloon Hạ Long: quầy bar gỗ phong cách miền Tây với biển chữ Sixteen Saloon, thùng gỗ và kệ rượu",
+          "alt": "Sixteen Saloon Hạ Long: quầy bar gỗ phong cách viễn Tây với biển chữ Sixteen Saloon, thùng gỗ và kệ rượu",
           "title": "Sixteen Saloon Hạ Long – Pub Hạ Long",
-          "caption": "Quầy bar gỗ phong cách miền Tây với biển chữ Sixteen Saloon, thùng gỗ và kệ rượu – Sixteen Saloon Hạ Long, Hạ Long",
+          "caption": "Quầy bar gỗ phong cách viễn Tây với biển chữ Sixteen Saloon, thùng gỗ và kệ rượu – Sixteen Saloon Hạ Long, Hạ Long",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x314a59d483aa377f:0xc5ab984b39bb3981"
         },
@@ -34114,39 +34076,23 @@
         },
         {
           "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-01-topchill.webp",
-          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 1/5",
-          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 1/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-02-topchill.webp",
-          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 2/5",
-          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 2/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/sixteen-saloon-62-phan-dang-luu"
-        },
-        {
-          "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-04-topchill.webp",
-          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 3/5",
-          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 3/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 3/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/sixteen-saloon-62-phan-dang-luu"
+          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 1/3",
+          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 1/3 | TopChill",
+          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 1/3"
         },
         {
           "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-06-topchill.webp",
-          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 4/5",
-          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 4/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 4/5",
+          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 2/3",
+          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 2/3 | TopChill",
+          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 2/3",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-62-phan-dang-luu"
         },
         {
           "src": "/img/bars/ql/350-sixteen-saloon/sixteen-saloon-pub-ha-long-khong-gian-08-topchill.webp",
-          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 5/5",
-          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 5/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 5/5",
+          "alt": "Sixteen Saloon – Pub Hạ Long: không gian ảnh 3/3",
+          "title": "Sixteen Saloon – Pub Hạ Long – ảnh 3/3 | TopChill",
+          "caption": "Không gian Sixteen Saloon, pub ở Hạ Long – ảnh 3/3",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-62-phan-dang-luu"
         }
@@ -34168,7 +34114,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "SKY BEER CLUB là club tại 20 Yên Xá, Xã Tân Triều, Huyện Thanh Trì, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Trần treo mô hình hành tinh và vòng đèn neon, xen giữa là đèn lồng đỏ: đó là SKY BEER CLUB, quán bia ở xã Tân Triều, huyện Thanh Trì, Hà Nội. Quán có sân khấu DJ với màn LED, khách ngồi quanh bàn.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -34623,7 +34569,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "The Astro - Ha Noi Whisky & Cocktail Bar là cocktail bar tại Số 28 Ngõ 36, Đào Tấn, Phường Cống Vị, Quận Ba Đình, Hà Nội. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Trần điểm đèn sao, kệ whisky hình tròn sáng cam như mặt trăng: The Astro lấy hẳn chủ đề vũ trụ cho quầy whisky và cocktail của mình. Quán ở phường Cống Vị, quận Ba Đình, Hà Nội, quầy đá đen đi với dãy ghế da nâu. Thích ngồi quầy nhấp whisky, hoặc hai người cần góc tối để nói chuyện, thì ghé đây.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -35507,7 +35453,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Tiffany Lounge là lounge tại 138 Dương Đình Nghệ, Phường An Hải Bắc, Quận Sơn Trà, Đà Nẵng. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Tiffany Lounge ở phường An Hải Bắc, quận Sơn Trà, Đà Nẵng, sàn ca rô đen trắng, sofa da đen chần nút, quầy bar mặt đen với ghế gỗ. Trên bàn khách có cả cocktail, bia lẫn gà rán, trái cây. Nhóm nhỏ ngồi sofa là vừa.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -35668,7 +35614,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Tòng Quán là club tại 106 Thái Thịnh, Phường Trung Liệt, Quận Đống Đa, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Tòng Quán là quán bia có ca nhạc sống ở phường Trung Liệt, quận Đống Đa, Hà Nội, trang trí như phố cổ Trung Hoa với đèn lồng, câu đối đỏ và mái ngói. Các bàn gỗ hướng lên sân khấu ban nhạc, có tháp bia cho cả bàn. Muốn nhìn rõ ban nhạc thì xin bàn gần sân khấu.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -36383,7 +36329,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Venus Lounge là lounge tại 3 Hoàng Diệu, Phường 1, Thành phố Vũng Tàu, Bà Rịa Vũng Tàu, Vũng Tàu. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Venus Lounge ở Phường 1, Vũng Tàu, mặt tiền phủ đèn LED nhiều màu. Bên trong có trần sao lấp lánh, cột ốp vòng trắng đèn tím và sân khấu với quầy DJ, đèn laser, có đêm vũ công diễn. Tên là lounge nhưng sân khấu là phần chính, hợp nhóm thích xem diễn.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -36401,7 +36347,6 @@
         "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-01-topchill.webp",
         "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-02-topchill.webp",
         "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-04-topchill.webp",
-        "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-06-topchill.webp",
         "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
@@ -36440,39 +36385,31 @@
         },
         {
           "src": "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-01-topchill.webp",
-          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 1/5",
-          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 1/5 | TopChill",
-          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 1/5"
+          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 1/4",
+          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 1/4 | TopChill",
+          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 1/4"
         },
         {
           "src": "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-02-topchill.webp",
-          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 2/5",
-          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 2/5 | TopChill",
-          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 2/5",
+          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 2/4",
+          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 2/4 | TopChill",
+          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/venus-lounge-3-hoang-dieu"
         },
         {
           "src": "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-04-topchill.webp",
-          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 3/5",
-          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 3/5 | TopChill",
-          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 3/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/venus-lounge-3-hoang-dieu"
-        },
-        {
-          "src": "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-06-topchill.webp",
-          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 4/5",
-          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 4/5 | TopChill",
-          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 4/5",
+          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 3/4",
+          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 3/4 | TopChill",
+          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/venus-lounge-3-hoang-dieu"
         },
         {
           "src": "/img/bars/vt/373-venus-lounge/venus-lounge-lounge-vung-tau-khong-gian-08-topchill.webp",
-          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 5/5",
-          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 5/5 | TopChill",
-          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 5/5",
+          "alt": "Venus Lounge – Lounge Vũng Tàu: không gian ảnh 4/4",
+          "title": "Venus Lounge – Lounge Vũng Tàu – ảnh 4/4 | TopChill",
+          "caption": "Không gian Venus Lounge, lounge ở Vũng Tàu – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/venus-lounge-3-hoang-dieu"
         }
@@ -36726,7 +36663,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Volume Club là club tại Tầng hầm, Tòa Volume, KĐT Hateco Apollo, Phường Xuân Phương, Quận Nam Từ Liêm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Volume Club nằm ở tầng hầm một tòa nhà trong khu đô thị phía Nam Từ Liêm, Hà Nội, khá xa khu bar phố cổ. Sảnh chính có sân khấu, bàn DJ, màn LED và ban công nhìn xuống sàn. Quán còn có phòng hát riêng: phòng ốp gương vàng đen, phòng tông xanh dương với sofa đỏ. Nên gọi hỏi quán còn mở không rồi mới rủ nhóm.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -36992,7 +36929,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Warm Night Club là club tại 180 Bùi Thị Xuân, Phường 2, Thành phố Đà Lạt, Lâm Đồng, Đà Lạt. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Warm Night Club là club hai tầng ở Phường 2, Đà Lạt, sân khấu có màn LED đặt ở giữa. Tầng dưới sát sân khấu, tầng trên riêng hơn mà vẫn nghe đủ nhạc, chủ yếu EDM, Vinahouse, remix và Pop. Quán có cả đồ uống không cồn và món ăn nhẹ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -37466,7 +37403,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Xà Gồ Thép - Xưởng Bia là club tại 88 Võ Văn Kiệt, Phường An Hải, Quận Sơn Trà, TP. Đà Nẵng, Đà Nẵng. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Xà Gồ Thép - Xưởng Bia đúng như tên gọi: khung thép để trần, bàn gỗ dài và ghế da nâu kê kín một sàn rộng. Quán ở phường An Hải, quận Sơn Trà, Đà Nẵng. Đi đông, ngồi bàn dài uống bia thì hợp.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -38245,7 +38182,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Zaha Lounge Bar là lounge tại 2 Đô Đốc Long, Phường Tân Quý, Quận Tân Phú, TP. Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Zaha Lounge Bar ở phường Tân Quý, quận Tân Phú, Sài Gòn, dùng sofa nhung đỏ, đèn vàng thấp và viền đèn đỏ. Tường treo tranh mặt nạ, có góc ngồi cạnh cửa kính nhìn ra cây xanh. Kiểu quán này hợp ngồi nói chuyện hơn là đi nhảy.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -38464,7 +38401,7 @@
       "priceKnown": false,
       "music": "Nhạc sống tối thứ Tư và Chủ nhật (theo nguồn năm 2022, nên hỏi lại)",
       "dress": "",
-      "desc": "Zodiac - Mixology And Wine là club tại 13 Đặng Dung, Phường Quán Thánh, Quận Ba Đình, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Zodiac là quán cocktail và rượu vang ở phường Quán Thánh, quận Ba Đình, Hà Nội, trang trí kiểu Á Đông với đèn lồng tre, tủ gỗ đỏ, tranh gà, có lúc treo đôi cá vải đỏ trắng bên cửa sổ. Quầy bar ốp mây tre có ghế cao, góc cửa sổ kê sofa da nâu. Cocktail trình bày cầu kỳ, có ly phủ bọt đi cùng khói lạnh.",
       "rating": null,
       "reviews": 0,
       "deal": 5,

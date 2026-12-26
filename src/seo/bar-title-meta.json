@@ -91,7 +91,7 @@
   },
   "house-of-barbaard-hanoi": {
     "title": "House of Barbaard Hanoi: giá, menu, đặt bàn giảm 5%",
-    "desc": "House of Barbaard, club ở tầng 8 Tiến Bộ Plaza, Ba Đình, Hà Nội. Xem ảnh không gian thật. Đặt qua TopChill giảm 5%.",
+    "desc": "House of Barbaard, lounge bar ở tầng 8 Tiến Bộ Plaza, Ba Đình, Hà Nội, mở tới 01:00. Xem ảnh không gian thật. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới trần ô gỗ, lối vào kiểu cửa két sắt tròn và khu ngồi ngoài trời nhìn ra phố, không gian sang, hợp tiếp khách hoặc đi nhóm."
   },
   "hybrid-nha-trang": {
@@ -445,5 +445,8 @@
   },
   "midnight": {
     "mo": "MidNight là quán bar ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội. Google Maps ghi mở từ 21:00, đóng 03:00 đến 04:00 tuỳ đêm. Giá bàn quán chưa công bố, bạn gọi 0838 000 222 hỏi trước khi đi. Kiểm ngày 26/12/2026."
+  },
+  "pharaon-beer-club": {
+    "desc": "Pharaon Beer Club, quán bia kiểu club. Mức chi tham khảo 400k–1000k/người, gọi 0838 000 222 hỏi khu vực, giờ mở và giữ bàn. Đặt qua TopChill giảm 5%."
   }
 }

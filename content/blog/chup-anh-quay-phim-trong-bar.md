@@ -5,7 +5,7 @@ keyword: "chụp ảnh trong bar"
 date: 2026-12-31
 updated: 2026-12-31
 cover: /img/bars/hn/288-house-of-barbaard-hanoi/house-of-barbaard-hanoi-club-ha-noi-khong-gian-04-topchill.webp
-coverAlt: "Phòng lounge tối của House of Barbaard Hà Nội với ghế sofa da, đàn piano, đèn chùm và rèm gỗ, club Ba Đình, Hà Nội, TopChill"
+coverAlt: "Phòng lounge tối của House of Barbaard Hà Nội với ghế sofa da, đàn piano, đèn chùm và rèm gỗ, lounge Ba Đình, Hà Nội, TopChill"
 tags: [Chụp ảnh, Quay phim, Phép lịch sự, Luật]
 city: hn
 bars: [house-of-barbaard-hanoi, cloud-sky-bar, le-club-bar-sofitel-legend-metropole]
@@ -25,7 +25,7 @@ Hotel de l'Opera MGallery Hà Nội nghiêm hơn hẳn. Ở khu vực chung củ
 
 Đến [Cloud Sky Bar](/bar/cloud-sky-bar/) hay [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/), cứ hỏi nhân viên lúc vào. Không thấy biển cấm chưa có nghĩa là chụp thoải mái.
 
-![Quầy bar tròn dưới trần ô gỗ của House of Barbaard Hà Nội, ghế bar xanh và đèn bàn, club Hà Nội](/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-09-topchill.webp)
+![Quầy bar tròn dưới trần ô gỗ của House of Barbaard Hà Nội, ghế bar xanh và đèn bàn, lounge Hà Nội](/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-09-topchill.webp)
 *House of Barbaard Hà Nội: quầy bar tròn dưới trần ô gỗ.*
 
 ## Flash có nên bật không?
@@ -40,7 +40,7 @@ Luật có ngoại lệ cho ảnh từ hoạt động công cộng như hội ng
 
 Mình không phải luật sư. Muốn an toàn, đừng chụp rõ mặt người lạ; chụp bạn bè thì hỏi trước khi đăng. Luật Bảo vệ dữ liệu cá nhân, có hiệu lực từ 1/1/2026, còn có quy định riêng về ghi âm, ghi hình ở nơi công cộng. Quay để kinh doanh, hỏi luật sư trước cho chắc.
 
-![Sân hiên có cây xanh của House of Barbaard Hà Nội về đêm, bàn ghế dưới mái vòm cong, club Hà Nội](/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-11-topchill.webp)
+![Sân hiên có cây xanh của House of Barbaard Hà Nội về đêm, bàn ghế dưới mái vòm cong, lounge Hà Nội](/img/bars/hn/288-house-of-barbaard/house-of-barbaard-hanoi-club-ha-noi-khong-gian-11-topchill.webp)
 *Khu sân hiên House of Barbaard Hà Nội, nhìn ra toà nhà bên cạnh.*
 
 ## Quay dịch vụ phải xin ai?

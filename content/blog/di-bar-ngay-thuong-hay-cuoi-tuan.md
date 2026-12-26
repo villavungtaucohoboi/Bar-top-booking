@@ -3,7 +3,7 @@ title: "Đi bar ngày thường hay cuối tuần: chọn theo lịch quán"
 description: "Đi bar ngày thường hay cuối tuần? So lịch DJ, violin và giờ mở cửa do quán công bố, rồi chọn chỗ ngồi, mức chi phù hợp với nhóm bạn."
 keyword: "đi bar ngày thường hay cuối tuần"
 date: 2026-12-30
-updated: 2026-12-25
+updated: 2026-12-30
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
 coverAlt: "Các tầng sân thượng và sofa ngoài trời tại Lighthouse Sky Bar, Hà Nội"
 tags: ["Kinh nghiệm","Lịch trong tuần","Chọn quán"]

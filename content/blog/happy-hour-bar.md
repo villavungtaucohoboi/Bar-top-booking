@@ -3,7 +3,7 @@ title: "Happy hour bar là gì? Khung giờ và điều kiện cần hỏi"
 description: "Happy hour bar là gì, quán nào công bố khung giờ và cần hỏi gì trước khi gọi? Xem điều kiện riêng, món áp dụng và lưu ý cho dịp cuối năm."
 keyword: "happy hour bar"
 date: 2026-12-31
-updated: 2026-12-25
+updated: 2026-12-31
 cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-05-topchill.webp
 coverAlt: "Quầy bar tròn, ghế trắng và tầm nhìn thành phố tại Chill Skybar, Sài Gòn"
 tags: ["Happy hour","Chi phí","Kinh nghiệm"]
