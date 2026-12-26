@@ -55,10 +55,10 @@ Nói "Old Fashioned, please" là đủ. Bartender có thể hỏi bạn dùng bo
 ![Quầy bar gỗ dài với kệ whisky cao dọc tường và đèn chùm trong Firkin Bar, whisky bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp)
 *Quầy gỗ dài và kệ whisky dọc tường ở Firkin Bar.*
 
-![Quầy bar Drinking & Healing nhìn từ trong ra, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
+![Quầy bar Drinking & Healing nhìn từ phía ghế ngồi, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
 *Quầy Drinking & Healing, kệ chai cao phía sau.*
 
-[Stir](/bar/stir/) làm cocktail cổ điển theo hướng hiện đại, hợp nhóm nhỏ ngồi quầy thong thả. [Drinking & Healing](/bar/drinking-va-healing/) có cocktail cổ điển và whisky bên cạnh hơn 50 loại gin. Hai quán này mình không chắc ly nào đang có trên thực đơn, nên khi gọi đặt bàn, bạn hỏi luôn "hôm nay có Old Fashioned không".
+[Stir](/bar/stir/) làm cocktail cổ điển theo hướng hiện đại, hợp nhóm nhỏ ngồi quầy thong thả. [Drinking & Healing](/bar/drinking-va-healing/) pha cocktail theo tâm trạng của bạn và có hơn 50 loại gin. Hai quán này mình không chắc ly nào đang có trên thực đơn, nên khi gọi đặt bàn, bạn hỏi luôn "hôm nay có Old Fashioned không".
 
 ![Quầy bar Stir với kệ rượu nhiều tầng phía sau và đèn chùm treo giữa quán, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Quầy bar của Stir, kệ rượu nhiều tầng phía sau.*

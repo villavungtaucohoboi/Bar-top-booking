@@ -33,7 +33,7 @@ Hỏi năm câu này mất chưa đầy một phút, mà đỡ được cả m�
 
 Mình nghĩ để xe lại qua đêm vẫn là lựa chọn rẻ nhất. Sáng hôm sau đi lấy xe mất công, nhưng không ai phải trả giá đắt cho chuyện đó.
 
-Có một lưu ý riêng cho đêm 31/12. Năm ngoái, theo [VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html), từ 13 giờ xe đã không vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Gửi xe trong khu cấm có thể không lấy được lúc cần, xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Có một lưu ý riêng cho đêm 31/12. Đêm 31/12/2025, theo [VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html), từ 13 giờ xe đã không vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Gửi xe trong khu cấm có thể không lấy được lúc cần, xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ## Gọi ai đưa xe, đưa người về?
 

@@ -5,7 +5,7 @@ keyword: "gọi đồ uống bằng tiếng Anh ở bar"
 date: 2027-01-01
 updated: 2027-01-01
 cover: /img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar và kệ rượu sau lưng bartender, bàn gỗ phía trước trong quán Drinking & Healing, cocktail bar Quận 1, Sài Gòn, TopChill"
+coverAlt: "Quầy bar với kệ rượu sáng đèn, bàn gỗ cao và ghế đẩu trong quán Drinking & Healing, cocktail bar Quận 1, Sài Gòn, TopChill"
 tags: [Tiếng Anh, Gọi đồ uống, Kinh nghiệm đi bar]
 city: hn
 bars: [angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, drinking-va-healing]
@@ -65,9 +65,9 @@ Chọn quán có nhịp chậm thì dễ nói hơn quán ồn. Ba chỗ dưới 
 ![Phòng lounge có ghế sofa nhung đỏ, vàng và đèn vòm vàng ấm trong Angelina, whisky bar Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-05-topchill.webp)
 *Lounge của Angelina, sofa nhung và đèn vàng ấm.*
 
-Ở Sài Gòn, [Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1 mở 17:00–02:00 và có hơn 50 loại gin. Đây là chỗ dễ tập câu "gin and tonic" kèm "What would you recommend?". Quán nhỏ, tối cuối tuần nên giữ bàn trước.
+Ở Sài Gòn, [Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1 mở 17:00–02:00 và có hơn 50 loại gin. Đây là chỗ dễ tập câu "gin and tonic" kèm "What would you recommend?". Quán hợp hai đến bốn người. Có khách kể tối thứ Bảy có DJ, muốn tập nói cho dễ nghe thì đi tối trong tuần.
 
-![Quầy bar Drinking & Healing nhìn từ trong ra, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
+![Quầy bar Drinking & Healing nhìn từ phía ghế ngồi, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
 *Quầy Drinking & Healing, kệ chai cao phía sau.*
 
 Xem thêm [bar ở Hà Nội](/bar-ha-noi/), cách [đưa khách nước ngoài đi bar](/blog/dua-khach-nuoc-ngoai-di-bar/) và [nên uống gì khi đi bar](/blog/di-bar-nen-uong-gi/).

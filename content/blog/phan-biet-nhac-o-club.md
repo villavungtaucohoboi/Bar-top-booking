@@ -11,7 +11,7 @@ city: hn
 bars: [cosmos-club, aplus-hanoi, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Nghe nhịp trống nền trước. House có tiếng trống bass rơi đều bốn phách, techno cứng và lạnh hơn, trance nhiều hợp âm rải và cao trào, hip-hop xoay quanh rap và sample. Vinahouse là nhạc Việt remix với bass dày. EDM là cái tên chung của tất cả nhạc điện tử để nhảy.
+> **Trả lời nhanh:** Nghe nhịp trống nền trước. House có tiếng trống bass rơi đều bốn phách, techno nhanh hơn và, theo mình, lạnh hơn, trance nhiều hợp âm rải và cao trào, hip-hop xoay quanh rap và sample. Vinahouse là nhạc Việt remix với bass dày. EDM là cái tên chung cho nhiều dòng nhạc điện tử để nhảy.
 
 Lần đầu vào club, nhiều người nghe cả tối chỉ thấy "nhạc tùng tùng". Thật ra cái tùng tùng ấy có nhiều dòng, và biết **phân biệt nhạc ở club** giúp bạn chọn đúng nơi hợp gu hơn là chọn theo tên quán. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -25,7 +25,7 @@ Cả ba đều dựa trên máy trống và synthesizer, và đều xoay quanh n
 
 **House** ra đời đầu thập niên 1980 ở Chicago. Trống bass rơi đều ở cả bốn phách (kiểu "four-on-the-floor"), kèm tiếng trống máy, đoạn riff synthesizer và bassline dày. Nhịp thường nằm quanh 115–130 BPM, tức vừa phải, đủ nhảy mà vẫn nói chuyện được ở khu xa sàn. ([Wikipedia](https://en.wikipedia.org/wiki/House_music))
 
-**Techno** nổi lên ở Detroit giữa thập niên 1980, cũng là trống đều nhưng nhanh hơn, khoảng 120–150 BPM. Snare hoặc clap rơi ở phách 2 và 4, hi-hat mở xen giữa, nên cảm giác lạnh, máy móc và lặp. ([Wikipedia](https://en.wikipedia.org/wiki/Techno))
+**Techno** nổi lên ở Detroit giữa thập niên 1980, cũng là trống đều nhưng nhanh hơn, khoảng 120–150 BPM. Hi-hat mở xen giữa các nhịp trống và các lớp âm thanh lặp lại liên tục, nên mình thấy nó lạnh, máy móc. ([Wikipedia](https://en.wikipedia.org/wiki/Techno))
 
 **Trance** có từ Frankfurt cuối thập niên 1980, đầu 1990, nhịp cũng khoảng 120–150 BPM. Khác techno ở chỗ trống lùi lại nhường bassline, hợp âm rải chạy nhanh, rồi có những đoạn đẩy lên cao trào và lắng xuống. ([Wikipedia](https://en.wikipedia.org/wiki/Trance_music))
 
@@ -40,10 +40,10 @@ Gộp lại để chọn nhanh:
 | Dòng nhạc | Nghe thấy gì | Nhanh cỡ nào | Hợp ai | Club ghi dòng này |
 |---|---|---|---|---|
 | House, tech house | Trống bass đều bốn phách, bassline dày | Khoảng 115–130 BPM | Người mới, thích nhảy nhẹ và còn muốn nói chuyện | Cosmos Club, D-Rave |
-| Techno | Trống đều, snare ở phách 2 và 4, hi-hat mở | Khoảng 120–150 BPM | Người thích cảm giác lặp, lạnh và đều | APLUS HANOI, D-Rave |
+| Techno | Trống đều, nhanh hơn house, hi-hat mở, nhịp lặp liên tục | Khoảng 120–150 BPM | Người thích cảm giác lặp, lạnh và đều | APLUS HANOI, D-Rave |
 | Trance | Hợp âm rải nhanh, cao trào rồi lắng | Khoảng 120–150 BPM | Người thích nhạc có lên xuống rõ | APLUS HANOI |
 | Hip-hop, trap | Rap, scratch, sample | Tuỳ bài | Người thích nghe lời và beat nặng | D-Rave |
-| Vinahouse | Nhạc Việt remix, bass dày | Thường cao, khoảng 140 BPM | Người muốn nhảy theo bài quen | D-Rave |
+| Vinahouse | Nhạc Việt remix, bass dày | Thường nhanh, 140 BPM không hiếm | Người muốn nhảy theo bài quen | D-Rave |
 
 Cột "hợp ai" là gợi ý của mình, không phải quy tắc. Lịch DJ từng đêm đổi theo tuần, nên hỏi lại khi đặt bàn.
 

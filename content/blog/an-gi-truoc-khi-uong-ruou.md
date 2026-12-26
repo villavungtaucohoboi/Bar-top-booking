@@ -38,7 +38,7 @@ Bảng này quy đổi các ví dụ đó sang món quen thuộc, chưa phải t
 
 Đây là chỗ nhiều người hỏi nhất, và chưa nguồn y tế nào nêu con số cụ thể, nên mình không đưa mốc 30 phút hay một giờ. Điều chắc chắn là ăn rồi mới uống, và ăn đủ no.
 
-Nên ăn xong, nghỉ một lúc rồi hãy gọi ly đầu, đừng vừa nuốt miếng cuối đã uống. Muốn ăn ngay ở quán thì đến sớm, gọi món trước khi gọi đồ uống.
+Còn món phải tránh thì Mayo Clinic hay hệ thống y tế Anh đều không nêu, chỉ dặn đừng uống khi bụng đói. Muốn ăn ngay ở quán thì đến sớm, gọi món trước khi gọi đồ uống, và cứ ăn tiếp trong lúc uống.
 
 ## Ăn no rồi có lái xe được không?
 
@@ -58,9 +58,9 @@ Nếu muốn ăn ngay tại quán, ba chỗ này có thông tin rõ về bếp:
 ![Quầy bar Angelina với ghế bọc xanh vàng trên nền gạch hoa, whisky bar Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Quầy bar Angelina, ghế bọc màu xanh vàng, sàn lát gạch hoa.*
 
-[Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1, Sài Gòn mở 17:00–02:00, ngoài cocktail còn có món chính trong thực đơn. Quán nhỏ và tối, bạn nên giữ bàn trước.
+[Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1, Sài Gòn mở 17:00–02:00, ngoài cocktail còn có món chính trong thực đơn. Quán hợp hai đến bốn người, bạn nên giữ bàn trước.
 
-![Quầy bar Drinking & Healing nhìn từ trong ra, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
+![Quầy bar Drinking & Healing nhìn từ phía ghế ngồi, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
 *Quầy Drinking & Healing, kệ chai cao phía sau.*
 
 Với những buổi kiểu này, mình nghĩ ăn bữa chính ở chỗ khác rồi sang gọi vài món nhẹ là hợp lý hơn.
@@ -78,7 +78,7 @@ Giữa các ly nhớ xen nước lọc. Ai thấy mình lâng lâng, nói líu, 
 
 ### Uống sữa hay ăn dầu ăn trước khi uống có chặn được rượu không?
 
-Mẹo này chưa được y tế kiểm chứng. Lời khuyên chỉ nói đến bữa ăn đủ chất, không nhắc sữa hay dầu ăn. Mẹo truyền miệng thì nghe vui, còn bữa ăn đàng hoàng thì có cơ sở hơn.
+Lời khuyên y tế ở trên chỉ nói đến bữa ăn đủ chất, không nhắc sữa hay dầu ăn. Mẹo truyền miệng thì nghe vui, còn bữa ăn đàng hoàng thì có cơ sở hơn.
 
 ### Nên uống bao nhiêu ly trong một giờ?
 
