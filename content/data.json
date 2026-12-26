@@ -38580,7 +38580,8 @@
         "sources": [
           "https://vietcetera.com/vn/vietnam-bar-week-2022-5-quan-bar-cho-ban-doi-gio-o-ha-noi"
         ],
-        "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai"
+        "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai",
+        "ld": "Tu-Su 18:00-01:00"
       }
     }
   ],
