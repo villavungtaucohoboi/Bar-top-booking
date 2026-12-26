@@ -92,10 +92,34 @@ const linkAn = (rel, html) => {
     return doi ? a + JSON.stringify(o).replace(/</g, '\\u003c') + z : m;
   });
 };
+/* Link trong câu có sẵn (src/seo/link-trang-danh-muc.json: [{trang, cau, chu, den}]), 26/12/2026.
+   Chỉ sửa phần thân HTML nhìn thấy (ngoài <script>, <style>): tìm câu `cau` (đã esc), bọc riêng chữ `chu` trong <a href="den">. Không đổi chữ nào,
+   không chạm JSON-LD, title, meta. Câu không còn khớp (vd. giờ mở đổi) hoặc trang đích không có: chỉ cảnh báo, không làm hỏng lượt dựng. */
+const LINK_DM = (() => { const p = path.join(ROOT, 'src/seo/link-trang-danh-muc.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : []; })();
+const LINK_DM_DONE = new Set();
+function linkDanhMuc(rel, html) {
+  const pg = rel.replace(/index\.html$/, '');
+  if (!/(^|\/)index\.html$/.test(rel)) return html;
+  LINK_DM.forEach((r, i) => {
+    if (r.trang !== pg) return;
+    if (!r.cau.includes(r.chu)) { console.warn(`link-trang-danh-muc.json #${i + 1}: chữ "${r.chu}" không nằm trong câu, bỏ qua.`); return; }
+    const cau = esc(r.cau), chu = esc(r.chu), at = cau.indexOf(chu);
+    const moi = cau.slice(0, at) + `<a href="${esc(r.den)}">${chu}</a>` + cau.slice(at + chu.length);
+    let n = 0;
+    const body = html.split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<[^>]*>)/).map(seg => {
+      if (n || seg.startsWith('<') || !seg.includes(cau)) return seg;
+      n++; return seg.replace(cau, () => moi);
+    }).join('');
+    if (!n) { console.warn(`link-trang-danh-muc.json #${i + 1} (${pg}): không thấy câu "${r.cau.slice(0, 50)}…" trên trang, bỏ qua.`); return; }
+    LINK_DM_DONE.add(i); html = body;
+  });
+  return html;
+}
 function write(rel, html) {
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
   if (/\.html$/.test(rel)) html = linkAn(rel, html);
+  if (/\.html$/.test(rel)) html = linkDanhMuc(rel, html);
   if (HIDE_ADDR && /\.(html|xml|txt|json)$/.test(rel)) html = anSoNha(html, rel);
   if (/(^|\/)index\.html$/.test(rel)) lmNote(rel.replace(/index\.html$/, ''), html);
   fs.writeFileSync(f, html);
@@ -241,7 +265,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
 /* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources)
    và imageSeo (app không dùng). Giữ priceEst: app dùng để hiện "(tham khảo)" cạnh giá ước tính. Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
    trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
-{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom', 'thucDon'];
+{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom', 'thucDon', 'hoiThem'];
   const appBar = b => {
     const x = Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
     // facts.sources: URL nguồn, nhiều slug có số nhà, tên đường. App không dùng.
@@ -1792,6 +1816,7 @@ function barPage(b) {
     if (i >= 0) faq.splice(i, 1);
     faq.unshift({ q: `Thực đơn của ${b.name} có gì, giá bao nhiêu?`, a: b.thucDon.faq });
   }
+  for (const h of b.hoiThem || []) if (h && h.q && h.a && !faq.some(x => x.q === h.q)) faq.push({ q: h.q, a: h.a });   // câu hỏi thêm cho quán (data.json: hoiThem), nối cuối
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
   // Quán có mặt trong bài countdown của thành phố: bài đó đứng đầu.
   const cdBar = countdownOf(c);
@@ -2301,6 +2326,8 @@ function misc(pages) {
     if (warn.length) console.log(`H1, đoạn mở viết tay (src/seo/tra-loi-nhanh.json). Cần xem: ${warn.join('; ')}.`); }
   let imgSkipped = 0;
   const LM = lastmodMap(pages);
+  LINK_DM.forEach((r, i) => { if (LINK_DM_DONE.has(i) && !fs.existsSync(path.join(OUT, r.den.replace(/^\//, ''), 'index.html'))) console.warn(`link-trang-danh-muc.json #${i + 1}: trang đích ${r.den} không có trong bản dựng (link đã chèn, cần xem lại).`); });
+  console.log(`Link trang danh mục: chèn ${LINK_DM_DONE.size}/${LINK_DM.length} dòng.`);
   const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);
   const lmOf = p => p.lastmod || LM[p.path] || TODAY_VN;
   const urlTag = p => {
