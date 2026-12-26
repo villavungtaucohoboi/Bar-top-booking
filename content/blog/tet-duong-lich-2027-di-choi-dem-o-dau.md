@@ -3,7 +3,7 @@ title: "Tết Dương lịch 2027 đi chơi đêm ở đâu: biển, Đà Lạt,
 description: "Tết Dương lịch 2027 đi chơi đêm ở đâu? Kỳ nghỉ 1–3/1 theo lịch đã kiểm, cách chọn biển, Đà Lạt hay ở lại thành phố, kèm giờ mở cửa tham khảo từng quán."
 keyword: "tết dương lịch 2027 đi chơi đêm ở đâu"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp
 coverAlt: "Woody Classic Bar Đà Lạt: mặt tiền màu đỏ gạch, bàn ghế gỗ trước hiên và biển hiệu WOODY"
 tags: [Tết Dương lịch, Kỳ nghỉ, Đi chơi đêm]
@@ -33,7 +33,7 @@ Ba ngày đừng chọn chuyến mất nửa ngày mới tới nơi, phí hết 
 
 - **Biển (Vũng Tàu, Nha Trang, Phú Quốc):** đêm có DJ, beach club, rooftop nhìn ra biển. Đổi lại phải tính đường đi, và dịp lễ chỗ ở thường chốt sớm.
 - **Đà Lạt:** quán nhỏ, nhạc acoustic, ngồi lâu. Đêm ở đây hiếm khi phải chen chúc.
-- **Ở lại thành phố:** hợp khi bạn chỉ có đúng một đêm rảnh, hoặc đi cùng người ngại di chuyển. Chọn quán, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/) hoặc trang [bar Sài Gòn](/bar-sai-gon/).
+- **Ở lại thành phố:** hợp khi bạn chỉ có đúng một đêm rảnh, hoặc đi cùng người ngại di chuyển. Chọn quán, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/) hoặc trang [bar Sài Gòn](/bar-sai-gon/). Ở lại Hà Nội còn được đi xe buýt có trợ giá và tàu Cát Linh – Hà Đông, Nhổn – ga Hà Nội miễn vé từ 1/1 đến hết 3/1 ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)).
 
 Số giờ di chuyển mình không đưa vì còn tuỳ bạn xuất phát từ đâu. Tự tính từ nhà rồi quay lại chọn.
 
