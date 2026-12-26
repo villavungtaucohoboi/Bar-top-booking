@@ -97,6 +97,9 @@ const linkAn = (rel, html) => {
    không chạm JSON-LD, title, meta. Câu không còn khớp (vd. giờ mở đổi) hoặc trang đích không có: chỉ cảnh báo, không làm hỏng lượt dựng. */
 const LINK_DM = (() => { const p = path.join(ROOT, 'src/seo/link-trang-danh-muc.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : []; })();
 const LINK_DM_DONE = new Set();
+/* Câu hỏi thêm cho trang theo nhu cầu (src/seo/faq-trang-nhu-cau.json: { "<đường dẫn>/": [{q, a}] }), 27/12/2026. Nối vào cuối faq, bỏ câu trùng q. Tệp thiếu thì chạy như cũ. */
+const FAQ_NC = (() => { const p = path.join(ROOT, 'src/seo/faq-trang-nhu-cau.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
+const FAQ_NC_DONE = new Set();
 function linkDanhMuc(rel, html) {
   const pg = rel.replace(/index\.html$/, '');
   if (!/(^|\/)index\.html$/.test(rel)) return html;
@@ -1124,6 +1127,7 @@ function needPage(N) {
     ...(lo ? [{ q: `Đi ${N.label.toLowerCase()} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người, chưa tính bàn VIP có mức chi tối thiểu riêng.` }] : []),
     { q: `Đặt ${N.label.toLowerCase()} qua TopChill có cần cọc không?`, a: `Không. Gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số trên web, tổng đài gọi lại xác nhận bàn, số khách và giờ đến.` },
   ];
+  for (const h of FAQ_NC[N.path] || []) { FAQ_NC_DONE.add(N.path); if (h && h.q && h.a && !faq.some(x => x.q === h.q)) faq.push({ q: h.q, a: h.a }); }
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, barImgs(top), `${N.name}: ${top.name}`)}
@@ -2328,6 +2332,8 @@ function misc(pages) {
   const LM = lastmodMap(pages);
   LINK_DM.forEach((r, i) => { if (LINK_DM_DONE.has(i) && !fs.existsSync(path.join(OUT, r.den.replace(/^\//, ''), 'index.html'))) console.warn(`link-trang-danh-muc.json #${i + 1}: trang đích ${r.den} không có trong bản dựng (link đã chèn, cần xem lại).`); });
   console.log(`Link trang danh mục: chèn ${LINK_DM_DONE.size}/${LINK_DM.length} dòng.`);
+  for (const k of Object.keys(FAQ_NC)) if (!FAQ_NC_DONE.has(k) || !fs.existsSync(path.join(OUT, k, 'index.html'))) console.warn(`faq-trang-nhu-cau.json: không có trang ${k} trong bản dựng`);
+  console.log(`Hỏi đáp trang theo nhu cầu: thêm cho ${FAQ_NC_DONE.size}/${Object.keys(FAQ_NC).length} trang.`);
   const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);
   const lmOf = p => p.lastmod || LM[p.path] || TODAY_VN;
   const urlTag = p => {
