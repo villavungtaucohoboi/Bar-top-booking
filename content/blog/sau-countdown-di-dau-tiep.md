@@ -36,7 +36,7 @@ Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong l�
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
 
 ## Sài Gòn
 

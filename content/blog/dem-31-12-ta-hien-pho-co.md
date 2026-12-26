@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, cloud-sky-bar, binh-minh-jazz-club, cosmos-club, moonlight-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, polite-va-co]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược từ 20 giờ bên hồ Hoàn Kiếm, còn đường cấm thì tới tối 26/12 chưa công bố, sáng 31/12 bạn xem lại tin.
+> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược bên hồ Hoàn Kiếm, dự kiến từ 20 giờ, còn đường cấm thì tới tối 26/12 chưa công bố, sáng 31/12 bạn xem lại tin.
 
 Muốn đêm 31/12 ở Tạ Hiện không biến thành buổi đứng chờ thì quyết trước ba việc: vào lúc nào, ngồi đâu, về bằng gì. Chương trình từng quán xem ở [countdown Hà Nội](/blog/countdown-ha-noi/). Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -88,7 +88,7 @@ Uống có trách nhiệm, không lái xe sau khi uống.
 
 ### Đêm 31/12 năm nay có cấm đường quanh Tạ Hiện không?
 
-Tới tối 26/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm từ 20 giờ ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), năm ngoái cũng cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
+Tới tối 26/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm, dự kiến từ 20 giờ ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), mà năm ngoái đã cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
 
 ### Quán nào ở phố cổ có tiệc đêm 31/12?
 

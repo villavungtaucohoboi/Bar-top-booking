@@ -66,11 +66,11 @@ Vivu Sky Bar là phương án rẻ nhất trong danh sách. Vé gồm DJ, bia v�
 
 ## Pháo hoa và chương trình của thành phố
 
-Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ Hoàn Kiếm, kéo dài từ 31/12 đến 3/1 ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html), dẫn văn bản thành phố ký ngày 25/12). Phần nghệ thuật đếm ngược dự kiến mở màn lúc 20 giờ đêm 31/12 ở Quảng trường phía Đông hồ, tức là vào sớm mới có chỗ đứng. Từ 1 đến 3/1, hoạt động chuyển sang Quảng trường Đông Kinh Nghĩa Thục.
+Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ Hoàn Kiếm, kéo dài từ 31/12 đến 3/1 ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html), dẫn văn bản thành phố ký ngày 25/12). Phần nghệ thuật đếm ngược dự kiến mở màn lúc 20 giờ đêm 31/12 ở Quảng trường phía Đông hồ. Muốn có chỗ đứng thì nên vào sớm. Từ 1 đến 3/1, hoạt động chuyển sang Quảng trường Đông Kinh Nghĩa Thục.
 
 Ở Mỹ Đình, Heineken Countdown Hanoi 2027 đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
 
-Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến tối 26/12 vẫn chưa có giờ bắn chi tiết. Thành phố đã giao công an và phường Hoàn Kiếm lo giao thông quanh hồ, nhưng chưa thấy danh sách đường cấm, nên chưa thể nói quán nào nhìn được pháo hoa.
+Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến tối 26/12 vẫn chưa có giờ bắn chi tiết, nên chưa thể nói quán nào nhìn được pháo hoa. Thành phố đã giao phường Hoàn Kiếm lo an toàn giao thông, công an lo an ninh, nhưng chưa thấy danh sách đường cấm.
 
 Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm).
 
@@ -105,7 +105,7 @@ TopChill chưa thể hứa chỗ vì số bàn còn lại do từng quán giữ.
 3. Chờ xác nhận cụ thể, vì yêu cầu vừa gửi chưa phải là bàn đã xác nhận. Hết bàn phút chót, xem [hết bàn thì làm gì](/blog/countdown-khong-dat-ban-truoc/).
 4. Khi được xác nhận, hỏi ngay chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
-Quanh hồ Hoàn Kiếm và khu F1 Mỹ Đình đêm đó có thể có sự kiện, nên chừa thêm thời gian di chuyển và theo dõi thông báo chính thức về đường. [Mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/) và [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/) đều nên đọc trước ngày đi. Đi chơi tiếp đêm 1–3/1 thì có [đi chơi đêm ở đâu dịp Tết Dương lịch](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
+Quanh hồ Hoàn Kiếm và khu F1 Mỹ Đình đêm đó đều có sự kiện đếm ngược, nên chừa thêm thời gian di chuyển và theo dõi thông báo chính thức về đường. [Mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/) và [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/) đều nên đọc trước ngày đi. Đi chơi tiếp đêm 1–3/1 thì có [đi chơi đêm ở đâu dịp Tết Dương lịch](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 Thống nhất cách về nhà trước khi uống, và không lái xe sau khi uống rượu bia. Uống có trách nhiệm.
 

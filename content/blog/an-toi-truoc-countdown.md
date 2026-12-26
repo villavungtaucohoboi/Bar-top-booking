@@ -27,7 +27,7 @@ Mình tính ngược từ giờ đếm ngược, chỉ là gợi ý:
 | Rời chỗ ăn | khoảng 20:00, chừa dư 45–60 phút cho đường đông |
 | Bắt đầu bữa tối | khoảng 18:45–19:00 |
 
-Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay chương trình đếm ngược bên hồ bắt đầu từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố, sát ngày xem lại tin rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
+Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay chương trình đếm ngược bên hồ dự kiến bắt đầu từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố, sát ngày xem lại tin rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
 
 ## Ăn luôn trong quán cho đỡ lo đường
 
