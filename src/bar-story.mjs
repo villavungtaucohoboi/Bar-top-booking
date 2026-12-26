@@ -129,7 +129,7 @@ export function barStory(b, ctx) {
     .filter((x, i, a) => a.indexOf(x) === i).slice(0, 5);
 
   const priceNote = pk
-    ? `<p>Mức chi tham khảo tại ${esc(b.name)} khoảng <b>${fmt(b.price[0] * 1000)}đ đến ${fmt(b.price[1] * 1000)}đ mỗi người</b> cho 2–3 đồ uống. ${b.priceEst ? 'Đây là ước tính của TopChill theo mặt bằng giá của loại hình này, không phải bảng giá chính thức của quán. ' : ''}Giá thực tế phụ thuộc đồ uống bạn chọn, bàn ngồi và ngày đi, vì vậy bạn nên gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a> để biết thực đơn và phí phục vụ trước khi đến.</p>`
+    ? `<p>Mức chi tham khảo tại ${esc(b.name)} khoảng <b>${fmt(b.price[0] * 1000)}đ đến ${fmt(b.price[1] * 1000)}đ mỗi người</b> cho 2–3 đồ uống. ${b.priceEst ? 'Đây là ước tính của TopChill theo mặt bằng giá của loại hình này, không phải bảng giá chính thức của quán. ' : ''}${b.thucDon?.mon?.length ? 'Giá từng loại xem ở phần thực đơn phía trên.' : `Giá thực tế phụ thuộc đồ uống bạn chọn, bàn ngồi và ngày đi, vì vậy bạn nên gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a> để biết thực đơn và phí phục vụ trước khi đến.`}</p>`
     : `<p>TopChill chưa có bảng giá chính thức của ${esc(b.name)}. Bạn gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a>, tổng đài sẽ hỏi quán và báo lại mức chi cùng chỗ ngồi còn trống.</p>`;
 
   /* Quán có b.guide: nội dung riêng đã kiểm nguồn, thay các đoạn khuôn theo loại hình. Phần khu vực và đặt bàn giữ như trang khác. */
