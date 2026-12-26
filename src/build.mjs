@@ -241,7 +241,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
 /* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources)
    và imageSeo (app không dùng). Giữ priceEst: app dùng để hiện "(tham khảo)" cạnh giá ước tính. Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
    trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
-{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom'];
+{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom', 'thucDon'];
   const appBar = b => {
     const x = Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
     // facts.sources: URL nguồn, nhiều slug có số nhà, tên đường. App không dùng.
@@ -337,6 +337,20 @@ function quickFacts(b, c) {
   return `<h2 style="margin-top:28px">Thông tin nhanh về ${esc(b.name)}</h2>
     <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
     <p class="muted" style="font-size:12px">${b.guide ? '' : 'Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. '}Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
+}
+/* Thực đơn và giá (26/12/2026): trường tuỳ chọn b.thucDon { checked, mo, mon:[[tên, giá]], ghiChu, src:[{n,u}], faq }.
+   Quán không có trường này: không in gì. Mọi chữ qua esc(); không khai Offer/giá từng món trong JSON-LD, chỉ hasMenu. */
+const tdDate = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? `${m[3]}/${m[2]}/${m[1]}` : ''; };
+const tdSrcOk = x => x && /^https?:\/\//i.test(x.u || '') && x.n;
+function thucDonBlock(b) {
+  const t = b.thucDon;
+  if (!t || typeof t !== 'object') return '';
+  const mon = (t.mon || []).filter(r => Array.isArray(r) && r[0]), src = (t.src || []).filter(tdSrcOk), ngay = tdDate(t.checked);
+  const tbl = mon.length ? `<div class="tbl"><table><thead><tr><th>Món</th><th>Giá</th></tr></thead><tbody>${mon.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1] || '')}</td></tr>`).join('')}</tbody></table></div>` : '';
+  const nguon = `${src.length ? `Nguồn: ${src.map(x => `<a href="${esc(x.u)}" rel="nofollow noopener" target="_blank">${esc(x.n)}</a>`).join(', ')}. ` : ''}${ngay ? `Xem ngày ${ngay}, giá` : 'Giá'} có thể đổi, gọi ${esc(CFG.hotline)} để hỏi giá hiện tại.`;
+  return `<div class="prose"><h2 id="thuc-don" style="margin-top:28px">Thực đơn và giá ${esc(b.name)}</h2>
+    ${t.mo ? `<p>${esc(t.mo)}</p>` : ''}${tbl}${t.ghiChu ? `<p>${esc(t.ghiChu)}</p>` : ''}
+    <p class="muted" style="font-size:12px">${nguon}</p></div>`;
 }
 const ALL_BARS = [...BARS, ...OFF_BARS]; // cả quán đang ngừng: slug, chữ ảnh, nguồn ảnh
 for (const b of ALL_BARS) {
@@ -1773,6 +1787,11 @@ function barPage(b) {
     if (i >= 0) faq.splice(i, 1);
     faq.unshift(...b.guide.faq);
   }
+  if (b.thucDon?.faq) {   // câu thực đơn của khung thucDon đứng đầu, thay câu "Thực đơn của <tên quán>..." đã có
+    const i = faq.findIndex(x => x.q.startsWith(`Thực đơn của ${b.name}`));
+    if (i >= 0) faq.splice(i, 1);
+    faq.unshift({ q: `Thực đơn của ${b.name} có gì, giá bao nhiêu?`, a: b.thucDon.faq });
+  }
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
   // Quán có mặt trong bài countdown của thành phố: bài đó đứng đầu.
   const cdBar = countdownOf(c);
@@ -1808,7 +1827,7 @@ function barPage(b) {
     <h2>Giới thiệu ${esc(b.name)}</h2>
     <div class="prose"><p>${esc(ov && ov.descReplace ? b.desc.replace(ov.descReplace[0], ov.descReplace[1]) : b.desc)}</p>${ov && ov.afterDesc ? `<p>${esc(ov.afterDesc)}</p>` : ''}</div>
     ${quickFacts(b, c)}
-    ${tcBlock(b)}
+    ${thucDonBlock(b)}${tcBlock(b)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
       <tr><th scope="row">${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(where)}${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>
@@ -1840,6 +1859,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
   if (b.hoursKnown === true) biz.openingHours = b.guide?.ld || b.facts?.ld || `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
+  { const t = b.thucDon, u = t && (t.mon || []).length && (t.src || []).find(tdSrcOk); if (u) biz.hasMenu = u.u; }
   if (pk && !(b.priceEst && b.guide)) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
   { const f = b.facts || {};
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
