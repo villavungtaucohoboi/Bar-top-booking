@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi bar Sài Gòn: chọn khu, 15 quán gợi ý theo gu"
 description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
 keyword: "kinh nghiệm đi bar sài gòn"
 date: 2026-11-14
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
@@ -58,7 +58,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 [Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 tòa Landmark 81, Bình Thạnh. Khu ngoài trời tầng 75 có vách kính nhô ra khỏi tòa nhà, nhìn gần như toàn cảnh thành phố, là góc chụp ảnh được nhiều người tìm đến.
 
-- Mức chi: gọi 0838 000 222 để hỏi
+- Mức chi: cocktail 350.000đ một ly, chưa gồm phí và thuế
 
 ![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
 *Blank Lounge trên tầng 75 Landmark 81.*
@@ -147,7 +147,7 @@ Mê xem biểu diễn trực tiếp, bạn ghé [Mirage Bar & Lounge](/bar/mirag
 |---|---|---|---|
 | Saigon Saigon | Rooftop, nhạc sống | Công trường Lam Sơn | Từ 450k/người |
 | Chill Skybar | Rooftop, DJ | Gần chợ Bến Thành | Từ 350k/người |
-| Blank Lounge | Lounge trên cao | Landmark 81, Bình Thạnh | Gọi hỏi |
+| Blank Lounge | Lounge trên cao | Landmark 81, Bình Thạnh | Cocktail 350k/ly |
 | Banana Mama | Rooftop | Phạm Ngũ Lão | Từ 450k/người |
 | 2 Lam Son | Lounge khách sạn | Park Hyatt, Lam Sơn | Từ 400k/người |
 | Stir | Cocktail bar | Gần chợ Bến Thành | Từ 300k/người |

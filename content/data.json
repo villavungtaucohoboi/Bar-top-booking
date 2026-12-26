@@ -1336,7 +1336,19 @@
           "blog/aplus-hay-hero-club/"
         ]
       },
-      "hoursKnown": true
+      "hoursKnown": true,
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "APLUS HANOI ghi trên trang của mình là vào cửa không cần vé. Tiền bạn trả là đồ uống và bàn; quán chưa đăng thực đơn có giá, nên hỏi giá bàn trước khi chốt.",
+        "ghiChu": "Đêm có nghệ sĩ khách hoặc dịp lễ có thể bán vé riêng, bạn hỏi lại đúng đêm mình đi.",
+        "src": [
+          {
+            "n": "Hỏi đáp trên trang APLUS HANOI",
+            "u": "https://aplushanoi.com/faqs-contact/"
+          }
+        ],
+        "faq": "APLUS HANOI không thu vé vào cửa ngày thường, theo trang của quán xem ngày 26/12/2026. Quán chưa đăng thực đơn có giá; mức chi khoảng 300.000đ – 1.000.000đ mỗi người là ước tính của TopChill."
+      }
     },
     {
       "id": 20,
@@ -3470,7 +3482,7 @@
       "area": "Trung tâm Đà Lạt",
       "addr": "24 Trương Công Định",
       "type": "Cocktail bar",
-      "hours": "15:00 – 01:00",
+      "hours": "18:00 – 02:00",
       "price": [
         300,
         1200
@@ -3566,8 +3578,9 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-26",
         "sources": [
+          "https://booking.gemination.vn/",
           "https://thedotmagazine.com/we-go-native-at-dalats-gemination-cocktail-bar/",
           "https://kupi.com/en-ae/explore/vietnam/da-lat/gemination-eatery-and-bar-da-lat"
         ],
@@ -3576,7 +3589,42 @@
           "Cocktail dùng nông sản Đà Lạt (vd Bell Pepper từ 3 loại ớt Đà Lạt)",
           "Giếng trời kính nhìn ra hàng bạch đàn"
         ]
-      }
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Ngoài ly có sẵn, Gemination pha riêng theo bốn bước: chọn nguyên liệu, vị, cảm giác muốn có và rượu nền.",
+        "mon": [
+          [
+            "Cocktail kinh điển",
+            "189.000đ – 329.000đ"
+          ],
+          [
+            "Cocktail riêng của quán",
+            "239.000đ – 289.000đ"
+          ],
+          [
+            "Pha riêng, rượu nền Standard",
+            "219.000đ"
+          ],
+          [
+            "Pha riêng, rượu nền Plus",
+            "269.000đ"
+          ],
+          [
+            "Pha riêng, rượu nền Premium",
+            "319.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ. Tệp thực đơn trên trang của quán cập nhật tháng 10/2026.",
+        "src": [
+          {
+            "n": "Thực đơn trên trang Gemination",
+            "u": "https://gemination.vn/menu/"
+          }
+        ],
+        "faq": "Gemination có cocktail 189.000đ – 329.000đ, pha riêng theo gu từ 219.000đ, chưa gồm 5% phí phục vụ. Theo thực đơn quán cập nhật tháng 10/2026, xem ngày 26/12/2026."
+      },
+      "hoursKnown": true
     },
     {
       "id": 49,
@@ -6033,7 +6081,7 @@
           "Xem các điểm Countdown 2027 ở Hà Nội",
           "blog/countdown-ha-noi/"
         ],
-        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill. Trang của quán ghi cocktail đặc trưng 295.000đ–325.000đ mỗi ly, chưa nói đã gồm VAT và phí phục vụ hay chưa.",
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill cho 2–3 đồ uống. Giá từng loại xem ở phần thực đơn phía trên.",
         "src": [
           {
             "n": "Lighthouse Sky Bar (skybars.vn, trang liên kết từ La Siesta Hotels)",
@@ -6078,6 +6126,48 @@
           "https://www.therooftopguide.com/rooftop-bars-in-hanoi/lighthouse-sky-bar"
         ],
         "capacity": 200
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Lighthouse có mười ly cocktail riêng và nhiều ly kinh điển. Thực đơn đầy đủ quán đăng bản tháng 12/2026.",
+        "mon": [
+          [
+            "Cocktail riêng của quán",
+            "295.000đ – 325.000đ"
+          ],
+          [
+            "Cocktail kinh điển",
+            "250.000đ – 275.000đ"
+          ],
+          [
+            "Gin tonic",
+            "275.000đ – 325.000đ"
+          ],
+          [
+            "Mocktail",
+            "175.000đ"
+          ],
+          [
+            "Bia Hà Nội, Trúc Bạch",
+            "100.000đ"
+          ],
+          [
+            "Bia thủ công",
+            "160.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "240.000đ"
+          ]
+        ],
+        "ghiChu": "Thực đơn không ghi giá đã gồm VAT và phí phục vụ hay chưa.",
+        "src": [
+          {
+            "n": "Thực đơn Lighthouse Sky Bar tháng 12/2026 (PDF)",
+            "u": "https://skybars.vn/wp-content/uploads/2026/12/LightHouse_Full-menu-12.26.pdf"
+          }
+        ],
+        "faq": "Cocktail ở Lighthouse Sky Bar 250.000đ – 325.000đ, mocktail 175.000đ, bia từ 100.000đ, theo thực đơn tháng 12/2026 trên trang của quán. Đêm 31/12 bán theo gói riêng."
       }
     },
     {
@@ -6162,6 +6252,52 @@
           "https://lasiestahotels.com/mamay/wine-dine/moonlight-sky-bar",
           "https://www.therooftopguide.com/rooftop-bars-in-hanoi/moonlight-sky-bar"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Moonlight ghi rõ giá đã gồm thuế và phí, nên dễ tính trước. Thực đơn quán đăng bản tháng 12/2026.",
+        "mon": [
+          [
+            "Cocktail riêng của quán",
+            "320.000đ – 390.000đ"
+          ],
+          [
+            "Cocktail kinh điển",
+            "250.000đ"
+          ],
+          [
+            "Mocktail",
+            "180.000đ"
+          ],
+          [
+            "Bia chai, lon",
+            "120.000đ"
+          ],
+          [
+            "Bia tươi, bia thủ công",
+            "110.000đ – 130.000đ"
+          ],
+          [
+            "Xô 3 chai / 5 chai bia",
+            "320.000đ / 510.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "240.000đ"
+          ],
+          [
+            "Nước ép",
+            "150.000đ"
+          ]
+        ],
+        "ghiChu": "Giá đã gồm VAT và phí phục vụ.",
+        "src": [
+          {
+            "n": "Thực đơn Moonlight Sky Bar tháng 12/2026 (PDF)",
+            "u": "https://skybars.vn/wp-content/uploads/2026/12/Moonlight-full-menu-12.26.pdf"
+          }
+        ],
+        "faq": "Cocktail ở Moonlight Sky Bar 250.000đ – 390.000đ, mocktail 180.000đ, bia 110.000đ – 130.000đ, đã gồm VAT và phí phục vụ, theo thực đơn tháng 12/2026 trên trang của quán. Đêm 31/12 bán theo gói riêng."
       }
     },
     {
@@ -6253,7 +6389,7 @@
           "Xem bài Countdown 2027 Hà Nội",
           "blog/countdown-ha-noi/"
         ],
-        "price": "Khoảng 450.000đ–1.150.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố. Đêm 31/12/2026 bán theo gói riêng, xem ở phần câu hỏi bên dưới.",
+        "price": "Khoảng 450.000đ–1.150.000đ mỗi người là ước tính của TopChill cho ngày thường. Giá từng loại xem ở phần thực đơn phía trên. Đêm 31/12/2026 bán theo gói riêng, xem ở phần câu hỏi bên dưới.",
         "src": [
           {
             "n": "CafeF",
@@ -6274,6 +6410,52 @@
           "https://www.therooftopguide.com/rooftop-bars-in-hanoi/summit-lounge-at-pan-pacific-hanoi"
         ],
         "capacity": 90
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Thực đơn của The Summit có khoảng 30 loại cocktail, 210.000đ – 250.000đ một ly.",
+        "mon": [
+          [
+            "Cocktail kinh điển",
+            "210.000đ"
+          ],
+          [
+            "Cocktail Pacific",
+            "210.000đ – 230.000đ"
+          ],
+          [
+            "Cocktail riêng của The Summit",
+            "220.000đ"
+          ],
+          [
+            "Cocktail pha vang sủi",
+            "250.000đ"
+          ],
+          [
+            "Bia chai, lon",
+            "từ 120.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "từ 320.000đ"
+          ],
+          [
+            "Sinh tố",
+            "190.000đ"
+          ],
+          [
+            "Trà (14:00 – 20:00)",
+            "110.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ và 10% VAT.",
+        "src": [
+          {
+            "n": "Thực đơn đồ uống The Summit (PDF)",
+            "u": "https://www.panpacific.com/content/dam/pphg-revamp/en/pphan/pphg2-0/dining/summit/landing/PPHAN_The%20Summit_Drink%20Menu.pdf"
+          }
+        ],
+        "faq": "Cocktail ở The Summit 210.000đ – 250.000đ, bia từ 120.000đ, vang theo ly từ 320.000đ, theo thực đơn trên trang khách sạn xem ngày 26/12/2026. Giá chưa gồm 5% phí phục vụ và 10% VAT. Đêm 31/12 bán theo gói riêng."
       }
     },
     {
@@ -6362,7 +6544,7 @@
           "Xem bài Countdown 2027 Hà Nội",
           "blog/countdown-ha-noi/"
         ],
-        "price": "Khoảng 400.000đ–700.000đ mỗi người là ước tính của TopChill, chưa có bảng giá đọc được trên trang của quán.",
+        "price": "Khoảng 400.000đ–700.000đ mỗi người là ước tính của TopChill cho 2 đồ uống. Giá từng loại xem ở phần thực đơn phía trên.",
         "src": [
           {
             "n": "trang chính thức Cloud Sky Bar",
@@ -6387,6 +6569,48 @@
             "a": "Chưa. Bảng giá của quán ghi cộng thêm 10% VAT và 15% phí dịch vụ. Trả bằng thẻ cộng thêm 5%, mang rượu theo tính phí mở 500.000đ mỗi chai."
           }
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Cloud Sky Bar có nhóm cocktail đặt tên theo các vùng miền Việt Nam, thêm cocktail kinh điển, bia và đồ không cồn.",
+        "mon": [
+          [
+            "Cocktail vùng miền (Hà Giang, Huế, Hội An…)",
+            "279.000đ"
+          ],
+          [
+            "Cocktail kinh điển",
+            "239.000đ"
+          ],
+          [
+            "Mocktail",
+            "209.000đ"
+          ],
+          [
+            "Cocktail bình dùng chung",
+            "799.000đ"
+          ],
+          [
+            "Bia nội",
+            "99.000đ"
+          ],
+          [
+            "Bia Tiger tươi",
+            "109.000đ"
+          ],
+          [
+            "Nước ép",
+            "139.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ và 10% VAT. Mang rượu theo, phí mở chai 500.000đ mỗi chai.",
+        "src": [
+          {
+            "n": "Thực đơn đồ uống Cloud Sky Bar (PDF)",
+            "u": "https://cloudskybar.com/UploadFile/PDF/CLOUD-SKY-BAR-DRINK-MENU.pdf"
+          }
+        ],
+        "faq": "Cocktail ở Cloud Sky Bar 239.000đ – 279.000đ, mocktail 209.000đ, bia nội 99.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026. Giá chưa gồm 5% phí phục vụ và 10% VAT. Đêm 31/12 bán theo vé và gói riêng."
       }
     },
     {
@@ -7397,8 +7621,8 @@
       "area": "Hoàn Kiếm",
       "addr": "24B Tông Đản, Hoàn Kiếm",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "07:00 – 23:45",
+      "hoursKnown": true,
       "price": [
         450,
         1150
@@ -7469,7 +7693,13 @@
           "title": "Tadioto – Lounge Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Tadioto, lounge ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.google.com/maps/search/Tadioto+Hanoi"
+        ]
+      }
     },
     {
       "id": 92,
@@ -9269,7 +9499,7 @@
       "area": "Thuận Hóa (khu phố Tây)",
       "addr": "56 Chu Văn An",
       "type": "Club",
-      "hours": "17:00 – 03:00",
+      "hours": "07:00 – 02:00",
       "price": [
         500,
         800
@@ -9327,16 +9557,18 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-26",
         "sources": [
+          "https://www.google.com/maps/search/Brown+Eyes+Bar+Hue",
           "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
           "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
         ],
         "highlights": [
           "Sàn nhảy rộng",
-          "Mở đến 3 giờ sáng"
+          "Mở đến 2 giờ sáng"
         ]
-      }
+      },
+      "hoursKnown": true
     },
     {
       "id": 113,
@@ -10380,6 +10612,64 @@
             "a": "Quán mở từ 17:00 đến 01:00. Có DJ, vũ công và đếm ngược; pháo hoa thành phố bắn lúc nửa đêm, nhìn được từ tầng 43. Muốn ngắm hoàng hôn cuối năm thì đến lúc mở cửa, mặt trời lặn khoảng 17:20. Quán khuyên đặt chỗ trước, bạn gọi 0838 000 222."
           }
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Skylight tính mức chi tối thiểu theo loại bàn, có vài gói cho hai người. Cocktail riêng của quán 225.000đ một ly.",
+        "mon": [
+          [
+            "Bàn đứng, tối đa 5 khách",
+            "tối thiểu 1.000.000đ"
+          ],
+          [
+            "Bàn sofa, tối đa 10 khách",
+            "tối thiểu 4.000.000đ"
+          ],
+          [
+            "Bàn VIP, tối đa 12 khách",
+            "tối thiểu 6.000.000đ"
+          ],
+          [
+            "Gói 2 cocktail và 1 món nhẹ, thứ Ba đến thứ Năm",
+            "550.000đ / 2 người"
+          ],
+          [
+            "Gói 4 bia và 1 món nhẹ",
+            "650.000đ / 2 người"
+          ],
+          [
+            "Cocktail riêng của quán",
+            "225.000đ"
+          ],
+          [
+            "Mocktail",
+            "175.000đ"
+          ],
+          [
+            "Bia",
+            "130.000đ – 160.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "200.000đ"
+          ],
+          [
+            "Nước ép",
+            "90.000đ"
+          ]
+        ],
+        "ghiChu": "Giá đồ uống chưa gồm 10% VAT và 5% phí phục vụ. Ngày lễ và đêm sự kiện giá có thể khác.",
+        "src": [
+          {
+            "n": "Thực đơn trên trang Skylight",
+            "u": "https://skylightnhatrang.com/rooftop-beach-club/"
+          },
+          {
+            "n": "Hỏi đáp trên trang Skylight",
+            "u": "https://skylightnhatrang.com/faq/"
+          }
+        ],
+        "faq": "Skylight Nha Trang tính mức chi tối thiểu theo bàn: bàn đứng 1.000.000đ, sofa 4.000.000đ, VIP 6.000.000đ. Cocktail riêng 225.000đ, bia 130.000đ – 160.000đ, chưa gồm 10% VAT và 5% phí phục vụ. Hai người có gói 2 cocktail và 1 món nhẹ 550.000đ từ thứ Ba đến thứ Năm, theo trang của quán xem ngày 26/12/2026."
       }
     },
     {
@@ -10590,7 +10880,7 @@
           "Xem bài Countdown 2027 Nha Trang",
           "blog/countdown-nha-trang/"
         ],
-        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Menu bar trên trang quán (bản đăng 01/2025) ghi cocktail 210.000đ, bia từ 60.000đ, chưa gồm 10% VAT và 5% phí phục vụ.",
+        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Giá từng loại xem ở phần thực đơn phía trên.",
         "src": [
           {
             "n": "trang chính thức Sailing Club Nha Trang",
@@ -10623,6 +10913,48 @@
             "a": "Quán chưa công bố cách xử lý khi mưa. Có khách mô tả quán có cả bàn bán trong nhà có mái che, bàn bên hồ bơi và bàn ngoài bãi biển với ghế đậu."
           }
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Thực đơn quầy bar có cocktail, sinh tố, cà phê và bia, hợp ngồi biển từ sáng tới tối.",
+        "mon": [
+          [
+            "Cocktail Sailing Classics",
+            "210.000đ"
+          ],
+          [
+            "Cocktail bình nhỏ (jar)",
+            "180.000đ"
+          ],
+          [
+            "Mocktail",
+            "180.000đ"
+          ],
+          [
+            "Bia chai, lon",
+            "60.000đ – 130.000đ"
+          ],
+          [
+            "Bia tươi",
+            "80.000đ – 140.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "165.000đ – 180.000đ"
+          ],
+          [
+            "Sinh tố",
+            "130.000đ – 175.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ và 10% VAT. Bản thực đơn trên trang của quán đăng từ tháng 1/2025.",
+        "src": [
+          {
+            "n": "Thực đơn quầy bar Sailing Club (PDF)",
+            "u": "http://sailingclubnhatrang.com/wp-content/uploads/2025/01/Bar-Drink-Menu.pdf"
+          }
+        ],
+        "faq": "Cocktail ở Sailing Club Nha Trang 210.000đ, bia chai từ 60.000đ, sinh tố từ 130.000đ, theo thực đơn quán đăng từ tháng 1/2025, xem ngày 26/12/2026. Giá chưa gồm 5% phí phục vụ và 10% VAT."
       }
     },
     {
@@ -10854,6 +11186,48 @@
         "sources": [
           "https://www.google.com/maps/search/Louisiane+Brewhouse+Nha+Trang"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Louisiane tự nấu sáu loại bia và bán theo ly, theo lít hoặc khay thử.",
+        "mon": [
+          [
+            "Bia tươi 330 ml",
+            "70.000đ"
+          ],
+          [
+            "Bia tươi 600 ml",
+            "110.000đ"
+          ],
+          [
+            "Bia tươi 1 lít / 3 lít",
+            "165.000đ / 395.000đ"
+          ],
+          [
+            "Khay thử 4 loại (200 ml mỗi ly)",
+            "165.000đ"
+          ],
+          [
+            "Khay thử 6 loại (200 ml mỗi ly)",
+            "225.000đ"
+          ],
+          [
+            "Bia pha trái cây (radler)",
+            "120.000đ"
+          ],
+          [
+            "Cocktail",
+            "180.000đ – 280.000đ"
+          ]
+        ],
+        "ghiChu": "Giá đã gồm VAT.",
+        "src": [
+          {
+            "n": "Thực đơn Louisiane Brewhouse 2026",
+            "u": "https://louisianebrewhouse.com.vn/international-asian-western-menu/"
+          }
+        ],
+        "faq": "Bia tươi ở Louisiane từ 70.000đ ly 330 ml, khay thử 4 loại 165.000đ, cocktail 180.000đ – 280.000đ, đã gồm VAT, theo thực đơn 2026 trên trang của quán."
       }
     },
     {
@@ -11927,7 +12301,7 @@
           "Xem bài Countdown 2027 Phú Quốc",
           "blog/countdown-phu-quoc/"
         ],
-        "price": "Khoảng 350.000đ–950.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 350.000đ–950.000đ mỗi người là ước tính của TopChill cho ngày thường. Giá từng loại xem ở phần thực đơn phía trên.",
         "src": [
           {
             "n": "trang sự kiện của OCSEN",
@@ -11940,6 +12314,44 @@
             "a": "Vé bán trên trang của quán đã hết, trang ghi ngừng nhận đăng ký khi TopChill xem ngày 25/12/2026. Gọi 0838 000 222 trước khi đi để hỏi quán còn nhận khách đến trực tiếp không, đừng ra thẳng quán khi chưa có xác nhận."
           }
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "OCSEN có cocktail, bia tươi theo tháp, pizza và hải sản, gọi ăn tối luôn cũng được.",
+        "mon": [
+          [
+            "Cocktail kinh điển",
+            "200.000đ – 270.000đ"
+          ],
+          [
+            "Cocktail đặc trưng",
+            "240.000đ – 250.000đ"
+          ],
+          [
+            "Bình mojito hoặc sangria 1,5 lít",
+            "1.000.000đ"
+          ],
+          [
+            "Mocktail",
+            "160.000đ"
+          ],
+          [
+            "Bia chai",
+            "từ 65.000đ"
+          ],
+          [
+            "Pizza",
+            "220.000đ – 320.000đ"
+          ]
+        ],
+        "ghiChu": "Cộng thêm 8% phí phục vụ trên hoá đơn.",
+        "src": [
+          {
+            "n": "Thực đơn OCSEN",
+            "u": "https://www.ocsenbeachbar.com/menus"
+          }
+        ],
+        "faq": "OCSEN có cocktail 200.000đ – 270.000đ, mocktail 160.000đ, bia chai từ 65.000đ, pizza từ 220.000đ, cộng 8% phí phục vụ, theo thực đơn trên trang của quán xem ngày 26/12/2026."
       }
     },
     {
@@ -13744,6 +14156,48 @@
           "Fr-Sa 16:00-00:00",
           "Su 16:00-23:00"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "On The Rocks có cocktail, sangria, bia và nhiều loại trà, cà phê, nên đi từ chiều cũng có đồ gọi.",
+        "mon": [
+          [
+            "Cocktail kinh điển",
+            "190.000đ – 290.000đ"
+          ],
+          [
+            "Cocktail đặc trưng",
+            "250.000đ"
+          ],
+          [
+            "Sangria theo ly / bình",
+            "270.000đ / 640.000đ"
+          ],
+          [
+            "Mocktail",
+            "140.000đ"
+          ],
+          [
+            "Bia",
+            "70.000đ – 120.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "130.000đ – 230.000đ"
+          ],
+          [
+            "Cà phê",
+            "60.000đ – 95.000đ"
+          ]
+        ],
+        "ghiChu": "Giá đã gồm phí phục vụ và thuế.",
+        "src": [
+          {
+            "n": "Thực đơn đồ uống On The Rocks 2026 (PDF)",
+            "u": "http://sc-foodieshalong.com/wp-content/uploads/2026/12/OTR_ENG_Beverage-Menu_2026.pdf"
+          }
+        ],
+        "faq": "Cocktail ở On The Rocks 190.000đ – 290.000đ, mocktail 140.000đ, bia 70.000đ – 120.000đ, đã gồm phí phục vụ và thuế, theo thực đơn 2026 trên trang của quán."
       }
     },
     {
@@ -15217,6 +15671,36 @@
           "Fr-Sa 16:00-03:00",
           "Su 16:00-02:00"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Quán có cocktail nhiệt đới và burger bò kẹp kiểu smash. Hai người gọi mỗi người một burger, một ly là khoảng 760.000đ – 980.000đ.",
+        "mon": [
+          [
+            "Cocktail đặc trưng",
+            "220.000đ – 270.000đ"
+          ],
+          [
+            "Ly Banana Mama",
+            "270.000đ"
+          ],
+          [
+            "Burger gà, burger falafel",
+            "160.000đ"
+          ],
+          [
+            "Burger bò",
+            "160.000đ – 220.000đ"
+          ]
+        ],
+        "ghiChu": "Trang của quán không ghi giá đã gồm thuế, phí hay chưa.",
+        "src": [
+          {
+            "n": "Thực đơn Banana Mama",
+            "u": "https://www.bananamamabar.com/menu/"
+          }
+        ],
+        "faq": "Banana Mama có cocktail đặc trưng 220.000đ – 270.000đ và burger 160.000đ – 220.000đ, theo trang của quán xem ngày 26/12/2026."
       }
     },
     {
@@ -15451,8 +15935,8 @@
       "area": "Bình Thạnh",
       "addr": "Tầng 75–76, tòa Landmark 81, 720A Điện Biên Phủ",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "09:30 – 00:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -15524,12 +16008,12 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
+        "checked": "2026-12-26",
         "notes": [
-          "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được."
+          "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được.",
+          "Quán nhận gọi món lần cuối lúc 23:30, theo trang của quán."
         ],
-        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "price": "Một ly cocktail 350.000đ, cà phê từ 230.000đ, chưa gồm 5% phí phục vụ và 10% VAT. Ngồi ngắm cảnh, mỗi người gọi một ly và một món nhẹ là khoảng 560.000đ – 700.000đ trước thuế, phí.",
         "faq": [
           {
             "q": "Quán có chỗ ngồi ngoài trời không?",
@@ -15546,6 +16030,10 @@
         ],
         "src": [
           {
+            "n": "trang Blank Lounge",
+            "u": "https://www.blank-lounge.com/"
+          },
+          {
             "n": "The Rooftop Guide",
             "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/blank-lounge"
           },
@@ -15554,6 +16042,48 @@
             "u": "https://supertaste.tvbs.com.tw/travel/320730"
           }
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Blank Lounge bán cả cà phê, đồ ăn và cocktail. Phần lớn cà phê quán chỉ phục vụ trước 18:00.",
+        "mon": [
+          [
+            "Cocktail (Lotus Daiquiri, Rau Ram Tequila Sour…)",
+            "350.000đ"
+          ],
+          [
+            "Đồ uống không cồn",
+            "250.000đ"
+          ],
+          [
+            "Cà phê, trà",
+            "230.000đ – 250.000đ"
+          ],
+          [
+            "Bia Sapporo, Heineken",
+            "250.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "340.000đ"
+          ],
+          [
+            "Món chính",
+            "270.000đ – 450.000đ"
+          ],
+          [
+            "Bánh ngọt",
+            "220.000đ – 240.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ và 10% VAT.",
+        "src": [
+          {
+            "n": "Thực đơn Blank Lounge",
+            "u": "https://blank-lounge.com/menu"
+          }
+        ],
+        "faq": "Cocktail ở Blank Lounge 350.000đ, cà phê 230.000đ – 250.000đ, bia 250.000đ, món chính 270.000đ – 450.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026. Giá chưa gồm 5% phí phục vụ và 10% VAT."
       }
     },
     {
@@ -16005,6 +16535,48 @@
           "Xem bài cocktail bar Sài Gòn",
           "blog/cocktail-bar-sai-gon/"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Quán chia thực đơn thành cocktail riêng lấy cảm hứng Sài Gòn, cocktail kinh điển, bia và đồ ăn chia sẻ.",
+        "mon": [
+          [
+            "Cocktail riêng (Saigon Fizz, Xoài Lắc, Hương Lộ…)",
+            "249.000đ – 289.000đ"
+          ],
+          [
+            "Cocktail kinh điển",
+            "189.000đ – 329.000đ"
+          ],
+          [
+            "Mocktail",
+            "209.000đ"
+          ],
+          [
+            "Bia",
+            "99.000đ – 119.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "189.000đ – 219.000đ"
+          ],
+          [
+            "Món nhỏ",
+            "69.000đ – 189.000đ"
+          ],
+          [
+            "Món chính",
+            "149.000đ – 489.000đ"
+          ]
+        ],
+        "ghiChu": "Các trang thực đơn đã xem không ghi giá gồm thuế, phí hay chưa.",
+        "src": [
+          {
+            "n": "Thực đơn Drinking & Healing",
+            "u": "https://drinkinghealing.com/menu/"
+          }
+        ],
+        "faq": "Drinking & Healing có cocktail 189.000đ – 329.000đ, mocktail 209.000đ, bia từ 99.000đ, món nhỏ từ 69.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026."
       }
     },
     {
@@ -16089,7 +16661,7 @@
         "notes": [
           "Ngoài menu martini và cocktail cổ điển, quán có một số ly pha chế lấy cảm hứng từ hương vị Việt. Ly Canh Chua lấy cảm hứng từ món canh chua; hãy hỏi quán về thành phần và thực đơn hiện tại. Một số tối trong tuần quán có DJ hoặc ban nhạc sống. Theo trang chính thức của nhà hàng khách sạn, quầy mở từ 17:00 và khách ăn mặc smart casual là phù hợp. Quán hợp để tiếp khách, hẹn bạn bè hay kỷ niệm một dịp nhỏ ở khu trung tâm."
         ],
-        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "price": "Cocktail trên thực đơn của quán 380.000đ – 480.000đ một ly, chưa gồm phí phục vụ và VAT. Hai ly mỗi người thì tính từ khoảng 760.000đ trước thuế, phí.",
         "faq": [
           {
             "q": "2 Lam Son mở cửa từ mấy giờ?",
@@ -16123,6 +16695,44 @@
           "https://wanderlog.com/place/details/35473",
           "https://joinpearl.co/bars/ho-chi-minh-city/2-lam-son"
         ]
+      },
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "2 Lam Son mạnh về martini và cocktail lấy cảm hứng từ các vùng miền Việt Nam. Phần lớn ly ở mức 380.000đ – 480.000đ.",
+        "mon": [
+          [
+            "Cocktail theo vùng miền Việt Nam",
+            "400.000đ"
+          ],
+          [
+            "Cocktail riêng của quán",
+            "380.000đ – 450.000đ"
+          ],
+          [
+            "Martini cao cấp",
+            "420.000đ – 480.000đ"
+          ],
+          [
+            "Cocktail pha từ The Macallan",
+            "480.000đ"
+          ],
+          [
+            "Mocktail",
+            "250.000đ"
+          ],
+          [
+            "Vang và champagne theo ly",
+            "từ 350.000đ"
+          ]
+        ],
+        "ghiChu": "Giá chưa gồm phí phục vụ và VAT.",
+        "src": [
+          {
+            "n": "Thực đơn trên trang 2 Lam Son",
+            "u": "https://www.parkhyattsaigonrestaurants.com/2-lam-son"
+          }
+        ],
+        "faq": "Cocktail ở 2 Lam Son khoảng 380.000đ – 480.000đ, mocktail 250.000đ, vang và champagne theo ly từ 350.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026. Giá chưa gồm phí phục vụ và VAT."
       }
     },
     {
@@ -17549,8 +18159,8 @@
       "area": "Phường 1",
       "addr": "73 Lý Tự Trọng",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:30 – 02:00",
+      "hoursKnown": true,
       "price": [
         100,
         500
@@ -17608,7 +18218,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "Mytour ghi 18:00–01:30, mia.vn và vietmaptravel.vn ghi 18:30–02:00; TopChill chưa xác nhận được với quán",
         "notes": [
           "No 21 vừa là quán ăn nhẹ vừa là bar, tiện nếu bạn chưa ăn tối. Quán khá nhỏ, có hôm ban nhạc chơi ngay trong phòng; vungtau.travel ghi nhạc sống tối thứ Bảy từ 21:30 đến 23:30.",
           "Vài món nước đặt tên theo vị Việt như \"Canh chua\" và \"Quất\". Quán cũng có rượu vang và bia."
@@ -17631,6 +18240,12 @@
             "n": "vietmaptravel.vn",
             "u": "https://vietmaptravel.vn/quan-bar-vung-tau.html"
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.instagram.com/no21vungtau/"
         ]
       }
     },
@@ -18540,7 +19155,45 @@
           "source": "https://www.9life.com.vn/products/track-42-42l-yen-phu-lon"
         }
       ],
-      "verify": "no-source"
+      "verify": "no-source",
+      "thucDon": {
+        "checked": "2026-12-26",
+        "mo": "Track 42 đăng giá sáu ly cocktail riêng. Giá bàn SVIP, bàn đứng và chai rượu quán không công bố, phải hỏi khi đặt.",
+        "mon": [
+          [
+            "Track 42",
+            "380.000đ"
+          ],
+          [
+            "Electric Violet",
+            "350.000đ"
+          ],
+          [
+            "Chrome Martini",
+            "420.000đ"
+          ],
+          [
+            "Midnight Sour",
+            "340.000đ"
+          ],
+          [
+            "Red Pulse",
+            "360.000đ"
+          ],
+          [
+            "Gold Rush",
+            "380.000đ"
+          ]
+        ],
+        "ghiChu": "Giá mỗi ly, đã gồm VAT.",
+        "src": [
+          {
+            "n": "Trang đặt bàn Track 42",
+            "u": "https://www.track42vietnam.com/"
+          }
+        ],
+        "faq": "Track 42 có sáu ly cocktail riêng giá 340.000đ – 420.000đ, đã gồm VAT, theo trang đặt bàn của quán xem ngày 26/12/2026. Giá bàn và chai rượu phải hỏi khi đặt."
+      }
     },
     {
       "dress": "",

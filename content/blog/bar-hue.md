@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi bar Huế: phố Tây hay rooftop, 10 quán gợi ý"
 description: "Bar Huế nào đáng đi? 10 quán ở phố Tây Phạm Ngũ Lão, Chu Văn An, Lê Lợi, rooftop ngắm sông Hương và club, kèm địa chỉ, mức chi và cách đặt bàn không cọc."
 keyword: "kinh nghiệm đi bar huế"
 date: 2026-11-11
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Zenith Bar, Huế"
 tags: [Huế, Phố Tây, Rooftop]
@@ -39,7 +39,7 @@ Danh sách đủ có ở trang [bar Huế](/bar-hue/) và [bar phố Tây Huế]
 
 ### Brown Eyes Bar
 
-[Brown Eyes Bar](/bar/brown-eyes-bar/) mở 17:00 – 03:00, đóng muộn hơn Đông Bar một tiếng. Đây là quán lâu năm của phố Tây, dân du lịch ba lô và người nước ngoài quen chỗ này. Quán có sàn nhảy, DJ chơi EDM, hip-hop, R&B, house đến khuya, phía sau còn có sân vườn để ra ngồi nghỉ. Mức chi từ 500.000đ/người, ngang Đông Bar.
+[Brown Eyes Bar](/bar/brown-eyes-bar/) mở 07:00 – 02:00 theo Google Maps, đóng cửa cùng giờ với Đông Bar. Đây là quán lâu năm của phố Tây, dân du lịch ba lô và người nước ngoài quen chỗ này. Quán có sàn nhảy, DJ chơi EDM, hip-hop, R&B, house đến khuya, phía sau còn có sân vườn để ra ngồi nghỉ. Mức chi từ 500.000đ/người, ngang Đông Bar.
 
 ### Asta The Club
 
@@ -112,7 +112,7 @@ Hai người chi từ khoảng 600.000đ ở [Tà Vẹt](/bar/ta-vet-coffee-va-p
 
 ### Buổi chiều ở Huế có quán bia, quán bar nào mở?
 
-Có. Imperial Craft Bia Brewpub mở từ 14:00, Zenith Bar từ 15:00, Brown Eyes Bar từ 17:00. Đông Bar phải đến 21:00 mới mở cửa.
+Có. Imperial Craft Bia Brewpub mở từ 14:00, Zenith Bar từ 15:00, còn Brown Eyes Bar mở từ sáng. Đông Bar phải đến 21:00 mới mở cửa.
 
 ### Bar nào ở Huế hợp ngồi nói chuyện yên tĩnh?
 

@@ -3,7 +3,7 @@ title: "Đặt bàn Valentine 2027 ở bar Hà Nội và Sài Gòn"
 description: "Đặt bàn Valentine 2027 ở bar Hà Nội và Sài Gòn: chọn quán theo kiểu hẹn, mức chi tham khảo, hỏi gì trước khi đặt. Đặt qua TopChill không cần cọc."
 keyword: "đặt bàn valentine"
 date: 2026-12-18
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Sân ngoài trời trên cao lúc chạng vạng tại Blank Lounge, Sài Gòn"
 tags: [Valentine, Hẹn hò, Hà Nội, Sài Gòn]
@@ -36,7 +36,7 @@ Dịp này thường đông hơn ngày thường, nhất là mấy bàn sát kí
 | Gallery Bespoke Cocktail Bar | Hà Nội – Hoàn Kiếm | Cocktail bar | Cocktail pha theo yêu cầu | 300.000đ – 700.000đ | [Xem quán](/bar/gallery-bespoke-cocktail-bar/) |
 | Binh Minh Jazz Club | Hà Nội – Hoàn Kiếm | Jazz bar | Nghe jazz sống | 300.000đ – 1.200.000đ | [Xem quán](/bar/binh-minh-jazz-club/) |
 | Angelina (Sofitel Legend Metropole) | Hà Nội – Hoàn Kiếm | Whisky bar | Whisky, không gian sang trọng | 400.000đ – 1.100.000đ | [Xem quán](/bar/angelina-sofitel-legend-metropole/) |
-| Blank Lounge | Sài Gòn – Bình Thạnh | Lounge | Hoàng hôn trên cao | Gọi hỏi | [Xem quán](/bar/blank-lounge/) |
+| Blank Lounge | Sài Gòn – Bình Thạnh | Lounge | Hoàng hôn trên cao | Cocktail 350.000đ/ly | [Xem quán](/bar/blank-lounge/) |
 | The View Rooftop Bar | Sài Gòn – Quận 1 | Rooftop | Ngắm phố, đèn lồng, không khí thư thái | 500.000đ – 900.000đ | [Xem quán](/bar/the-view-rooftop-bar/) |
 | Saigon Saigon Rooftop Bar | Sài Gòn – Quận 1 | Rooftop | Nhạc sống, không gian xưa | 450.000đ – 1.150.000đ | [Xem quán](/bar/saigon-saigon-rooftop-bar/) |
 | Carmen Bar | Sài Gòn – Quận 1 | Bar nhạc sống | Nghe nhạc sống Latin, Flamenco | 300.000đ – 800.000đ | [Xem quán](/bar/carmen-bar/) |
