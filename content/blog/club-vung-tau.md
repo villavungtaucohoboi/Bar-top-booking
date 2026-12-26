@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi club Vũng Tàu: chọn quán, giờ đi, chi phí"
 description: "Đi club Vũng Tàu nên chọn nhạc sàn, lounge hay beach bar? Kinh nghiệm chọn quán theo nhu cầu, giờ đi và mức chi, kèm các quán để so sánh."
 keyword: "kinh nghiệm đi club vũng tàu"
 date: 2026-12-09
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/vt/205-tgt-disco-club/tgt-disco-club-club-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Không gian TGT Disco Club ở Bãi Trước, Vũng Tàu – TopChill"
 tags: [Vũng Tàu, Club, Quẩy đêm]
@@ -87,7 +87,7 @@ Cả hai hợp khởi động trước khi vào club. Xem thêm [cocktail bar V�
 | LOX Vũng Tàu | Trong thành phố | Club | Liên hệ | Gọi tổng đài |
 | Habana Beach Bar | Bãi Sau | Tiệc bên biển | Liên hệ | 500k–1.400k/người |
 | U.S Bar | Trung tâm thành phố | Acoustic hoặc DJ cuối tuần | Liên hệ | 350k–1.050k/người |
-| Anora Cocktail Bar | Trong thành phố | DJ thứ Sáu – Chủ nhật | Liên hệ | 100k–300k/người |
+| Anora Cocktail Bar | Trong thành phố | DJ thứ Sáu – Chủ nhật | 18:30 – 01:30 | 100k–300k/người |
 | UNIC, Venus Lounge | Trong thành phố | Lounge cho nhóm | Gọi xác nhận | Gọi tổng đài |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo mùa du lịch và loại bàn.

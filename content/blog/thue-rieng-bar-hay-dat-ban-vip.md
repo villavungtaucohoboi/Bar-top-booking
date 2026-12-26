@@ -3,7 +3,7 @@ title: "Thuê riêng bar hay đặt bàn VIP: chọn mức riêng tư"
 description: "Bàn VIP, phòng kín và thuê riêng cả bar khác nhau thế nào? Cách chọn theo số khách, độ ồn, lối vào, kèm bảng câu cần hỏi quán trước khi chốt chỗ."
 keyword: "thuê riêng bar"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/238-bam-bam/bam-bam-lounge-sai-gon-khong-gian-09-topchill.webp
 coverAlt: "Bam Bam, lounge ở Sài Gòn, khi vắng khách: quầy ở giữa, bàn cao hai bên"
 tags: [Đặt bàn, Bàn VIP, Tiệc riêng]
@@ -64,6 +64,21 @@ Chọn mức xong, đừng chỉ hỏi "bao nhiêu tiền". Gửi quán danh sá
 Mỗi quán làm một kiểu và đổi theo đêm, nên đừng đoán thay họ. Ô nào ghi "hỏi quán", cứ hỏi.
 
 ![AMBER Lounge, Sài Gòn: quầy bar bên trái, bàn tròn thấp và các hốc rèm nhung bên phải](/img/bars/sg/232-amber-lounge/amber-lounge-lounge-sai-gon-khong-gian-09-topchill.webp)
+
+## Quán đã công bố chỗ cho nhóm riêng
+
+Mấy quán dưới đây ghi rõ trên trang của họ, mình xem ngày 26/12/2026. Con số là sức chứa tối đa quán đưa ra.
+
+| Quán | Quán ghi gì | Mức riêng tư |
+|---|---|---|
+| [House of Barbaard Hanoi](/bar/house-of-barbaard-hanoi/) | [Hai phòng](https://barbaard.com/private-rooms), 9 và 14 người, dành cho hội viên | Phòng kín |
+| [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hà Nội | [Ba khu](https://skybars.vn/lighthouse-sky-bar/), một khu 60 khách, hai khu 25 khách | Khu tách hoặc bao trọn |
+| [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hà Nội | [Hai tầng](https://skybars.vn/moonlight-sky-bar/), 250 khách | Bao trọn |
+| [Blank Lounge](/bar/blank-lounge/), Sài Gòn | [Hai tầng](https://www.blank-lounge.com/), nhận nhóm 20 đến 100 người | Khu tách |
+| [Drinking & Healing](/bar/drinking-va-healing/), Sài Gòn | [Cho đặt trọn quán](https://drinkinghealing.com/private-booking/) làm workshop, tiệc, gặp gỡ công ty | Bao trọn |
+| [Skylight Nha Trang](/bar/skylight-nha-trang/) | [Nhà hàng](https://skylightnhatrang.com/private-events/) trong nhà 60 khách, ngoài trời 60 khách, cả khu rooftop 450 khách | Khu tách hoặc bao trọn |
+
+Giá thuê và mức chi tối thiểu đổi theo ngày, nên hỏi quán lúc chốt.
 
 ## Nhận xác nhận phạm vi được sử dụng trước ngày đi
 

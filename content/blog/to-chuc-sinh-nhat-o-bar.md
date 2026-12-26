@@ -3,7 +3,7 @@ title: "Tổ chức sinh nhật ở bar: cách đặt bàn, chi phí, 7 quán h�
 description: "Tổ chức sinh nhật ở bar cần chuẩn bị gì, chi phí bao nhiêu? Cách đặt bàn, mang bánh, trang trí và 7 bar, lounge, pub hợp tổ chức sinh nhật ở nhiều thành phố."
 keyword: "tổ chức sinh nhật ở bar"
 date: 2026-11-26
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-04-topchill.webp
 coverAlt: "Quầy bar và bàn ghế trong Fang Pub, pub Vũng Tàu"
 tags: [Sinh nhật, Kinh nghiệm, Đặt bàn]
@@ -32,6 +32,17 @@ Nếu đã biết thành phố, bạn xem luôn danh sách quán hợp tổ ch�
 5. **Thống nhất cách chia bill** trong nhóm trước khi đi.
 
 Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính sách bánh, trang trí và giữ bàn, không cần cọc.
+
+## Quán nào đã ghi rõ chuyện mang bánh, mang rượu?
+
+Phần lớn quán không đăng quy định này. Dưới đây là những quán có ghi trên trang của họ, xem ngày 26/12/2026.
+
+| Quán | Quy định quán ghi |
+|---|---|
+| [Skylight Nha Trang](/bar/skylight-nha-trang/) | [Được mang bánh sinh nhật](https://skylightnhatrang.com/faq/) nếu báo trước, không mang đồ ăn, thức uống khác |
+| [Blank Lounge](/bar/blank-lounge/), Sài Gòn | [Không nhận đồ ăn, thức uống từ ngoài](https://www.blank-lounge.com/); bánh sinh nhật không nói riêng, nên hỏi |
+| [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hà Nội | [Nhận tiệc sinh nhật](https://skybars.vn/moonlight-sky-bar/); mang rượu tính 1.000.000đ mỗi chai 750 ml |
+| [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hà Nội | [Nhận tiệc sinh nhật](https://skybars.vn/lighthouse-sky-bar/); mang vang 500.000đ, rượu mạnh 1.000.000đ mỗi chai 750 ml |
 
 ## 7 quán hợp tổ chức sinh nhật
 
@@ -106,7 +117,7 @@ Xem thêm [đặt bàn bar không cần cọc](/blog/dat-ban-bar-khong-coc/) và
 
 ### Tổ chức sinh nhật ở bar có được mang bánh không?
 
-Phần lớn quán cho mang bánh ngoài, một số có phụ thu hoặc giới hạn giờ cắt bánh. Gọi tổng đài để được hỏi trước chính sách của từng quán.
+Tuỳ quán. Skylight Nha Trang cho mang bánh sinh nhật nếu báo trước, còn Blank Lounge ở Sài Gòn không nhận đồ ăn, thức uống từ ngoài. Quán khác thì gọi 0838 000 222 hỏi trước, nhớ hỏi cả tủ giữ bánh và phụ thu.
 
 ### Tổ chức sinh nhật ở bar hết bao nhiêu tiền?
 

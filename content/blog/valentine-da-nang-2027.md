@@ -42,7 +42,7 @@ Bảng dưới gom bốn quán ở Đà Nẵng. Cột chi phí là mức TopChil
 ![Sân thượng Brilliant Top Bar nhìn ra sông Hàn lúc chiều tối, Đà Nẵng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-05-topchill.webp)
 *Khu ngoài trời của Brilliant Top Bar, Hải Châu.*
 
-Brilliant Top Bar vừa là nhà hàng vừa là bar. Thực đơn có cocktail, bia tươi cùng salad, hàu, steak, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar). Trang khách sạn ghi có nhạc sống thứ Bảy hằng tuần và các ngày lễ. 14/02 là Chủ nhật, nên đừng mặc định đêm đó có nhạc.
+Brilliant Top Bar vừa là nhà hàng vừa là bar. Thực đơn có cocktail, bia tươi cùng salad, hàu, steak, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar). Trang khách sạn ghi có nhạc sống thứ Bảy hằng tuần và các ngày lễ. 14/02 là Chủ nhật, nên đừng mặc định đêm đó có nhạc. Trang này cũng ghi quán nhận tiệc đôi nhìn sông Hàn, bạn hỏi thêm khi đặt.
 
 Bên cạnh sân thượng còn có khu trong nhà, phòng khi trời mưa.
 
@@ -56,7 +56,7 @@ Endless Summer ở tầng 25 một khách sạn bên sông Hàn, nhìn ra khoả
 ![Sân hiên Sky 21 lúc chiều tối, Đà Nẵng](/img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sân hiên ngoài trời của Sky 21, Sơn Trà.*
 
-Sky 21 ở tầng 21, hướng ra biển Mỹ Khê, có phần trong nhà và sân hiên mở. Thực đơn có hai cocktail riêng tên Magic of Love và Gentle Melody. Tên nghe hợp dịp.
+Sky 21 ở tầng 21, hướng ra biển Mỹ Khê, có phần trong nhà và sân hiên mở. Thực đơn có hai cocktail riêng tên Magic of Love và Gentle Melody, nghe cũng hợp dịp.
 
 Nếu trời xấu, phần trong nhà là chỗ dựa.
 

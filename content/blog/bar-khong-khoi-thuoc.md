@@ -80,6 +80,10 @@ Cả bốn quán dưới đây có sân thượng hoặc khu ngoài trời. Riê
 
 Mức chi là ước tính của TopChill cho ngày thường, hỏi lại quán dịp lễ. Muốn xem thêm quán, vào [bar Hà Nội](/bar-ha-noi/) hoặc [bar Sài Gòn](/bar-sai-gon/).
 
+## Quán ghi rõ là cấm hút
+
+Trong các quán mình đã xem, [Blank Lounge](/bar/blank-lounge/) ở tầng 75–76 Landmark 81, Sài Gòn, ghi thẳng [trên trang của quán](https://www.blank-lounge.com/) là cấm hút thuốc ở mọi khu, vì lý do an toàn. Lighthouse Sky Bar ở phố cổ Hà Nội thì [ngược lại](https://skybars.vn/lighthouse-sky-bar/), cho hút tại sân thượng.
+
 ## Hỏi quán ba câu
 
 Gọi 0838 000 222 hoặc nhắn quán:
