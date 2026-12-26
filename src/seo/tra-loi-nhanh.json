@@ -275,7 +275,7 @@
       { "nhu": "Nhảy đến khuya", "quan": ["rain-night-club"], "trang": ["club-da-lat/", "Club Đà Lạt"] }
     ],
     "faq": [
-      { "q": "Bar ở Đà Lạt có mở khuya không?", "a": "Có, nhưng ít. Trong các quán đã xác nhận giờ, Rain Night Club mở {gio:rain-night-club}." },
+      { "q": "Bar ở Đà Lạt có mở khuya không?", "a": "Có, nhưng ít. Trong các quán đã xác nhận giờ, Rain Night Club mở {gio:rain-night-club}, Gemination mở {gio:gemination-eatery-va-bar}." },
       { "q": "Bar nào ở Đà Lạt hợp đi hai người?", "a": "Fox's Den nằm dưới tầng hầm trong hẻm trung tâm, quầy nhỏ, nhạc acoustic và indie. Woody Classic Bar gần hồ Xuân Hương mang phong cách cổ điển, có jazz và acoustic.", "can": ["fox-s-den", "woody-classic-bar"] }
     ]
   },

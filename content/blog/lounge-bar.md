@@ -3,7 +3,7 @@ title: "Lounge bar là gì? 9 lounge đẹp ở Hà Nội, Sài Gòn, Đà Nẵn
 description: "Lounge bar là gì, khác bar và club thế nào? 9 lounge từ Landmark 81, Park Hyatt, Pan Pacific đến lounge ở Đà Nẵng, Bình Dương, Vũng Tàu kèm khu vực, mức chi."
 keyword: "lounge bar"
 date: 2026-11-25
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Lounge bar trên cao nhìn toàn cảnh thành phố về đêm"
 tags: [Lounge, Hà Nội, Sài Gòn]
@@ -96,7 +96,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 | Lounge | Thành phố | Điểm nổi bật | Mức chi tham khảo |
 |---|---|---|---|
-| Blank Lounge | Sài Gòn | Tầng 75–76 Landmark 81 | Gọi hỏi |
+| Blank Lounge | Sài Gòn | Tầng 75–76 Landmark 81 | 09:30 – 00:00 |
 | 2 Lam Son | Sài Gòn | Sảnh Park Hyatt | Từ 400k/người |
 | Fetti Social Club | Sài Gòn | Lounge kiêm club | Từ 400k/người |
 | The Summit | Hà Nội | Tầng 20, nhìn Hồ Tây | Từ 450k/người |

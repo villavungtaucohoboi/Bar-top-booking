@@ -3592,7 +3592,7 @@
       },
       "thucDon": {
         "checked": "2026-12-26",
-        "mo": "Ngoài ly có sẵn, Gemination pha riêng theo ba bước: chọn nguyên liệu, chọn vị, chọn cảm giác muốn có.",
+        "mo": "Ngoài ly có sẵn, Gemination pha riêng theo bốn bước: chọn nguyên liệu, vị, cảm giác muốn có và rượu nền.",
         "mon": [
           [
             "Cocktail kinh điển",
@@ -3615,14 +3615,14 @@
             "319.000đ"
           ]
         ],
-        "ghiChu": "Giá chưa gồm 5% phí phục vụ. Tệp thực đơn trên trang của quán đăng từ năm 2024, nên giá nay có thể khác.",
+        "ghiChu": "Giá chưa gồm 5% phí phục vụ. Tệp thực đơn trên trang của quán cập nhật tháng 10/2026.",
         "src": [
           {
             "n": "Thực đơn trên trang Gemination",
             "u": "https://gemination.vn/menu/"
           }
         ],
-        "faq": "Gemination có cocktail 189.000đ – 329.000đ, pha riêng theo gu từ 219.000đ, chưa gồm 5% phí phục vụ. Đây là thực đơn quán đăng từ năm 2024, giá nay có thể khác, gọi 0838 000 222 để hỏi."
+        "faq": "Gemination có cocktail 189.000đ – 329.000đ, pha riêng theo gu từ 219.000đ, chưa gồm 5% phí phục vụ. Theo thực đơn quán cập nhật tháng 10/2026, xem ngày 26/12/2026."
       },
       "hoursKnown": true
     },
@@ -6274,6 +6274,10 @@
             "120.000đ"
           ],
           [
+            "Bia tươi, bia thủ công",
+            "110.000đ – 130.000đ"
+          ],
+          [
             "Xô 3 chai / 5 chai bia",
             "320.000đ / 510.000đ"
           ],
@@ -6293,7 +6297,7 @@
             "u": "https://skybars.vn/wp-content/uploads/2026/12/Moonlight-full-menu-12.26.pdf"
           }
         ],
-        "faq": "Cocktail ở Moonlight Sky Bar 250.000đ – 390.000đ, mocktail 180.000đ, bia 120.000đ, đã gồm VAT và phí phục vụ, theo thực đơn tháng 12/2026 trên trang của quán. Đêm 31/12 bán theo gói riêng."
+        "faq": "Cocktail ở Moonlight Sky Bar 250.000đ – 390.000đ, mocktail 180.000đ, bia 110.000đ – 130.000đ, đã gồm VAT và phí phục vụ, theo thực đơn tháng 12/2026 trên trang của quán. Đêm 31/12 bán theo gói riêng."
       }
     },
     {
@@ -10611,7 +10615,7 @@
       },
       "thucDon": {
         "checked": "2026-12-26",
-        "mo": "Quán công bố mức chi tối thiểu theo loại bàn và vài gói cho hai người. Giá từng ly trong thực đơn quán chưa đăng.",
+        "mo": "Skylight tính mức chi tối thiểu theo loại bàn, có vài gói cho hai người. Cocktail riêng của quán 225.000đ một ly.",
         "mon": [
           [
             "Bàn đứng, tối đa 5 khách",
@@ -10632,16 +10636,40 @@
           [
             "Gói 4 bia và 1 món nhẹ",
             "650.000đ / 2 người"
+          ],
+          [
+            "Cocktail riêng của quán",
+            "225.000đ"
+          ],
+          [
+            "Mocktail",
+            "175.000đ"
+          ],
+          [
+            "Bia",
+            "130.000đ – 160.000đ"
+          ],
+          [
+            "Vang theo ly",
+            "200.000đ"
+          ],
+          [
+            "Nước ép",
+            "90.000đ"
           ]
         ],
-        "ghiChu": "Ngày lễ và đêm sự kiện giá có thể khác.",
+        "ghiChu": "Giá đồ uống chưa gồm 10% VAT và 5% phí phục vụ. Ngày lễ và đêm sự kiện giá có thể khác.",
         "src": [
+          {
+            "n": "Thực đơn trên trang Skylight",
+            "u": "https://skylightnhatrang.com/rooftop-beach-club/"
+          },
           {
             "n": "Hỏi đáp trên trang Skylight",
             "u": "https://skylightnhatrang.com/faq/"
           }
         ],
-        "faq": "Skylight Nha Trang tính mức chi tối thiểu theo bàn: bàn đứng 1.000.000đ, sofa 4.000.000đ, VIP 6.000.000đ. Hai người có gói 2 cocktail và 1 món nhẹ 550.000đ từ thứ Ba đến thứ Năm, theo trang của quán xem ngày 26/12/2026."
+        "faq": "Skylight Nha Trang tính mức chi tối thiểu theo bàn: bàn đứng 1.000.000đ, sofa 4.000.000đ, VIP 6.000.000đ. Cocktail riêng 225.000đ, bia 130.000đ – 160.000đ, chưa gồm 10% VAT và 5% phí phục vụ. Hai người có gói 2 cocktail và 1 món nhẹ 550.000đ từ thứ Ba đến thứ Năm, theo trang của quán xem ngày 26/12/2026."
       }
     },
     {
@@ -15668,8 +15696,8 @@
         "ghiChu": "Trang của quán không ghi giá đã gồm thuế, phí hay chưa.",
         "src": [
           {
-            "n": "Trang Banana Mama",
-            "u": "https://www.bananamamabar.com"
+            "n": "Thực đơn Banana Mama",
+            "u": "https://www.bananamamabar.com/menu/"
           }
         ],
         "faq": "Banana Mama có cocktail đặc trưng 220.000đ – 270.000đ và burger 160.000đ – 220.000đ, theo trang của quán xem ngày 26/12/2026."
@@ -15907,8 +15935,8 @@
       "area": "Bình Thạnh",
       "addr": "Tầng 75–76, tòa Landmark 81, 720A Điện Biên Phủ",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "09:30 – 00:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -15980,10 +16008,10 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
+        "checked": "2026-12-26",
         "notes": [
-          "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được."
+          "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được.",
+          "Quán nhận gọi món lần cuối lúc 23:30, theo trang của quán."
         ],
         "price": "Một ly cocktail 350.000đ, cà phê từ 230.000đ, chưa gồm 5% phí phục vụ và 10% VAT. Ngồi ngắm cảnh, mỗi người gọi một ly và một món nhẹ là khoảng 560.000đ – 700.000đ trước thuế, phí.",
         "faq": [
@@ -16002,6 +16030,10 @@
         ],
         "src": [
           {
+            "n": "trang Blank Lounge",
+            "u": "https://blank-lounge.com/contact"
+          },
+          {
             "n": "The Rooftop Guide",
             "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/blank-lounge"
           },
@@ -16013,7 +16045,7 @@
       },
       "thucDon": {
         "checked": "2026-12-26",
-        "mo": "Blank Lounge bán cả cà phê, đồ ăn và cocktail. Phần lớn cà phê và trà quán chỉ phục vụ trước 18:00.",
+        "mo": "Blank Lounge bán cả cà phê, đồ ăn và cocktail. Phần lớn cà phê quán chỉ phục vụ trước 18:00.",
         "mon": [
           [
             "Cocktail (Lotus Daiquiri, Rau Ram Tequila Sour…)",
@@ -16506,7 +16538,7 @@
       },
       "thucDon": {
         "checked": "2026-12-26",
-        "mo": "Quán chia thực đơn thành cocktail riêng lấy cảm hứng Sài Gòn, cocktail kinh điển, bia tươi và đồ ăn chia sẻ.",
+        "mo": "Quán chia thực đơn thành cocktail riêng lấy cảm hứng Sài Gòn, cocktail kinh điển, bia và đồ ăn chia sẻ.",
         "mon": [
           [
             "Cocktail riêng (Saigon Fizz, Xoài Lắc, Hương Lộ…)",
@@ -16521,8 +16553,8 @@
             "209.000đ"
           ],
           [
-            "Bia tươi East West",
-            "109.000đ – 119.000đ"
+            "Bia",
+            "99.000đ – 119.000đ"
           ],
           [
             "Vang theo ly",
@@ -16544,7 +16576,7 @@
             "u": "https://drinkinghealing.com/menu/"
           }
         ],
-        "faq": "Drinking & Healing có cocktail 189.000đ – 329.000đ, mocktail 209.000đ, bia tươi từ 109.000đ, món nhỏ từ 69.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026."
+        "faq": "Drinking & Healing có cocktail 189.000đ – 329.000đ, mocktail 209.000đ, bia từ 99.000đ, món nhỏ từ 69.000đ, theo thực đơn trên trang của quán xem ngày 26/12/2026."
       }
     },
     {
