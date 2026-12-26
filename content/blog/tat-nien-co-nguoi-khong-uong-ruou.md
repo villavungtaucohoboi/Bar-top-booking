@@ -3,7 +3,7 @@ title: "Tất niên không uống rượu: chọn quán, gọi món, chia tiền
 description: "Tất niên có người lái xe, mang thai hay kiêng cồn? Cách chọn quán có đồ không cồn, gọi món, nâng ly và chia tiền để không ai bị ép uống hay trả dư."
 keyword: "tất niên không uống rượu"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Ghế mây bên cửa kính nhìn sông Hàn về đêm ở Brilliant Top Bar, Đà Nẵng"
 tags: [Tất niên, Không cồn, Đi nhóm]
@@ -31,7 +31,7 @@ Bốn quán dưới đây đều có mocktail hoặc đồ không cồn. Giá d�
 
 ### Blank Lounge, Sài Gòn: có cả cà phê, trà và bánh ngọt
 
-[Blank Lounge](/bar/blank-lounge/) nằm trên tầng 75 và 76 tòa Landmark 81. Theo The Rooftop Guide, ngoài cocktail, bia, vang, quán có cà phê, trà, đồ không cồn, thêm canapé và bánh ngọt. Giá thì chưa rõ, lúc giữ bàn bạn hỏi luôn mức chi, phí phục vụ và thuế.
+[Blank Lounge](/bar/blank-lounge/) nằm trên tầng 75 và 76 tòa Landmark 81. Theo The Rooftop Guide, ngoài cocktail, bia, vang, quán có cà phê, trà, đồ không cồn, thêm canapé và bánh ngọt. Đồ uống không cồn 250.000đ, cà phê và trà từ 230.000đ, chưa gồm 5% phí phục vụ và 10% VAT.
 
 ![Khu ngoài trời nhìn xuống thành phố về đêm ở Blank Lounge, Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 *Blank Lounge, Sài Gòn: khu ngoài trời với bàn tròn nhỏ.*

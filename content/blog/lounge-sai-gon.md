@@ -3,7 +3,7 @@ title: "Cách chọn lounge Sài Gòn: so 4 nơi view cao, mức chi"
 description: "Lounge Sài Gòn nào đáng đi? Zion Sky Lounge tầng 14, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: khu vực, mức chi."
 keyword: "cách chọn lounge sài gòn"
 date: 2026-12-04
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Khu ngoài trời Blank Lounge trên tầng 75 Landmark 81, lounge Sài Gòn lúc chạng vạng"
 tags: [Sài Gòn, Lounge, Hẹn hò]
@@ -41,8 +41,8 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 - Khu ngoài trời tầng 75 có **vách kính nhô ra khỏi tòa nhà**, góc chụp ảnh được nhiều người tìm đến
 - Phục vụ cocktail và món ăn nhẹ
 - **Nên đặt chỗ trước** nếu muốn ngồi đúng giờ hoàng hôn
-- Giờ mở cửa: gọi tổng đài để xác nhận
-- Mức chi: gọi 0838 000 222 để hỏi
+- Giờ mở cửa: 09:30 – 00:00, nhận gọi món tới 23:30
+- Mức chi: cocktail 350.000đ một ly, chưa gồm phí và thuế
 
 ![Không gian Blank Lounge trên tầng 75 Landmark 81, Bình Thạnh, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 
@@ -80,7 +80,7 @@ Chi tiết từng hạng bàn nằm ở bài [giá bàn VIP club Sài Gòn](/blo
 | Lounge | Vị trí | Hợp với | Mức chi tham khảo |
 |---|---|---|---|
 | Zion Sky Lounge & Dining | Tầng 14, Q1 | Hoàng hôn, nhóm bạn, DJ | Gọi tổng đài |
-| Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | Gọi tổng đài |
+| Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | Cocktail 350k/ly |
 | 2 Lam Son | Sảnh Park Hyatt, Q1 | Tiếp khách, whisky | 400k–1.000k/người |
 | Fetti Social Club | Quận 1 | Nhóm bạn, tiệc, DJ | 400k–1.000k/người |
 
