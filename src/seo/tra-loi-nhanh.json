@@ -536,7 +536,7 @@
       },
       {
         "q": "Cocktail bar nào ở Hà Nội mở từ buổi chiều?",
-        "a": "The Haflington ở phố cổ mở {gio:the-haflington}, Workshop14 ở Tây Hồ mở {gio:workshop14}. Các quán còn lại chưa chốt giờ, gọi 0838 000 222 để hỏi trước khi đi."
+        "a": "The Haflington ở phố cổ mở {gio:the-haflington}, Workshop14 ở Tây Hồ mở {gio:workshop14}. Muốn ngồi cuối chiều thì có Polite & Co mở {gio:polite-va-co}. Quán khác bạn gọi 0838 000 222 để hỏi trước khi đi."
       }
     ],
     "mo": "Cocktail bar là quán lấy ly pha làm chính, ngồi nghe rõ nhau nói. Ở Hà Nội, thử Nê để uống cocktail Phở, The Haflington để ngồi dưới bộ xương khủng long, Workshop14 nếu muốn quán hạng 34 Asia's 50 Best Bars 2026. Mức chi khoảng 300.000đ–1.100.000đ mỗi người."
@@ -701,7 +701,7 @@
       },
       {
         "q": "Lounge nào ở Sài Gòn mở đến 2 giờ sáng?",
-        "a": "Fetti Social Club ở Quận 1 mở {gio:fetti-social-club}. Các lounge còn lại chưa chốt giờ, bạn gọi 0838 000 222 để hỏi đúng đêm mình đi.",
+        "a": "Ở Quận 1, Zion mở {gio:zion-sky-lounge-va-dining}, Fetti Social Club mở {gio:fetti-social-club}. 2 Lam Son đóng sớm hơn một chút, mở {gio:2-lam-son}. Lounge khác bạn gọi 0838 000 222 để hỏi đúng đêm mình đi.",
         "can": [
           "fetti-social-club"
         ]

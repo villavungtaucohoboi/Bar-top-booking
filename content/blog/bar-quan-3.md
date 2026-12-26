@@ -3,7 +3,7 @@ title: "Bar quận 3: 4 địa chỉ rooftop, whisky bar và club"
 description: "Bar quận 3 Sài Gòn có gì? Social Club Rooftop Bar, CoCo Dining, Canalis Club, Pocpoc Garden: khu vực, loại hình, giờ mở cửa và mức chi tham khảo."
 keyword: "bar quận 3"
 date: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/188-coco-dining/coco-dining-whisky-bar-sai-gon-khong-gian-05-topchill.webp
 coverAlt: "Quầy bar sàn gỗ đèn vàng, mặt quầy in tên các dòng whisky tại CoCo Dining, Quận 3 Sài Gòn"
 tags: [Sài Gòn, Quận 3]
@@ -78,7 +78,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn gi�
 Chỉ đi một chỗ, chọn theo việc bạn muốn làm tối đó:
 
 1. **Hẹn hò, ngắm thành phố:** Social Club Rooftop Bar, mở từ 15:00 nên đến được từ chiều muộn, ngắm thành phố lên đèn rồi ngồi tiếp.
-2. **Uống whisky yên tĩnh:** CoCo Dining, gọi xác nhận giờ trước khi đến.
+2. **Uống whisky yên tĩnh:** CoCo Dining, mở 18:00 – 01:00.
 3. **Nhảy đến khuya:** Canalis Club, thường mở đến khoảng 03:30.
 4. **Nhóm bạn thích ngồi ngoài trời:** Pocpoc Garden.
 5. **Muốn đổi không khí:** quận 1 cách không xa, xem thêm [bar Quận 1](/bar-quan-1/) để đi tiếp.
@@ -101,7 +101,7 @@ Canalis Club, nổi với Vinahouse và màn LED cỡ lớn. Quán thường m�
 
 ### Ở quận 3 có whisky bar không?
 
-Có. CoCo Dining có một quầy whisky riêng, hợp nhâm nhi trước hoặc sau bữa tối. Giờ mở cửa của quán chưa rõ, gọi tổng đài 0838 000 222 hỏi trước khi đến.
+Có. CoCo Dining có một quầy whisky riêng, hợp nhâm nhi trước hoặc sau bữa tối. Quán mở 18:00 – 01:00, muốn giữ chỗ thì gọi 0838 000 222.
 
 ### Đi bar quận 3 hết khoảng bao nhiêu tiền?
 
