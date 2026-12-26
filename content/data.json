@@ -6177,7 +6177,7 @@
       "area": "Hoàn Kiếm",
       "addr": "Tầng 11, 94 Mã Mây, Hoàn Kiếm",
       "type": "Rooftop",
-      "hours": "16:00 – 00:00",
+      "hours": "17:00 – 00:00",
       "hoursKnown": true,
       "price": [
         400,
@@ -6249,6 +6249,7 @@
       "facts": {
         "checked": "2026-12-26",
         "sources": [
+          "https://skybars.vn/moonlight-sky-bar/",
           "https://lasiestahotels.com/mamay/wine-dine/moonlight-sky-bar",
           "https://www.therooftopguide.com/rooftop-bars-in-hanoi/moonlight-sky-bar"
         ]

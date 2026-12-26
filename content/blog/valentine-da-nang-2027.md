@@ -42,9 +42,9 @@ Bảng dưới gom bốn quán ở Đà Nẵng. Cột chi phí là mức TopChil
 ![Sân thượng Brilliant Top Bar nhìn ra sông Hàn lúc chiều tối, Đà Nẵng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-05-topchill.webp)
 *Khu ngoài trời của Brilliant Top Bar, Hải Châu.*
 
-Brilliant Top Bar vừa là nhà hàng vừa là bar. Trang của khách sạn ghi thực đơn có cocktail, bia tươi cùng món như salad, hàu, steak, và quán có nhạc sống vào thứ Bảy hằng tuần và các ngày lễ. Trang không nói riêng về Valentine hay mùng 9 Tết, nên đừng mặc định đêm đó có nhạc.
+Brilliant Top Bar vừa là nhà hàng vừa là bar. Thực đơn có cocktail, bia tươi cùng salad, hàu, steak, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar). Trang khách sạn ghi có nhạc sống thứ Bảy hằng tuần và các ngày lễ. 14/02 là Chủ nhật, nên đừng mặc định đêm đó có nhạc.
 
-The Rooftop Guide mô tả quán có khu trong nhà bên cạnh sân thượng, phòng khi trời mưa. Quán chưa công bố cách xử lý ngày mưa, bạn hỏi lúc đặt bàn.
+Bên cạnh sân thượng còn có khu trong nhà, phòng khi trời mưa.
 
 Endless Summer ở tầng 25 một khách sạn bên sông Hàn, nhìn ra khoảng trời rộng hơn. Quán gắn với hồ bơi trên mái và tiệc ngoài trời, nên hợp nhóm bạn hơn. Muốn đúng kiểu hẹn hò, mình xếp Brilliant lên trước.
 
@@ -56,7 +56,7 @@ Endless Summer ở tầng 25 một khách sạn bên sông Hàn, nhìn ra khoả
 ![Sân hiên Sky 21 lúc chiều tối, Đà Nẵng](/img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sân hiên ngoài trời của Sky 21, Sơn Trà.*
 
-Sky 21 ở tầng 21, hướng ra biển Mỹ Khê, có phần trong nhà và sân hiên mở. Thực đơn có hai cocktail riêng tên Magic of Love và Gentle Melody. Tên nghe hợp dịp, nhưng quán chưa nói đó là món Valentine.
+Sky 21 ở tầng 21, hướng ra biển Mỹ Khê, có phần trong nhà và sân hiên mở. Thực đơn có hai cocktail riêng tên Magic of Love và Gentle Melody. Tên nghe hợp dịp.
 
 Nếu trời xấu, phần trong nhà là chỗ dựa.
 
@@ -69,7 +69,7 @@ Tê nằm trên tầng 3 một tòa nhà ở trung tâm Hải Châu, kín đáo,
 
 ## Chương trình Valentine: chưa thấy
 
-Đến 26/12/2026, mình chưa thấy quán nào trong bốn quán trên công bố set, menu hay giá cho Valentine 2027. Chưa thấy chưa có nghĩa là quán không làm, vì quán thường đăng sát ngày. Giá cho đêm 14/02 vì thế chưa có, chỉ có mức tham khảo ở bảng.
+Đến 26/12/2026, mình chưa thấy quán nào trong bốn quán trên công bố set, menu hay giá cho Valentine 2027. Quán thường đăng sát ngày, nên bạn cứ hỏi. Giá trong bảng trên là mức tham khảo ngày thường.
 
 Khi nhắn quán, bạn có thể dùng mẫu này:
 
@@ -99,7 +99,7 @@ Giữa tháng 2, mặt trời ở Đà Nẵng lặn khoảng 17:50. Ba quán tr�
 Ăn tối thì một khai vị, một món chính chia nhau và mỗi người một ly là đủ cho buổi tối thong thả. Nếu quán có menu cố định cho Valentine, hỏi trước món đó đã gồm đồ uống chưa.
 
 ### Trời mưa thì bàn ngoài trời xử lý sao?
-Quán chưa công bố cho đêm này. Hỏi hai điều: quán có chỗ trong nhà không, và nếu mưa thì bàn đã đặt có được đổi vào trong không.
+Hỏi quán hai điều trước khi đặt: quán có chỗ trong nhà không, và nếu mưa thì bàn đã đặt có được đổi vào trong không.
 
 ### Không uống rượu bia có đi được không?
 Được. Brilliant có mocktail trong thực đơn, nhiều quán khác cũng có đồ không cồn. Hỏi quán trước nếu bạn muốn biết cụ thể.
