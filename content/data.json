@@ -6177,7 +6177,7 @@
       "area": "Hoàn Kiếm",
       "addr": "Tầng 11, 94 Mã Mây, Hoàn Kiếm",
       "type": "Rooftop",
-      "hours": "16:00 – 00:00",
+      "hours": "17:00 – 00:00",
       "hoursKnown": true,
       "price": [
         400,
@@ -6249,6 +6249,7 @@
       "facts": {
         "checked": "2026-12-26",
         "sources": [
+          "https://skybars.vn/moonlight-sky-bar/",
           "https://lasiestahotels.com/mamay/wine-dine/moonlight-sky-bar",
           "https://www.therooftopguide.com/rooftop-bars-in-hanoi/moonlight-sky-bar"
         ]
@@ -38461,7 +38462,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "Nhạc sống tối thứ Tư và Chủ nhật",
+      "music": "Nhạc sống tối thứ Tư và Chủ nhật (theo nguồn năm 2022, nên hỏi lại)",
       "dress": "",
       "desc": "Zodiac - Mixology And Wine là club tại 13 Đặng Dung, Phường Quán Thánh, Quận Ba Đình, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
