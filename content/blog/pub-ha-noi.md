@@ -33,7 +33,7 @@ Chỗ đáng xin nhất là **ban công nhìn ra mặt hồ Trúc Bạch**. Đ�
 
 Standing Bar rót bia của nhiều nhà, còn [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) tự nấu lấy. Đây là **xưởng bia thủ công kiêm brewpub** gần Hồ Tây, có IPA, pale ale, stout và lager.
 
-Nhóm đông ngồi đây thoải mái, nói chuyện chán lại đứng dậy chơi **bàn shuffleboard**. Mức chi khoảng 350.000đ – 650.000đ/người. Quán còn một cơ sở nữa cũng ở Tây Hồ, lúc hẹn bạn bè nhớ nói rõ chỗ nào kẻo mỗi người tới một nơi.
+Nhóm đông ngồi đây thoải mái, mức chi khoảng 350.000đ – 650.000đ/người, mở 11:00 – 00:00. Quán đã dời sang chỗ mới, vẫn trong khu Tây Hồ, nên gọi 0838 000 222 hỏi đường trước kẻo tới nhầm chỗ cũ.
 
 ![Ly bia thủ công in logo Turtle Lake Brewing Company trên bàn gỗ, Tây Hồ, Hà Nội](/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-02-topchill.webp)
 
