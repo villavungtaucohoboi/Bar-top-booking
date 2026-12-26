@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi rooftop Đà Nẵng: view sông Hàn hay view biển?"
 description: "Rooftop bar Đà Nẵng nào view đẹp? 6 sky bar nhìn sông Hàn, cầu Rồng, biển Mỹ Khê, có hồ bơi vô cực: Sky36, Horizon, Brilliant, Sky 21 kèm giờ mở cửa, mức chi."
 keyword: "kinh nghiệm đi rooftop đà nẵng"
 date: 2026-11-28
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Đà Nẵng trên cao nhìn ra biển và thành phố"
 tags: [Đà Nẵng, Rooftop, Sky bar]
@@ -11,13 +11,13 @@ city: dn
 bars: [sky36, endless-summer-rooftop-bar-va-lounge-da-nang, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro, the-top-bar-a-la-carte-da-nang-beach]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Hải Châu, Sơn Trà) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và bên **biển Mỹ Khê** (Sơn Trà) ngắm biển và hồ bơi vô cực trên mái. Dưới đây mỗi bên có ba quán, cứ chọn view trước rồi so tầng, giờ và mức chi.
+**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Hải Châu, Sơn Trà) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và [bên **biển Mỹ Khê** (Sơn Trà)](/blog/bar-son-tra-da-nang/) ngắm biển và hồ bơi vô cực trên mái. Dưới đây mỗi bên có ba quán, cứ chọn view trước rồi so tầng, giờ và mức chi.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Đà Nẵng](/blog/countdown-da-nang/): ba điểm đếm ngược và hai rooftop đã công bố tiệc.
 
 ## Chọn view sông hay view biển?
 
-- **View sông Hàn:** đẹp nhất buổi tối khi cầu Rồng, cầu Sông Hàn lên đèn. Sky36, Brilliant Top Bar, Endless Summer.
+- **View sông Hàn:** đẹp nhất buổi tối khi cầu Rồng, cầu Sông Hàn lên đèn. [Sky36, Brilliant Top Bar](/blog/sky36-hay-brilliant-top-bar/), Endless Summer.
 - **View biển Mỹ Khê:** đẹp lúc hoàng hôn và chiều mát, nhiều quán có hồ bơi vô cực. Horizon Bar, Sky 21, The Top Bar.
 
 Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà Nẵng](/bar-da-nang/).

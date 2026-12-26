@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc đường ven biển. Sát bãi cát có Sailing Club, mở từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc khách sạn Premier Havana. Mức chi từ 300.000đ–500.000đ/người; gọi 0838 000 222 để giữ bàn, không cần cọc.
 
-**Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc bờ biển nhìn ra vịnh, cộng với khu phố Tây phía sau. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Dưới đây là 10 quán, xếp theo kiểu để bạn dễ so khu vực và mức chi.
+**Bar Nha Trang** gắn với biển: phần lớn quán nằm [dọc bờ biển nhìn ra vịnh](/blog/bar-view-bien-nha-trang/), cộng với khu phố Tây phía sau. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Dưới đây là 10 quán, xếp theo kiểu để bạn dễ so khu vực và mức chi.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 
@@ -97,7 +97,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 ### Louisiane Brewhouse
 
-[Louisiane Brewhouse](/bar/louisiane-brewhouse/) là nhà hàng kiêm xưởng bia thủ công sát biển, với bia nấu ngay tại chỗ. Thực đơn kết hợp món Việt, Âu và Nhật, khách còn có thể dùng hồ bơi và ghế tắm nắng của quán. Tối thứ Sáu và thứ Bảy có nhạc sống.
+[Louisiane Brewhouse](/bar/louisiane-brewhouse/) là nhà hàng kiêm [xưởng bia thủ công sát biển](/blog/pub-nha-trang/), với bia nấu ngay tại chỗ. Thực đơn kết hợp món Việt, Âu và Nhật, khách còn có thể dùng hồ bơi và ghế tắm nắng của quán. Tối thứ Sáu và thứ Bảy có nhạc sống.
 
 - Mức chi tham khảo: từ 350.000đ/người
 

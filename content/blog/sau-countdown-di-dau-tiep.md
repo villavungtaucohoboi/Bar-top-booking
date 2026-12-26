@@ -28,7 +28,7 @@ Chắc chân nhất là ở lại Cloud Sky Bar, chương trình đêm 31/12 ở
 | [Cloud Sky Bar](/bar/cloud-sky-bar/) | Chương trình đêm 31/12 đến 01:30 |
 | [APLUS HANOI](/bar/aplus-hanoi/) | 21:00–03:00, giờ có thể đổi theo sự kiện |
 | [Cosmos Club](/bar/cosmos-club/) | 21:00–04:00 |
-| [Weeknd Hanoi](/bar/weeknd-hanoi/) | Thứ Năm đến Chủ nhật, 20:00–03:00 |
+| [Weeknd Hanoi](/bar/weeknd-hanoi/) | Thứ Năm 21:30–01:30; thứ Sáu đến Chủ nhật 21:30–02:30 |
 
 Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong lịch mở. APLUS và Weeknd đều chưa thấy đăng chương trình riêng cho đêm đó, nên giờ trên là giờ thường. Hỏi lại giờ và địa chỉ trước khi đi.
 

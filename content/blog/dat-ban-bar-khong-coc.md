@@ -57,7 +57,7 @@ Mỗi quán có loại bàn và mức chi riêng, nên chỉ đọc lựa chọn
 
 **Địa điểm và thời gian:** đúng chi nhánh, đúng ngày, đúng giờ. Quán nằm trong khách sạn hay tòa nhà thì hỏi lối vào và tầng cần đến.
 
-**Loại bàn:** bàn thường, bàn đứng, sofa hay VIP, và cả nhóm có ngồi cùng nhau được không. Rooftop còn phải hỏi chỗ ngồi ngoài trời hay trong nhà, trời đổi thời tiết xử lý ra sao.
+**Loại bàn:** [bàn thường, bàn đứng, sofa hay VIP](/blog/ban-dung-ban-sofa-ban-vip/), và cả nhóm có ngồi cùng nhau được không. Rooftop còn phải hỏi chỗ ngồi ngoài trời hay trong nhà, trời đổi thời tiết xử lý ra sao.
 
 **Chi phí:** mức chi tính cho mỗi người hay cả bàn, giá đã gồm thuế và phí phục vụ chưa, đêm bạn đến có vé sự kiện hay phụ phí nào không.
 

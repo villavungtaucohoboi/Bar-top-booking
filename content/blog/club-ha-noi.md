@@ -96,7 +96,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 1. **Club đông nhất từ khoảng 23h** và tối thứ 6, thứ 7. Đặt bàn trước, nhất là khi có DJ khách mời.
 2. **Chọn khu hồ Trúc Bạch nếu muốn đổi club trong một tối:** [APLUS Club](/bar/aplus-hanoi/), Hero Club, Track 42 cách nhau vài phút đi bộ.
-3. **Hỏi mức chi tối thiểu** khi đặt bàn VIP, SVIP hoặc sofa, mỗi club áp dụng khác nhau.
+3. **Hỏi mức chi tối thiểu** khi [đặt bàn VIP, SVIP hoặc sofa](/bar-vip-ha-noi/), mỗi club áp dụng khác nhau.
 4. **Mang CCCD,** club kiểm tra tuổi ở cửa (đủ 18 tuổi). Nam nên mặc áo có cổ, giày kín.
 5. **Mùa đông Hà Nội lạnh,** mang áo khoác và gửi đồ ở quầy nếu club có.
 6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.

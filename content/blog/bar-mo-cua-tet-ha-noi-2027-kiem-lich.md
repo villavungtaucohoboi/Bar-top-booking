@@ -19,7 +19,7 @@ Còn tìm quán mở khuya ngày thường, xem [bar mở xuyên đêm](/blog/ba
 
 ## Những ngày Tết 2027 cần kiểm
 
-Mùng Một Tết Đinh Mùi là thứ Bảy 06/02, nên giao thừa rơi vào tối thứ Sáu 05/02. Theo [VTC News](https://vtcnews.vn/lich-nghi-tet-duong-lich-2027-ar1053190.html), cán bộ, công chức nghỉ từ 04/02 đến hết 10/02/2027. Doanh nghiệp được chọn một trong ba phương án nghỉ, nên lịch công ty bạn có thể khác.
+Mùng Một Tết Đinh Mùi là thứ Bảy 06/02, nên [giao thừa rơi vào tối thứ Sáu 05/02](/blog/di-bar-dem-30-tet-2027/). Theo [VTC News](https://vtcnews.vn/lich-nghi-tet-duong-lich-2027-ar1053190.html), cán bộ, công chức nghỉ từ 04/02 đến hết 10/02/2027. Doanh nghiệp được chọn một trong ba phương án nghỉ, nên lịch công ty bạn có thể khác.
 
 | Ngày | Thứ | Ghi chú |
 |---|---|---|

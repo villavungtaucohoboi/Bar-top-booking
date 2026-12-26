@@ -3,7 +3,7 @@ title: "Đi bar nào ở Hà Nội? 6 quán theo ba kiểu tối: ngắm, uống
 description: "Top bar Hà Nội theo kiểu đi: Cloud Sky Bar ngắm phố cổ, Workshop14 và The Haflington uống cocktail, ba club để nhảy. Mức chi, giờ mở, đặt bàn không cần cọc."
 keyword: "đi bar nào ở hà nội"
 date: 2026-11-07
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Ly cocktail màu cam trên sân thượng Cloud Sky Bar, phía sau là mái nhà phố cổ Hà Nội"
 tags: [Hà Nội, Top bar, Rooftop, Cocktail bar]
@@ -110,7 +110,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ### Bar nào ở Hà Nội mở sau 2 giờ sáng?
 
-Ngày thường, APLUS HANOI mở đến 03:00, Cosmos Club mở đến 04:00, còn 1900 Le Théâtre thường đóng cửa quanh 02:00. Giờ có thể đổi theo đêm, nên định đi khuya bạn gọi hỏi lại trước.
+Ngày thường, APLUS HANOI và 1900 Le Théâtre mở đến 03:00, Cosmos Club mở đến 04:00. Giờ có thể đổi theo đêm, nên định đi khuya bạn gọi hỏi lại trước.
 
 ### Nhóm 4 người đi bar Hà Nội hết bao nhiêu tiền?
 

@@ -18,7 +18,7 @@ author: "Ban biên tập TopChill"
 ## Bar Vũng Tàu tập trung ở đâu?
 
 - **Bãi Trước, phường 1 và 2:** nhiều pub, cocktail bar, quán nhạc sống nằm gần nhau. Đi bộ qua lại giữa các quán được.
-- **Bãi Sau (Thắng Tam):** beach bar, pub ven biển và rooftop của các khách sạn, hợp ngồi hóng gió.
+- **Bãi Sau (Thắng Tam):** beach bar, [pub ven biển](/blog/pub-vung-tau/) và rooftop của các khách sạn, hợp ngồi hóng gió.
 - **Tòa nhà cao tầng trung tâm:** rooftop nhìn bao quát thành phố và biển.
 
 Danh sách đầy đủ có ở trang [bar Vũng Tàu](/bar-vung-tau/).

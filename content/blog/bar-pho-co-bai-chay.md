@@ -61,7 +61,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ## Kinh nghiệm đi bar khu phố cổ Bãi Cháy
 
-1. **Lên rooftop trước, xuống phố sau.** Buổi chiều bạn ngắm vịnh từ trên cao, xem [rooftop bar Hạ Long](/rooftop-bar-ha-long/), rồi tối hẵng xuống đi bộ.
+1. **[Lên rooftop trước](/blog/rooftop-bar-ha-long/), xuống phố sau.** Buổi chiều bạn ngắm vịnh từ trên cao, xem [rooftop bar Hạ Long](/rooftop-bar-ha-long/), rồi tối hẵng xuống đi bộ.
 2. **Giữ bàn trước vào cuối tuần, dịp lễ.** Khu Bãi Cháy lúc đó rất đông, đi nhóm càng khó tìm chỗ.
 3. **Mang áo khoác nếu đi mùa đông.** Hạ Long lạnh và ẩm, ngồi ngoài trời lâu sẽ rét.
 4. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

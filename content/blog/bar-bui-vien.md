@@ -18,7 +18,7 @@ Xem thêm [bar Quận 1](/bar-quan-1/) và [bar Sài Gòn](/bar-sai-gon/).
 ## Bùi Viện về đêm có gì?
 
 - **Phố đi bộ** thường cấm xe vào tối cuối tuần. Những tối khác xe vẫn qua lại, đi bộ nhớ để ý.
-- **Quán mặt phố:** ghế nhựa, bia giá mềm, nhạc lớn, hợp người thích ngồi xem phố.
+- **Quán mặt phố:** ghế nhựa, [bia giá mềm](/blog/di-bar-300k-co-du-khong/), nhạc lớn, hợp người thích ngồi xem phố.
 - **Rooftop, club trong hẻm:** yên hơn hoặc chuyên nhạc hơn, hợp người muốn ngồi lâu.
 
 Lần đầu đi bar thì đọc trước [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).

@@ -3,7 +3,7 @@ title: "Cocktail bar Việt Nam: 17 quán ngon theo 9 thành phố"
 description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 17 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
 keyword: "cocktail bar"
 date: 2026-12-15
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Cocktail bar, Toàn quốc, Hướng dẫn]
@@ -40,7 +40,7 @@ Xem thêm [bài gợi ý quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) h
 
 ### Stir
 
-[Stir](/bar/stir/) là quán nhỏ tầng 1 trong một khu nhà cũ gần chợ Bến Thành. Quán làm mới các công thức cổ điển bằng chất liệu đường phố Việt, có món signature Nuoc Mia Highball. Stir đứng vị trí 61 trong nhóm 51–100 của Asia's 50 Best Bars 2025.
+[Stir](/bar/stir/) là quán nhỏ tầng 1 trong một khu nhà cũ gần chợ Bến Thành. Quán làm mới các công thức cổ điển bằng chất liệu đường phố Việt, có món signature Nuoc Mia Highball. Stir đứng hạng 84 trong nhóm 51–100 của Asia's 50 Best Bars 2026, năm 2025 ở hạng 61.
 
 - Mức chi tham khảo: từ 300k/người
 
@@ -128,7 +128,7 @@ Xem thêm [bài gợi ý quán cocktail Vũng Tàu](/blog/cocktail-bar-vung-tau/
 
 ### Love Drunkery Cocktail Bar
 
-[Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) ở khu Hồng Gai, có ghế êm, mở đến khuya.
+[Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) ở [khu Hồng Gai](/bar-hong-gai/), có ghế êm, mở đến khuya.
 
 - Giờ mở cửa: 20:00 – 02:00. Mức chi tham khảo: từ 300k/người
 

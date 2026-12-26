@@ -17,7 +17,7 @@ Tour vịnh thường kết thúc lúc chiều muộn, vừa kịp để bạn t
 
 - **Bãi Cháy:** khu du lịch chính, có bãi tắm Sun Group, phố cổ Sun World Halong Park, nhiều khách sạn cao tầng và hầu hết các club, pub, beach club.
 - **Hồng Gai:** phía bên kia cầu Bãi Cháy, yên tĩnh hơn, có các quán cocktail nhỏ như Love Drunkery và Circle Mixology.
-- **Rooftop khách sạn:** nằm rải rác ở Bãi Cháy, Hồng Gai và Hùng Thắng, nhìn thẳng ra vịnh Hạ Long.
+- **[Rooftop khách sạn](/blog/rooftop-bar-ha-long/):** nằm rải rác ở Bãi Cháy, Hồng Gai và Hùng Thắng, nhìn thẳng ra vịnh Hạ Long.
 
 Toàn bộ danh sách có ở trang [bar Hạ Long](/bar-ha-long/).
 
@@ -71,7 +71,7 @@ To hơn nữa là [New Hạ Long Club](/bar/new-ha-long-club/) ở phường Y�
 
 ### Sixteen Saloon Hạ Long
 
-Mấy người bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối nên ghé [Sixteen Saloon Hạ Long](/bar/sixteen-saloon-ha-long/). Đây là pub ở phường Hồng Hải, nên từ khách sạn Bãi Cháy bạn phải gọi xe sang.
+Mấy người bạn muốn [uống bia, trò chuyện và nghe nhạc buổi tối](/blog/pub-ha-long/) nên ghé [Sixteen Saloon Hạ Long](/bar/sixteen-saloon-ha-long/). Đây là pub ở phường Hồng Hải, nên từ khách sạn Bãi Cháy bạn phải gọi xe sang.
 
 ### Love Drunkery Cocktail Bar
 

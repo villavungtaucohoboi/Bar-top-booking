@@ -42,7 +42,7 @@ Các con số dưới đây tự đặt ra để tập tính, không phải giá
 | 6 người | 12 | 2.160.000 đồng | Ly, rẻ hơn 240.000 đồng |
 | 7 người | 14 | 2.520.000 đồng | Chai, rẻ hơn 120.000 đồng |
 
-Chai 700 ml rót được nhiều nhất 17 ly 40 ml. Nhóm dự định uống 14 ly sẽ còn thừa khoảng 140 ml. Trước khi gọi, hỏi quán có cho gửi lại chai hay mang về không. Đừng cố uống cho hết để “đỡ phí”.
+Chai 700 ml rót được nhiều nhất 17 ly 40 ml. Nhóm dự định uống 14 ly sẽ còn thừa khoảng 140 ml. Trước khi gọi, hỏi quán có [cho gửi lại chai](/blog/gui-ruou-o-bar/) hay mang về không. Đừng cố uống cho hết để “đỡ phí”.
 
 ## Ba chỗ hay tính nhầm
 

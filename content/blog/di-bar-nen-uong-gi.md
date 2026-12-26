@@ -56,7 +56,7 @@ Ví dụ: "Mình thích vị chua ngọt, uống nhẹ, không thích rượu qu
 ## Uống bao nhiêu là đủ?
 
 - Cocktail thường chứa lượng cồn tương đương khoảng một đến hai lon bia, tuỳ công thức. **Ly đầu nên chọn ly nhẹ** và uống chậm.
-- **Ăn trước hoặc gọi đồ nhắm** khi uống. Bụng đói dễ say nhanh.
+- **Ăn trước hoặc gọi đồ nhắm** khi uống. [Bụng đói dễ say nhanh](/blog/ban-say-ruou-o-bar/).
 - **Xen kẽ nước lọc** giữa các ly.
 - **Không trộn nhiều loại rượu** liên tiếp nếu chưa biết giới hạn của mình.
 - Đi nhóm thì **chia nhau chai hoặc tháp**: mỗi người uống ít hơn mà vẫn đủ vui.

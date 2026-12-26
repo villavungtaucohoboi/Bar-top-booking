@@ -91,7 +91,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### The Enigma Mansion
 
-[The Enigma Mansion](/bar/the-enigma-mansion/) là cocktail bar ở phường Bến Nghé, nội thất theo phong cách châu Âu cổ điển. Thực đơn do các bartender từng dự cuộc thi World Class xây dựng, lấy cảm hứng từ văn hóa và nguyên liệu Việt Nam. Năm 2025 quán trở lại bảng Asia's 50 Best Bars 51–100, ở vị trí 93.
+[The Enigma Mansion](/bar/the-enigma-mansion/) là cocktail bar ở phường Bến Nghé, nội thất theo phong cách châu Âu cổ điển. Thực đơn do các bartender từng dự cuộc thi World Class xây dựng, lấy cảm hứng từ văn hóa và nguyên liệu Việt Nam. Quán đứng hạng 55 trong bảng Asia's 50 Best Bars 51–100 năm 2026, tăng từ hạng 93 năm 2025.
 
 - Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: từ 350.000đ/người
@@ -108,7 +108,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Firkin Bar
 
-[Firkin Bar](/bar/firkin-bar/) là whisky bar nhỏ kín đáo ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
+[Firkin Bar](/bar/firkin-bar/) là [whisky bar nhỏ kín đáo](/whisky-bar-sai-gon/) ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
 - Mức chi: gọi 0838 000 222 để hỏi
 

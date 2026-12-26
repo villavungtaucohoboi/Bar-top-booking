@@ -29,7 +29,7 @@ Không có cách nào đúng tuyệt đối. Cả nhóm đã đồng ý từ đ�
 
 ## Bảng tính mẫu: nhóm 6 người, hoá đơn 1.660.000đ
 
-Giả sử nhóm 6 người ngồi một buổi tối. Giá trong ví dụ đã gồm thuế và phí dịch vụ, còn giá mỗi ly, mỗi đĩa là tự đặt:
+Giả sử [nhóm 6 người ngồi một buổi tối](/blog/tat-nien-nhom-nho/). Giá trong ví dụ đã gồm thuế và phí dịch vụ, còn giá mỗi ly, mỗi đĩa là tự đặt:
 
 | Người | Gọi gì | Tiền đồ uống |
 |---|---|---|

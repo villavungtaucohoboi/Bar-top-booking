@@ -80,7 +80,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn tr�
 
 ## Kinh nghiệm đi pub Hà Nội
 
-Ở quán nhiều vòi bia, gọi ly nhỏ trước để thử được nhiều loại, ưng loại nào thì gọi thêm ly to. Đừng uống lúc bụng rỗng vì say nhanh lắm. Ăn tối trước, không kịp ăn cũng gọi đồ ăn kèm ngay từ ly đầu. Bạn chưa biết bắt đầu từ món nào thì xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Ở quán nhiều vòi bia, gọi ly nhỏ trước để thử được nhiều loại, ưng loại nào thì gọi thêm ly to. [Đừng uống lúc bụng rỗng](/blog/bar-co-do-an-toi-ha-noi/) vì say nhanh lắm. Ăn tối trước, không kịp ăn cũng gọi đồ ăn kèm ngay từ ly đầu. Bạn chưa biết bắt đầu từ món nào thì xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
 
 Pub thường nhỏ, cuối tuần dễ hết bàn, nên nhóm đông phải báo trước. Nếu cần chỗ rộng hơn nữa, bạn tìm ở trang [bar nhóm đông Hà Nội](/bar-nhom-dong-ha-noi/).
 

@@ -13,11 +13,11 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Jazz bar nên thử đầu tiên ở Hà Nội là Binh Minh Jazz Club, tối nào cũng có nhạc sống từ 21:00. Sài Gòn có Carmen Bar, thiên về nhạc Latin. Đà Nẵng có The 1920's Lounge. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
 
-**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
+**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng [các quầy bar khách sạn cổ](/blog/bar-khach-san-ha-noi/) có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
 
-Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe nhạc xong bạn đi bộ sang quán khác được. Lộ trình cả buổi tối có ở bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
+Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe nhạc xong bạn [đi bộ sang quán khác](/blog/hai-quan-trong-mot-dem/) được. Lộ trình cả buổi tối có ở bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
 
 ### Binh Minh Jazz Club
 

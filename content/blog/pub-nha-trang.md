@@ -19,7 +19,7 @@ Xem đủ danh sách tại [bar Nha Trang](/bar-nha-trang/) hoặc bài tổng h
 
 ## Pub Nha Trang ở khu nào?
 
-Louisiane Brewhouse nằm ngay sát bãi biển Trần Phú, Sailing Club thì hẳn trên bãi cát. Cartier Lounge ở khu phố Tây. Wolpertinger Cocktail Vault ở trung tâm thành phố, trên tầng hai và khá kín đáo.
+Louisiane Brewhouse nằm ngay sát bãi biển Trần Phú, [Sailing Club thì hẳn trên bãi cát](/blog/louisiane-hay-sailing-club-nha-trang/). Cartier Lounge ở khu phố Tây. Wolpertinger Cocktail Vault ở trung tâm thành phố, trên tầng hai và khá kín đáo.
 
 Muốn quẩy nhạc sàn, xem [club Nha Trang](/club-nha-trang/). Muốn ngắm vịnh từ trên cao, xem [rooftop bar Nha Trang](/rooftop-bar-nha-trang/).
 

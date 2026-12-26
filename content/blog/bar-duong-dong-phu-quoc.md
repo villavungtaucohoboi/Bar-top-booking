@@ -36,7 +36,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 ## Pub và quán bia
 
 - **[Luna Bar](/bar/luna-bar/):** sân ngoài trời có bãi cỏ và ghế nằm, có bàn bi-a và phi tiêu. Mức chi hiện chưa có số tham khảo, nên hỏi luôn khi gọi.
-- **[The Cheeky Traveller English Pub & Bar](/bar/the-cheeky-traveller-english-pub-va-bar/):** pub kiểu Anh, mở từ tháng 11/2019, trang trí gỗ và tranh tường, có cocktail riêng và bia nhập khẩu, tối mở cửa có nhạc sống. Quán không mở tất cả các ngày, nên gọi hỏi ngày và giờ trước khi ghé. Mức chi tham khảo 300.000 – 600.000 đồng/người.
+- **[The Cheeky Traveller English Pub & Bar](/bar/the-cheeky-traveller-english-pub-va-bar/):** [pub kiểu Anh](/pub-phu-quoc/), mở từ tháng 11/2019, trang trí gỗ và tranh tường, có cocktail riêng và bia nhập khẩu, tối mở cửa có nhạc sống. Quán không mở tất cả các ngày, nên gọi hỏi ngày và giờ trước khi ghé. Mức chi tham khảo 300.000 – 600.000 đồng/người.
 - **[Happy Bear Beer Bar](/bar/happy-bear-beer-bar/):** bia thủ công trong nước và quốc tế, có đồ ăn, nhạc sống, cuối tuần có DJ. Quán có khu vui chơi cho trẻ em. Mức chi tham khảo 350.000 – 1.050.000 đồng/người.
 
 ![Không gian Luna Bar, pub ở Dương Đông, Phú Quốc, ban đêm - TopChill](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
