@@ -3,7 +3,7 @@ title: "Bia thủ công là gì? Hướng dẫn gọi craft beer ở pub, brewpu
 description: "Bia thủ công (craft beer) là gì? Phân biệt IPA, pale ale, stout, lager, cách gọi set thử và các quán bia thủ công ở Hà Nội, Sài Gòn, Huế, Nha Trang, Phú Quốc."
 keyword: "bia thủ công"
 date: 2026-11-07
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Turtle Lake Brewing Company, Hà Nội"
 tags: [Đồ uống, Bia thủ công]
@@ -44,7 +44,7 @@ Trước khi đi, gọi tổng đài hỏi giờ mở cửa và đặt bàn luô
 
 **Hà Nội**
 - [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
-- [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, có bàn shuffleboard cho nhóm đông.
+- [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, hợp nhóm đông.
 
 ![Dãy vòi bia và bảng menu bia ở quầy Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 
