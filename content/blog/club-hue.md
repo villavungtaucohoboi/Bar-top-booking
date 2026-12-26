@@ -1,9 +1,9 @@
 ---
 title: "Kinh nghiệm đi club Huế: so 5 quán nhạc sàn, giờ mở, mức chi"
-description: "Club Huế nào vui? Đông Bar DJ EDM, house, Brown Eyes mở đến 3h, Asta The Club, Xà Bần Bar, New DTV Bar: khu vực, giờ mở cửa, mức chi."
+description: "Club Huế nào vui? Đông Bar DJ EDM, house, Brown Eyes mở đến 2h, Asta The Club, Xà Bần Bar, New DTV Bar: khu vực, giờ mở cửa, mức chi."
 keyword: "kinh nghiệm đi club huế"
 date: 2026-12-07
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp
 coverAlt: "Không gian Đông Bar, club Huế khu phố Tây"
 tags: [Huế, Club, Phố Tây]
@@ -11,7 +11,7 @@ city: hue
 bars: [dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar]
 author: "Ban biên tập TopChill"
 ---
-Đông Bar thường mở tới 2 giờ sáng, Brown Eyes Bar tới 3 giờ, nên ban ngày bạn cứ thong thả đi Đại Nội, lăng tẩm rồi tối hẵng tính chuyện quẩy. **Club Huế** không nhiều như Hà Nội hay Sài Gòn, bù lại các quán nằm gọn trong **khu phố Tây** và quanh đó, đi bộ hoặc taxi vài phút là tới.
+Đông Bar và Brown Eyes Bar thường mở tới 2 giờ sáng, nên ban ngày bạn cứ thong thả đi Đại Nội, lăng tẩm rồi tối hẵng tính chuyện quẩy. **Club Huế** không nhiều như Hà Nội hay Sài Gòn, bù lại các quán nằm gọn trong **khu phố Tây** và quanh đó, đi bộ hoặc taxi vài phút là tới.
 
 Danh sách đầy đủ có ở trang [club Huế](/club-hue/), [bar phố Tây Huế](/bar-pho-tay-hue/) và [bar Huế](/bar-hue/).
 
@@ -27,11 +27,11 @@ Mê nhạc điện tử, bạn vào [Đông Bar](/bar/dong-bar/) đầu tiên. Q
 
 Quán thường mở 21:00 – 02:00, mức chi 500.000đ – 1.000.000đ/người.
 
-## Brown Eyes Bar – sàn nhảy, mở đến 3h sáng
+## Brown Eyes Bar – sàn nhảy, mở đến 2h sáng
 
 [Brown Eyes Bar](/bar/brown-eyes-bar/) là **quán bar lâu năm** của khu phố Tây, chỗ quen của dân du lịch ba lô và người nước ngoài. **Sàn nhảy rộng**, DJ chơi EDM, hip-hop, R&B, house đến khuya. Nhảy mệt, bạn ra **khu sân vườn phía sau** ngồi nghỉ.
 
-Quán thường mở 17:00 – 03:00, đóng cửa muộn hơn Đông Bar một tiếng. Đồ uống giá mềm, mức chi 500.000đ – 800.000đ/người.
+Quán thường mở 07:00 – 02:00, đóng cửa cùng giờ với Đông Bar. Đồ uống giá mềm, mức chi 500.000đ – 800.000đ/người.
 
 ![Nhóm khách quanh bàn cao trong Brown Eyes Bar, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp)
 
@@ -56,7 +56,7 @@ Quán thường mở 17:00 – 03:00, đóng cửa muộn hơn Đông Bar một 
 | Quán | Khu vực | Nhạc, điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Đông Bar | Phố Tây | EDM, house, tech-house | Thường 21:00 – 02:00 | 500k–1.000k/người |
-| Brown Eyes Bar | Phố Tây | Sàn nhảy rộng, sân vườn | Thường 17:00 – 03:00 | 500k–800k/người |
+| Brown Eyes Bar | Phố Tây | Sàn nhảy rộng, sân vườn | Thường 07:00 – 02:00 | 500k–800k/người |
 | Asta The Club | Trung tâm Huế | Hip-hop, dance, có tầng trên | Gọi hỏi | 450k–1.150k/người |
 | Xà Bần Bar | Gần phố Tây | DJ, vũ công | Gọi hỏi | 450k–850k/người |
 | New DTV Bar | Gần phố Tây | Rượu nhập khẩu | Gọi hỏi | 600k–1.200k/người |
@@ -84,7 +84,7 @@ Lần đầu vào club còn ngại, bạn đọc trước [kinh nghiệm đi bar
 
 ### Trước 21 giờ ở Huế có club nào mở chưa?
 
-Brown Eyes Bar ngày thường mở từ 17:00, còn Đông Bar thường phải 21:00 mới mở. Asta The Club, Xà Bần Bar và New DTV Bar thì bạn gọi hỏi giờ trước.
+Theo Google Maps, Brown Eyes Bar mở từ 07:00, còn Đông Bar thường phải 21:00 mới mở. Asta The Club, Xà Bần Bar và New DTV Bar thì bạn gọi hỏi giờ trước.
 
 ### Đặt bàn club Huế qua TopChill có cần cọc không?
 

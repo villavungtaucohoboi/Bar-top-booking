@@ -228,7 +228,7 @@
     ],
     "faq": [
       { "q": "Đi bar ở Vũng Tàu nên chọn Bãi Sau hay Bãi Trước?", "a": "Bãi Sau hợp nếu bạn ở khách sạn gần biển và thích pub hoặc rooftop, như La Sirena, OASKY. Gần Bãi Trước có nhiều quán cocktail nhỏ hơn, như No 21 Eatery & Bar và Déjà Vu.", "can": ["la-sirena-bar-va-grill", "oasky-restaurant-va-lounge", "no-21-eatery-va-bar", "deja-vu-cocktail-bar"] },
-      { "q": "Cocktail bar nào ở Vũng Tàu mở sau nửa đêm?", "a": "Déjà Vu Cocktail Bar mở {gio:deja-vu-cocktail-bar}. Các quán khác chưa có giờ xác nhận, bạn gọi 0838 000 222 để hỏi trước khi đi." },
+      { "q": "Cocktail bar nào ở Vũng Tàu mở sau nửa đêm?", "a": "Déjà Vu Cocktail Bar mở {gio:deja-vu-cocktail-bar}, No 21 Eatery & Bar mở {gio:no-21-eatery-va-bar}. Các quán khác thì bạn gọi 0838 000 222 để hỏi trước khi đi." },
       { "q": "Quán nào ở Vũng Tàu có mức chi thấp?", "a": "Trong danh sách, Anora Cocktail Bar có mức chi tham khảo khoảng 100.000đ–300.000đ, No 21 Eatery & Bar khoảng 100.000đ–500.000đ mỗi người.", "can": ["anora-cocktail-bar", "no-21-eatery-va-bar"] }
     ]
   },

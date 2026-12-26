@@ -3,7 +3,7 @@ title: "Đón năm mới yên tĩnh: chọn lounge, cocktail bar đêm 31/12"
 description: "Muốn đón năm mới yên tĩnh, không ồn? Cách đọc mô tả quán, 5 câu nên hỏi trước khi đặt bàn và 5 cocktail bar, lounge ở Hà Nội, Sài Gòn hợp ngồi nói chuyện."
 keyword: "đón năm mới yên tĩnh"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Tadioto Hà Nội: phòng dài tường gạch treo tranh, ghế bành gỗ hai bên và quầy gỗ tối màu"
 tags: [Đêm 31/12, Lounge, Cocktail bar]
@@ -24,13 +24,13 @@ Cách đoán sơ qua cũng có. Quán nhỏ, ít bàn khó biến thành tiệc 
 
 ## Năm quán nghiêng về chuyện trò
 
-Giờ trong bảng là giờ ngày thường, mức chi là con số TopChill ước tính, không phải bảng giá. Đêm lễ quán có thể bán theo gói. Giờ đêm 31/12 của cả năm quán đều phải hỏi lại. Riêng Tadioto và Dram Bar, giờ ngày thường cũng nên hỏi luôn: gọi 0838 000 222 để tổng đài hỏi giúp.
+Giờ trong bảng là giờ ngày thường, mức chi là con số TopChill ước tính, không phải bảng giá. Đêm lễ quán có thể bán theo gói. Giờ đêm 31/12 của cả năm quán đều phải hỏi lại. Riêng Dram Bar, giờ ngày thường cũng nên hỏi luôn: gọi 0838 000 222 để tổng đài hỏi giúp.
 
 | Quán | Khu vực | Giờ ngày thường | Mức chi/người |
 |---|---|---|---|
 | Workshop14 | Tây Hồ, Hà Nội | 16:00 đến 00:30 (thứ Năm đến Chủ nhật đến 01:00) | 350.000 đến 1.050.000 đồng |
 | The Haflington | Hoàn Kiếm, Hà Nội | 15:00 đến 00:00 | 300.000 đến 700.000 đồng |
-| Tadioto | Hoàn Kiếm, Hà Nội | Gọi 0838 000 222 | 450.000 đến 1.150.000 đồng |
+| Tadioto | Hoàn Kiếm, Hà Nội | 07:00 – 23:45 | 450.000 đến 1.150.000 đồng |
 | Drinking & Healing | Quận 1, Sài Gòn | 17:00 đến 02:00 | 300.000 đến 1.000.000 đồng |
 | Dram Bar | Thảo Điền, Sài Gòn | Gọi 0838 000 222 | 300.000 đến 1.200.000 đồng |
 

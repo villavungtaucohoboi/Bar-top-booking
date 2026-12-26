@@ -3,7 +3,7 @@ title: "Bar mở xuyên đêm: 9 bar, club mở đến 3–5 giờ sáng"
 description: "Bar mở xuyên đêm ở đâu? Weeknd SGN mở đến 5h, Cosmos Hà Nội, New Golden Pine Đà Nẵng đến 4h, Canalis, Khu 13, CINÉ, Brown Eyes Huế… giờ mở cửa, mức chi."
 keyword: "bar mở xuyên đêm"
 date: 2026-12-02
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Luna Bar về đêm, Phú Quốc"
 tags: [Club, Đi chơi khuya, Toàn quốc]
@@ -68,7 +68,7 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ## Huế và Phú Quốc
 
-### Brown Eyes Bar (Huế) – thường đến 3h
+### Brown Eyes Bar (Huế) – thường đến 2h
 
 [Brown Eyes](/bar/brown-eyes-bar/) ở khu phố Tây Huế, quán lâu năm, **sàn nhảy, DJ EDM, hip-hop**, đồ uống giá mềm.
 
@@ -96,7 +96,7 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 | Khu 13 | Sài Gòn | thường 03:00 | Techno, underground |
 | CINÉ Saigon | Sài Gòn | 03:00 | EDM, house |
 | Pavo | Đà Nẵng | 03:00 | Lounge, nhạc sống |
-| Brown Eyes | Huế | thường 03:00 | EDM, hip-hop |
+| Brown Eyes | Huế | thường 02:00 | EDM, hip-hop |
 | Luna Bar | Phú Quốc | thường 03:00 | Pub, nhạc sống |
 
 Mức chi là giá tham khảo, giờ mở cửa cũng có thể đổi, nên gọi hỏi lại trước khi đi.

@@ -16,7 +16,8 @@
   },
   "no-21-eatery-va-bar": {
     "title": "No 21 Eatery & Bar Vũng Tàu: cocktail, đồ ăn, giá 100k–500k",
-    "desc": "No 21 Eatery & Bar ở Phường 1, Vũng Tàu: quán nhỏ có ly tên Canh chua, Quất, đồ ăn nhẹ, có hôm nhạc sống. 100k–500k/người. Gọi 0838 000 222 hỏi giờ, giữ bàn."
+    "desc": "No 21 Eatery & Bar ở Phường 1, Vũng Tàu: quán nhỏ có ly tên Canh chua, Quất, đồ ăn nhẹ, có hôm nhạc sống. 100k–500k/người. Gọi 0838 000 222 hỏi giờ, giữ bàn.",
+    "mo": "No 21 Eatery & Bar là quán cocktail nhỏ ở Phường 1, Vũng Tàu, gần Bãi Trước, mở 18:30 – 02:00 mỗi ngày. Quán có đồ ăn nhẹ, vài ly đặt tên theo vị Việt như Canh chua, Quất, và ban công rộng nhìn về phía Bãi Trước."
   },
   "turtle-lake-brewing-company": {
     "title": "Turtle Lake Brewing Company Hà Nội: bia thủ công, từ 350k/người",
@@ -37,7 +38,8 @@
   "brown-eyes-bar": {
     "title": "Brown Eyes Bar Huế: sàn nhảy phố Tây, mở khuya, từ 500k/người",
     "desc": "Brown Eyes Bar ở khu phố Tây Huế: quán lâu năm, sàn nhảy rộng, DJ EDM, hip-hop, có sân vườn phía sau. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần."
+    "afterDesc": "Mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần.",
+    "mo": "Brown Eyes Bar là quán lâu năm ở phố Tây Huế, mở 07:00 – 02:00 theo Google Maps. Ban ngày bán cafe, tối có DJ chơi EDM, hip-hop và sàn nhảy, phía sau có sân vườn. Mức chi buổi tối tham khảo 500.000đ–800.000đ mỗi người."
   },
   "sixteen-saloon-ha-long": {
     "title": "Sixteen Saloon Hạ Long (Hồng Hải): giá, menu, đặt bàn giảm 5%",
@@ -412,10 +414,23 @@
   },
   "track-42": {
     "title": "Track 42 Hà Nội: club EDM Ba Đình, từ 500k, đặt bàn giảm 5%",
-    "desc": "Track 42 là club ở Ba Đình, Hà Nội, nhạc mainstream và EDM, có bàn quầy, bàn đứng và SVIP. Mức chi 500k–1200k/người. Đặt qua TopChill giảm 5%."
+    "desc": "Track 42 là club ở Ba Đình, Hà Nội, nhạc mainstream và EDM, có bàn quầy, bàn đứng và SVIP. Mức chi 500k–1200k/người. Đặt qua TopChill giảm 5%.",
+    "mo": "Track 42 là club ở Ba Đình, Hà Nội, khu hồ Trúc Bạch, có nhạc sống, R&B và đêm ladies night. Google Maps ghi mở từ 20:30, đóng 01:30 đến 03:30 tuỳ đêm. Cocktail riêng của quán 340.000đ–420.000đ một ly, đã gồm VAT."
   },
   "standing-bar": {
     "title": "Standing Bar Hà Nội: gần 20 vòi bia thủ công, hồ Trúc Bạch",
     "desc": "Standing Bar bên hồ Trúc Bạch, Hà Nội: gần 20 vòi bia thủ công Việt Nam, xiên nướng, ban công nhìn ra hồ. 400k–1300k/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "eyeconic-cocktail-club": {
+    "mo": "Eyeconic Cocktail Club là quán cocktail kiểu club ở khu Hồng Bàng, trung tâm Hải Phòng. Quán mở muộn, 21:30 – 02:30, và lên lịch tiệc theo tháng, có đêm ladies night. Mức chi tham khảo 400.000đ–800.000đ mỗi người, hợp nhóm bạn đi sau bữa tối."
+  },
+  "gemination-eatery-va-bar": {
+    "mo": "Gemination là quán cocktail lấy cảm hứng từ rừng Đà Lạt, ngay trung tâm thành phố. Quán mở 18:00 – 02:00, cocktail trên thực đơn từ 189.000đ, có pha riêng theo gu. Nên giữ chỗ trước nếu đi tối cuối tuần."
+  },
+  "tadioto": {
+    "mo": "Tadioto là bar kiêm cafe kiểu bohemian gần Nhà hát Lớn, Hà Nội, mở 07:00 – 23:45 theo Google Maps. Ban ngày ngồi cafe, tối uống whisky, vang, cocktail, nghe đĩa than vài hôm trong tuần. Mức chi buổi tối tham khảo 450.000đ–1.150.000đ mỗi người."
+  },
+  "people-cocktail": {
+    "mo": "People Cocktail là quán cocktail đèn neon ở Lê Chân, Hải Phòng, hợp nhóm bạn trẻ thích chụp ảnh. Google Maps ghi quán mở 20:30 – 00:00, nên đừng tới quá muộn. Mức chi tham khảo 400.000đ–900.000đ mỗi người."
   }
 }
