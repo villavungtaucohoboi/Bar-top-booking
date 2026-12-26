@@ -3,7 +3,7 @@ title: "Đêm 31/12 ở Bùi Viện: đi lúc nào, ngồi đâu, về lối nà
 description: "Đêm 31/12 Bùi Viện: nên vào lúc nào, ngồi mặt phố, trong hẻm hay rooftop, ra về lối nào, giữ đồ ra sao. Có bốn quán quanh phố Tây, chưa có thông báo cấm đường."
 keyword: "đêm 31/12 bùi viện"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "The View Rooftop Bar Sài Gòn: dãy đèn lồng kiểu Hội An thắp sáng trên sân thượng lúc chạng vạng"
 tags: [Đêm 31/12, Bùi Viện, Phố Tây]
@@ -17,7 +17,7 @@ author: "Ban biên tập TopChill"
 
 ## Đêm 31/12 Bùi Viện có bị cấm đường không?
 
-Chưa có. Tính đến 25/12, khu Bùi Viện – Phạm Ngũ Lão chưa có thông báo chính thức nào về cấm đường, phố đi bộ hay giờ giới nghiêm riêng cho đêm 31/12. Đường bị cấm năm ngoái cùng cách tính đường về nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/), còn chương trình của các quán ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
+Chưa có. Tính đến tối 26/12, khu Bùi Viện – Phạm Ngũ Lão chưa có thông báo chính thức nào về cấm đường, phố đi bộ hay giờ giới nghiêm riêng cho đêm 31/12. Đường bị cấm năm ngoái cùng cách tính đường về nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/), còn chương trình của các quán ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
 
 Pháo hoa TP.HCM dự kiến bắn từ 0 giờ đến 0 giờ 15, điểm bắn cũng nằm ở bài countdown Sài Gòn vừa dẫn. Lệnh phân luồng thường ra sát ngày, sáng 31/12 bạn mở lại tin cho chắc.
 
