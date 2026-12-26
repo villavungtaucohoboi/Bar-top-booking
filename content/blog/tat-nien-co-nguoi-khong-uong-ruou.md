@@ -31,7 +31,7 @@ Bốn quán dưới đây đều có mocktail hoặc đồ không cồn. Giá d�
 
 ### Blank Lounge, Sài Gòn: có cả cà phê, trà và bánh ngọt
 
-[Blank Lounge](/bar/blank-lounge/) nằm trên tầng 75 và 76 tòa Landmark 81. Theo The Rooftop Guide, ngoài cocktail, bia, vang, quán có cà phê, trà, đồ không cồn, thêm canapé và bánh ngọt. Đồ uống không cồn 250.000đ, cà phê và trà từ 230.000đ, chưa gồm 5% phí phục vụ và 10% VAT.
+[Blank Lounge](/bar/blank-lounge/) nằm trên tầng 75 và 76 tòa Landmark 81. Theo The Rooftop Guide, ngoài cocktail, bia, vang, quán có cà phê, trà, đồ không cồn, thêm canapé và bánh ngọt. Riêng quán này có giá trên thực đơn: đồ uống không cồn 250.000đ, cà phê và trà từ 230.000đ, chưa gồm 5% phí phục vụ và 10% VAT.
 
 ![Khu ngoài trời nhìn xuống thành phố về đêm ở Blank Lounge, Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 *Blank Lounge, Sài Gòn: khu ngoài trời với bàn tròn nhỏ.*

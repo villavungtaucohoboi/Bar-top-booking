@@ -44,7 +44,7 @@ Dịp này thường đông hơn ngày thường, nhất là mấy bàn sát kí
 | 2 Lam Son | Sài Gòn – Quận 1 | Lounge | Bar khách sạn sang trọng | 400.000đ – 1.000.000đ | [Xem quán](/bar/2-lam-son/) |
 | Zion Sky Lounge & Dining | Sài Gòn – Quận 1 | Lounge | Ngắm view lúc hoàng hôn | Gọi tổng đài | [Xem quán](/bar/zion-sky-lounge-va-dining/) |
 
-Mức chi trong bảng là con số TopChill ước tính cho ngày thường. Đi đúng dịp Valentine hoặc ngồi loại bàn đắt hơn thì có thể khác, nên gọi hỏi lại. Riêng Zion chưa có mức chi, cứ gọi tổng đài.
+Mức chi trong bảng là con số TopChill ước tính cho ngày thường. Đi đúng dịp Valentine hoặc ngồi loại bàn đắt hơn thì có thể khác, nên gọi hỏi lại. Riêng Blank Lounge là giá một ly cocktail trên thực đơn, chưa gồm phí và thuế. Zion chưa có mức chi, cứ gọi tổng đài.
 
 ## Gợi ý đặt bàn Valentine ở Hà Nội
 
