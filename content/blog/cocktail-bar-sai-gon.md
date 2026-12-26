@@ -3,7 +3,7 @@ title: "Cách chọn cocktail bar Sài Gòn: so 9 quán theo kiểu ngồi"
 description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm khu vực, mức chi tham khảo."
 keyword: "cách chọn cocktail bar sài gòn"
 date: 2026-11-29
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Cocktail bar Sài Gòn với quầy bar và ánh đèn ấm"
 tags: [Sài Gòn, Cocktail bar, Quận 1]
@@ -11,7 +11,7 @@ city: sg
 bars: [stir, the-enigma-mansion, dot-bar-drinkery-va-kitchen, madam-kew, snuffbox-speakeasy, drinking-va-healing, dram-bar, firkin-bar, coco-dining, ministry-social-club]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Sài Gòn** đang có tiếng trong khu vực: hai quán ở Quận 1 có mặt trong danh sách **Asia's 50 Best Bars 51–100 năm 2025**, hai quán khác lọt **Tatler Best 20 Bars Việt Nam 2025**. Nhiều nơi đưa hương vị Việt như nước mía, thảo mộc vào ly cocktail cổ điển. Dưới đây là 9 quán chia theo phong cách, kèm khu vực và mức chi tham khảo.
+**Cocktail bar Sài Gòn** đang có tiếng trong khu vực: hai quán ở Quận 1 có mặt trong danh sách **Asia's 50 Best Bars 51–100 năm 2026**, hai quán khác lọt **Tatler Best 20 Bars Việt Nam 2025**. Nhiều nơi đưa hương vị Việt như nước mía, thảo mộc vào ly cocktail cổ điển. Dưới đây là 9 quán chia theo phong cách, kèm khu vực và mức chi tham khảo.
 
 Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/bar-sai-gon/). Muốn vừa uống vừa ngắm phố thì qua [quán sân thượng Sài Gòn](/rooftop-bar-sai-gon/).
 
@@ -19,7 +19,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 ### STIR – Modern Classic Cocktail
 
-[STIR](/bar/stir/) ở tầng 1, trong một khu nhà cũ gần chợ Bến Thành, làm mới cocktail cổ điển bằng chất liệu đường phố Việt Nam, như **Nuoc Mia Highball**. Có tên trong **Asia's 50 Best Bars 51–100 năm 2025**.
+[STIR](/bar/stir/) ở tầng 1, trong một khu nhà cũ gần chợ Bến Thành, làm mới cocktail cổ điển bằng chất liệu đường phố Việt Nam, như **Nuoc Mia Highball**. Đứng hạng 84 trong **Asia's 50 Best Bars 51–100 năm 2026**.
 
 ![Lối vào STIR, cocktail bar ở Quận 1, Sài Gòn: cửa gỗ gắn biển tên quán và sàn gạch hoa](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 
@@ -29,7 +29,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 ### The Enigma Mansion
 
-[The Enigma Mansion](/bar/the-enigma-mansion/) ở Quận 1, nội thất châu Âu cổ điển, thực đơn do các bartender từng thi World Class xây dựng, lấy cảm hứng từ văn hoá và nguyên liệu Việt. Trở lại **Asia's 50 Best Bars 51–100 năm 2025** ở vị trí 93.
+[The Enigma Mansion](/bar/the-enigma-mansion/) ở Quận 1, nội thất châu Âu cổ điển, thực đơn do các bartender từng thi World Class xây dựng, lấy cảm hứng từ văn hoá và nguyên liệu Việt. Đứng hạng 55 trong **Asia's 50 Best Bars 51–100 năm 2026**, tăng từ hạng 93 năm 2025.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -94,8 +94,8 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 | Quán | Điểm nổi bật | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
-| STIR | Asia's 50 Best 51–100 (2025) | Gần chợ Bến Thành, Q.1 | Từ 300k/người |
-| The Enigma Mansion | Asia's 50 Best #93 (2025) | Quận 1 | Từ 350k/người |
+| STIR | Asia's 50 Best #84 (2026) | Gần chợ Bến Thành, Q.1 | Từ 300k/người |
+| The Enigma Mansion | Asia's 50 Best #55 (2026) | Quận 1 | Từ 350k/người |
 | Dot Bar | Tatler Best 20 (2025) | Quận 1 | Từ 350k/người |
 | Madam Kew | Tatler Best 20 (2025) | Quận 1, trên nhà hàng Quince Saigon | Từ 300k/người |
 | Snuffbox | Speakeasy từ 2015 | Quận 1 | Từ 300k/người |
@@ -126,7 +126,7 @@ Uống xong còn sức quẩy, xem tiếp [bài tổng hợp club quẩy đêm S
 
 ### Cocktail bar nào ở Sài Gòn được xếp hạng quốc tế?
 
-STIR và The Enigma Mansion có tên trong Asia's 50 Best Bars 51–100 năm 2025. Dot Bar và Madam Kew có trong Tatler Best 20 Bars Việt Nam 2025.
+STIR (hạng 84) và The Enigma Mansion (hạng 55) có tên trong Asia's 50 Best Bars 51–100 năm 2026. Dot Bar và Madam Kew có trong Tatler Best 20 Bars Việt Nam 2025.
 
 ### Quán cocktail nào ở Sài Gòn có vị Việt?
 
