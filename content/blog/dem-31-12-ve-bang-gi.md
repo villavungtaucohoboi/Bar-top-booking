@@ -3,7 +3,7 @@ title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
 description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
 coverAlt: "Canalis Club Sài Gòn: sân khấu tròn dưới dàn laser nhiều màu, bàn khách vây quanh và bàn DJ phía sau"
 tags: [Đêm 31/12, Đi lại, An toàn]
@@ -24,7 +24,9 @@ Nhà ở dọc tuyến Bến Thành – Suối Tiên, mình thấy tàu là các
 
 **Ở Hà Nội thì đừng trông vào tàu.** Hai tuyến Cát Linh – Hà Đông và Nhổn – ga Hà Nội ngày thường chạy từ 5 giờ 30 đến 22 giờ, mình chưa thấy tin chạy thêm cho đêm 31/12. Lượt vào phố đi tàu cũng tiện, lượt về phải gọi xe.
 
-Nguồn, xem sáng 25/12/2026: [HTV về tàu sau nửa đêm](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm), [HTV về lịch tàu 31/12](https://htv.vn/chi-tiet-lich-chay-tau-metro-so-1-tp-ho-chi-minh-dip-giang-sinh-va-tet-duong-lich-2027-222261224103035775.htm), [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html), [CafeF về 20 chuyến năm ngoái](https://cafef.vn/tin-vui-cho-hang-nghin-nguoi-dan-tphcm-di-xem-phao-hoa-dem-31-12-188251231072826949.chn), [Thanh Niên về metro Hà Nội](https://thanhnien.vn/lich-chay-tau-tet-2027-hai-tuyen-metro-ha-noi-185261222115357123.htm).
+Sang ngày 1/1 thì đi tàu lại có lợi: từ 1/1 đến hết 3/1, Hà Nội miễn vé cả hai tuyến này và các tuyến xe buýt có trợ giá. Đêm 31/12 chưa nằm trong đợt miễn vé.
+
+Nguồn, xem sáng 25/12/2026: [HTV về tàu sau nửa đêm](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm), [HTV về lịch tàu 31/12](https://htv.vn/chi-tiet-lich-chay-tau-metro-so-1-tp-ho-chi-minh-dip-giang-sinh-va-tet-duong-lich-2027-222261224103035775.htm), [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html), [CafeF về 20 chuyến năm ngoái](https://cafef.vn/tin-vui-cho-hang-nghin-nguoi-dan-tphcm-di-xem-phao-hoa-dem-31-12-188251231072826949.chn), [Thanh Niên về metro Hà Nội](https://thanhnien.vn/lich-chay-tau-tet-2027-hai-tuyen-metro-ha-noi-185261222115357123.htm), [VTV về miễn vé ở Hà Nội, đăng 26/12](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm).
 
 ## Gọi xe thế nào cho khỏi đứng chờ?
 

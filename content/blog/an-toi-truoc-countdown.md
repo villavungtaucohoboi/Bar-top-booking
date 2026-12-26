@@ -3,7 +3,7 @@ title: "Ăn tối trước countdown: mấy giờ ăn, ăn đâu cho kịp bàn"
 description: "Ăn tối trước countdown đêm 31/12: mốc giờ tính ngược từ 00:00, lúc nào nên ăn ở bếp quán, khách sạn nào có set tối kèm giá ở Hà Nội và Sài Gòn."
 keyword: "ăn tối trước countdown"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
 coverAlt: "Quầy bar và bàn cao của Cloud Sky Bar về tối, rooftop bar Hoàn Kiếm, Hà Nội, TopChill"
 tags: [Countdown, Ăn tối, Đêm 31/12]
@@ -27,7 +27,7 @@ Mình tính ngược từ giờ đếm ngược, chỉ là gợi ý:
 | Rời chỗ ăn | khoảng 20:00, chừa dư 45–60 phút cho đường đông |
 | Bắt đầu bữa tối | khoảng 18:45–19:00 |
 
-Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay tính đến hôm nay 25/12 vẫn chưa thấy thông báo, sát ngày xem lại tin rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
+Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay tính đến tối 26/12 vẫn chưa thấy thông báo, sát ngày xem lại tin rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
 
 ## Ăn luôn trong quán cho đỡ lo đường
 

@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng lúc chạng vạng với quầy bar và biển hiệu sáng đèn, trăng trên phố cổ"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -66,13 +66,13 @@ Vivu Sky Bar là phương án rẻ nhất trong danh sách. Vé gồm DJ, bia v�
 
 ## Pháo hoa và chương trình của thành phố
 
-Theo Báo điện tử Chính phủ (06/12/2026), Hà Nội dự kiến tổ chức Countdown 2027 theo hình thức xã hội hóa tại Quảng trường Đông Kinh Nghĩa Thục, không gian đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1. Lúc 20:00 ngày 31/12, các đơn vị nghệ thuật của thành phố biểu diễn 4 chương trình, trong đó có Quảng trường phía Đông hồ Hoàn Kiếm; đó là giờ bắt đầu biểu diễn, không phải giờ đếm ngược.
+Theo Báo điện tử Chính phủ (06/12/2026), Hà Nội dự kiến tổ chức Countdown 2027 theo hình thức xã hội hóa tại Quảng trường Đông Kinh Nghĩa Thục, không gian đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1. Lúc 20:00 ngày 31/12, các đơn vị nghệ thuật của thành phố biểu diễn 4 chương trình, trong đó có Quảng trường phía Đông hồ Hoàn Kiếm; đó là giờ bắt đầu biểu diễn, không phải giờ đếm ngược. Tin mới hôm 26/12: thành phố đã ra công văn tổ chức "Lễ hội chào đón năm mới - HANOI COUNTDOWN 2027" ở phố đi bộ hồ Hoàn Kiếm và khu lân cận, và đề nghị đài Hà Nội truyền hình trực tiếp. Giờ mở màn thì chưa nêu.
 
 Ở Mỹ Đình, Heineken Countdown Hanoi 2027 đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
 
-Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến 25/12/2026 vẫn chưa có giờ bắn chi tiết và chưa thấy phương án cấm đường nào được công bố, nên chưa thể nói quán nào nhìn được pháo hoa.
+Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến tối 26/12 vẫn chưa có giờ bắn chi tiết và chưa thấy phương án cấm đường nào được công bố, nên chưa thể nói quán nào nhìn được pháo hoa.
 
-Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm).
+Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm); [VOV, "Hà Nội tổ chức Lễ hội chào đón năm mới 2027 tại phố đi bộ hồ Hoàn Kiếm"](https://vov.vn/xa-hoi/ha-noi-to-chuc-le-hoi-chao-don-nam-moi-2027-tai-pho-di-bo-ho-hoan-kiem-post1801251.vov).
 
 ## Rooftop và club khác ở Hà Nội
 

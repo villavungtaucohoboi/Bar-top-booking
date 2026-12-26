@@ -3,7 +3,7 @@ title: "Sau countdown đi đâu tiếp: quán mở khuya đến 2–3h sáng"
 description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya ở Hà Nội, Sài Gòn, Đà Nẵng kèm giờ mở cửa, cách di chuyển và lúc nào nên về nhà."
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
@@ -36,7 +36,7 @@ Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong l�
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Tính đến hôm nay 25/12 vẫn chưa thấy kế hoạch năm nay. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Tính đến tối 26/12 vẫn chưa thấy kế hoạch năm nay. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
 
 ## Sài Gòn
 
