@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi pub Hà Nội: so 5 quán bia thủ công, ven hồ"
 description: "Pub Hà Nội nào đáng đi? Standing Bar gần 20 vòi bia bên hồ Trúc Bạch, Turtle Lake Brewing ở Tây Hồ, các pub phố cổ, Hai Bà Trưng, Cầu Giấy cho nhóm bạn."
 keyword: "kinh nghiệm đi pub hà nội"
 date: 2026-12-05
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Ban công gỗ phủ dây leo phía trên quầy bia ở Standing Bar, Hà Nội"
 tags: [Hà Nội, Pub, Bia thủ công]
@@ -35,7 +35,7 @@ Standing Bar rót bia của nhiều nhà, còn [Turtle Lake Brewing Company](/ba
 
 Nhóm đông ngồi đây thoải mái, nói chuyện chán lại đứng dậy chơi **bàn shuffleboard**. Mức chi khoảng 350.000đ – 650.000đ/người. Quán còn một cơ sở nữa cũng ở Tây Hồ, lúc hẹn bạn bè nhớ nói rõ chỗ nào kẻo mỗi người tới một nơi.
 
-![Không gian Turtle Lake Brewing Company ở Quảng Khánh, Tây Hồ, Hà Nội](/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-02-topchill.webp)
+![Ly bia thủ công in logo Turtle Lake Brewing Company trên bàn gỗ, Tây Hồ, Hà Nội](/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-02-topchill.webp)
 
 Quanh khu này còn mấy chỗ khác, xem ở bài [bar Hồ Tây](/blog/bar-ho-tay/).
 
@@ -66,7 +66,7 @@ Dân văn phòng khu Trung Hoà – Nhân Chính tan làm ghé [Memories Pub](/b
 | Pub | Khu vực | Điểm nổi bật | Mức chi tham khảo |
 |---|---|---|---|
 | Standing Bar | Trúc Bạch, Ba Đình | Gần 20 vòi bia, ban công nhìn hồ | 400k–1.300k/người |
-| Turtle Lake Brewing | Quảng An, Tây Hồ | Bia tự nấu, shuffleboard | 350k–650k/người |
+| Turtle Lake Brewing | Tây Hồ | Bia tự nấu, đồ ăn Âu Mỹ | 350k–650k/người |
 | Havana Pub | Hàng Buồm, Hoàn Kiếm | Giữa phố cổ | Gọi hỏi |
 | Ben's Pub | Hai Bà Trưng | Gần trung tâm, yên hơn phố cổ | Gọi hỏi |
 | Memories Pub | Trung Hoà, Cầu Giấy | Tiện dân văn phòng | Gọi hỏi |
