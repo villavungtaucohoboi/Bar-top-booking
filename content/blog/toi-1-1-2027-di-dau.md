@@ -32,7 +32,7 @@ Quán có bàn cao, quầy bar và chỗ ngồi ngoài trời. Ai không quen gh
 
 Trang quán có [thông báo Countdown 2027 ngày 31/12](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html), nhưng đó là đêm 31/12, không phải tối 1/1. Đi cả hai buổi, đọc [countdown Hà Nội](/blog/countdown-ha-noi/) và nhớ ghi rõ ngày khi đặt.
 
-Tối đó vào phố bằng xe buýt hay tàu đều được, vì Hà Nội miễn vé từ 1/1 đến hết 3/1 cho xe buýt có trợ giá và hai tuyến Cát Linh – Hà Đông, Nhổn – ga Hà Nội ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)). Tàu ngày thường chỉ chạy đến 22 giờ, ngồi khuya hơn thì gọi xe về.
+Tối đó vào phố bằng xe buýt hay tàu đều được, vì Hà Nội miễn vé từ 1/1 đến hết 3/1 cho xe buýt có trợ giá, tuyến Cát Linh – Hà Đông và đoạn trên cao của tuyến Nhổn – ga Hà Nội ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)). Mình chưa thấy công bố giờ tàu riêng cho ngày 1/1; lịch thường chạy đến 22 giờ, ngồi khuya hơn thì gọi xe về.
 
 ## Sài Gòn: Carmen Bar, nếu đi để nghe nhạc
 

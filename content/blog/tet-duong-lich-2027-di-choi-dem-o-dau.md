@@ -33,7 +33,7 @@ Ba ngày đừng chọn chuyến mất nửa ngày mới tới nơi, phí hết 
 
 - **Biển (Vũng Tàu, Nha Trang, Phú Quốc):** đêm có DJ, beach club, rooftop nhìn ra biển. Đổi lại phải tính đường đi, và dịp lễ chỗ ở thường chốt sớm.
 - **Đà Lạt:** quán nhỏ, nhạc acoustic, ngồi lâu. Đêm ở đây hiếm khi phải chen chúc.
-- **Ở lại thành phố:** hợp khi bạn chỉ có đúng một đêm rảnh, hoặc đi cùng người ngại di chuyển. Chọn quán, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/) hoặc trang [bar Sài Gòn](/bar-sai-gon/). Ở lại Hà Nội còn được đi xe buýt có trợ giá và tàu Cát Linh – Hà Đông, Nhổn – ga Hà Nội miễn vé từ 1/1 đến hết 3/1 ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)).
+- **Ở lại thành phố:** hợp khi bạn chỉ có đúng một đêm rảnh, hoặc đi cùng người ngại di chuyển. Chọn quán, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/) hoặc trang [bar Sài Gòn](/bar-sai-gon/). Ở lại Hà Nội còn được đi xe buýt có trợ giá và tàu Cát Linh – Hà Đông, Nhổn – ga Hà Nội (đoạn trên cao) miễn vé từ 1/1 đến hết 3/1 ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)).
 
 Số giờ di chuyển mình không đưa vì còn tuỳ bạn xuất phát từ đâu. Tự tính từ nhà rồi quay lại chọn.
 
