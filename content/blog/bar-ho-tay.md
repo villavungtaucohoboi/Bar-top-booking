@@ -3,7 +3,7 @@ title: "Bar Hồ Tây, Trúc Bạch: 8 quán view hồ, club Yên Phụ nên đi
 description: "Bar Hồ Tây nào đáng đi? 8 quán quanh Hồ Tây, hồ Trúc Bạch: Top of Hanoi, The Summit, Workshop14, Standing Bar, club Yên Phụ kèm khu vực, giờ mở cửa, mức chi."
 keyword: "bar hồ tây"
 date: 2026-11-27
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bar Hồ Tây trên cao nhìn ra mặt hồ và thành phố lúc hoàng hôn"
 tags: [Hà Nội, Hồ Tây, Ba Đình]
@@ -16,7 +16,7 @@ author: "Ban biên tập TopChill"
 ## Bar quanh Hồ Tây tập trung ở đâu?
 
 - **Ba Đình, phía đông hồ:** lounge và rooftop trên tầng cao khách sạn, nhìn ra hồ.
-- **Quảng An (Tây Hồ):** cocktail bar và brewpub yên tĩnh, nhiều khách nước ngoài.
+- **Quảng An (Tây Hồ):** cocktail bar yên tĩnh, nhiều khách nước ngoài.
 - **Trúc Bạch:** quán bia thủ công có ban công nhìn hồ.
 - **Phố Yên Phụ:** club lớn nằm sát nhau, đi bộ đổi quán được.
 
@@ -62,7 +62,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ### Turtle Lake Brewing Company (Tây Hồ)
 
-[Turtle Lake Brewing](/bar/turtle-lake-brewing-company/) ở Quảng An, gần Hồ Tây, vừa là xưởng bia thủ công vừa là brewpub. Quán tự nấu IPA, pale ale, stout, lager và có bàn shuffleboard, nhóm đông ngồi hợp.
+[Turtle Lake Brewing](/bar/turtle-lake-brewing-company/) ở Tây Hồ vừa là xưởng bia thủ công vừa là brewpub. Quán tự nấu IPA, pale ale, stout, lager, mở 11:00 – 00:00, nhóm đông ngồi hợp. Quán đã dời sang chỗ mới, nên hỏi 0838 000 222 trước khi đi.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
