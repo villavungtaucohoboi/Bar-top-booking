@@ -84,8 +84,8 @@ Banana Mama ở tầng 10 WMC Tower là quán thường được các hướng d
 |---|---|---|---|---|
 | Chill Skybar | Quận 1 (Bến Thành) | Tầng 26–27, DJ, khu ngoài trời và lounge | 17:30 – 01:30 | 350k–1.250k/người |
 | Social Club Rooftop Bar | Quận 3 (P. Võ Thị Sáu) | Tầng 24, cocktail signature, bàn cao ghế bành | 15:00 – 00:00, T6 và T7 đến 01:00 | 450k–1.350k/người |
-| Saigon Saigon Rooftop Bar | Quận 1 | Khách sạn Caravelle, nhạc sống | 16:00 đến khuya | 450k–1.150k/người |
-| Banana Mama Rooftop Bar & Kitchen | Quận 1 (Phạm Ngũ Lão) | Tầng 10, ngắm hoàng hôn, bàn dài cho nhóm đông | Gọi tổng đài xác nhận | 450k–950k/người |
+| Saigon Saigon Rooftop Bar | Quận 1 | Khách sạn Caravelle, nhạc sống | 16:00 – 01:00 | 450k–1.150k/người |
+| Banana Mama Rooftop Bar & Kitchen | Quận 1 (Phạm Ngũ Lão) | Tầng 10, ngắm hoàng hôn, bàn dài cho nhóm đông | 16:00 – 02:00, nghỉ thứ Hai | 450k–950k/người |
 | The View Rooftop Bar | Quận 1 (Phạm Ngũ Lão) | Hai tầng, đèn lồng kiểu Hội An | Gọi tổng đài xác nhận | 500k–900k/người |
 
 Mức chi là **giá tham khảo**, có thể thay đổi theo thời điểm.
