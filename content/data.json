@@ -26626,7 +26626,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Tường gạch sơn xanh, cam vẽ tay, đèn chùm sừng hươu, kệ rượu sắt gắn bánh răng: Havana Pub trang trí khá lạ so với các quán cùng khu phố cổ Hoàn Kiếm, Hà Nội. Có hôm ban nhạc hát mộc ngay cạnh quầy bar gỗ. Chỗ ngồi là ghế bar và bàn tròn, vừa cho nhóm nhỏ.",
+      "desc": "Tường gạch sơn xanh, cam vẽ tay, đèn chùm sừng hươu, kệ rượu sắt gắn bánh răng: Havana Pub nằm ở phường Hàng Buồm, khu phố cổ Hoàn Kiếm, Hà Nội. Có hôm ban nhạc hát mộc ngay cạnh quầy bar gỗ. Chỗ ngồi là ghế bar và bàn tròn, vừa cho nhóm nhỏ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -31860,7 +31860,13 @@
         "https://cdn.hstatic.net/products/1000268128/khong-gian-cua-club_88864cfa46a34d5fb671633ea8f9e696.jpg"
       ],
       "source9lifeId": "1076237464",
-      "imageSeo": []
+      "imageSeo": [],
+      "stockImage": {
+        "sourceId": "1566417713940-fe7c737a9ef2",
+        "source": "https://unsplash.com/s/photos/club",
+        "credit": "Unsplash",
+        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
+      }
     },
     {
       "id": 330,
