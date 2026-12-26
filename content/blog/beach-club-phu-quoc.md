@@ -61,7 +61,7 @@ Muốn ngả lưng trên ghế lười nhìn ra biển thì có [OCSEN Beach Bar
 | Sunset Beach Bar | Dương Đông | Hàng dừa, mở đến 1h | 09:00 – 01:00 | 500k–900k/người |
 | Sim Bar | Bãi Dài (Vinpearl) | Acoustic cuối tuần | Liên hệ | 450k–1.350k/người |
 
-Mức chi là con số TopChill ước tính cho ngày thường, có thể đổi theo mùa du lịch; đi dịp lễ thì hỏi lại.
+Mức chi là con số TopChill ước tính cho ngày thường, có thể đổi theo mùa du lịch; [đi dịp lễ thì hỏi lại](/blog/bar-beach-club-phu-quoc-tet-2027/).
 
 :::cta
 Giữ chỗ beach club Phú Quốc giờ hoàng hôn

@@ -85,7 +85,7 @@ Muốn đi nhiều quán trong một tối, đọc thêm [bar phố cổ Hà N�
 
 ### Twinkle và VEGA – hai lounge ở Ba Đình
 
-Twinkle Japanese Bar & Lounge và VEGA Bar & Lounge đều thuộc Ba Đình, hợp nhóm nhỏ, tiếp khách và ngồi trò chuyện.
+Twinkle Japanese Bar & Lounge và VEGA Bar & Lounge đều thuộc Ba Đình, [hợp nhóm nhỏ, tiếp khách](/bar-tiep-khach-ha-noi/) và ngồi trò chuyện.
 
 - Mức chi tham khảo: 450.000đ – 1.150.000đ/người
 - Đặt qua TopChill: giảm 5% bill

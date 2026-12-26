@@ -1,0 +1,32 @@
+[
+  {
+    "trang": "bar-da-nang/",
+    "cau": "Bàn VIP thường có mức chi tối thiểu cao hơn.",
+    "chu": "Bàn VIP",
+    "den": "/bar-vip-da-nang/"
+  },
+  {
+    "trang": "bar-da-nang/",
+    "cau": "Khu Ngũ Hành Sơn có hai lựa chọn: Maia Beach Bar mở 07:00 – 01:00, Vive Océane Beach Club mở 11:00 – 23:00.",
+    "chu": "Khu Ngũ Hành Sơn có hai lựa chọn",
+    "den": "/blog/vive-oceane-hay-maia-beach-bar/"
+  },
+  {
+    "trang": "bar-nha-trang/",
+    "cau": "Còn thích nhìn cả vịnh từ trên cao thì lên Skylight hoặc Altitude.",
+    "chu": "Skylight hoặc Altitude",
+    "den": "/blog/skylight-hay-altitude-nha-trang/"
+  },
+  {
+    "trang": "bar-vung-tau/",
+    "cau": "Bar Vũng Tàu chia theo hai bãi biển: Bãi Sau có rooftop và pub gần khách sạn, khu Bãi Trước có nhiều quán cocktail nhỏ.",
+    "chu": "chia theo hai bãi biển",
+    "den": "/blog/bar-vung-tau/"
+  },
+  {
+    "trang": "bar-vung-tau/",
+    "cau": "Bãi Sau hợp nếu bạn ở khách sạn gần biển và thích pub hoặc rooftop, như La Sirena, OASKY.",
+    "chu": "Bãi Sau hợp nếu bạn ở khách sạn gần biển",
+    "den": "/blog/bar-bai-sau-vung-tau/"
+  }
+]

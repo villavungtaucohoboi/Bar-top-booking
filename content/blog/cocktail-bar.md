@@ -128,7 +128,7 @@ Xem thêm [bài gợi ý quán cocktail Vũng Tàu](/blog/cocktail-bar-vung-tau/
 
 ### Love Drunkery Cocktail Bar
 
-[Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) ở khu Hồng Gai, có ghế êm, mở đến khuya.
+[Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) ở [khu Hồng Gai](/bar-hong-gai/), có ghế êm, mở đến khuya.
 
 - Giờ mở cửa: 20:00 – 02:00. Mức chi tham khảo: từ 300k/người
 

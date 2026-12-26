@@ -82,7 +82,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 ### United Bar Danang (Đà Nẵng)
 
-[United Bar](/bar/united-bar-danang/) ở Hải Châu, ẩn sau mặt tiền nhỏ như **một xe bánh mì**. Tường gạch, gác gỗ, tông tối gợi nhớ speakeasy Mỹ thập niên 1920.
+[United Bar](/bar/united-bar-danang/) [ở Hải Châu](/blog/bar-hai-chau-da-nang/), ẩn sau mặt tiền nhỏ như **một xe bánh mì**. Tường gạch, gác gỗ, tông tối gợi nhớ speakeasy Mỹ thập niên 1920.
 
 - Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: từ 300.000đ/người

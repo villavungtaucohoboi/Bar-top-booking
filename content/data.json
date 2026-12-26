@@ -7708,7 +7708,7 @@
       "area": "Hoàn Kiếm",
       "addr": "8B Tạ Hiện, Hoàn Kiếm",
       "type": "Club",
-      "hours": "21:00 – 02:00",
+      "hours": "21:00 – 03:00",
       "hoursKnown": true,
       "price": [
         600,
@@ -7842,13 +7842,17 @@
         "hoursNote": "21:00 – 02:00"
       },
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-26",
         "notes": [
           "Club nằm trong tòa nhà từng là nhà hát Quảng Lạc ở phố cổ. DJ Mag xếp quán hạng 44 trong Top 100 Clubs năm 2024.",
           "Lịch DJ đổi theo tuần, bạn hỏi lịch diễn và giá vé vào cửa trước khi chốt ngày."
         ],
         "price": "Khoảng 600.000đ–1.100.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
+          {
+            "n": "trang 1900 Le Théâtre",
+            "u": "https://1900club.vn/"
+          },
           {
             "n": "DJ Mag 2024",
             "u": "https://djmag.com/top100clubs/2024/44/1900-le-theatre"
@@ -16383,6 +16387,12 @@
           "title": "The Enigma Mansion – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian The Enigma Mansion, cocktail bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
+      ],
+      "hoiThem": [
+        {
+          "q": "The Enigma Mansion có đáng đi không?",
+          "a": "Đáng đi nếu bạn muốn một cocktail bar ở Quận 1 có tên tuổi. Quán đứng hạng 93 trong danh sách Asia's 50 Best Bars 51–100 năm 2025. TopChill chấm 8,2 điểm, mức chi tham khảo 350.000đ đến 1.250.000đ mỗi người. Điểm này do biên tập chấm, chưa có đánh giá của khách."
+        }
       ]
     },
     {
@@ -18247,7 +18257,13 @@
         "sources": [
           "https://www.instagram.com/no21vungtau/"
         ]
-      }
+      },
+      "hoiThem": [
+        {
+          "q": "No 21 Eatery & Bar có đáng đi không?",
+          "a": "Đáng đi nếu bạn muốn một quầy nhỏ ấm cúng và ban công nhìn về phía Bãi Trước. Nhạc sống tối thứ Bảy từ 21:30 đến 23:30 theo vungtau.travel, nên xác nhận lại trước khi đi. TopChill chấm 8,3 điểm, mức chi tham khảo 100.000đ đến 500.000đ mỗi người. Điểm này do biên tập chấm, chưa có đánh giá của khách."
+        }
+      ]
     },
     {
       "id": 201,
@@ -18444,7 +18460,13 @@
             "u": "https://nightaround.com/vung-tau-nightlife/"
           }
         ]
-      }
+      },
+      "hoiThem": [
+        {
+          "q": "Anora Cocktail Bar có đáng đi không?",
+          "a": "Đáng đi nếu bạn thích quán nhỏ, kín đáo và nhạc DJ tối thứ Sáu đến Chủ nhật. TopChill chấm 8,3 điểm, riêng giá được 9,2 vì mức chi tham khảo chỉ 100.000đ đến 300.000đ mỗi người. Đây là điểm biên tập của TopChill, chưa phải đánh giá của khách."
+        }
+      ]
     },
     {
       "id": 203,
@@ -19389,8 +19411,8 @@
         "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai"
       },
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "một trang giới thiệu quán ghi 21:00 – 04:00, nghỉ thứ Hai; TopChill chưa xác nhận được với quán, nên gọi hỏi trước khi đi",
+        "checked": "2026-12-26",
+        "hoursNote": "Google Maps ghi 21:00 – 04:00, nghỉ Chủ nhật và thứ Hai; một trang đặt bàn lại ghi có mở Chủ nhật, nên gọi hỏi trước khi đi",
         "notes": [
           "Bốt DJ đặt giữa sàn nên khách đứng vây quanh, sát người chơi nhạc. Quán đông nhất sau 0 giờ; đến lúc 21:00 thì dễ chọn chỗ và chụp ảnh trần LED hơn.",
           "Có bàn đứng, bàn sát bốt DJ và hai cỡ sofa. Trang giới thiệu quán ghi nghỉ thứ Hai, bạn gọi hỏi lại nếu định đi đầu tuần."
@@ -37113,7 +37135,7 @@
       "area": "Quận Hoàn Kiếm",
       "addr": "15 Lý Thường Kiệt, Phường Cửa Nam, Quận Hoàn Kiếm",
       "type": "Club",
-      "hours": "20:00 – 03:00",
+      "hours": "21:30 – 02:30",
       "hoursKnown": true,
       "price": [
         0,
@@ -37190,9 +37212,9 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-26",
         "notes": [
-          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Theo trang chính thức, quán mở 20:00 – 03:00 từ Thứ Năm đến Chủ nhật, sức chứa 200 khách; bạn mặc gọn gàng, không đi dép lê, không mặc áo ba lỗ và không mặc quần short thể thao. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
+          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Google Maps ghi quán mở từ thứ Năm đến Chủ nhật, 21:30 – 02:30, riêng thứ Năm đóng lúc 01:30. Một trang đặt bàn ghi sức chứa 200 khách và khuyên mặc gọn gàng, không đi dép lê, không mặc áo ba lỗ hay quần short thể thao. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
@@ -37211,7 +37233,7 @@
         ],
         "src": [
           {
-            "n": "Trang chính thức Weeknd Hanoi",
+            "n": "trang đặt bàn Weeknd Hanoi (không phải trang chính chủ)",
             "u": "https://weekndhanoi.com/en"
           },
           {
@@ -37219,7 +37241,10 @@
             "u": "https://nightclub.com.vn/weeknd-hanoi"
           }
         ],
-        "ld": "Th-Su 20:00-03:00"
+        "ld": [
+          "Th 21:30-01:30",
+          "Fr-Su 21:30-02:30"
+        ]
       },
       "facts": {
         "openDays": "Thứ Năm – Chủ nhật",
@@ -38429,8 +38454,8 @@
       "area": "Quận Ba Đình",
       "addr": "13 Đặng Dung, Phường Quán Thánh, Quận Ba Đình",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -38554,7 +38579,8 @@
         "checked": "2026-12-26",
         "sources": [
           "https://vietcetera.com/vn/vietnam-bar-week-2022-5-quan-bar-cho-ban-doi-gio-o-ha-noi"
-        ]
+        ],
+        "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai"
       }
     }
   ],

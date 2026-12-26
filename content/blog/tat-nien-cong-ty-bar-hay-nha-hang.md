@@ -20,7 +20,7 @@ Giá, giờ và sức chứa của nhà hàng TopChill không nắm, nên phần
 
 | Tiêu chí | Bar, lounge | Nhà hàng |
 |---|---|---|
-| Số người | Hợp nhóm nhỏ đến vừa; nhóm đông cần quán nhiều khu ngồi | Thường dễ xếp bàn tròn, bàn dài cho nhóm đông |
+| Số người | [Hợp nhóm nhỏ đến vừa](/blog/tat-nien-nhom-nho/); nhóm đông cần quán nhiều khu ngồi | Thường dễ xếp bàn tròn, bàn dài cho nhóm đông |
 | Ngân sách | Tính theo đồ uống và món gọi; có mức chi tối thiểu tùy bàn | Thường tính theo suất hoặc thực đơn chọn trước |
 | Độ ồn | Nhạc to hơn, khó phát biểu nếu không hỏi trước | Yên hơn, dễ nghe nhau |
 | Giờ về | Mở khuya, có thể ngồi lâu | Thường dọn sớm hơn, nên hỏi giờ đóng |
@@ -48,7 +48,7 @@ Nhà hàng thường chốt theo suất hoặc thực đơn. Xin báo giá bằn
 
 ## Có phát biểu thì ngồi đâu cho nghe nhau?
 
-Chương trình có phát biểu, trao thưởng, gọi tên từng bộ phận cần chỗ nghe được nhau, và nhà hàng thường yên hơn. Bar vẫn làm được nếu hỏi trước ba việc: có micro hoặc màn hình không, DJ bắt đầu lúc mấy giờ, và giữ nhạc nhỏ trong lúc phát biểu được không. Có sẵn thiết bị hay không là tuỳ quán, hỏi chứ đừng đoán.
+Chương trình có [phát biểu, trao thưởng](/blog/kich-ban-tat-nien-o-bar/), gọi tên từng bộ phận cần chỗ nghe được nhau, và nhà hàng thường yên hơn. Bar vẫn làm được nếu hỏi trước ba việc: có micro hoặc màn hình không, DJ bắt đầu lúc mấy giờ, và giữ nhạc nhỏ trong lúc phát biểu được không. Có sẵn thiết bị hay không là tuỳ quán, hỏi chứ đừng đoán.
 
 Công ty chỉ muốn ngồi trò chuyện nên chọn lounge hoặc cocktail bar hơn là club. [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở Quận 3, Sài Gòn có nhạc nhẹ vào đầu tối và có đêm DJ chơi trực tiếp.
 

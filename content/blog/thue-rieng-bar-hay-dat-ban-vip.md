@@ -30,7 +30,7 @@ Hai việc cần chốt trước: số người chắc chắn đến và mục �
 
 - **Dưới khoảng 8 người, chủ yếu nói chuyện:** khu bàn ở góc yên thường đủ. Hỏi vị trí bàn, đừng vội thuê cả khu. Đi sinh nhật, xem thêm [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
 - **Nhóm vừa, có phát biểu, tặng quà, chiếu ảnh:** nên tính tới phòng kín hoặc khu có vách, để người nói còn được nghe.
-- **Nhóm lớn, tiệc công ty, tiệc cưới nhỏ, ra mắt sản phẩm:** lúc này mới nên hỏi chuyện bao trọn, vì khách đông khó tách khỏi khách ngoài hơn nhiều.
+- **Nhóm lớn, tiệc công ty, [tiệc cưới nhỏ](/blog/after-wedding-party-o-bar/), ra mắt sản phẩm:** lúc này mới nên hỏi chuyện bao trọn, vì khách đông khó tách khỏi khách ngoài hơn nhiều.
 
 Nói thẳng: nhiều nhóm thuê quá mức cần. Mười người uống và trò chuyện, một góc ngồi tốt thường đã đúng điều bạn muốn, lại đỡ phải đàm phán nhiều điều khoản. Nhóm đông đi đêm giao thừa Dương lịch thì đọc [cách đặt bàn nhóm đông đêm 31/12](/blog/dat-ban-nhom-dong-dem-31-12/).
 

@@ -37,7 +37,7 @@ Cách chọn lounge Đà Nẵng gọn nhất là lấy khu gần chỗ ở trư�
 
 *Sân khấu và khu bàn của Pavo trong đêm có show.*
 
-- Hợp: hẹn hò, tiếp khách, nhóm muốn vừa ăn tối vừa uống
+- Hợp: hẹn hò, [tiếp khách](/bar-tiep-khach-da-nang/), nhóm muốn vừa ăn tối vừa uống
 - Giờ mở cửa: 17:00 – 03:00
 - Mức chi tham khảo: 350.000đ – 950.000đ/người
 

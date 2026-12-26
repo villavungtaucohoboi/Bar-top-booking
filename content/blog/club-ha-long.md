@@ -17,7 +17,7 @@ Muốn xem đủ quán, mở trang [club Hạ Long](/club-ha-long/) hoặc [bar 
 
 ## Club Hạ Long nằm ở khu nào?
 
-Bãi Cháy là khu du lịch chính, nhiều khách sạn, gần phố cổ Sun World. H Club, Pirates Club và New Square Bar nằm cả ở đây, từ khách sạn đi taxi vài phút. Riêng New Hạ Long Club ở Yết Kiêu, phía Hòn Gai.
+Bãi Cháy là khu du lịch chính, nhiều khách sạn, gần phố cổ Sun World. H Club, Pirates Club và New Square Bar nằm cả ở đây, từ khách sạn đi taxi vài phút. Riêng New Hạ Long Club ở Yết Kiêu, [phía Hòn Gai](/bar-hong-gai/).
 
 Ở Bãi Cháy, bạn cứ thong thả ngồi [rooftop bar Hạ Long](/rooftop-bar-ha-long/) hoặc dạo [phố cổ Bãi Cháy](/bar-bai-chay/) trước đã. Sau 22h không khí trong club mới lên, vào lúc đó là vừa.
 
@@ -93,7 +93,7 @@ Nên, nếu nhóm bạn định chơi quá 2 giờ sáng. Ngày thường H Club
 
 ### Đi club Hạ Long chỉ hai người có được không?
 
-Được. Ở H Club, khách có thể ngồi quầy bar, không nhất thiết phải lấy bàn. Nếu thích không khí nhẹ hơn vũ trường, bạn hỏi Pirates Club.
+Được. Ở H Club, khách có thể ngồi quầy bar, không nhất thiết phải lấy bàn. Nếu thích [không khí nhẹ hơn vũ trường](/blog/pub-ha-long/), bạn hỏi Pirates Club.
 
 ### Đặt bàn club Hạ Long qua TopChill có cần cọc không?
 

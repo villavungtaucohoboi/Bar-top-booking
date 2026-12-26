@@ -11,7 +11,7 @@ city: hue
 bars: [zenith-bar, dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar, dmz-bar-va-restaurant, ta-vet-coffee-va-pub, imperial-craft-bia-brewpub, secret-lounge-hue]
 author: "Ban biên tập TopChill"
 ---
-**Bar Huế** không ồn ào như Hà Nội hay Sài Gòn, nhưng khu phố Tây vẫn sáng đèn đến khuya. Tham quan cố đô cả ngày xong, bạn lên rooftop ngắm sông Hương lúc hoàng hôn, xuống phố ngồi pub, rồi ghé club nghe DJ. Mười quán dưới đây xếp theo kiểu chơi, bắt đầu từ chỗ cao nhất.
+**Bar Huế** không ồn ào như Hà Nội hay Sài Gòn, nhưng khu phố Tây vẫn sáng đèn đến khuya. Tham quan cố đô cả ngày xong, bạn lên rooftop ngắm sông Hương lúc hoàng hôn, [xuống phố ngồi pub](/blog/pub-hue/), rồi ghé club nghe DJ. Mười quán dưới đây xếp theo kiểu chơi, bắt đầu từ chỗ cao nhất.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Huế](/blog/countdown-hue/): nhạc hội ở Quảng trường Văn hóa Thể thao và tiệc trên Sky Bar La Vela.
 

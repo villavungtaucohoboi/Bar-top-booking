@@ -11,7 +11,7 @@ city: hp
 bars: [endless-summer-rooftop-bar-va-lounge-hai-phong, atelier-cocktail-bar, insider-cocktail-bar, eyeconic-cocktail-club, people-cocktail, t-pub-craft-beer-station, buzz-pub, new-mdm-club, oasis-bar-cat-ba]
 author: "Ban biên tập TopChill"
 ---
-Tối ở Hải Phòng, bạn chọn quận trước rồi hẵng chọn quán cho đỡ phải chạy. **Bar Hải Phòng** dày nhất ở Hồng Bàng và Lê Chân, nơi có rooftop hồ bơi, các quán cocktail nhỏ và pub bia thủ công. Muốn quẩy, bạn sang Ngô Quyền. Còn hôm nào ra đảo Cát Bà chơi, ngoài đó cũng có quán để ngồi buổi tối.
+Tối ở Hải Phòng, bạn chọn quận trước rồi hẵng chọn quán cho đỡ phải chạy. **Bar Hải Phòng** dày nhất ở Hồng Bàng và Lê Chân, nơi có rooftop hồ bơi, [các quán cocktail nhỏ](/blog/cocktail-bar-hai-phong/) và [pub bia thủ công](/blog/pub-hai-phong/). Muốn quẩy, bạn sang Ngô Quyền. Còn hôm nào ra đảo Cát Bà chơi, ngoài đó cũng có quán để ngồi buổi tối.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/): đêm nhạc và pháo hoa ở Đồi Rồng, cách hỏi bàn quán nội thành.
 

@@ -21,7 +21,7 @@ Hai người thích whisky hơn cocktail, xem [whisky bar Hà Nội](/blog/whisk
 
 - **Buổi hẹn đầu, muốn ấn tượng:** sky bar hoặc lounge trên cao, view đẹp tự tạo chủ đề trò chuyện.
 - **Đã thân, muốn riêng tư:** speakeasy nhỏ, ánh sáng mờ, ít người.
-- **Kỷ niệm, dịp đặc biệt:** bar khách sạn cổ điển có nhạc jazz sống.
+- **[Kỷ niệm, dịp đặc biệt](/blog/ky-niem-ngay-cuoi-o-bar-lounge/):** bar khách sạn cổ điển có nhạc jazz sống.
 
 ## Sky bar ngắm phố cổ
 
@@ -122,7 +122,7 @@ Xem thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/), [bar Hồ Tây](/blog/bar
 
 ### Bar nào ở Hà Nội hợp hẹn hò lần đầu?
 
-Sky bar và lounge trên cao như Moonlight Sky Bar, Top of Hanoi, The Summit có view đẹp, nhạc vừa phải, dễ trò chuyện.
+Sky bar và lounge trên cao như Moonlight Sky Bar, [Top of Hanoi](/blog/top-of-hanoi-hay-lighthouse-sky-bar/), The Summit có view đẹp, nhạc vừa phải, dễ trò chuyện.
 
 ### Bar nào ở Hà Nội có nhạc jazz cho cặp đôi?
 

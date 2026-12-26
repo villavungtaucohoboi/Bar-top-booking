@@ -51,7 +51,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 ### The Cheeky Traveller (Phú Quốc)
 
-[The Cheeky Traveller](/bar/the-cheeky-traveller-english-pub-va-bar/) ở Dương Đông, pub kiểu Anh, **điểm nhấn mỗi tối là nhạc sống**. Quán không mở tất cả các ngày, nên hỏi trước.
+[The Cheeky Traveller](/bar/the-cheeky-traveller-english-pub-va-bar/) [ở Dương Đông](/blog/bar-duong-dong-phu-quoc/), pub kiểu Anh, **điểm nhấn mỗi tối là nhạc sống**. Quán không mở tất cả các ngày, nên hỏi trước.
 
 - Mức chi tham khảo: từ 300.000đ/người
 

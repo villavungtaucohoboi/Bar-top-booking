@@ -19,7 +19,7 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 ### Anchor Bar – Thùy Vân
 
-[Anchor Bar](/bar/anchor-bar-thuy-van/) ở Thắng Tam, **sát biển Bãi Sau**, tiện ghé sau khi tắm biển hoặc dạo phố. Hợp nhóm bạn uống bia, trò chuyện, liên hoan. Gọi 0838 000 222 xác nhận quán còn đón khách trước khi đi.
+[Anchor Bar](/bar/anchor-bar-thuy-van/) ở Thắng Tam, **[sát biển Bãi Sau](/blog/bar-bai-sau-vung-tau/)**, tiện ghé sau khi tắm biển hoặc dạo phố. Hợp nhóm bạn uống bia, trò chuyện, liên hoan. Gọi 0838 000 222 xác nhận quán còn đón khách trước khi đi.
 
 - Mức chi tham khảo: từ 400.000đ/người
 

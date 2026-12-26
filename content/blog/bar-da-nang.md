@@ -19,7 +19,7 @@ author: "Ban biên tập TopChill"
 
 ## Bar Đà Nẵng tập trung ở đâu?
 
-- **Hải Châu, ven sông Hàn:** rooftop nhìn sông, cocktail bar, pub và quán nhạc sống.
+- **Hải Châu, ven sông Hàn:** rooftop nhìn sông, cocktail bar, [pub](/pub-da-nang/) và quán nhạc sống.
 - **Biển Mỹ Khê:** rooftop khách sạn cao tầng và beach bar sát bãi cát.
 - **An Thượng, Ngũ Hành Sơn:** khu phố Tây gần biển, có quán cocktail nhỏ.
 

@@ -108,7 +108,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Firkin Bar
 
-[Firkin Bar](/bar/firkin-bar/) là whisky bar nhỏ kín đáo ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
+[Firkin Bar](/bar/firkin-bar/) là [whisky bar nhỏ kín đáo](/whisky-bar-sai-gon/) ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
 - Mức chi: gọi 0838 000 222 để hỏi
 

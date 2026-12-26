@@ -56,7 +56,7 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 - Dress code lịch sự
 - Mức chi tham khảo: 400.000đ – 1.000.000đ/người
 
-Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem thêm [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
+[Hợp tiếp khách](/bar-tiep-khach-sai-gon/), hẹn hò hoặc người mới tập uống whisky. Xem thêm [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
 ![Không gian 2 Lam Son ở sảnh Park Hyatt Saigon, Quận 1, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp)
 

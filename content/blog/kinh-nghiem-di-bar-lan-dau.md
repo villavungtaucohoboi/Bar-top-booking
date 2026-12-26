@@ -20,7 +20,7 @@ Chỉ muốn ngồi nói chuyện: cứ hỏi quán về chỗ ngồi và độ 
 
 Với rooftop, cần biết bàn nằm ngoài trời hay trong nhà, và quán có nhận yêu cầu chọn vị trí không. Bàn đã xác nhận chưa chắc là bàn sát lan can, càng chưa chắc nhìn đúng hướng bạn thích.
 
-Đi vì DJ và sàn nhảy, hỏi trước lịch chương trình, điều kiện vào cửa và loại bàn hợp với số người. Nhóm lần đầu nên chốt luôn mức chi và giờ về trước khi chọn quán, đỡ cãi nhau giữa đêm.
+Đi vì DJ và sàn nhảy, hỏi trước lịch chương trình, điều kiện vào cửa và loại bàn hợp với số người. Nhóm lần đầu nên [chốt luôn mức chi](/blog/di-bar-300k-co-du-khong/) và giờ về trước khi chọn quán, đỡ cãi nhau giữa đêm.
 
 ## Hỏi chi phí bằng một câu đầy đủ
 
@@ -54,7 +54,7 @@ Rooftop ngắm thành phố có [Chill Skybar](/bar/chill-skybar/) ở Quận 1 
 
 Quán nằm trong khách sạn hay tòa nhà thì phải hỏi cho chính xác tầng nào, đi lối nào, có yêu cầu trang phục không. Ảnh có hồ bơi, sân hiên, khu lounge cũng vậy: bàn của bạn thuộc khu nào, được dùng dịch vụ nào, phải xác nhận.
 
-Buổi đầu nên chọn điểm hẹn thuận cho cả nhóm, xem đường đi trước và hỏi chỗ đón xe lúc về. Đổi ý sang quán khác, nhớ báo hủy hoặc cập nhật bàn đã đặt, để bên nhận biết mà không giữ chỗ vô ích.
+Buổi đầu nên chọn điểm hẹn thuận cho cả nhóm, xem đường đi trước và hỏi chỗ đón xe lúc về. [Đổi ý sang quán khác](/blog/hai-quan-trong-mot-dem/), nhớ báo hủy hoặc cập nhật bàn đã đặt, để bên nhận biết mà không giữ chỗ vô ích.
 
 **Câu nên hỏi thêm:** "Bàn của nhóm ở khu nào, đi lối nào và quán có yêu cầu trang phục cho tối đó không?"
 

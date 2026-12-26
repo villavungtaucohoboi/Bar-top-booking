@@ -11,7 +11,7 @@ city: sg
 bars: [canalis-club, khu-13-sai-gon, cine-saigon, d-rave-club-sgn, weeknd-sgn, fetti-social-club, district-k, frolic-bar, apocalypse-now, empire-club, volar-club, papi, sac-station, b40]
 author: "Ban biên tập TopChill"
 ---
-**Club Sài Gòn** tập trung gần như hết ở Quận 1, quanh chợ Bến Thành và khu phố Tây Phạm Ngũ Lão, cộng thêm vài club lớn ở Quận 3. Mỗi club một gu nhạc: Vinahouse, EDM, techno underground, hip-hop và R&B. Dưới đây là 9 club, lounge xếp theo gu nhạc, kèm khu vực, giờ mở cửa và mức chi tham khảo để bạn chọn nhanh.
+**Club Sài Gòn** [tập trung gần như hết ở Quận 1](/blog/chon-khu-di-bar-quan-1/), quanh chợ Bến Thành và khu phố Tây Phạm Ngũ Lão, cộng thêm vài club lớn ở Quận 3. Mỗi club một gu nhạc: Vinahouse, EDM, techno underground, hip-hop và R&B. Dưới đây là 9 club, lounge xếp theo gu nhạc, kèm khu vực, giờ mở cửa và mức chi tham khảo để bạn chọn nhanh.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
@@ -107,7 +107,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 ### Empire Club
 
-[Empire Club](/bar/empire-club/) ở phường Bến Thành, Quận 1, hợp nhóm thích quẩy cùng đám đông. Sân khấu lớn, đèn LED đổi màu, có DJ và dàn dancer, nhạc EDM, hip-hop, house xen remix. Khu VIP trên cao cho tầm nhìn toàn sân khấu, bàn đứng gần DJ cho ai muốn sát sàn.
+[Empire Club](/bar/empire-club/) ở phường Bến Thành, Quận 1, hợp nhóm thích quẩy cùng đám đông. Sân khấu lớn, đèn LED đổi màu, có DJ và dàn dancer, nhạc EDM, hip-hop, house xen remix. [Khu VIP trên cao](/bar-vip-sai-gon/) cho tầm nhìn toàn sân khấu, bàn đứng gần DJ cho ai muốn sát sàn.
 
 ### VOLAR CLUB
 

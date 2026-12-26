@@ -16,7 +16,7 @@ Tất niên năm nay rơi vào khoảng từ cuối tháng 12 đến trước T�
 
 ## Nhóm của bạn hợp kiểu quán nào?
 
-Trả lời ba câu trước: bao nhiêu người, có ăn tối ở quán không, có ai không uống cồn không.
+Trả lời ba câu trước: bao nhiêu người, có ăn tối ở quán không, [có ai không uống cồn](/blog/tat-nien-co-nguoi-khong-uong-ruou/) không.
 
 Sáu đến mười người chỉ muốn ngồi nói chuyện: lounge hoặc cocktail bar là hợp nhất, nhạc vừa phải, ngồi lâu được, bàn đủ cho cả nhóm. Xem thêm [lounge Hà Nội](/lounge-ha-noi/) và [lounge Sài Gòn](/lounge-sai-gon/).
 
@@ -112,7 +112,7 @@ Mùa tất niên nhiều công ty cùng chọn một khung thời gian, nên bà
 
 ## Chuẩn bị trước khi gọi
 
-Chốt số người trước vì nó quyết định loại bàn. Chưa chắc chắn thì cứ nói khoảng dao động, ví dụ 12–15 người, tổng đài sẽ tư vấn. Rồi lấy mức chi ở bảng làm mốc ngân sách mỗi người, và hỏi lại mức chi tối thiểu theo loại bàn.
+[Chốt số người trước](/blog/doi-so-nguoi-dat-ban-bar/) vì nó quyết định loại bàn. Chưa chắc chắn thì cứ nói khoảng dao động, ví dụ 12–15 người, tổng đài sẽ tư vấn. Rồi lấy mức chi ở bảng làm mốc ngân sách mỗi người, và hỏi lại mức chi tối thiểu theo loại bàn.
 
 Tiệc công ty có phát biểu hay trao thưởng thì hỏi quán có màn hình, micro không; có sẵn hay không là tuỳ từng quán. Cần hoá đơn cho công ty cũng hỏi trước khi đến. Thông tin phải gửi quán có ở bài [lấy hoá đơn VAT cho công ty](/blog/hoa-don-vat-di-bar-cong-ty/).
 

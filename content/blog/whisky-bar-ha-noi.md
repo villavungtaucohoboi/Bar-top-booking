@@ -33,7 +33,7 @@ Nguồn (xem lại ngày 25/12/2026): [trang Angelina của khách sạn](https:
 
 ### Angelina, Sofitel Legend Metropole
 
-Mê whisky mà chỉ đi được một nơi, mình chọn Angelina. Hơn 200 loại ở đây trải từ blend thông thường đến single malt lâu năm, lại có hẳn một lounge riêng cho whisky và xì gà. Hội viên còn có tủ riêng để gửi rượu.
+Mê whisky mà chỉ đi được một nơi, mình chọn Angelina. Hơn 200 loại ở đây trải từ blend thông thường đến single malt lâu năm, lại có hẳn một lounge riêng cho whisky và xì gà. Hội viên còn có [tủ riêng để gửi rượu](/blog/gui-ruou-o-bar/).
 
 Quầy bar nằm ở tầng trệt, khu ăn uống ở tầng trên, bên ngoài có hiên. Quầy phục vụ đồ uống 11:00 – 01:00. Từ thứ Ba đến thứ Bảy có DJ chơi 21:30 – 23:30, nên ai cần yên tĩnh để nếm rượu nên đến trước giờ đó.
 

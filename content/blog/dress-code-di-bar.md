@@ -69,7 +69,7 @@ Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục v
 
 ## Lưu ý trước khi đi
 
-1. **Mang CCCD:** club đều chỉ nhận khách từ 18 tuổi, quên giấy tờ dễ bị chặn ở cửa.
+1. **Mang CCCD:** club đều [chỉ nhận khách từ 18 tuổi](/blog/bao-nhieu-tuoi-duoc-vao-bar/), quên giấy tờ dễ bị chặn ở cửa.
 2. **Đêm có DJ khách mời** quy định thường chặt hơn ngày thường.
 3. **Đi nhóm** nên thống nhất trang phục, một người mặc sai cả nhóm phải chờ.
 4. **Đặt bàn VIP** không miễn dress code, bảo vệ vẫn kiểm tra.
