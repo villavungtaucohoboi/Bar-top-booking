@@ -1,9 +1,9 @@
 ---
-title: "Đi bar nào ở Hà Nội? 6 quán theo ba kiểu tối: ngắm, uống, nhảy"
+title: "Top 6 bar Hà Nội đáng thử: sky bar, cocktail bar, club (2026)"
 description: "Top bar Hà Nội theo kiểu đi: Cloud Sky Bar ngắm phố cổ, Workshop14 và The Haflington uống cocktail, ba club để nhảy. Mức chi, giờ mở, đặt bàn không cần cọc."
-keyword: "đi bar nào ở hà nội"
+keyword: "top bar hà nội"
 date: 2026-11-07
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Ly cocktail màu cam trên sân thượng Cloud Sky Bar, phía sau là mái nhà phố cổ Hà Nội"
 tags: [Hà Nội, Top bar, Rooftop, Cocktail bar]
