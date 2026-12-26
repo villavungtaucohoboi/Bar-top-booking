@@ -37,6 +37,14 @@ jobs:
           git commit -m "Build tự động: cập nhật trang"
           git push
           echo "built=1" >> "$GITHUB_OUTPUT"
+      - name: Khôi phục trạng thái IndexNow đã gửi (cache, không commit)
+        # Mỗi URL tối đa 1 lần/ngày. Cache bất biến nên đặt khoá theo từng lần chạy và lấy bản mới nhất; mất cache thì script chạy như chưa gửi gì.
+        if: steps.commit.outputs.built == '1'
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-state-
       - name: Báo Bing, Copilot, ChatGPT, DuckDuckGo (IndexNow)
         # Chỉ chạy khi build vừa tạo commit mới. Chạy cả bản build 0h05 (đăng bài hẹn ngày, gỡ khuyến mãi hết hạn):
         # script chỉ gửi trang đổi nội dung, nên ngày không có gì đổi thì không gửi URL nào.
@@ -56,3 +64,9 @@ jobs:
             # gửi đủ mọi trang đổi nội dung (trước đây bị cắt ở 150 file đầu), chia lô 10.000 URL
             node src/indexnow.mjs --git HEAD~1 HEAD
           fi
+      - name: Lưu trạng thái IndexNow đã gửi
+        if: always() && steps.commit.outputs.built == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-state
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}

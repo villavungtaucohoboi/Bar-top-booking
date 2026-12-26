@@ -4,11 +4,16 @@
 //       node src/indexnow.mjs file1 ...      → gửi các file html đã đổi (đường dẫn trong repo)
 //       thêm --thu                           → chỉ in danh sách URL, không gửi
 // Không cắt bớt: gửi đủ mọi URL, chia lô tối đa 10.000 URL mỗi lần (giới hạn của IndexNow).
-// --git bỏ qua trang chỉ đổi mã ?v= (build nào cũng đổi mã này ở mọi trang) và trang noindex cả trước lẫn sau khi đổi.
+// Từ 27/12/2026: --git chỉ báo trang đổi NỘI DUNG CHÍNH (so chữ ký trong src/seo/lastmod.json, trang không có chữ ký thì so HTML đã bỏ menu,
+// chân trang, khối liên quan, thuộc tính ảnh). Mỗi URL tối đa 1 lần/ngày theo giờ VN; URL đổi tiếp trong ngày được để dành sang ngày sau.
+// Trạng thái "đã gửi" ở tệp INDEXNOW_STATE (mặc định .indexnow-state/state.json, workflow lưu bằng cache của GitHub Actions, không commit).
+// Mất tệp này thì chạy như chưa gửi gì: vẫn an toàn, chỉ có thể gửi lặp một lần.
+// (cũ) --git bỏ qua trang chỉ đổi mã ?v= (build nào cũng đổi mã này ở mọi trang) và trang noindex cả trước lẫn sau khi đổi.
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { ngayVN, doiNoiDung, chonUrl, ghiKetQua } from './indexnow-lib.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/config.json'), 'utf8'));
 const SITE = CFG.siteUrl.replace(/\/$/, '');
@@ -54,18 +59,19 @@ if (args[0] === 'all') {
     .split('\n').filter(Boolean).map(l => l.split('\t')).filter(([, f]) => !BO.test(f));
   const sua = files.filter(([s]) => s === 'M').map(([, f]) => f);
   const cu = readBlobs(sua.map(f => `${a}:${f}`)), moi = readBlobs(sua.map(f => `${b}:${f}`));
-  const ma = s => s.replace(/\?v=[0-9a-z]+/g, '?v=');
+  const lm = c => { try { return JSON.parse(git('show', `${c}:src/seo/lastmod.json`)); } catch { return null; } };
+  const lmA = lm(a), lmB = lm(b);
   let chiMa = 0, noindex = 0;
   const doi = new Map(sua.map((f, k) => [f, [cu[k], moi[k]]]));
   for (const [s, f] of files) {
     if (s === 'M') {
       const [x, y] = doi.get(f);
-      if (ma(x) === ma(y)) { chiMa++; continue; }
+      if (!doiNoiDung(f.replace(/index\.html$/, ''), lmA, lmB, x, y)) { chiMa++; continue; }
       if (NOINDEX.test(x) && NOINDEX.test(y)) { noindex++; continue; }
     } else if (s === 'A' && NOINDEX.test(readBlobs([`${b}:${f}`])[0] || '')) { noindex++; continue; }
     urls.push(toUrl(f));   // trang xoá (D) vẫn gửi để công cụ tìm kiếm biết trang đã bỏ
   }
-  console.log(`IndexNow ${a}..${b}: ${files.length} file html đổi, ${chiMa} chỉ đổi mã ?v=, ${noindex} trang noindex, còn ${urls.length} trang đổi nội dung.`);
+  console.log(`IndexNow ${a}..${b}: ${files.length} file html đổi, ${chiMa} không đổi nội dung chính, ${noindex} trang noindex, còn ${urls.length} trang đổi nội dung.`);
 } else {
   for (const f of args) {
     if (!/\.html$/.test(f) || BO.test(f.replace(/^\.\//, ''))) continue;
@@ -73,11 +79,22 @@ if (args[0] === 'all') {
   }
 }
 urls = [...new Set(urls)].filter(u => !/\/(quan-ly|viet-bai|mau-bia)\//.test(u));
-if (!urls.length) { console.log('Không có URL cần gửi.'); process.exit(0); }
-if (THU) { console.log(urls.join('\n')); console.log(`(--thu) ${urls.length} URL, chưa gửi.`); process.exit(0); }
+// Không thoát sớm khi urls rỗng: URL để dành từ ngày trước (state.pending) vẫn phải được xét và gửi.
+
+// Giới hạn 1 lần/ngày/URL + để dành. State đọc ở đây; --thu không ghi gì.
+const STATE_FILE = process.env.INDEXNOW_STATE || path.join(ROOT, '.indexnow-state/state.json');
+let state = { sent: {}, pending: [] };
+try { state = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch { /* chưa có hoặc mất cache: chạy như mới */ }
+const homNay = ngayVN();
+const { gui, giu } = chonUrl(urls, state, homNay);
+if (THU) { console.log(gui.join('\n')); console.log(`(--thu) ${gui.length} URL sẽ gửi, ${giu.length} để dành sang ngày sau, chưa gửi.`); process.exit(0); }
+if (!gui.length && !giu.length) { console.log('Không có URL cần gửi.'); process.exit(0); }
+if (!gui.length) { console.log(`IndexNow: ${giu.length} URL đã gửi hôm nay, để dành sang ngày sau.`);
+  fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true }); fs.writeFileSync(STATE_FILE, JSON.stringify(ghiKetQua(state, giu, [], homNay))); process.exit(0); }
+urls = gui;
 
 const host = new URL(SITE).host;
-let loi = 0;
+let loi = 0; const daGui = [];
 for (let i = 0; i < urls.length; i += LO) {
   const lo = urls.slice(i, i + LO);
   let st = 0;
@@ -93,7 +110,10 @@ for (let i = 0; i < urls.length; i += LO) {
     if (st !== 429 && st < 500 && st !== 0) break;
   }
   console.log(`IndexNow: lô ${i / LO + 1}: gửi ${lo.length} URL → HTTP ${st}`);
-  if (st !== 200 && st !== 202) loi++;
+  if (st !== 200 && st !== 202) loi++; else daGui.push(...lo);
 }
+fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true });
+fs.writeFileSync(STATE_FILE, JSON.stringify(ghiKetQua(state, [...urls, ...giu], daGui, homNay)));
+console.log(`IndexNow: để dành ${giu.length} URL đã gửi hôm nay.`);
 console.log(`IndexNow: tổng ${urls.length} URL, ${loi ? loi + ' lô lỗi' : 'không lô nào lỗi'}.`);
 process.exit(loi ? 1 : 0);
