@@ -79,7 +79,7 @@ if (args[0] === 'all') {
   }
 }
 urls = [...new Set(urls)].filter(u => !/\/(quan-ly|viet-bai|mau-bia)\//.test(u));
-if (!urls.length) { console.log('Không có URL cần gửi.'); process.exit(0); }
+// Không thoát sớm khi urls rỗng: URL để dành từ ngày trước (state.pending) vẫn phải được xét và gửi.
 
 // Giới hạn 1 lần/ngày/URL + để dành. State đọc ở đây; --thu không ghi gì.
 const STATE_FILE = process.env.INDEXNOW_STATE || path.join(ROOT, '.indexnow-state/state.json');
@@ -88,6 +88,7 @@ try { state = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch { /* chư
 const homNay = ngayVN();
 const { gui, giu } = chonUrl(urls, state, homNay);
 if (THU) { console.log(gui.join('\n')); console.log(`(--thu) ${gui.length} URL sẽ gửi, ${giu.length} để dành sang ngày sau, chưa gửi.`); process.exit(0); }
+if (!gui.length && !giu.length) { console.log('Không có URL cần gửi.'); process.exit(0); }
 if (!gui.length) { console.log(`IndexNow: ${giu.length} URL đã gửi hôm nay, để dành sang ngày sau.`);
   fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true }); fs.writeFileSync(STATE_FILE, JSON.stringify(ghiKetQua(state, giu, [], homNay))); process.exit(0); }
 urls = gui;

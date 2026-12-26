@@ -43,7 +43,7 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .indexnow-state
-          key: indexnow-state-${{ github.run_id }}
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: indexnow-state-
       - name: Báo Bing, Copilot, ChatGPT, DuckDuckGo (IndexNow)
         # Chỉ chạy khi build vừa tạo commit mới. Chạy cả bản build 0h05 (đăng bài hẹn ngày, gỡ khuyến mãi hết hạn):
@@ -69,4 +69,4 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .indexnow-state
-          key: indexnow-state-${{ github.run_id }}
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}

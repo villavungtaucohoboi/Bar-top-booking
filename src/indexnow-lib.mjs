@@ -3,13 +3,20 @@
 /* Ngày theo giờ Việt Nam (UTC+7), dạng YYYY-MM-DD. */
 export const ngayVN = (d = new Date()) => new Date(d.getTime() + 7 * 3600 * 1000).toISOString().slice(0, 10);
 
+/* Tiêu đề (H2) của khối "liên quan / điều hướng chéo" trong <section class="sec">, lấy từ HTML dựng thật (src/build.mjs):
+   trang quán: "Bar khác ở X", "Quán đang mở ở X" (id quan-gan-do), "Cẩm nang đi bar"; bài viết: "Bar được nhắc trong bài", "Bài viết liên quan";
+   trang thành phố/khu vực/loại hình: "Cẩm nang liên quan", "Cẩm nang đi bar", "Bar ở thành phố khác", "Khu vực và loại hình khác ở X",
+   "Loại hình khác ở X", "Nhu cầu khác ở X"; trang karaoke: "Karaoke gần đây".
+   KHÔNG lọc danh sách quán chính của trang (vd "N bar X nổi bật", "So sánh nhanh…", "Tìm bar X theo loại hình"). */
+export const KHOI_LIEN_QUAN = /^\s*(Bar khác ở|Quán đang mở ở|Cẩm nang đi bar|Cẩm nang liên quan|Bar ở thành phố khác|Khu vực và loại hình khác ở|Loại hình khác ở|Nhu cầu khác ở|Karaoke gần đây|Bar được nhắc trong bài|Bài viết liên quan)(\s|$)/;
+
 /* Chuẩn hoá HTML để so "nội dung chính": bỏ mã ?v=, menu, chân trang, khối liên quan, thuộc tính ảnh, khoảng trắng.
    Chỉ dùng cho trang không có chữ ký trong src/seo/lastmod.json (bài viết...). */
 export function noiDungChinh(h) {
   return String(h || '')
     .replace(/\?v=[0-9a-z]+/g, '?v=')
     .replace(/<(header|footer|nav)\b[\s\S]*?<\/\1>/gi, '')
-    .replace(/<(section|div|aside)\b[^>]*class="[^"]*\b(related|lienquan|more-posts|morebars|others)\b[^"]*"[\s\S]*?<\/\1>/gi, '')
+    .replace(/<section class="sec"[^>]*>(?:(?!<\/section>)[\s\S])*<\/section>/g, s => KHOI_LIEN_QUAN.test((s.match(/<h2[^>]*>([\s\S]*?)<\/h2>/) || [])[1] || '') ? '' : s)
     .replace(/\s(srcset|sizes|loading|decoding|fetchpriority|width|height)="[^"]*"/gi, '')
     .replace(/<link\b[^>]*>/gi, '')
     .replace(/\s+/g, ' ').trim();
