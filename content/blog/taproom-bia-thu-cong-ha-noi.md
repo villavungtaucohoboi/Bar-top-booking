@@ -3,7 +3,7 @@ title: "Taproom bia thủ công Hà Nội: chọn theo vòi, đồ ăn, chỗ ng
 description: "Taproom bia thủ công Hà Nội nên chọn thế nào: so Standing Bar và Turtle Lake theo dàn vòi, đồ ăn, cỡ nhóm, mức chi, kèm hai quán có bán bia thủ công."
 keyword: "taproom bia thủ công hà nội"
 date: 2026-12-28
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp
 coverAlt: "Dãy vòi bia và bảng menu bia trên tường gạch men trắng ở quầy Standing Bar, Ba Đình, Hà Nội, TopChill"
 tags: [Bia thủ công, Pub, Taproom]
@@ -26,7 +26,7 @@ Chỗ ngồi ở đây chia hai kiểu. Tầng quầy có vài bàn đứng, h�
 
 ## Đi đông, muốn ngồi lâu và ăn luôn thì sao?
 
-Vậy thì [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) hợp hơn. Đây là brewpub bán bia tự nấu, dòng chính là IPA, pale ale, stout và lager. Đồ ăn nghiêng về món Âu Mỹ như cánh gà nhiều vị, burger và khoai tây chiên tỏi, đủ cho cả bàn đông ăn tối luôn tại chỗ. Nếu nhóm bạn từ sáu người trở lên thì mình nghiêng về quán này, vì Standing Bar chỉ có vài bàn đứng với ban công.
+Nhóm đông muốn ngồi lâu và ăn luôn thì [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) hợp hơn. Đây là brewpub bán bia tự nấu, dòng chính là IPA, pale ale, stout và lager. Đồ ăn nghiêng về món Âu Mỹ như cánh gà nhiều vị, burger và khoai tây chiên tỏi, đủ cho cả bàn đông ăn tối luôn tại chỗ. Nếu nhóm bạn từ sáu người trở lên thì mình nghiêng về quán này, vì Standing Bar chỉ có vài bàn đứng với ban công.
 
 Mỗi người khoảng 350.000–650.000đ. Cả hai mức chi này là ước tính của TopChill, chưa phải bảng giá của quán. Turtle Lake vẫn ở Tây Hồ nhưng đã dời sang chỗ mới, mở 11:00 – 00:00. Trước khi đi, bạn gọi 0838 000 222 để hỏi đường và chỗ ngồi cho nhóm mình.
 

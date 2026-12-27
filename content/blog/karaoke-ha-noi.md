@@ -28,7 +28,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 
 ### Karaoke Level Hà Đông
 
-[Karaoke Level](/karaoke/karaoke-level-ha-dong/) nằm ở quận Hà Đông. Giá phòng ở đây tính theo số người và khung giờ, bạn gọi tổng đài để được báo đúng buổi mình đi.
+[Karaoke Level](/karaoke/karaoke-level-ha-dong/) nằm ở quận Hà Đông. Bạn gọi tổng đài để được báo giá phòng theo số người và khung giờ.
 
 ### Karaoke London Phú Lương (Hà Đông)
 
@@ -70,7 +70,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 
 ### Karaoke Las Vegas
 
-[Las Vegas](/karaoke/karaoke-las-vegas/) ở Cầu Giấy có 16 phòng rộng, phòng lớn chứa đến 50 người. Quán chưa có giá phòng được xác nhận, nên bạn gọi hỏi trước.
+[Las Vegas](/karaoke/karaoke-las-vegas/) ở Cầu Giấy có 16 phòng rộng, sức chứa đến 50 người. Quán chưa có giá phòng được xác nhận, nên bạn gọi hỏi trước.
 
 ### Karaoke Point 33 Nguyễn Khang
 
@@ -85,7 +85,7 @@ Nhóm ở phía tây thành phố còn mấy lựa chọn nữa. Bạn nên gọ
 - [Karaoke Babylon](/karaoke/karaoke-babylon/): quán ở phường Trung Hòa, Cầu Giấy, có cả phòng nhỏ lẫn phòng VIP.
 - [Karaoke Hoàng Gia (Karaoke Royal)](/karaoke/karaoke-hoang-gia-karaoke-royal/): quán ở phường Trung Hòa, Cầu Giấy, có 15 phòng kiểu minibar, chứa tới 50 người nên hợp tiệc công ty.
 - [Karaoke KTV Trung Kính](/karaoke/karaoke-ktv-trung-kinh/): quán ở phường Yên Hòa, Cầu Giấy, phòng rộng nên hợp nhóm đông. Quán không công bố giá, bạn phải gọi hỏi.
-- [Sunny Royal Karaoke](/karaoke/sunny-royal-karaoke-xa-dan/): quán ở Đống Đa. Sunny Royal thông báo hệ thống chỉ có hai cơ sở ở Hà Nội là Xã Đàn và Lê Văn Linh, nên bạn kiểm đúng cơ sở trước khi đặt.
+- [Sunny Royal Karaoke](/karaoke/sunny-royal-karaoke-xa-dan/): quán ở Đống Đa. Sunny Royal thông báo hệ thống chỉ có hai cơ sở ở Hà Nội là Xã Đàn và Lê Văn Linh, nên nhóm kiểm đúng cơ sở trước khi đặt.
 - [Karaoke Monaco Mỹ Đình](/karaoke/karaoke-monaco-my-dinh/): quán ở phường Mỹ Đình, Nam Từ Liêm. Giá quán công bố trong bài đăng 06/06/2025 là 488.000–688.000đ/giờ, nên bạn hỏi lại giá hiện tại trước khi đặt.
 
 ## So sánh nhanh
@@ -100,7 +100,7 @@ Nhóm ở phía tây thành phố còn mấy lựa chọn nữa. Bạn nên gọ
 | Kenz Club | Cầu Giấy | ~20 phòng VIP, phòng 50+ người |
 | Golden Crown | Đống Đa | 16 phòng, có sân khấu |
 | Vương Miện | Cầu Giấy | 12 phòng, 350–600k/giờ |
-| Las Vegas | Cầu Giấy | 16 phòng, phòng đến 50 người |
+| Las Vegas | Cầu Giấy | 16 phòng, sức chứa đến 50 người |
 | Point 33 | Cầu Giấy | Phòng đến 40 người, 100–200k/giờ |
 
 Giá trong bảng là giá tham khảo, quán đổi theo khung giờ, ngày cuối tuần và loại phòng. Bạn gọi tổng đài trước khi đến để biết giá chính xác.

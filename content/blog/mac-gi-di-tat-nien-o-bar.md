@@ -33,13 +33,13 @@ Quán không có tên ở đây chưa chắc là không có quy định, nên b�
 
 ## Smart casual là mặc thế nào?
 
-Smart casual nằm giữa đồ đi làm và đồ đi chơi. Với nam, đó là sơ mi hoặc polo, quần tây hay jeans tối màu, giày da hoặc sneaker sạch. Với nữ, đó là đầm hoặc váy gọn, hay áo kiểu với quần dài, giày kín mũi hoặc sandal có quai. Đây là gợi ý của mình, không phải luật.
+Smart casual nằm giữa đồ đi làm và đồ đi chơi. Với nam, đó là sơ mi hoặc polo, quần tây hay jeans tối màu, giày da hoặc sneaker sạch. Với nữ, đó là đầm hoặc váy gọn, hay áo kiểu với quần dài, giày kín mũi hoặc sandal có quai. Những gợi ý này là của mình, không phải luật.
 
 Nếu bạn đi thẳng từ văn phòng sang, hãy để laptop và túi lỉnh kỉnh lại công ty, rồi đổi sang đôi sneaker sạch cho nhẹ người. Cả nhóm có thể hẹn nhau một tông chủ đạo, ví dụ tông tối, để không ai lạc quẻ. Tuy vậy bạn đừng ép đồng nghiệp mặc theo mình, vì ai thấy không tiện cứ chọn kiểu của họ, miễn nằm trong quy định của quán.
 
 ## Quán kiểu nào, mặc kiểu đó
 
-Rooftop và lounge khách sạn như Top of Hanoi, 2 Lam Son nên ăn mặc chỉn chu hơn một chút, như sơ mi, đầm, giày kín, vì không gian và khách quanh mình nghiêng về lịch sự. Cocktail bar và speakeasy nhẹ nhàng hơn nên smart casual là đủ, nhưng bạn vẫn nên hỏi từng quán. Top of Hanoi là bar ngoài trời, nên bạn nhớ mang thêm áo khoác.
+Rooftop và lounge khách sạn như Top of Hanoi, 2 Lam Son nên ăn mặc chỉn chu hơn một chút, như sơ mi, đầm, giày kín, vì không gian và khách quanh bạn nghiêng về lịch sự. Cocktail bar và speakeasy nhẹ nhàng hơn nên smart casual là đủ, nhưng bạn vẫn nên hỏi từng quán. Top of Hanoi là bar ngoài trời, nên bạn nhớ mang thêm áo khoác.
 
 ![Đám đông nhảy dưới quả cầu disco ở Fetti Social Club, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
 *Đám đông nhảy dưới quả cầu disco ở Fetti Social Club, Quận 1.*

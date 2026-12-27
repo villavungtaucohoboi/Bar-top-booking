@@ -10,7 +10,7 @@ tags: [An toàn, Đi nhóm, Uống có trách nhiệm]
 bars: []
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Giữ đồ uống an toàn ở bar gói trong ba việc: bạn giữ ly trong tầm mắt, không uống ly đã bị bỏ lại, và không đổi ly với người lạ. Nếu ai say nhanh bất thường, chóng mặt hoặc buồn ngủ đột ngột, cả nhóm nên dừng uống, báo nhân viên quán và không để người đó ở một mình. Khi người đó khó thở, co giật hoặc gọi không tỉnh, bạn gọi cấp cứu 115 ngay.
+> **Trả lời nhanh:** Giữ đồ uống an toàn ở bar gói trong ba việc: bạn giữ ly trong tầm mắt, không uống ly đã bị bỏ lại, và không đổi ly với người lạ. Nếu ai say nhanh bất thường, chóng mặt hoặc buồn ngủ đột ngột, cả nhóm dừng uống, báo nhân viên quán và không để người đó ở một mình. Khi người đó khó thở, co giật hoặc gọi không tỉnh, bạn gọi cấp cứu 115 ngay.
 
 Mấy thói quen dưới đây giúp bạn đi chơi yên tâm hơn, chứ mình không muốn dọa ai. Nếu có chuyện bất thường thì lỗi thuộc về người gây ra, không bao giờ thuộc về người bị hại. Nội dung dành cho người từ 18 tuổi trở lên. Phần dấu hiệu và cách xử trí dựa trên hướng dẫn của cơ quan y tế Anh.
 
@@ -18,14 +18,14 @@ Mấy thói quen dưới đây giúp bạn đi chơi yên tâm hơn, chứ mình
 
 Theo một bệnh viện thuộc hệ thống NHS của Anh, vài thói quen giúp giảm nguy cơ ([NHS Gloucestershire Hospitals: Spiking](https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/spiking/)).
 
-Bạn nên cầm ly trên tay. Nếu phải đặt xuống thì chọn chỗ trong tầm mắt, tránh lối đông người qua lại. Khi đi vệ sinh, bạn mang ly theo hoặc nhờ bạn thân giữ giúp. Ly nào đã bị bỏ đó mà không ai trông thì bạn đừng uống nữa, cứ gọi ly mới. Cả nhóm cũng nên để ý ly cho nhau, nhất là lúc một người đi lấy đồ. Mỗi người dùng một ly riêng, không chia, không đổi và không uống phần thừa của người khác. Khi người mình không tin mời đồ uống, bạn cứ cảm ơn rồi từ chối, hoặc tự ra quầy gọi. Bạn cũng nên uống vừa phải và ở gần bạn bè.
+Bạn nên cầm ly trên tay. Nếu phải đặt xuống thì chọn chỗ trong tầm mắt, tránh lối đông người qua lại. Khi đi vệ sinh, bạn mang ly theo hoặc nhờ bạn thân giữ giúp. Ly nào đã bị bỏ đó mà không ai trông thì đừng uống nữa, cứ gọi ly mới. Cả nhóm cũng nên để ý ly cho nhau, nhất là lúc một người đi lấy đồ. Mỗi người dùng một ly riêng, không chia, không đổi và không uống phần thừa của người khác. Khi người mình không tin mời đồ uống, bạn cứ cảm ơn rồi từ chối, hoặc tự ra quầy gọi. Uống vừa phải và ở gần bạn bè cũng nằm trong lời khuyên này.
 
 ![Quầy bar gỗ dài với hàng ghế da và kệ rượu cao, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp)
 *Ảnh minh họa không gian quầy bar, không liên quan đến sự việc nào.*
 
 ## Dấu hiệu nào cần chú ý?
 
-Theo nguồn trên, người bị bỏ thêm thứ gì đó vào đồ uống thường trông giống người say rượu, và biểu hiện mỗi người một khác. Dấu hiệu có thể gồm say đột ngột, chóng mặt, mệt mỏi, khó đi lại, buồn nôn hoặc nôn, nhìn mờ, lú lẫn, quên những việc vừa xảy ra. Vì giống say rượu nên rất khó tự phân biệt, và bạn **không cần chắc chắn** mới hành động. Chỉ cần nghi ngờ là đủ để dừng lại và nhờ giúp.
+Theo tài liệu của NHS, người bị bỏ thêm thứ gì đó vào đồ uống thường trông giống người say rượu, và biểu hiện mỗi người một khác. Dấu hiệu có thể gồm say đột ngột, chóng mặt, mệt mỏi, khó đi lại, buồn nôn hoặc nôn, nhìn mờ, lú lẫn, quên những việc vừa xảy ra. Vì giống say rượu nên rất khó tự phân biệt, và bạn **không cần chắc chắn** mới hành động. Chỉ cần nghi ngờ là đủ để dừng lại và nhờ giúp.
 
 Dịch vụ Cứu thương London ([London Ambulance Service](https://www.londonambulance.nhs.uk/2026/12/23/london-paramedic-warns-what-to-do-if-you-think-a-friends-drink-has-been-spiked/)) nêu thêm các dấu hiệu nặng: khó thở, co giật, mất ý thức.
 
@@ -33,7 +33,7 @@ Dịch vụ Cứu thương London ([London Ambulance Service](https://www.london
 
 Khi nghi có chuyện, bạn và người đi cùng làm lần lượt các bước dưới đây, được tổng hợp từ hai nguồn trên.
 
-1. **Dừng uống.** Người đó không nên uống thêm rượu bia.
+1. **Dừng uống.** Cả nhóm không cho người đó uống thêm rượu bia.
 2. **Không để họ một mình.** Theo nhân viên cứu thương, đây là việc quan trọng nhất.
 3. **Báo nhân viên quán** hoặc quản lý.
 4. **Đưa họ đến chỗ an toàn cùng người đáng tin.** Nếu không có ai đi cùng, bạn nhờ quán gọi người thân đến đón.
@@ -50,7 +50,7 @@ Nếu họ khó thở, co giật, hoặc gọi mà không đáp lại, bạn g�
 
 ## Cả nhóm giữ an toàn cho nhau
 
-Nhóm bạn nên chọn một người không uống làm "người tỉnh". Người này để mắt đến cả nhóm, nhớ ai đi cùng ai và gọi xe cuối buổi. Cả nhóm hẹn trước một tín hiệu, như vỗ vai hoặc câu "ra ngoài chút". Mọi người không tách nhau, đi vệ sinh theo cặp, và không để ai đi lẻ trong quán đông. Bạn cũng nên gửi vị trí cho một người thân ngoài nhóm. Nếu nhóm cần chỗ gần lối ra hoặc dễ nhìn thấy nhau, bạn nói rõ điều đó lúc đặt bàn.
+Nhóm bạn nên chọn một người không uống làm "người tỉnh". Người tỉnh này để mắt đến cả nhóm, nhớ ai đi cùng ai và gọi xe cuối buổi. Cả nhóm hẹn trước một tín hiệu, như vỗ vai hoặc câu "ra ngoài chút". Mọi người không tách nhau, đi vệ sinh theo cặp, và không để ai đi lẻ trong quán đông. Bạn cũng nên gửi vị trí cho một người thân ngoài nhóm. Nếu nhóm cần chỗ gần lối ra hoặc dễ nhìn thấy nhau, bạn nói rõ điều đó lúc đặt bàn.
 
 Đọc thêm [ghép bàn đi bar](/blog/ghep-ban-di-bar/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
 
@@ -59,7 +59,7 @@ Nhóm bạn nên chọn một người không uống làm "người tỉnh". Ng�
 
 ## Về nhà an toàn
 
-Trước khi rời quán, cả nhóm chốt cách về cho từng người. Người đã uống thì không lái xe, mà đặt xe công nghệ hoặc nhờ người không uống đưa về, rồi nhắn nhau khi tới nơi. Ai say hơn bình thường thì không nên về một mình.
+Trước khi rời quán, cả nhóm chốt cách về cho từng người. Người đã uống thì không lái xe, mà đặt xe công nghệ hoặc nhờ người không uống đưa về, rồi nhắn nhau khi tới nơi. Ai say hơn bình thường thì không để về một mình.
 
 :::cta
 Đặt bàn và dặn trước nhu cầu của nhóm
@@ -92,4 +92,4 @@ Bạn đừng uống tiếp và báo nhân viên quán ngay. Theo tài liệu c�
 
 ### Ai chịu trách nhiệm nếu có chuyện xảy ra?
 
-Người gây ra hành vi đó chịu trách nhiệm. Người bị hại không có lỗi, dù đã uống bao nhiêu.
+Người bỏ thêm thứ gì vào đồ uống của người khác là người chịu trách nhiệm. Người bị hại không có lỗi, dù đã uống bao nhiêu.

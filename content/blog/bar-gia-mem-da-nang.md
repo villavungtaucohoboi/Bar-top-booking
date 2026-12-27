@@ -3,7 +3,7 @@ title: "Bar giá mềm Đà Nẵng: 6 quán xếp theo mức chi tham khảo"
 description: "Bar giá mềm Đà Nẵng: 6 quán xếp theo mức chi tham khảo mỗi người, quán nào có giờ xác nhận, ví dụ tự tính và cách đi mà không vượt ngân sách."
 keyword: "bar giá mềm đà nẵng"
 date: 2026-12-28
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-05-topchill.webp
 coverAlt: "Sân thượng Sky36 lúc chiều muộn với dãy bàn đặt nến nhìn ra thành phố và núi, Hải Châu, Đà Nẵng, TopChill"
 tags: [Giá bar, Ngân sách, Đà Nẵng]
@@ -28,7 +28,7 @@ Mình nói rõ trước để bạn khỏi hiểu nhầm: sáu quán này không
 | [Vive Océane Beach Club](/bar/vive-oceane-beach-club/) | Beach club | 350.000–650.000đ | 11:00–23:00 |
 | [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-da-nang/) | Rooftop có hồ bơi | 350.000–850.000đ | 16:30–00:00 |
 
-Mình xếp bảng từ mức thấp lên cao. Mức thấp của sáu quán gần như bằng nhau, 300.000đ hoặc 350.000đ, nên chỗ khác nhau thật sự nằm ở mức trần, từ 650.000đ ở Vive Océane đến 900.000đ ở Vấn và United. Vì vậy, muốn giữ chặt ngân sách thì bạn nhìn mức trần chứ đừng nhìn mức thấp. Sky36 thường mở 18:00–02:00 nên bạn gọi hỏi lại cho chắc, còn giờ của United chưa chắc, bạn gọi 0838 000 222 hỏi trước khi đi.
+Bảng xếp từ mức thấp lên cao. Mức thấp của sáu quán gần như bằng nhau, 300.000đ hoặc 350.000đ, nên chỗ khác nhau thật sự nằm ở mức trần, từ 650.000đ ở Vive Océane đến 900.000đ ở Vấn và United. Vì vậy, muốn giữ chặt ngân sách thì bạn nhìn mức trần chứ đừng nhìn mức thấp. Sky36 thường mở 18:00–02:00 nên bạn gọi hỏi lại cho chắc, còn giờ của United chưa chắc, bạn gọi 0838 000 222 hỏi trước khi đi.
 
 ![Sân thượng Sky36 nhìn từ trên cao lúc hoàng hôn, quầy bar bo cong sáng đèn vàng cam giữa các dãy bàn, Hải Châu, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sky36: quầy bar bo cong giữa sân thượng, nhìn ra thành phố lúc trời tối dần.*

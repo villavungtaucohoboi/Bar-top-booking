@@ -65,7 +65,7 @@ Nếu công ty muốn tách phần ăn với phần hát, bạn đọc thêm [t�
 
 ## Gợi ý xếp một buổi tối
 
-Cả nhóm nên đến sớm 10–15 phút để nhận phòng và chọn chỗ ngồi. Bạn gọi đồ ăn nhẹ trước rồi mới tới đồ uống, cho đỡ cồn cào. Nhóm chia lượt hát theo bàn hoặc theo phòng ban, kẻo một người cầm micro cả tối. Theo [Nghị định 54/2019/NĐ-CP](https://luatvietnam.vn/thuong-mai/nghi-dinh-54-2019-nd-cp-ve-kinh-doanh-dich-vu-karaoke-174772-d1.html), quán karaoke phải nghỉ từ 0 giờ đến 8 giờ sáng, nên nhóm hẹn sớm sẽ hát được lâu hơn. Một người trong nhóm nên nhận việc nhắc giờ, và hỏi quán giờ đóng cửa để cả nhóm biết còn bao lâu. Cuối buổi, nhóm chừa 15 phút để thanh toán và gọi xe.
+Cả nhóm nên đến sớm 10–15 phút để nhận phòng và chọn chỗ ngồi. Bạn gọi đồ ăn nhẹ trước rồi mới tới đồ uống, cho đỡ cồn cào. Nhóm chia lượt hát theo bàn hoặc theo phòng ban, kẻo một người cầm micro cả tối. Theo [Nghị định 54/2019/NĐ-CP](https://luatvietnam.vn/thuong-mai/nghi-dinh-54-2019-nd-cp-ve-kinh-doanh-dich-vu-karaoke-174772-d1.html), quán karaoke phải nghỉ từ 0 giờ đến 8 giờ sáng, nên bạn hẹn cả nhóm đến sớm. Một người trong nhóm nên nhận việc nhắc giờ, và hỏi quán giờ đóng cửa để cả nhóm biết còn bao lâu. Cuối buổi, nhóm chừa 15 phút để thanh toán và gọi xe.
 
 :::cta
 Giữ phòng karaoke cho tất niên
