@@ -54,7 +54,7 @@ Thành phố còn định bắn tầm thấp "tại một số địa điểm ph
 
 ## Hỏi quán những gì trước khi đặt?
 
-Nhắn tin mà hỏi, để có chữ đối chiếu về sau. Sáu câu này là đủ:
+Bạn nên nhắn tin hỏi quán để có chữ đối chiếu về sau; sáu câu này là đủ:
 
 1. Bàn của mình quay về hướng nào, có bị toà nhà hay mái che chắn không?
 2. Từ đó thấy điểm bắn nào của thành phố, hay chỉ thấy pháo hoa ở xa?
@@ -88,9 +88,9 @@ Khu vực, nhạc và giờ của từng quán (có cả Banana Mama) xem ở [r
 
 ## Đặt xong còn phải lo gì?
 
-Đợi quán xác nhận đã, vì gửi yêu cầu thôi chưa phải là có bàn. Trong lúc chờ, chốt người đi, giờ đến và một quán dự phòng. Tiền vé, tiền bàn xem ở [giá đi bar đêm 31/12](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), chuyện quần áo có bài [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/).
+Bạn nên đợi quán xác nhận, vì gửi yêu cầu thôi chưa phải là có bàn. Trong lúc chờ, cả nhóm nên chốt người đi, giờ đến và một quán dự phòng. Tiền vé, tiền bàn xem ở [giá đi bar đêm 31/12](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), chuyện quần áo có bài [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/).
 
-Phố đi bộ Nguyễn Huệ có đếm ngược từ 28 đến 31/12, nên gần nửa đêm khu trung tâm có thể rất đông. Đi sớm một chút, và bàn trước [về bằng gì](/blog/dem-31-12-ve-bang-gi/) khi chưa ai uống. Uống có trách nhiệm, đã uống rượu bia thì không lái xe.
+Phố đi bộ Nguyễn Huệ có đếm ngược từ 28 đến 31/12, nên gần nửa đêm khu trung tâm có thể rất đông. Cả nhóm nên đi sớm một chút và bàn trước [về bằng gì](/blog/dem-31-12-ve-bang-gi/) khi chưa ai uống. Bạn nhớ uống có trách nhiệm; người đã uống rượu bia không được lái xe.
 
 ## Câu hỏi thường gặp
 

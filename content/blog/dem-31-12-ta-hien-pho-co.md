@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược bên hồ Hoàn Kiếm, dự kiến từ 20 giờ, còn đường cấm thì tới 27/12 chưa công bố, sáng 31/12 bạn xem lại tin.
 
-Muốn đêm 31/12 ở Tạ Hiện không biến thành buổi đứng chờ thì quyết trước ba việc: vào lúc nào, ngồi đâu, về bằng gì. Chương trình từng quán xem ở [countdown Hà Nội](/blog/countdown-ha-noi/). Nội dung dành cho người từ 18 tuổi trở lên.
+Ai muốn đêm 31/12 ở Tạ Hiện không biến thành buổi đứng chờ cần quyết trước ba việc: vào lúc nào, ngồi đâu, về bằng gì. Chương trình từng quán xem ở [countdown Hà Nội](/blog/countdown-ha-noi/). Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Năm ngoái phố cổ đêm 31/12 ra sao?
 
@@ -28,7 +28,7 @@ Theo [VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-ch
 
 ## Vào phố cổ lúc nào cho đỡ vất vả?
 
-Cứ theo năm ngoái mà tính thì tốt nhất là gửi xe hoặc xuống xe trước 17 giờ, muộn lắm cũng phải trước 18 giờ. Nhận bàn rồi ăn tối luôn trong khoảng 17–19 giờ, lúc quán còn thoáng. Xong thì ngồi yên đó, đừng tính chuyện ghé quán khác nữa.
+Cứ theo năm ngoái mà tính thì tốt nhất là gửi xe hoặc xuống xe trước 17 giờ, muộn lắm cũng phải trước 18 giờ. Cả nhóm nên nhận bàn rồi ăn tối luôn trong khoảng 17–19 giờ, lúc quán còn thoáng; sau đó thì ngồi yên đó, đừng tính chuyện ghé quán khác nữa.
 
 ## Ngồi ở đâu?
 
@@ -48,7 +48,7 @@ Ngồi vỉa hè quanh Tạ Hiện thì được cái không khí, nhưng mình 
 
 ### Muốn ngồi nói chuyện cho dễ
 
-Đi 2–4 người thì chọn mấy cocktail bar nhỏ trong ngõ, và vì đêm này đông nên đặt bàn từ sớm. Cocktail pha từ nguyên liệu Việt thì có [Nê Cocktail Bar](/bar/ne-cocktail-bar/), trong đó có cả ly tên Phở, mỗi người cỡ 300.000đ – 800.000đ. [Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) nằm sau một phòng trưng bày nhỏ, ngồi sofa da, tầm 300.000đ – 700.000đ. [Polite & Co](/bar/polite-va-co/) làm cocktail cổ điển, 400.000đ – 1.100.000đ, nhỉnh hơn hai quán trên một chút; muốn ngồi quầy thì đặt trước.
+Nhóm 2–4 người nên chọn mấy cocktail bar nhỏ trong ngõ và đặt bàn từ sớm vì đêm này đông. Cocktail pha từ nguyên liệu Việt thì có [Nê Cocktail Bar](/bar/ne-cocktail-bar/), trong đó có cả ly tên Phở, mỗi người cỡ 300.000đ – 800.000đ. [Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) nằm sau một phòng trưng bày nhỏ, ngồi sofa da, tầm 300.000đ – 700.000đ. [Polite & Co](/bar/polite-va-co/) làm cocktail cổ điển, 400.000đ – 1.100.000đ, nhỉnh hơn hai quán trên một chút; muốn ngồi quầy thì đặt trước.
 
 ### Muốn nghe nhạc
 
@@ -82,7 +82,7 @@ Giữ bàn đêm 31/12 ở phố cổ
 Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi giúp quán còn bàn không, chỗ gửi xe và điểm đón về, không cần cọc.
 :::
 
-Uống có trách nhiệm, không lái xe sau khi uống.
+Bạn nhớ uống có trách nhiệm; người đã uống không được lái xe.
 
 ## Câu hỏi thường gặp
 

@@ -63,7 +63,7 @@ Phu Quoc Pulse là trang tổng hợp lịch, chép lại bài đăng của quá
 
 ## Chọn quán theo nhu cầu
 
-Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị trấn Dương Đông, và Sunset Town ở An Thới phía Nam. Chọn quán gần chỗ ở cho dễ về sau khi uống.
+Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị trấn Dương Đông, và Sunset Town ở An Thới phía Nam. Bạn nên chọn quán gần chỗ ở cho dễ về sau khi uống.
 
 ### Rooftop ngắm hoàng hôn
 
@@ -101,7 +101,7 @@ Xem thêm [pub Phú Quốc](/pub-phu-quoc/).
 
 ## Nên chọn kiểu nào?
 
-Đi đôi, muốn ngồi ngắm trời tối, hợp với INK 360 hoặc Chuồn Chuồn, nhưng hỏi giờ đóng cửa trước. Nhóm bạn thích sân vườn và bi-a nên đến Luna Bar, cũng hỏi giờ đóng cửa. Gia đình có người lớn đi cùng hợp với Happy Bear, vì có khu vui chơi trẻ em. Trẻ em không uống rượu bia; nội dung quầy bar chỉ dành cho người từ 18 tuổi trở lên.
+Cặp đôi muốn ngồi ngắm trời tối có thể chọn INK 360 hoặc Chuồn Chuồn, nhưng nên hỏi giờ đóng cửa trước. Nhóm bạn thích sân vườn và bi-a nên đến Luna Bar, cũng hỏi giờ đóng cửa. Gia đình có người lớn đi cùng hợp với Happy Bear, vì có khu vui chơi trẻ em. Trẻ em không uống rượu bia; nội dung quầy bar chỉ dành cho người từ 18 tuổi trở lên.
 
 Còn cân nhắc điểm đến, đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Tổng hợp quán ở [bar Phú Quốc](/bar-phu-quoc/).
 

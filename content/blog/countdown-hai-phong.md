@@ -59,9 +59,9 @@ Mình chưa thấy bốn quán này đăng gì cho đêm 31/12, nhưng quán v�
 
 ## Gọi hỏi quán, hỏi cho đúng
 
-Gọi tổng đài TopChill 0838 000 222 hoặc gọi quán, nói tên quán, ngày 31/12, giờ muốn đến và số khách. Hỏi quán có mở không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Nhóm từ khoảng 4 người trở lên nên hỏi sớm, vì quán nhỏ ít bàn lớn. Đây là nhận định của TopChill, không phải quy định của quán.
+Bạn nên gọi tổng đài TopChill 0838 000 222 hoặc gọi quán, nói tên quán, ngày 31/12, giờ muốn đến và số khách rồi hỏi quán có mở không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Nhóm từ khoảng 4 người trở lên nên hỏi sớm, vì quán nhỏ ít bàn lớn. Đây là nhận định của TopChill, không phải quy định của quán.
 
-Chọn sẵn một quán thay thế cùng khu, phòng khi quán đầu không mở hoặc hết chỗ.
+Cả nhóm nên chọn sẵn một quán thay thế cùng khu, phòng khi quán đầu không mở hoặc hết chỗ.
 
 Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
 
@@ -72,7 +72,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 ## Đường về sau nửa đêm
 
-Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Chốt cách về trước khi đi, đừng lái xe sau khi uống rượu bia, và uống có trách nhiệm.
+Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Cả nhóm cần chốt cách về trước khi đi và uống có trách nhiệm; người đã uống rượu bia không được lái xe.
 
 Nguồn pháo hoa và chương trình Đồi Rồng mở lại ngày 27/12. Tới hôm đó chưa thấy thành phố báo cấm đường hay bắn pháo hoa trong nội thành. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
 

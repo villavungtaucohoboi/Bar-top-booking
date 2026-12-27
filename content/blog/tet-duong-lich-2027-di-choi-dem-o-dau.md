@@ -29,13 +29,13 @@ Kỳ nghỉ này ngắn, mà hơn một tháng nữa là Tết Nguyên đán Đi
 
 ## Biển, Đà Lạt hay ở lại thành phố?
 
-Ba ngày đừng chọn chuyến mất nửa ngày mới tới nơi, phí hết thời gian. Mình chia làm ba hướng:
+Ai chỉ có ba ngày nghỉ nên tránh chuyến mất nửa ngày mới tới nơi vì sẽ tốn nhiều thời gian đi đường. Mình chia làm ba hướng:
 
 - **Biển (Vũng Tàu, Nha Trang, Phú Quốc):** đêm có DJ, beach club, rooftop nhìn ra biển. Đổi lại phải tính đường đi, và dịp lễ chỗ ở thường chốt sớm.
 - **Đà Lạt:** quán nhỏ, nhạc acoustic, ngồi lâu. Đêm ở đây hiếm khi phải chen chúc.
 - **Ở lại thành phố:** hợp khi bạn chỉ có đúng một đêm rảnh, hoặc đi cùng người ngại di chuyển. Chọn quán, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/) hoặc trang [bar Sài Gòn](/bar-sai-gon/). Ở lại Hà Nội còn được đi xe buýt có trợ giá và tàu Cát Linh – Hà Đông, Nhổn – ga Hà Nội (đoạn trên cao) miễn vé từ 1/1 đến hết 3/1 ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)).
 
-Số giờ di chuyển mình không đưa vì còn tuỳ bạn xuất phát từ đâu. Tự tính từ nhà rồi quay lại chọn.
+Số giờ di chuyển mình không đưa vì còn tuỳ bạn xuất phát từ đâu. Bạn nên tự tính thời gian đi từ nhà rồi quay lại chọn.
 
 Ra phố cổ Hà Nội thì để ý xe: cả ba tối 1, 2 và 3/1 rơi vào thứ Sáu tới Chủ nhật, khu phố đi bộ và chợ đêm Hoàn Kiếm cấm xe từ 19:00 đến 24:00. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html), xem ngày 27/12).
 
@@ -102,7 +102,7 @@ Giữ bàn cho kỳ nghỉ 1–3/1
 Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn giúp bạn, đặt qua TopChill không cần cọc.
 :::
 
-Uống có trách nhiệm. Đã uống thì không lái xe; tính trước cách về, nhất là khi bạn ở nơi lạ.
+Bạn nhớ uống có trách nhiệm; người đã uống không được lái xe. Bạn nên tính trước cách về, nhất là khi ở nơi lạ.
 
 ## Câu hỏi thường gặp
 

@@ -36,7 +36,7 @@ Nguồn, xem ngày 25/12/2026: [Báo Văn hóa, "Đà Nẵng tổ chức Lễ h�
 
 Bạch Đằng đã đóng để dựng sân khấu và làm lễ hội: cả lòng đường đoạn từ Bình Minh 10 đến Công viên APEC, từ 25/12 đến 7/1. Đêm 31/12 còn thêm giải chạy từ 22:00 đến 01:00. Đoàn chạy đi từ cầu Trần Thị Lý dọc Bạch Đằng tới cầu Rồng, qua cầu Rồng sang bờ Đông, theo vỉa hè Trần Hưng Đạo, lên cầu Nguyễn Văn Trỗi rồi về đích ở phố đi bộ Bạch Đằng.
 
-Thông báo chưa nói cầu Rồng cấm hẳn xe hay chỉ chặn một phần. Nhưng đoàn chạy qua đây tới 01:00, nên ngồi quán bên Sơn Trà mà định sang Hải Châu lúc gần nửa đêm, hoặc ngược lại, thì đừng trông vào cầu Rồng. Chọn một bờ rồi ở yên đó cho chắc. Hẹn xe đón thì né đoạn Bạch Đằng phía nam cầu Rồng, còn quán ở đoạn khác cứ hỏi quán chỗ xe vào được. Nguồn: [thông báo trên cổng du lịch Đà Nẵng](https://danangfantasticity.com/vi/tin-tuc/thong-bao-khu-vuc-tam-dung-luu-thong-phuc-vu-le-hoi-chao-nam-moi-da-nang-2027), xem ngày 27/12.
+Thông báo chưa nói cầu Rồng cấm hẳn xe hay chỉ chặn một phần. Nhưng đoàn chạy qua đây tới 01:00, nên ngồi quán bên Sơn Trà mà định sang Hải Châu lúc gần nửa đêm, hoặc ngược lại, thì đừng trông vào cầu Rồng. Cả nhóm nên chọn một bờ rồi ở yên đó cho chắc. Hẹn xe đón thì né đoạn Bạch Đằng phía nam cầu Rồng, còn quán ở đoạn khác cứ hỏi quán chỗ xe vào được. Nguồn: [thông báo trên cổng du lịch Đà Nẵng](https://danangfantasticity.com/vi/tin-tuc/thong-bao-khu-vuc-tam-dung-luu-thong-phuc-vu-le-hoi-chao-nam-moi-da-nang-2027), xem ngày 27/12.
 
 ## Muốn đếm ngược trên cao thì tiệc nào còn nhận khách
 
@@ -50,7 +50,7 @@ BlackOut Rooftop Bar ở tầng 25 Radisson RED Danang mở từ 20:00 đến sa
 
 [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) hướng ra biển Mỹ Khê, tiệc từ 19:00 đến 01:00, vé 1.500.000 đồng net mỗi khách. Đồ uống không giới hạn từ 21:00 đến 00:00, có DJ, vũ đạo, và chỉ nhận khách từ 18 tuổi. [Brilliant Top Bar](/bar/brilliant-top-bar/) bên Hải Châu, nhìn ra sông Hàn, mở tiệc từ 22:00 với giá 1.090.000 đồng mỗi khách, gồm canapé buffet, champagne và vang không giới hạn, nhạc sống tới 00:30. Trang khách sạn chưa nói giá này đã gồm thuế phí chưa.
 
-Muốn trả một lần, khỏi tính tiền từng ly, thì chọn trong ba nơi Horizon, Sky 21, Brilliant; Brilliant rẻ nhất và gần sông Hàn nhất. Chỉ cần có chỗ đứng lúc 0 giờ: vé đứng 499.000 đồng của BlackOut, chỉ bằng khoảng một phần ba giá Horizon, và khỏi mua gói đồ uống không giới hạn.
+Muốn trả một lần, khỏi tính tiền từng ly, thì chọn trong ba nơi Horizon, Sky 21, Brilliant; Brilliant rẻ nhất và gần sông Hàn nhất. Ai chỉ cần có chỗ đứng lúc 0 giờ có thể chọn vé đứng 499.000 đồng của BlackOut, chỉ bằng khoảng một phần ba giá Horizon, và khỏi mua gói đồ uống không giới hạn.
 
 Nguồn, xem cùng ngày: [Danang Leisure, chương trình của Four Points by Sheraton Danang](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027) và [trang giới thiệu chương trình của khách sạn trên cổng du lịch thành phố](https://danangfantasticity.com/en/promotion/four-points-by-sheraton-danang-unveils-its-christmas-and-new-year-2026-2027-festive-experiences) cho giờ và giá Horizon; [Parosand Danang](https://parosanddanang.com/vi/offer/countdown-party-da-nang-2027-sky-21/) cho Sky 21 và [Brilliant Hotel](https://brillianthotel.vn/news/brilliant-countdown-party-to-2027-dem-tiec-dem-nguoc-don-nam-moi-2027/), hai trang này xem ngày 27/12; [Visit Danang, cập nhật 21/12](https://visitdanang.org/new-years-eve-da-nang/) cho giờ ghi 01:00 và toàn bộ thông tin BlackOut. Visit Danang dẫn lại từ khách sạn, nên hỏi khách sạn xác nhận rồi mới trả tiền.
 
@@ -107,7 +107,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Trang quán ghi "đặt bàn không cần cọc" và "giảm đến 15% bill", mức giảm cụ thể tuỳ quán. Giá vé hay gói bàn đêm 31/12, nếu có, do quán báo.
 
-Chọn cách về trước khi uống, và không lái xe sau khi uống rượu bia. Bàn chuyện đi về thì có [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Cả nhóm nên chọn cách về trước khi uống; người đã uống rượu bia không được lái xe. Bàn chuyện đi về thì có [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 Ở lại Đà Nẵng qua mấy ngày đầu năm thì đọc [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/). Đi thành phố khác dịp này có [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/), [Countdown 2027 Huế](/blog/countdown-hue/). Chuyện Noel vừa rồi nằm ở bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
 

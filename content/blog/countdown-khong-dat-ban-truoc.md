@@ -44,7 +44,7 @@ Các vé và gói trên đều do quán bán, thanh toán theo điều kiện c�
 
 Bốn hướng, hướng nào cũng có cái giá của nó.
 
-**1. Mua vé đứng thay vì giữ bàn.** Hợp với nhóm ít người hoặc đi một mình. Đổi lại là số vé có hạn (như Cloud Sky Bar) và không có chỗ ngồi cố định. Nhóm trên 4 người đứng cả đêm sẽ mệt, bàn vẫn đáng giữ hơn.
+**1. Mua vé đứng thay vì giữ bàn.** Cách này hợp với nhóm ít người hoặc người đi một mình. Đổi lại là số vé có hạn (như Cloud Sky Bar) và không có chỗ ngồi cố định. Nhóm trên 4 người đứng cả đêm sẽ mệt, bàn vẫn đáng giữ hơn.
 
 ![Cloud Sky Bar Hà Nội: sân thượng về đêm, pháo sáng phun quanh quầy tròn dưới biển hiệu quán](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp)
 
@@ -68,7 +68,7 @@ Bốn hướng, hướng nào cũng có cái giá của nó.
 - **Hoặc để lại số trên trang quán**, tổng đài gọi lại. Tiện khi bạn đang bận chưa nghe máy được.
 - **Gói sự kiện do quán bán** (Cloud Sky Bar, Social Club, BlackOut, Horizon…): hỏi quán về hình thức thanh toán, vì điều kiện thanh toán theo quán.
 
-Gọi với ba thứ trong tay: số người chắc chắn, một khoảng ngân sách và hai phương án quán, vì quán đầu có thể đã hết. Nhóm trên 6 người đọc thêm [đặt bàn nhóm đông đêm 31/12](/blog/dat-ban-nhom-dong-dem-31-12/) để biết nên hỏi quán những gì.
+Bạn nên chuẩn bị ba thứ: số người chắc chắn, một khoảng ngân sách và hai phương án quán, vì quán đầu có thể đã hết. Nhóm trên 6 người đọc thêm [đặt bàn nhóm đông đêm 31/12](/blog/dat-ban-nhom-dong-dem-31-12/) để biết nên hỏi quán những gì.
 
 ## Nếu đã thử mà vẫn hết chỗ
 
@@ -84,7 +84,7 @@ Hết bàn không có nghĩa là mất đêm countdown. Mỗi thành phố đề
 
 Muốn chọn quán theo thành phố, xem danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/). Giờ mở cửa ghi trên trang quán là giờ thường ngày.
 
-Đêm đông người, cử một người không uống rượu bia lái xe, hoặc đi xe công cộng, taxi, xe công nghệ. Không lái xe sau khi uống.
+Đêm đông người, cả nhóm nên cử một người không uống rượu bia lái xe, hoặc đi xe công cộng, taxi, xe công nghệ. Người đã uống không được lái xe.
 
 Trước khi ra khỏi nhà, xem [giá vé và bàn đêm 31/12 đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/) và [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/). Còn chưa gọi ai thì gọi tổng đài luôn đi: nói số người, ngân sách và hai quán bạn muốn, rồi nhờ báo lại quán nào còn chỗ.
 

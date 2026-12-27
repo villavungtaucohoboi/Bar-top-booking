@@ -40,7 +40,7 @@ Nguồn, xem ngày 27/12: [thông báo của Phòng CSGT Khánh Hòa](https://ww
 
 ## Skylight Nha Trang: tiệc đếm ngược trên tầng 43
 
-Đêm 31/12 [Skylight Nha Trang](/bar/skylight-nha-trang/) mở từ 17:00 đến 01:00, có DJ, vũ công và đếm ngược lúc nửa đêm, nhìn ra pháo hoa trên vịnh. Trên quầy chỉ có món nhẹ; muốn ăn tối đủ bữa, đặt riêng ở nhà hàng cùng tầng. Quán không nhận đồ bơi và đồ ngủ, và khách dưới 18 tuổi không được vào khu bar sau 21:00. Quán chưa đăng chương trình chi tiết và giá vé, gọi hỏi trước khi tính tiền. Trang sự kiện của quán: [Skylight Nha Trang, Countdown 2027](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/).
+Đêm 31/12 [Skylight Nha Trang](/bar/skylight-nha-trang/) mở từ 17:00 đến 01:00, có DJ, vũ công và đếm ngược lúc nửa đêm, nhìn ra pháo hoa trên vịnh. Quầy bar chỉ có món nhẹ; người muốn ăn tối đủ bữa cần đặt riêng ở nhà hàng cùng tầng. Quán không nhận đồ bơi và đồ ngủ, và khách dưới 18 tuổi không được vào khu bar sau 21:00. Quán chưa đăng chương trình chi tiết và giá vé, gọi hỏi trước khi tính tiền. Trang sự kiện của quán: [Skylight Nha Trang, Countdown 2027](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/).
 
 ![Skylight Nha Trang: quầy bar đỏ đông khách về đêm, ngọn hải đăng và chùm sáng xanh phía trên](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
@@ -52,7 +52,7 @@ Các quán chủ yếu nằm ven biển phường Nha Trang (khu Lộc Thọ cũ
 
 ### Rooftop ngắm vịnh
 
-Ngoài Skylight, rooftop đáng kể nhất là [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/), có phần trong nhà và sân hiên mở nhìn ra vịnh, không khí yên tĩnh. Mở 17:00 đến 00:00, mỗi người 350.000đ đến 1.250.000đ. Skylight khác hẳn: tổ hợp trên nóc khách sạn Premier Havana có Skydeck 360°, Skywalk và Rooftop Beach Club, tối chuyển sang DJ và EDM. Ngày thường Rooftop Beach Club mở 17:00 đến 00:45, 350.000đ đến 1.050.000đ, và khách dưới 18 tuổi không được vào khu bar sau 21:00.
+Ngoài Skylight, rooftop đáng kể nhất là [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/), có phần trong nhà và sân hiên mở nhìn ra vịnh, không khí yên tĩnh. Altitude Rooftop Bar mở 17:00 đến 00:00, mỗi người 350.000đ đến 1.250.000đ. Skylight khác hẳn: tổ hợp trên nóc khách sạn Premier Havana có Skydeck 360°, Skywalk và Rooftop Beach Club, tối chuyển sang DJ và EDM. Ngày thường Rooftop Beach Club mở 17:00 đến 00:45, 350.000đ đến 1.050.000đ, và khách dưới 18 tuổi không được vào khu bar sau 21:00.
 
 ![Altitude Nha Trang: sân thượng đông khách ban đêm, bàn cao sát lan can, dải bờ biển sáng đèn bên dưới](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-02-topchill.webp)
 

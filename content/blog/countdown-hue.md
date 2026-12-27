@@ -19,7 +19,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 
 Chỗ duy nhất mình thấy đã công bố giá là La Vela Hue Hotel: 1.098.000đ mỗi khách cho tiệc "Sparkling Night – Countdown Party 2027", từ 18:00 tối 31/12 đến nửa đêm. Chương trình có buffet, ban nhạc live, ảo thuật, trò chơi có quà, DJ và MC Hype. Đến giao thừa là phần đếm ngược ở Sky Bar, và theo kế hoạch của khách sạn, từ tầng 17 sẽ nhìn được pháo hoa.
 
-Khi đặt, hỏi khách sạn giá đã gồm thuế và phí dịch vụ chưa, còn bao nhiêu chỗ. TopChill không bán vé và không giữ chỗ cho sự kiện này, và giá này không áp dụng cho quán nào khác.
+Khi đặt, bạn nên hỏi khách sạn giá đã gồm thuế và phí dịch vụ chưa, còn bao nhiêu chỗ. TopChill không bán vé và không giữ chỗ cho sự kiện này, và giá này không áp dụng cho quán nào khác.
 
 ## Đại nhạc hội ở Quảng trường Văn hóa Thể thao
 
@@ -59,9 +59,9 @@ Các quán còn lại xem ở [trang bar Huế](/bar-hue/).
 
 ## Gọi hỏi gì để khỏi hụt
 
-Gọi 0838 000 222 hoặc gọi thẳng quán, báo tên quán, ngày 31/12, giờ đến và số người. Hỏi luôn quán có mở đêm đó không và đóng lúc mấy giờ. Nhạc hội tan lúc 00:30, mình đoán đường lẫn quán sẽ đông cùng lúc, nên chốt quán trước khi ra quảng trường cho đỡ vất vả.
+Bạn nên gọi 0838 000 222 hoặc gọi thẳng quán, báo tên quán, ngày 31/12, giờ đến và số người rồi hỏi luôn quán có mở đêm đó không và đóng lúc mấy giờ. Nhạc hội tan lúc 00:30, mình đoán đường lẫn quán sẽ đông cùng lúc, nên chốt quán trước khi ra quảng trường cho đỡ vất vả.
 
-Đã uống rượu bia thì không lái xe, tính trước người đưa về hoặc xe gọi sẵn. Uống có trách nhiệm.
+Người đã uống rượu bia không được lái xe; bạn cần tính trước người đưa về hoặc xe gọi sẵn và uống có trách nhiệm.
 
 Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
 

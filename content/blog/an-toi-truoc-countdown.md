@@ -31,7 +31,7 @@ Mình tính ngược từ giờ đếm ngược, chỉ là gợi ý:
 
 ## Ăn luôn trong quán cho đỡ lo đường
 
-Cách này kịp nhất, miễn là quán có set. Đêm 31/12 bếp hay chạy set riêng, khác ngày thường: ngày thường [Cloud Sky Bar](/bar/cloud-sky-bar/) nhận món cuối lúc 21:30, đồ uống cuối lúc 23:30, nhưng đó là giờ thường, chưa phải giờ đêm 31/12.
+Ăn luôn trong quán là cách dễ kịp giờ nhất, miễn là quán có set. Đêm 31/12 bếp hay chạy set riêng, khác ngày thường: ngày thường [Cloud Sky Bar](/bar/cloud-sky-bar/) nhận món cuối lúc 21:30, đồ uống cuối lúc 23:30, nhưng đó là giờ thường, chưa phải giờ đêm 31/12.
 
 ![Quầy bar và bàn cao Cloud Sky Bar về tối, có pháo sáng nhỏ trên quầy, rooftop bar Hoàn Kiếm, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp)
 
@@ -47,7 +47,7 @@ Sofitel Legend Metropole đăng chương trình tối thứ Năm 31/12/2026 như
 
 *Phòng ăn Angelina, Hoàn Kiếm, Hà Nội.*
 
-Hay ở chỗ ăn xong khỏi đi đâu: set 18:00 của Angelina còn dư thời gian trước tiệc 22:30. Giá trên tính theo khách, chưa gồm 5% phí phục vụ và thuế. Khách sạn yêu cầu đặt trước, thanh toán trước cho các tiệc dịp này (xem thêm bài [countdown Hà Nội](/blog/countdown-ha-noi/)). Ngày thường Angelina phục vụ bữa tối 18:00–22:30, rồi thực đơn bar khuya 22:30–00:30; đó cũng là giờ thường.
+Hay ở chỗ ăn xong khỏi đi đâu: set 18:00 của Angelina còn dư thời gian trước tiệc 22:30. Hai phần này khách sạn công bố riêng, nên bạn hỏi trước khách ăn tối có được ở lại đếm ngược không. Giá bữa tối và buffet tính theo khách, còn gói countdown 6.600.000 đồng tính theo bàn; tất cả chưa gồm 5% phí phục vụ và thuế. Khách sạn yêu cầu đặt trước, thanh toán trước cho các tiệc dịp này (xem thêm bài [countdown Hà Nội](/blog/countdown-ha-noi/)). Ngày thường Angelina phục vụ bữa tối 18:00–22:30, rồi thực đơn bar khuya 22:30–00:30; đó cũng là giờ thường.
 
 ![Quầy bar gỗ tối với ghế bành và trần ô vuông tại Le Club Bar, Sofitel Legend Metropole, Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp)
 
@@ -61,13 +61,13 @@ Sang Sài Gòn, Hôtel des Arts Saigon mở Countdown Party 2027 từ 21:00 tạ
 
 ## Muốn ăn ở ngoài rồi mới tới quán
 
-Cũng được, nhưng đặt bàn ăn trước, chọn chỗ đi bộ tới được hoặc một cuốc xe ngắn, và chừa thời gian dư. Mức chi cả đêm xem ở [đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
+Bạn vẫn có thể ăn ở ngoài rồi mới tới quán, nhưng nên đặt bàn ăn trước, chọn chỗ đi bộ tới được hoặc một cuốc xe ngắn, và chừa thời gian dư. Mức chi cả đêm xem ở [đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
 
 ## Câu hỏi thường gặp
 
 ### Ăn no rồi mới uống có đỡ không?
 
-Đỡ hơn nhiều. Ăn trước, uống xen nước lọc, vừa phải thôi. Đã uống là không tự lái xe: gọi xe công nghệ hoặc nhờ người không uống chở.
+Đỡ hơn nhiều. Bạn nên ăn trước, uống vừa phải và xen nước lọc. Người đã uống không được tự lái xe, cần gọi xe công nghệ hoặc nhờ người không uống chở.
 
 ### Ăn tối ở khách sạn rồi qua tiệc có kịp không?
 

@@ -12,15 +12,15 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Đêm 31/12 về bằng gì tuỳ bạn rời quán lúc nào. Ở Sài Gòn, trước 23 giờ vẫn còn Metro số 1. Qua nửa đêm, dự kiến có tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga trung tâm, nhưng sáng 31/12 phải xem lại lịch. Ngoài mấy khung đó, và ở Hà Nội sau 22 giờ, taxi hoặc xe công nghệ là chắc nhất. Đã uống thì không lái xe.
 
-Chuyện về nhà đêm này rắc rối ở chỗ phố có thể bị cấm xe, mà ai cũng gọi xe cùng một lúc. Nên tính từ lúc còn tỉnh táo, trước khi vào quán. Nội dung dành cho người từ 18 tuổi trở lên.
+Người đi chơi đêm countdown nên tính đường về từ lúc còn tỉnh táo, trước khi vào quán, vì phố có thể bị cấm xe mà ai cũng gọi xe cùng một lúc. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Đi tàu về được không?
 
-**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Xong là nghỉ, trong khi pháo hoa dự kiến 0 giờ mới bắn.
+**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Tàu nghỉ sau chuyến cuối, trong khi pháo hoa dự kiến 0 giờ mới bắn.
 
 Công ty metro có nói với HTV hồi đầu tháng là từ 0 giờ 30 đến 2 giờ sáng 01/01, tàu sẽ chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son để chở khách về. Năm ngoái cũng có 20 chuyến như vậy, đúng khung giờ đó. Có điều lịch chạy tàu chi tiết đăng hôm 24/12 lại không nhắc gì tới mấy chuyến khuya này, nên sáng 31/12 phải xem lại một lần nữa.
 
-Nhà ở dọc tuyến Bến Thành – Suối Tiên, mình thấy tàu là cách về đáng tính nhất, khỏi lo đường cấm. Nhưng vẫn nên có phương án hai. Nhất là khi định rời quán trong khoảng 23 giờ đến 0 giờ 30, vì theo lịch, lúc đó không có chuyến nào.
+Nhà ở dọc tuyến Bến Thành – Suối Tiên, mình thấy tàu là cách về đáng tính nhất, khỏi lo đường cấm. Bạn vẫn nên có phương án hai, nhất là khi định rời quán trong khoảng 23 giờ đến 0 giờ 30, vì theo lịch, lúc đó không có chuyến nào.
 
 **Ở Hà Nội thì đừng trông vào tàu.** Hai tuyến Cát Linh – Hà Đông và Nhổn – ga Hà Nội ngày thường chạy từ 5 giờ 30 đến 22 giờ, mình chưa thấy tin chạy thêm cho đêm 31/12. Lượt vào phố đi tàu cũng tiện, lượt về phải gọi xe.
 
@@ -32,7 +32,7 @@ Nguồn, xem lại ngày 27/12/2026: [HTV về tàu sau nửa đêm](https://htv
 
 Lúc tan pháo hoa rất nhiều người gọi xe cùng lúc. Vậy nên hoặc đặt xe về trước giờ pháo hoa, hoặc ngồi lại quán cho đường vãn bớt rồi hẵng ra. Dở nhất là ra về đúng 0 giờ 15, lúc pháo hoa vừa dứt.
 
-Trước ly đầu tiên, làm xong năm việc này:
+Trước ly đầu tiên, bạn nên làm xong năm việc này:
 
 1. **Chốt ai lái, hoặc về bằng gì.** Lỡ mang xe riêng thì tính luôn chuyện gửi lại qua đêm.
 2. **Hỏi quán chỗ gửi xe và mấy giờ trả xe.** Đặt bàn qua tổng đài, nhờ hỏi giúp luôn.
@@ -79,7 +79,7 @@ Tới 27/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường c�
 
 **Sài Gòn** muộn hơn nhưng rộng hơn: từ 21 giờ đến 1 giờ sáng, hơn 20 tuyến đường trung tâm cấm toàn bộ xe, trong đó có các đoạn Lê Lợi, Nguyễn Huệ, Đồng Khởi, Tôn Đức Thắng và Hàm Nghi ([VnExpress](https://vnexpress.net/cam-xe-hon-20-duong-trung-tam-tp-hcm-de-ban-phao-hoa-5000269.html)).
 
-Quán nằm trong mấy khu này thì cứ tính như xe không vào tới cửa. Lúc giữ chỗ hỏi luôn điểm đón gần nhất.
+Nếu quán nằm trong mấy khu này, bạn cứ tính như xe không vào tới cửa và hỏi luôn điểm đón gần nhất lúc giữ chỗ.
 
 ## Lỡ uống rồi lái thì phạt bao nhiêu?
 
