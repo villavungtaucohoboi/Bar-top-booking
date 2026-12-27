@@ -60,7 +60,7 @@ TopChill còn mấy quán nữa ngay trên phố Bùi Viện và khu lân cận.
 - [Station Sport Bar](/bar/station-sport-bar/): xem bóng đá, vài tối trong tuần có ban nhạc rock
 - [LOCO Complex](/bar/loco-complex/): cocktail bar, cách Bùi Viện vài phút đi bộ
 
-![CABANA CLUB Sài Gòn: mặt tiền Cabana Bar trên phố Bùi Viện về đêm, biển chữ CABANA xanh ngọc và BAR đỏ giữa khung đèn neon chéo](/img/bars/sg/252-cabana-club/cabana-club-club-sai-gon-khong-gian-09-topchill.webp)
+![CABANA CLUB Sài Gòn: mặt tiền Cabana Bar trên phố Bùi Viện về đêm](/img/bars/sg/252-cabana-club/cabana-club-club-sai-gon-khong-gian-09-topchill.webp)
 
 Quanh phố Tây còn [86 Phố Tây](/bar/86-pho-tay/) và [Viet Star Buffet Club](/bar/viet-star-buffet-club/), đi theo nhóm là hợp, nhớ báo trước số người. Nhóm có người muốn ăn tối trước khi uống thì [Waikiki Bar & Restaurant](/bar/waikiki-bar-va-restaurant/) hoặc [Miss Saigon Restaurant & Bar](/bar/miss-saigon-restaurant-va-bar/) gom cả hai việc vào một chỗ.
 

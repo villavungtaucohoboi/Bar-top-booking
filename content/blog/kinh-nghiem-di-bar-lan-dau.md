@@ -3,14 +3,16 @@ title: "Kinh nghiệm đi bar lần đầu: Hà Nội, Sài Gòn, Đà Nẵng"
 description: "Lần đầu đi bar nên chuẩn bị gì? Cách chọn quán, hỏi chi phí, đặt bàn và lên kế hoạch ở Hà Nội, Sài Gòn, Đà Nẵng, kèm checklist trước khi đi."
 keyword: "kinh nghiệm đi bar lần đầu"
 date: 2026-11-12
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Top of Hanoi, Hà Nội"
 tags: [Kinh nghiệm, Người mới]
 bars: [aplus-hanoi, hero-club, track-42, top-of-hanoi, lighthouse-sky-bar, chill-skybar, social-club-rooftop-bar, sky36, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro]
 author: "Ban biên tập TopChill"
 ---
-Cả nhóm tối đó muốn làm gì: nói chuyện, nghe nhạc, ngắm thành phố hay nhảy? Chốt được câu này là phần còn lại dễ đi. Đây là **kinh nghiệm đi bar lần đầu** chia theo từng bước, dùng được ở [Hà Nội](#ha-noi-chon-nhac-va-khu-vuc-hen-truoc), [Sài Gòn](#sai-gon-xac-dinh-kieu-khong-gian-va-duong-den-quan) hay [Đà Nẵng](#da-nang-phan-biet-view-song-view-bien-va-khong-gian-trong-nha).
+Người đi bar lần đầu cần chuẩn bị bốn thứ: giấy tờ tuỳ thân, [bộ đồ gọn gàng](/blog/dress-code-di-bar/), số tiền dự kiến và cách về nhà mà không phải tự lái xe. Luật cấm người chưa đủ 18 tuổi uống rượu bia, và quán có quyền [hỏi giấy tờ để kiểm tuổi](/blog/bao-nhieu-tuoi-duoc-vao-bar/). TopChill ước tính mức chi khoảng 300.000đ–1.300.000đ mỗi người ở Hà Nội, 300.000đ–1.350.000đ ở Sài Gòn.
+
+Sau đó cả nhóm nên thống nhất tối đó muốn nói chuyện, nghe nhạc, ngắm thành phố hay nhảy. Phần dưới là **kinh nghiệm đi bar lần đầu** theo từng bước, dùng được ở [Hà Nội](#ha-noi-chon-nhac-va-khu-vuc-hen-truoc), [Sài Gòn](#sai-gon-xac-dinh-kieu-khong-gian-va-duong-den-quan) hay [Đà Nẵng](#da-nang-phan-biet-view-song-view-bien-va-khong-gian-trong-nha).
 
 Quán nào được nhắc tên bên dưới chỉ là chỗ để bạn bắt đầu tìm hiểu, không xếp hạng gì cả.
 
@@ -30,7 +32,6 @@ Hỏi mỗi "bao nhiêu một người" là thiếu. Chép nguyên câu này g�
 
 Trả lời xong, xem lại thực đơn áp dụng cho bàn đó, rồi nói luôn ai trả tiền và chia hóa đơn kiểu gì. Quán chào gói cho cả bàn, hỏi gói có những món nào, khoản nào tính thêm. Con số giá ghi trên trang giới thiệu chưa phải tổng hóa đơn của buổi đi.
 
-<a id="ha-noi"></a>
 ## Hà Nội: chọn nhạc và khu vực hẹn trước
 
 Club thì có [APLUS HANOI](/bar/aplus-hanoi/), [Hero Club](/bar/hero-club/) hoặc [Track 42](/bar/track-42/), cả ba ở khu Ba Đình. Đọc phần mô tả nhạc xong vẫn nên hỏi lịch đúng tối bạn đến, vì tên thể loại trên trang chưa nói gì về chương trình của một ngày cụ thể.
@@ -45,7 +46,6 @@ Cách dễ thống nhất nhất cho người mới: một quán chính, một �
 
 [Xem danh sách bar Hà Nội và chọn quán](/bar-ha-noi/).
 
-<a id="sai-gon"></a>
 ## Sài Gòn: xác định kiểu không gian và đường đến quán
 
 Rooftop ngắm thành phố có [Chill Skybar](/bar/chill-skybar/) ở Quận 1 và [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở Quận 3. Cứ coi đó là chỗ để tìm hiểu tiếp: còn bàn hay không, và cả tòa nhà có phải chỗ nào cũng dành cho khách bar không, đều phải hỏi lại.
@@ -60,7 +60,6 @@ Buổi đầu nên chọn điểm hẹn thuận cho cả nhóm, xem đường đ
 
 [Xem danh sách bar Sài Gòn và chọn quán](/bar-sai-gon/).
 
-<a id="da-nang"></a>
 ## Đà Nẵng: phân biệt view sông, view biển và không gian trong nhà
 
 Nhìn sông thì có [Sky36](/bar/sky36/) hoặc [Brilliant Top Bar](/bar/brilliant-top-bar/), cùng ở khu Hải Châu. Hướng biển, xem [Horizon Bar](/bar/horizon-bar/) và [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) ở khu Sơn Trà.

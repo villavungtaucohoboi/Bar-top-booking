@@ -22,7 +22,7 @@ Hai quán chia giá khác nhau: OZone theo giờ trong ngày và cỡ box, Nam H
 
 | Quán | Giá quán ghi | Đọc thế nào |
 |---|---|---|
-| [OZone Music Box](https://ozonemusicbox.com/), Nha Trang | Ban ngày 9:00–17:00 đồng giá mọi box 60.000đ/giờ. Từ 17:00–1:00 sáng, box 1–3 người là 90.000đ/giờ, box 4–8 người là 120.000đ/giờ. Quán ghi lễ, Tết, cuối tuần giữ nguyên giá, không phụ phí. | Quán ghi cỡ box theo số người, còn đơn giá là tiền mỗi giờ của box. |
+| [OZone Music Box](https://ozonemusicbox.com/), Nha Trang | Ban ngày 9:00–17:00 đồng giá mọi box 60.000đ/giờ. Từ 17:00 trở đi, box 1–3 người là 90.000đ/giờ, box 4–8 người là 120.000đ/giờ. Quán ghi lễ, Tết, cuối tuần giữ nguyên giá, không phụ phí. | Quán ghi cỡ box theo số người, còn đơn giá là tiền mỗi giờ của box. |
 | [Nam Hồng Karaoke](https://namhonghotel.com/karaoke/14/karaoke), Phú Thọ | Mục “Bảng giá phòng Karaoke” ghi Standard 250.000đ, Junior Suite 300.000đ, DJ Suite 350.000đ cho mỗi giờ. | Giá chia theo hạng phòng. Đồ ăn, nước uống và các khoản khác cần được báo riêng cho buổi bạn đi. |
 
 Giá xem trên web của hai quán ngày 26/12/2026, dùng để phân biệt cách tính tiền. Giá ngày bạn đi thì hỏi lại đúng quán.

@@ -16,7 +16,7 @@ Khi tính **đi bar đêm 31/12 hết bao nhiêu tiền**, đừng trộn hai lo
 
 ## Giá đêm 31/12 đã công bố, quán nào bao nhiêu?
 
-Giá lấy từ trang của quán hoặc khách sạn, xem lại ngày 27/12. Hai chỗ cần dè chừng: giá Horizon và BlackOut ở Đà Nẵng lấy từ trang du lịch dẫn lại khách sạn nên hỏi lại khách sạn trước khi thanh toán, còn giá On The Rocks (Hạ Long) nằm trong bài đăng Instagram hiện trên trang của quán, nên hỏi lại quán cho chắc. Mỗi dòng ghi đúng đơn vị tính của nơi bán: theo khách, theo vé hay theo bàn.
+Giá lấy từ trang của quán hoặc khách sạn, xem lại ngày 27/12, riêng On The Rocks xem ngày 25/12. Hai chỗ cần dè chừng: giá Horizon và BlackOut ở Đà Nẵng lấy từ trang du lịch dẫn lại khách sạn nên hỏi lại khách sạn trước khi thanh toán, còn giá On The Rocks (Hạ Long) nằm trong bài đăng Instagram hiện trên trang của quán, nên hỏi lại quán cho chắc. Mỗi dòng ghi đúng đơn vị tính của nơi bán: theo khách, theo vé hay theo bàn.
 
 | Quán | Mục | Giá | Đơn vị | Phí và thuế |
 |---|---|---|---|---|
