@@ -443,7 +443,7 @@ const EVENTS = (DATA.events || []).map(e => ({ ...e, bar: BARS.find(b => b.id ==
   .sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
 const barImgs = b => { if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
 /* Quán chưa có ảnh thật (images rỗng) dùng ảnh minh hoạ theo loại hình: alt, title ghi rõ không phải ảnh của quán (27/12/2026). Trả về chuỗi, hoặc null khi quán có ảnh thật. */
-const stockAlt = b => (b.images || []).length ? null : `Ảnh minh họa ${String(b.type || 'quán').toLowerCase()}, không phải ảnh của ${b.name}`;
+const stockAlt = b => (b.images || []).length ? null : String(b.stockImage?.alt || '').trim() || `Ảnh minh họa ${String(b.type || 'quán').toLowerCase()}, không phải ảnh của ${b.name}`;
 const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
