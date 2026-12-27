@@ -31,7 +31,7 @@ Dời cả khung sớm hơn cũng được, miễn giữ nguyên tổng 180 phú
 | 20:40–21:30 | Ăn thêm, trò chuyện tự do | Người giữ chi hỏi tổng tạm tính, kiểm giờ chốt món |
 | 21:30–22:00 | Kiểm bill, lấy đồ, gọi xe và ra về | Người giữ chi đối soát; người đón kiểm người cần hỗ trợ |
 
-Gửi lịch này vào nhóm trước buổi gặp. Ai đến muộn cứ vào thẳng phần đang diễn ra, không bắt cả bàn chờ hay phát biểu lại.
+Gửi lịch này vào nhóm trước buổi gặp, kèm gợi ý [mặc gì đi tất niên ở bar](/blog/mac-gi-di-tat-nien-o-bar/) để không ai bị chặn ở cửa. Ai đến muộn cứ vào thẳng phần đang diễn ra, không bắt cả bàn chờ hay phát biểu lại.
 
 ## Gọi hỏi quán trước khi gửi lời mời
 
@@ -64,7 +64,7 @@ Cần thêm lựa chọn, xem [bar Hà Nội](/bar-ha-noi/) hoặc [bar Nha Tran
 
 ## Trò chơi và phương án trễ giờ
 
-Nên chọn trò đoán kỷ niệm trong năm, hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
+Nên chọn trò đoán kỷ niệm trong năm, hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Nếu nhóm ở Hà Nội thích hát hơn chơi trò chơi, bạn xem [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/). Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
 
 ## Mẫu tin nhắn đặt bàn
 

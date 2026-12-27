@@ -70,7 +70,7 @@ Xem thêm [club Hà Nội](/club-ha-noi/) và [club Sài Gòn](/club-sai-gon/). 
 
 1. **Chỉ dành cho người từ 18 tuổi.** Mang CCCD, club có thể kiểm tra ở cửa.
 2. **Gặp ở nơi công cộng:** hẹn ngay tại quán hoặc cửa quán, không hẹn chỗ riêng.
-3. **Tự giữ đồ uống của mình,** không nhận ly đã mở từ người lạ.
+3. **Tự giữ đồ uống của mình,** không nhận ly đã mở từ người lạ. Nếu nghi ly của mình có vấn đề, bạn làm theo [các bước xử lý này](/blog/giu-do-uong-an-toan-o-bar/).
 4. **Nói rõ cách chia bill trước,** ví dụ chia đều hay mỗi nhóm trả phần mình gọi.
 5. **Không môi giới, không gạ gẫm, không quấy rối.** TopChill ẩn tin và chặn người vi phạm.
 6. **Về bằng taxi hoặc xe công nghệ,** không lái xe sau khi uống rượu bia.

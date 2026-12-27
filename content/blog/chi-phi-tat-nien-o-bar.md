@@ -60,7 +60,7 @@ Ghi lại số khách xác nhận, phần công ty trả và phần tự gọi t
 ![Toàn cảnh bàn ghế và sofa trắng trên sân thượng Banana Mama, Sài Gòn](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp)
 *Sân thượng Banana Mama, Sài Gòn.*
 
-Muốn xem thêm quán, lọc [bar Sài Gòn](/bar-sai-gon/) theo kiểu nhóm. Gửi ngân sách cho quán kèm danh sách trong [hướng dẫn đặt bàn tất niên](/blog/dat-ban-tat-nien/). Giờ quán và lịch nhận nhóm, gọi 0838 000 222 xác nhận.
+Muốn xem thêm quán, lọc [bar Sài Gòn](/bar-sai-gon/) theo kiểu nhóm. Gửi ngân sách cho quán kèm danh sách trong [hướng dẫn đặt bàn tất niên](/blog/dat-ban-tat-nien/). Trước hôm đi, bạn nhắc cả nhóm [mặc gì đi tất niên](/blog/mac-gi-di-tat-nien-o-bar/). Giờ quán và lịch nhận nhóm, gọi 0838 000 222 xác nhận.
 
 ## Mẫu tin nhắn đặt bàn
 
