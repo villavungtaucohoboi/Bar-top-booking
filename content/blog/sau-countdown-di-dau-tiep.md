@@ -3,7 +3,7 @@ title: "Sau countdown đi đâu tiếp: quán mở khuya đến 2–3h sáng"
 description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya ở Hà Nội, Sài Gòn, Đà Nẵng kèm giờ mở cửa, cách di chuyển và lúc nào nên về nhà."
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
@@ -62,7 +62,7 @@ Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm b�
 
 ## Đà Nẵng
 
-Chương trình ở phố đi bộ Bạch Đằng kéo dài đến 00:15, rồi cả đám đông rời cùng một lúc. Quẩy tiếp được ở [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) 19:30–03:00 và [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) 20:00–04:00.
+Chương trình ở phố đi bộ Bạch Đằng kéo dài đến 00:15, rồi cả đám đông rời cùng một lúc. Quẩy tiếp được ở [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) 19:30–03:00 và [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) 20:00–04:00. Hai quán nằm hai bên bờ sông: ADM ở Hải Châu, Golden Pine ở Sơn Trà. Giải chạy qua cầu Rồng và cầu Nguyễn Văn Trỗi kéo tới 01:00, nên chọn quán cùng bờ với chỗ bạn đang đứng ([thông báo trên cổng du lịch Đà Nẵng](https://danangfantasticity.com/vi/tin-tuc/thong-bao-khu-vuc-tam-dung-luu-thong-phuc-vu-le-hoi-chao-nam-moi-da-nang-2027)).
 
 Theo [bản tin xu thế ra ngày 24/12 của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia](https://www.nchmf.gov.vn/kttv/vi-VN/1/ban-tin-du-bao-canh-bao-xu-the-thoi-tiet-tren-dat-lien-thoi-han-den-10-ngay-tu-dem-24-12-den-ngay-03-01-post55159.html), từ chiều tối 31/12 khu vực từ Quảng Trị đến Đà Nẵng có mưa rào rải rác, có nơi dông. Đây chưa phải dự báo chi tiết và còn có thể đổi, nên mang áo mưa mỏng và sáng 31/12 xem lại.
 
