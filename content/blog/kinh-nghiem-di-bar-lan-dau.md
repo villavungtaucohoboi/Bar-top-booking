@@ -10,9 +10,9 @@ tags: [Kinh nghiệm, Người mới]
 bars: [aplus-hanoi, hero-club, track-42, top-of-hanoi, lighthouse-sky-bar, chill-skybar, social-club-rooftop-bar, sky36, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro]
 author: "Ban biên tập TopChill"
 ---
-Lần đầu đi bar, bạn chuẩn bị bốn thứ: giấy tờ tuỳ thân, [bộ đồ gọn gàng](/blog/dress-code-di-bar/), số tiền dự kiến và cách về nhà mà không phải tự lái xe. Chưa đủ 18 tuổi thì luật không cho uống rượu bia, và quán có quyền [hỏi giấy tờ để kiểm tuổi](/blog/bao-nhieu-tuoi-duoc-vao-bar/). Mức chi TopChill ước tính khoảng 300.000đ–1.300.000đ mỗi người ở Hà Nội, 300.000đ–1.350.000đ ở Sài Gòn.
+Người đi bar lần đầu cần chuẩn bị bốn thứ: giấy tờ tuỳ thân, [bộ đồ gọn gàng](/blog/dress-code-di-bar/), số tiền dự kiến và cách về nhà mà không phải tự lái xe. Luật cấm người chưa đủ 18 tuổi uống rượu bia, và quán có quyền [hỏi giấy tờ để kiểm tuổi](/blog/bao-nhieu-tuoi-duoc-vao-bar/). TopChill ước tính mức chi khoảng 300.000đ–1.300.000đ mỗi người ở Hà Nội, 300.000đ–1.350.000đ ở Sài Gòn.
 
-Rồi cả nhóm chốt một câu: tối đó muốn nói chuyện, nghe nhạc, ngắm thành phố hay nhảy? Phần dưới là **kinh nghiệm đi bar lần đầu** theo từng bước, dùng được ở [Hà Nội](#ha-noi-chon-nhac-va-khu-vuc-hen-truoc), [Sài Gòn](#sai-gon-xac-dinh-kieu-khong-gian-va-duong-den-quan) hay [Đà Nẵng](#da-nang-phan-biet-view-song-view-bien-va-khong-gian-trong-nha).
+Sau đó cả nhóm nên thống nhất tối đó muốn nói chuyện, nghe nhạc, ngắm thành phố hay nhảy. Phần dưới là **kinh nghiệm đi bar lần đầu** theo từng bước, dùng được ở [Hà Nội](#ha-noi-chon-nhac-va-khu-vuc-hen-truoc), [Sài Gòn](#sai-gon-xac-dinh-kieu-khong-gian-va-duong-den-quan) hay [Đà Nẵng](#da-nang-phan-biet-view-song-view-bien-va-khong-gian-trong-nha).
 
 Quán nào được nhắc tên bên dưới chỉ là chỗ để bạn bắt đầu tìm hiểu, không xếp hạng gì cả.
 
