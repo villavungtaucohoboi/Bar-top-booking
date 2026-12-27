@@ -1664,7 +1664,7 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}"${/-w800\.webp$/.test(k.i)?` srcset="${escH(k.i.replace(/-w800\.webp$/,'-w400.webp'))} 400w, ${escH(k.i)} 800w" sizes="238px"`:''} alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
@@ -1698,7 +1698,7 @@ function renderPerks(){
     ['1569529465841-dfecdab7503b','-8%','','Vàng (Gold)','Chi tiêu từ 80 triệu',['Giảm 8% bill','Rượu quà tặng sinh nhật'],12,40],
     ['1492684223066-81342ee5ff30','-10%','n','Platinum','Chi tiêu từ 150 triệu',['Giảm 10% bill','Tích điểm hàng tháng','Chương trình tặng rượu, ưu đãi riêng tại bar'],14,300],
   ];
-  const html=P.map(p=>`<div class="perk"><div class="perk-ph">${imgTag([p[0],POOL.club[p[6]%7]],600,p[6],p[7],p[3])}<span class="perk-v ${p[2]}">${p[1]}</span></div><div class="perk-b"><h3>${p[3]}</h3><p class="perk-min">${p[4]}</p><ul class="perk-ul">${p[5].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+  const html=P.map(p=>`<div class="perk"><div class="perk-ph">${imgTag([p[0],POOL.club[p[6]%7]],400,p[6],p[7],p[3])}<span class="perk-v ${p[2]}">${p[1]}</span></div><div class="perk-b"><h3>${p[3]}</h3><p class="perk-min">${p[4]}</p><ul class="perk-ul">${p[5].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
   ['perks','perks2'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html});
 }
 function renderCityTiles(){
