@@ -27,7 +27,7 @@ Tính theo giờ ngày thường của quán, cả đêm sẽ ra như sau:
 - 22:00: Iris Sky Bar đóng.
 - 0 giờ: pháo hoa tầm cao (dự kiến), cũng là lúc Déjà Vu đóng cửa.
 
-Muốn xem trọn nhạc hội từ 20:00 đến pháo hoa thì ăn tối sớm, hoặc ghé Iris hay Déjà Vu lúc đầu tối rồi đi tiếp cho khỏi kẹt giờ.
+Ai muốn xem trọn nhạc hội từ 20:00 đến pháo hoa nên ăn tối sớm, hoặc ghé Iris hay Déjà Vu lúc đầu tối rồi đi tiếp cho khỏi kẹt giờ.
 
 ![Iris Sky Bar Cần Thơ: dãy ghế đen sát lan can kính dưới khung sắt treo đèn, trời xanh cuối chiều](/img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-02-topchill.webp)
 
@@ -55,9 +55,9 @@ Quán khác ở Cần Thơ nằm ở [trang bar Cần Thơ](/bar-can-tho/).
 
 ## Đặt bàn và đường về
 
-Gọi 0838 000 222 hoặc gọi quán, báo tên quán, ngày, giờ, số khách. Hỏi quán có mở đêm 31/12 không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Quán im ắng trên mạng chưa chắc đã nghỉ, cứ gọi.
+Bạn nên gọi 0838 000 222 hoặc gọi quán, báo tên quán, ngày, giờ, số khách rồi hỏi quán có mở đêm 31/12 không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Quán im ắng trên mạng chưa chắc đã nghỉ, cứ gọi.
 
-Chọn sẵn cách về và một quán dự phòng. Đã uống rượu bia thì không lái xe, uống có trách nhiệm. Tiệc ở khách sạn do khách sạn tự bán vé và giữ chỗ, bạn liên hệ trực tiếp khách sạn.
+Cả nhóm nên chọn sẵn cách về và một quán dự phòng. Bạn nhớ uống có trách nhiệm; người đã uống rượu bia không được lái xe. Tiệc ở khách sạn do khách sạn tự bán vé và giữ chỗ, bạn liên hệ trực tiếp khách sạn.
 
 Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
 

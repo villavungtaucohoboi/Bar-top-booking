@@ -3,7 +3,7 @@ title: "Tiệc tân niên bar lounge: khác tất niên ở đâu, đặt sao?"
 description: "Tiệc tân niên bar lounge là buổi gặp sau kỳ nghỉ Tết. Bài so với tất niên, cách chốt ngày, số người, chọn không gian và mẫu brief gửi quán trước khi đặt."
 keyword: "tiệc tân niên bar lounge"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "TopChill: không gian bên trong Angelina trong Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội"
 tags: [Tân niên, Công ty, Đặt bàn]
@@ -57,7 +57,7 @@ Muốn xem thêm quán khác, vào trang [lounge Hà Nội](/lounge-ha-noi/) ho�
 
 ## Hỏi quán những gì trước khi chốt?
 
-Hỏi số người trước: quán có mức tối thiểu không, đến lúc nào còn đổi được số. Người đi làm lại hay tới muộn, nên hỏi luôn quán giữ bàn đến mấy giờ.
+Bạn nên hỏi về số người trước: quán có mức tối thiểu không, đến lúc nào còn đổi được số. Người đi làm lại hay tới muộn, nên hỏi luôn quán giữ bàn đến mấy giờ.
 
 Về ăn uống, hỏi gọi lẻ hay lấy set cho cả nhóm, vì cái này quyết định tổng tiền và món lên nhanh hay chậm. Nhóm nào cũng có người không uống cồn, nên hỏi có nước lọc và đồ không cồn không.
 

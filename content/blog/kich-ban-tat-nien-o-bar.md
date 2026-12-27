@@ -3,7 +3,7 @@ title: "Kịch bản tất niên ở bar: lịch 3 giờ chép dùng ngay"
 description: "Kịch bản tất niên ở bar trong 3 giờ: đón khách, phát biểu, trao quà, trò chơi và ra về, kèm việc hỏi quán trước và phân công người phụ trách."
 keyword: "kịch bản tất niên ở bar"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Quầy dài sáng màu và cửa kính tại Altitude Rooftop Bar, Nha Trang"
 tags: [Tất niên, Kịch bản, Tổ chức]
@@ -15,11 +15,11 @@ author: "Ban biên tập TopChill"
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
-Buổi tất niên vui không cần người dẫn nói liên tục. Cái cần là ai cũng biết lúc nào tập trung, lúc nào được ngồi ăn, và mấy giờ về. Chọn một người giữ giờ, một người giữ danh sách khách, một người kiểm chi; nhóm ít người cứ kiêm nhiệm.
+Buổi tất niên vui không cần người dẫn nói liên tục. Cái cần là ai cũng biết lúc nào tập trung, lúc nào được ngồi ăn, và mấy giờ về. Cả nhóm nên chọn một người giữ giờ, một người giữ danh sách khách, một người kiểm chi; nhóm ít người cứ kiêm nhiệm.
 
 ## Lịch mẫu 19:00–22:00
 
-Dời cả khung sớm hơn cũng được, miễn giữ nguyên tổng 180 phút. Đừng kéo phần phát biểu dài ra rồi ăn mất thời gian ăn của mọi người.
+Bạn có thể dời cả khung sớm hơn, miễn giữ nguyên tổng 180 phút, và đừng kéo phần phát biểu dài ra rồi ăn mất thời gian ăn của mọi người.
 
 | Giờ | Nội dung | Người phụ trách và điểm cần chốt |
 |---|---|---|
@@ -64,7 +64,7 @@ Cần thêm lựa chọn, xem [bar Hà Nội](/bar-ha-noi/) hoặc [bar Nha Tran
 
 ## Trò chơi và phương án trễ giờ
 
-Nên chọn trò đoán kỷ niệm trong năm, hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Nếu nhóm ở Hà Nội thích hát hơn chơi trò chơi, bạn có thể đổi sang phòng hát, cách chọn phòng nằm trong bài [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/). Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
+Bạn nên chọn trò đoán kỷ niệm trong năm hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Nếu nhóm ở Hà Nội thích hát hơn chơi trò chơi, bạn có thể đổi sang phòng hát, cách chọn phòng nằm trong bài [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/). Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
 
 ## Mẫu tin nhắn đặt bàn
 

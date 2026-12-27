@@ -3,7 +3,7 @@ title: "Đêm 30 tết đi đâu? Ngồi quán sau bữa cơm nhà 2027"
 description: "Đêm 30 tết 2027 là tối 05/02, tháng Chạp chỉ có 29 ngày. Cách chọn kiểu quán sau bữa cơm nhà, xếp theo giờ, câu hỏi gọi quán và phương án khi quán nghỉ."
 keyword: "đêm 30 tết đi đâu"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Khách ngồi quanh bàn nhỏ trước quầy bar có kệ rượu ở Snuffbox Speakeasy, Sài Gòn"
 tags: [Tết 2027, Giao thừa, Đặt bàn]
@@ -62,7 +62,7 @@ Xem thêm quán ở [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-g
 
 ## Gọi quán thì hỏi gì?
 
-Năm câu, hỏi lần lượt:
+Bạn nên lần lượt hỏi năm câu:
 
 1. Tối 05/02 quán có mở không, đóng lúc mấy giờ?
 2. Giờ nhận đồ uống cuối và món ăn cuối là mấy giờ?
@@ -76,7 +76,7 @@ Quán chưa công bố thì đầu tháng 02 hỏi lại một lần nữa. Mu�
 
 Có ba đường lui. Dời sang tối mùng Một (thứ Bảy 06/02) hoặc mùng Hai (Chủ nhật 07/02), nhớ gọi hỏi lại đúng ngày mới. Hoặc ngồi sớm hơn một tối, tức thứ Năm 04/02, nếu bạn chỉ muốn gặp bạn bè trước Tết. Hoặc ở nhà đến giao thừa rồi ngủ sớm.
 
-Đi quán nhớ chốt xe công nghệ hoặc taxi cho lượt về từ trước, và đừng lái xe sau khi uống rượu bia.
+Bạn cần chốt xe công nghệ hoặc taxi cho lượt về từ trước; người đã uống rượu bia không được lái xe.
 
 :::cta
 Hỏi lịch đêm 05/02 giúp bạn
