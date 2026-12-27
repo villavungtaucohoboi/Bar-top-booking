@@ -60,7 +60,7 @@ The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy s
 
 *Bàn cao ngoài trời ở The Summit, nhìn thẳng ra mặt hồ lúc mặt trời xuống.*
 
-Vivu Sky Bar là phương án rẻ nhất trong danh sách. Vé gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên hỏi khách sạn tổng tiền.
+Vivu Sky Bar có giá vé thấp nhất trong bảng trên; ngoài bảng, vé đứng Top of Hanoi còn rẻ hơn, 650.000 đồng net. Vé gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên hỏi khách sạn tổng tiền.
 
 **Early Bird:** khách sạn giảm 15% nếu đặt trước ít nhất 5 ngày và trả trước tiền đặt cọc. Đây là điều kiện của khách sạn, không phải của TopChill. Quán chưa có trang trên TopChill, vé đặt trực tiếp với khách sạn, và hỏi khách sạn xem quán có nhìn thấy pháo hoa không.
 
@@ -78,7 +78,7 @@ Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/t
 
 Mức chi và giờ mở cửa dưới đây là của ngày thường, TopChill ước tính, không phải giá đêm 31/12. Đêm 31/12 có thể khác, nên gọi 0838 000 222 hỏi trước khi chốt.
 
-Muốn ngồi rooftop, xem ba quán này. [Top of Hanoi](/bar/top-of-hanoi/) ở Ba Đình mở 17:00–00:00, mức chi 450.000–1.050.000đ/người, smart casual, không dép lê, không áo ba lỗ. Quán có Countdown Party 2027 làm cùng Heineken đêm 31/12 ([trang khách sạn LOTTE](https://app.lottehotel.com/hanoi-hotel/vi/dining/restaurant-top-of-hanoi)), giờ và giá vé phải hỏi. [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở Hoàn Kiếm, 500.000–900.000đ/người, tiệc đếm ngược 17:00–01:00: mở cửa 17:00, tiệc bắt đầu 21:00, DJ 22:00–00:30 kèm bốc thăm, đếm ngược lúc 00:00 ([trang đặt chỗ](https://countdown.lasiestahotels.com/lighthouse-sky-bar)). Vé bán theo gói combo, giá xem ở trang đặt chỗ hoặc gọi hỏi. [Moonlight Sky Bar](/bar/moonlight-sky-bar/) cũng ở Hoàn Kiếm, 400.000–1.000.000đ/người, tiệc đếm ngược cùng khung 17:00–01:00, DJ 22:00–00:30, bán theo gói combo ([trang đặt chỗ](https://countdown.lasiestahotels.com/moonlight-sky-bar)). Ngày thường cả ba đóng lúc 00:00, nên với quán nào chưa có tiệc thì hỏi có mở qua giờ chuyển năm không.
+Muốn ngồi rooftop, xem ba quán này. [Top of Hanoi](/bar/top-of-hanoi/) ở Ba Đình mở 17:00–00:00, mức chi 450.000–1.050.000đ/người, smart casual, không dép lê, không áo ba lỗ. Quán có Countdown Party 2027 làm cùng Heineken đêm 31/12 từ 19:00: vé đứng 650.000 đồng net mỗi khách, kèm 1 chai Heineken; bàn từ 4.200.000 đồng net, tối đa 4 khách ([trang khách sạn LOTTE](https://app.lottehotel.com/hanoi-hotel/vi/offers/dining/countdown-2027), xem ngày 27/12). [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở Hoàn Kiếm, 500.000–900.000đ/người, tiệc đếm ngược 17:00–01:00: mở cửa 17:00, tiệc bắt đầu 21:00, DJ 22:00–00:30 kèm bốc thăm, đếm ngược lúc 00:00 ([trang đặt chỗ](https://countdown.lasiestahotels.com/lighthouse-sky-bar)). Vé bán theo gói combo, giá xem ở trang đặt chỗ hoặc gọi hỏi. [Moonlight Sky Bar](/bar/moonlight-sky-bar/) cũng ở Hoàn Kiếm, 400.000–1.000.000đ/người, tiệc đếm ngược cùng khung 17:00–01:00, DJ 22:00–00:30, bán theo gói combo ([trang đặt chỗ](https://countdown.lasiestahotels.com/moonlight-sky-bar)). Ngày thường cả ba đóng lúc 00:00, nên với quán nào chưa có tiệc thì hỏi có mở qua giờ chuyển năm không.
 
 ![Moonlight Sky Bar Hà Nội: quầy bar bát giác đông khách về đêm, tia sáng chiếu lên trời và biển hiệu sáng](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp)
 
@@ -125,4 +125,4 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên hỏi tổ
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-APLUS HANOI (21:00–03:00) và Cosmos Club (thường 21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12 các quán này có chương trình gì, bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).
+APLUS HANOI (21:00–03:00) và Cosmos Club (thường 21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12, APLUS có "Countdown 2027" nhưng chưa ghi giờ và giá; hai quán kia bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).

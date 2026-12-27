@@ -54,7 +54,7 @@ Bốn hướng, hướng nào cũng có cái giá của nó.
 
 **3. Đổi sang quán ít tên tuổi hơn, hoặc quán xa trung tâm.** Khi hai ba quán đầu đã kín, nhờ tổng đài hỏi giúp quán ở khu khác trong cùng thành phố. Đường về từ khu ngoài vùng cấm xe thường cũng dễ hơn.
 
-**4. Đến sớm, tránh giờ cao điểm.** Ngày thường [Top of Hanoi](/bar/top-of-hanoi/) mở 17:00 – 00:00, Skylight Nha Trang 17:00 – 00:45. Đêm 31/12 Skylight cũng mở từ 17:00, còn Top of Hanoi có tiệc đếm ngược riêng, giờ vào cửa phải gọi hỏi. Nếu quán nhận khách sớm, bạn ngồi luôn từ chiều, vừa dễ có chỗ vừa né đoạn đường kẹt nhất. Tin cấm đường có khi sát ngày mới ra, sáng 31/12 bạn xem lại thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+**4. Đến sớm, tránh giờ cao điểm.** Ngày thường [Top of Hanoi](/bar/top-of-hanoi/) mở 17:00 – 00:00, Skylight Nha Trang 17:00 – 00:45. Đêm 31/12 Skylight cũng mở từ 17:00, còn Top of Hanoi có tiệc đếm ngược từ 19:00, vé đứng 650.000 đồng net. Nếu quán nhận khách sớm, bạn ngồi luôn từ chiều, vừa dễ có chỗ vừa né đoạn đường kẹt nhất. Tin cấm đường có khi sát ngày mới ra, sáng 31/12 bạn xem lại thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Skylight Nha Trang: khu quầy đỏ dưới chân ngọn hải đăng lúc đông khách, chùm sáng xanh quét trên cao](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 

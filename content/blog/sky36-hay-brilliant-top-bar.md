@@ -3,7 +3,7 @@ title: "Sky36 hay Brilliant Top Bar: chọn rooftop nào?"
 description: "Sky36 có DJ, không khí club ở tầng 35–37; Brilliant tầng 17 hợp ăn tối ngắm cầu Rồng. So mức chi, chỗ ngồi, trang phục và câu cần hỏi đêm 31/12."
 keyword: "Sky36 hay Brilliant Top Bar"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar ngoài trời của Sky36 Đà Nẵng khi thành phố lên đèn"
 tags: [Đà Nẵng, Rooftop, So sánh]
@@ -26,7 +26,7 @@ Dành cho khách từ 18 tuổi. Hai quán đều ở Hải Châu, đều nhìn 
 | Mức chi một người | 300.000–700.000 đồng | 400.000–1.000.000 đồng |
 | Hợp với | Nhóm bạn, sinh nhật | Cặp đôi, gia đình, tiếp khách |
 
-Giờ mở của hai quán có thể đổi theo ngày. Đêm 31/12, Sky36 đã đăng tin có tiệc countdown nhưng chưa ghi giờ và giá, còn Brilliant chưa thấy công bố gì. Gọi 0838 000 222 để hỏi giúp đúng hôm bạn đi.
+Giờ mở của hai quán có thể đổi theo ngày. Đêm 31/12, Sky36 đã đăng tin có tiệc countdown nhưng chưa ghi giờ và giá, còn Brilliant có tiệc từ 22:00, giá 1.090.000 đồng mỗi khách. Gọi 0838 000 222 để hỏi giúp đúng hôm bạn đi.
 
 ## Sky36: lên cao và quẩy
 

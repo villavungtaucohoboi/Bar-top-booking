@@ -23,7 +23,7 @@ Khi đặt, hỏi khách sạn giá đã gồm thuế và phí dịch vụ chưa
 
 ## Đại nhạc hội ở Quảng trường Văn hóa Thể thao
 
-"Huế Countdown 2027 – Bùng nổ đại nhạc hội, rực rỡ chào năm mới!" chạy từ 20:30 đến 00:30 rạng sáng 1/1, do UBND thành phố Huế phối hợp Công ty TNHH Bia Carlsberg Việt Nam tổ chức. Lên sân khấu có MONO, Kay Trần, Orange, Only C và Lou Hoàng. Chưa rõ vào xem có cần vé không. Hai nguồn mình đọc cũng không nhắc pháo hoa hay cấm đường, nên trước khi đi bạn xem lại thông báo của ban tổ chức.
+"Huế Countdown 2027 – Bùng nổ đại nhạc hội, rực rỡ chào năm mới!" chạy từ 20:30 đến 00:30 rạng sáng 1/1, do UBND thành phố Huế phối hợp Công ty TNHH Bia Carlsberg Việt Nam tổ chức. Lên sân khấu có MONO, Kay Trần, Orange, Only C và Lou Hoàng. Chưa rõ vào xem có cần vé không. VOV và cổng xã Phú Hồ không nhắc pháo hoa hay cấm đường; La Vela thì quảng cáo ngắm pháo hoa từ tầng 17 nhưng không nói bắn ở đâu. Trước khi đi bạn xem lại thông báo của ban tổ chức.
 
 Hai chương trình đều mang tên "Countdown 2027" nhưng khác chủ, khác chỗ, và giờ chồng lên nhau gần hết đêm. Mình nghĩ nên chọn một trong hai. Vé La Vela chỉ dùng cho tiệc trong khách sạn.
 

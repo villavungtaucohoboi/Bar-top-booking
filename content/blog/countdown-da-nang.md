@@ -119,7 +119,7 @@ Hai điểm: trên cầu Nguyễn Văn Trỗi và ở phường Hội An, từ 0
 
 ### Rooftop nào ở Đà Nẵng có tiệc countdown 2027?
 
-Có giờ và giá rõ ràng là Horizon ở Four Points by Sheraton (từ 21:00, 1.500.000 đồng nett/khách) và BlackOut Rooftop Bar ở Radisson RED (từ 20:00, vé đứng từ 499.000 đồng kèm 2 đồ uống). Sky36 có đăng bài nhưng chưa ghi giờ và giá.
+Bốn nơi đã có giờ và giá: Horizon ở Four Points by Sheraton (từ 21:00, 1.500.000 đồng nett/khách), Sky 21 (19:00 đến 01:00, 1.500.000 đồng net/khách), Brilliant Top Bar (từ 22:00, 1.090.000 đồng/khách) và BlackOut Rooftop Bar ở Radisson RED (từ 20:00, vé đứng từ 499.000 đồng kèm 2 đồ uống). Sky36 có đăng bài nhưng chưa ghi giờ và giá.
 
 ### Countdown Đà Nẵng 2027 bắt đầu lúc mấy giờ?
 
