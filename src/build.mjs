@@ -543,6 +543,26 @@ for (const key of ['const BARS=', 'const KTV=']) {
   const z = APP.indexOf(';\n', a), seg = APP.slice(a, z);
   APP = APP.slice(0, a) + seg.replace(/"(\/?img\/(?:bars|ktv)\/[^"\s,]+\.webp)"/g, (m, u) => JSON.stringify(thumbUrl(u))) + APP.slice(z);
 }
+/* Dải karaoke trang chủ (28/12/2026): ô ảnh rộng 238px; máy 3x lấy bản w800 (82–85KB). Thêm bản w600 cho tối đa 8 quán trong dải: dữ liệu nhúng ghi m:1
+   khi bản w600 có thật, app mới đưa w600 vào srcset. Ảnh 9Life (nằm trong sitemap-anh-bo.txt hoặc ghi nguồn 9Life) bỏ qua, không tạo bản mới. */
+IMGSET.kvs = { widths: [400, 600, 800], local: [400, 600, 800], sizes: '238px' };
+{
+  const a = APP.indexOf('const KTV='); if (a >= 0) {
+    const z = APP.indexOf(';\n', a);
+    try {
+      const list = JSON.parse(APP.slice(a + 10, z)); let n = 0;
+      for (const k of list) {
+        if (!/-w800\.webp$/.test(k.i || '')) continue;
+        const orig = k.i.replace(/-w800\.webp$/, '.webp'), meta = ((DATA.ktv || []).find(x => x.slug === k.s) || {}).imageSeo?.[0] || {};
+        if (SITEMAP_IMG_SKIP.has(orig.replace(/^https?:\/\/[^/]+/, '')) || /9\s*life/i.test(`${meta.credit || ''} ${meta.source || ''}`)) continue;
+        const ss = imgSet(orig, 'kvs');
+        if (ss && /-w600\.webp 600w/.test(ss.srcset)) { k.m = 1; n++; }
+      }
+      APP = APP.slice(0, a + 10) + JSON.stringify(list).replace(/</g, '\\u003c') + APP.slice(z);
+      console.log(`Dải karaoke trang chủ: ${n}/${list.length} ảnh có bản w600.`);
+    } catch (e) { console.log('Dải karaoke: không thêm bản w600: ' + e.message); }
+  }
+}
 async function makeThumbs() {
   if (!sharp || !THUMBS.size) return;
   const t0 = Date.now(), jobs = [...THUMBS];
