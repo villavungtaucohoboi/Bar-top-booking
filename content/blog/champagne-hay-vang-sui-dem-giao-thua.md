@@ -55,7 +55,7 @@ Trước khi trả tiền, bạn hỏi năm câu: ly đó là loại gì, tên c
 
 [Angelina](/bar/angelina-sofitel-legend-metropole/) có gói bữa tối 31/12 kèm vang, còn bạn cần hỏi quán tên vang cụ thể.
 
-Bạn cần hỏi [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) về menu vang sủi cùng giá, vì chưa có thực đơn công khai để tra. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
+Bạn cần hỏi [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) về menu vang sủi cùng giá, vì mình chưa thấy quán đăng công khai. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
 
 ![Toàn cảnh về đêm từ The Summit Pan Pacific Hà Nội nhìn xuống mặt hồ và các toà nhà ven hồ, lounge Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 *Cảnh đêm nhìn từ The Summit Pan Pacific Hanoi, Hà Nội.*
@@ -75,8 +75,8 @@ Giá chênh lệch tùy nhãn rượu và từng quán, nên bạn cần xem đ�
 
 ### Uống rồi về nhà thế nào?
 
-Bạn đã uống thì không được lái xe, và mỗi người không được uống quá mức còn kiểm soát được. Cả nhóm thu xếp xe công nghệ hoặc nhờ người không uống chở về trước buổi hẹn.
+Bạn đã uống thì không được lái xe, và mỗi người đừng uống quá mức mình kiểm soát được. Cả nhóm thu xếp xe công nghệ hoặc nhờ người không uống chở về trước buổi hẹn.
 
 ### Vé có một ly, đổi sang champagne được không?
 
-Quy định đổi đồ uống tùy từng quán, nên bạn cần hỏi trước lúc trả tiền. Quán trả lời bằng tin nhắn thì nhóm có căn cứ để đối chiếu khi nhận ly.
+Quy định đổi đồ uống tùy từng quán, nên bạn cần hỏi trước khi mua vé. Quán trả lời bằng tin nhắn thì nhóm có căn cứ để đối chiếu khi nhận ly.

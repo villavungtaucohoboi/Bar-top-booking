@@ -11,7 +11,7 @@ city: sg
 bars: [firkin-bar, stir, 2-lam-son, canalis-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Nếu **để quên đồ ở bar**, bạn gọi quán ngay, báo giờ ngồi, vị trí bàn, tên đặt bàn và món đồ cần tìm. Người quên điện thoại khoá máy từ xa trước rồi mới gọi. Nếu nghi đồ rơi trên xe, chủ đồ liên hệ tài xế ngay trong ứng dụng; Grab chỉ cho gọi trong 2 giờ và nhắn tin trong 24 giờ sau chuyến.
+> **Trả lời nhanh:** Nếu **để quên đồ ở bar**, bạn gọi quán ngay, báo giờ ngồi, vị trí bàn, tên đặt bàn và món đồ cần tìm. Người quên điện thoại nên khoá máy từ xa trước rồi mới gọi. Nếu nghi đồ rơi trên xe, chủ đồ liên hệ tài xế ngay trong ứng dụng; Grab chỉ cho gọi trong 2 giờ và nhắn tin trong 24 giờ sau chuyến.
 
 Bạn vừa rời bar, về tới nhà mới nhận ra thiếu điện thoại, ví hoặc áo khoác thì việc đầu tiên là báo đúng nơi cần tìm. Nhân viên còn đang dọn bàn sẽ dễ nhớ chỗ khách ngồi hơn, nên cuộc gọi không nên để sang hôm sau. Nếu quán đã đóng cửa, bạn để lại lời nhắn rồi chiều hôm sau gọi lại.
 

@@ -62,7 +62,7 @@ Nếu hẹn tại [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-b
 - Xe đã để lại quán thì bạn hẹn giờ quay lại lấy, nhưng không vì ngại trễ hẹn mà cố lái.
 - Người cần tự lái sáng sớm chọn không uống rượu bia từ buổi hẹn trước đó.
 
-Lịch đi thăm người thân và lịch lấy xe có thể tách riêng. Nếu sáng ra người uống vẫn còn mệt, chuyến taxi đã hẹn vẫn đưa cả nhà đi, còn việc lấy xe để thu xếp sau.
+Lịch đi thăm người thân và lịch lấy xe có thể tách riêng. Dù sáng ra người uống thấy tỉnh hay còn mệt, chuyến taxi đã hẹn vẫn đưa cả nhà đi, còn việc lấy xe để thu xếp sau.
 
 Phần đi về ngay trong đêm nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/). Sau khi chọn quán trong danh sách [bar Hà Nội](/bar-ha-noi/), nhóm chốt luôn phương tiện cho lượt đi và lượt về.
 
@@ -74,7 +74,7 @@ Muốn chọn quán, hỏi bàn hoặc chỗ gửi xe qua đêm, gọi TopChill 
 ## Câu hỏi thường gặp
 
 ### Uống cà phê đen rồi có cầm lái được không?
-Cà phê không xóa tác động của rượu lên khả năng phối hợp và quyết định. Bạn đã uống cà phê vẫn không được lấy cảm giác tỉnh táo làm căn cứ để cầm lái.
+Cà phê không xóa tác động của rượu lên khả năng phối hợp và quyết định. Cảm giác tỉnh sau một cốc cà phê không phải căn cứ để cầm lái.
 
 ### Đổi từ ô tô sang xe máy có giải quyết được không?
 Người lái xe máy vẫn bị xử phạt khi có cồn, như các mức trong bảng. Cơ thể còn chịu ảnh hưởng của rượu thì việc đổi sang xe máy không giải quyết được gì.

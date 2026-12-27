@@ -86,7 +86,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 
 ### Beer club có phải là club không?
 
-[Beer club](/blog/beer-club/) có nhạc to và DJ, nhưng khách chủ yếu ngồi theo bàn để uống bia và ăn. Kiểu quán này nằm giữa pub và club, nên nhóm muốn nhảy cần hỏi thêm về khu vực sàn.
+Không hẳn. [Beer club](/blog/beer-club/) có nhạc to và DJ, nhưng khách chủ yếu ngồi theo bàn để uống bia và ăn. Kiểu quán này nằm giữa pub và club, nên nhóm muốn nhảy cần hỏi thêm về khu vực sàn.
 
 ### Đi một mình thì vào đâu đỡ ngại?
 
