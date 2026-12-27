@@ -37,7 +37,7 @@ Mức phạt nằm ở nghị định xử phạt trong lĩnh vực y tế. Theo
 
 Đây là mức cho cá nhân, tổ chức vi phạm bị phạt gấp đôi.
 
-Còn thuốc lá điện tử và thuốc lá nung nóng bị cấm từ 2025 theo Nghị quyết 173/2024/QH15. Điều 26 của nghị định trên phạt người dùng 3 đến 5 triệu đồng, và phạt người chứa chấp tại địa điểm thuộc quyền sở hữu hoặc quản lý của họ 5 đến 10 triệu đồng.
+Còn thuốc lá điện tử và thuốc lá nung nóng bị cấm từ 2025 theo Nghị quyết 173/2024/QH15. Điều 26 của nghị định trên phạt người dùng 3 đến 5 triệu đồng, và phạt người chứa chấp tại địa điểm thuộc quyền sở hữu hoặc quản lý của họ 5 đến 10 triệu đồng. Nghị định còn có trường hợp loại trừ riêng cho quan hệ thân nhân, nên đây là mức chung, không phải kết luận cho từng vụ.
 
 ## Chỗ luật chưa rõ
 

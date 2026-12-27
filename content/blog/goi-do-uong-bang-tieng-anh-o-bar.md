@@ -17,7 +17,7 @@ Bạn có thể giao tiếp ở chỗ làm nhưng vẫn lúng túng khi bartende
 
 ## Gọi đồ uống thế nào cho tự nhiên?
 
-Bartender cần biết tên món, số ly và yêu cầu về đá hơn là nghe một câu thật dài. Người gọi có thể dùng các mẫu dưới đây từ lúc xin thực đơn đến lúc tính tiền. Phần nghĩa tiếng Việt là lời mẫu của khách, không phải lời người viết.
+Bartender cần biết tên món, số ly và yêu cầu về đá hơn là nghe một câu thật dài. Người gọi có thể dùng các mẫu dưới đây từ lúc xin thực đơn đến lúc tính tiền.
 
 | Tình huống | Câu mẫu | Nghĩa |
 |---|---|---|

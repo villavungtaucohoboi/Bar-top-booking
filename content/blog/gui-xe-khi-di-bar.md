@@ -31,13 +31,13 @@ Câu trả lời của quán giúp người mang xe biết có thể để lại
 
 Được, nếu bãi đã đồng ý nhận qua đêm và xe được để đúng chỗ. Bãi không nhận thì bạn không nên liều để xe ở lề đường. Chủ xe cần chụp biển số, vị trí đỗ và vé xe để đối chiếu khi lấy. Giấy tờ xe và chìa dự phòng cần được mang theo người, đừng bỏ trong cốp.
 
-Mình sẽ chọn để xe lại nếu bãi nhận qua đêm và đã báo rõ phí cùng giờ lấy. Người gửi cũng cần tính chuyến quay lại; việc sang ngày hôm sau không có nghĩa cơ thể đã hết cồn để tự lái. Ảnh vé giúp đối chiếu khi có việc, nhưng không thay cho việc hỏi bãi cách nhận xe nếu mất vé gốc.
+Mình sẽ chọn để xe lại nếu bãi nhận qua đêm và đã báo rõ phí cùng giờ lấy. Người gửi cũng cần tính chuyến quay lại lấy xe. Sang hôm sau chưa có nghĩa là cơ thể đã hết cồn, nên một giấc ngủ không bảo đảm người đã uống đêm trước đủ an toàn để lái. Ảnh vé giúp đối chiếu khi có việc, nhưng không thay cho việc hỏi bãi cách nhận xe nếu mất vé gốc.
 
 Người đi tối lễ cần tính thêm chuyện cấm đường, chẳng hạn đêm 31/12. Đêm 31/12/2025, theo [VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html), từ 13 giờ xe đã không vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Gửi xe trong khu cấm có thể không lấy được lúc cần, xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ## Gọi ai đưa xe, đưa người về?
 
-Mình ưu tiên các cách về sau, và nhóm cần chọn trước khi bắt đầu uống:
+Mình xếp ba cách về nhà dưới đây theo thứ tự ưu tiên, và nhóm cần chọn trước khi bắt đầu uống:
 
 1. **Xe công nghệ:** người đặt nên gọi trước khi rời bàn và chọn điểm đón dễ tìm nếu ngõ quanh quán hẹp.
 2. **Người chưa uống:** nhóm thống nhất từ lúc đặt bàn ai sẽ không uống một giọt nào để lái xe. Người uống ít vẫn không tính là người chưa uống.

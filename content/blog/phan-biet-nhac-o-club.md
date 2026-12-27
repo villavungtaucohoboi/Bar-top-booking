@@ -21,7 +21,7 @@ Không hẳn. EDM là viết tắt của electronic dance music, nhạc điện 
 
 ## Nghe house, techno, trance khác nhau ra sao?
 
-Cả ba đều dùng máy trống và synthesizer, tức nhạc cụ tạo âm thanh điện tử, nên người mới nghe dễ lẫn. Mình sẽ nghe tiếng trống nền trước, rồi đến giai điệu và tốc độ. Những chữ BPM bên dưới chỉ số nhịp mỗi phút, không phải độ to của loa.
+Cả ba đều dùng máy trống và synthesizer, tức nhạc cụ tạo âm thanh điện tử, nên người mới nghe dễ lẫn. Mình sẽ nghe tiếng trống nền trước, rồi đến giai điệu và tốc độ. BPM bên dưới là số nhịp mỗi phút, không phải độ to của loa.
 
 **House** ra đời đầu thập niên 1980 ở Chicago. Trống bass rơi đều ở cả bốn phách (kiểu "four-on-the-floor"), kèm tiếng trống máy, đoạn riff synthesizer và bassline dày. Nhịp thường nằm quanh 115–130 BPM; người nghe có thể chú ý cách trống đều đi cùng đường bass. ([Wikipedia](https://en.wikipedia.org/wiki/House_music))
 

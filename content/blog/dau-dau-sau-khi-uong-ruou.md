@@ -54,7 +54,7 @@ Dư âm sau khi uống khác với ngộ độc rượu, và ngộ độc là c�
 - Nhịp tim chậm
 - Bất tỉnh, gọi không dậy
 
-Người đi cùng cần gọi cấp cứu 115 khi thấy những dấu hiệu này hoặc chỉ mới nghi ngờ, không chờ đủ triệu chứng. Từ 01/11/2026, theo [báo Sài Gòn Giải Phóng](https://www.sggp.org.vn/quy-dinh-moi-ve-tiep-nhan-dieu-phoi-cap-cuu-ngoai-vien-qua-dau-so-113-post879531.html), yêu cầu hỗ trợ y tế gửi qua đầu số 113 cũng được chuyển tới nhân viên y tế. Nếu đang ở quán, người đi cùng có thể nhờ nhân viên gọi giúp. Trong lúc chờ, người hỗ trợ cần ở cạnh, cho người còn tỉnh ngồi dậy và giữ ấm. Nước chỉ được cho nhấp khi người đó còn tỉnh, nuốt được và không buồn nôn. Người đã lịm đi cần được đặt nằm nghiêng và theo dõi xem còn thở đều không. Người hỗ trợ không cho uống thêm rượu, không cho ăn, không dùng cà phê, không tắm lạnh và không gây nôn.
+Khi thấy những dấu hiệu này, hoặc chỉ mới nghi ngờ, người đó hoặc người ở cạnh cần gọi cấp cứu 115 ngay, không chờ đủ triệu chứng. Từ 01/11/2026, theo [báo Sài Gòn Giải Phóng](https://www.sggp.org.vn/quy-dinh-moi-ve-tiep-nhan-dieu-phoi-cap-cuu-ngoai-vien-qua-dau-so-113-post879531.html), yêu cầu hỗ trợ y tế gửi qua đầu số 113 cũng được chuyển tới nhân viên y tế. Nếu đang ở quán, người đi cùng có thể nhờ nhân viên gọi giúp. Trong lúc chờ, người hỗ trợ cần ở cạnh, cho người còn tỉnh ngồi dậy và giữ ấm. Nước chỉ được cho nhấp khi người đó còn tỉnh, nuốt được và không buồn nôn. Người đã lịm đi cần được đặt nằm nghiêng và theo dõi xem còn thở đều không. Người hỗ trợ không cho uống thêm rượu, không cho ăn, không dùng cà phê, không tắm lạnh và không gây nôn.
 
 Cách nhận biết người say ở quán có trong phần [say rượu ở bar](/blog/ban-say-ruou-o-bar/).
 
@@ -98,4 +98,4 @@ Có. Người đi cùng không được để người say ngủ một mình. N�
 
 ### Đau đầu hôm sau kéo dài quá một ngày thì sao?
 
-Cơn khó chịu thường hết trong khoảng một ngày, có thể lâu hơn. Người qua mốc đó mà vẫn đau nhiều, hoặc đau dữ dội kèm nôn, lú lẫn, cần đi khám thay vì tự đoán. Người đi cùng phải gọi 115 nếu thấy dấu hiệu trong danh sách ngộ độc ở trên.
+Cơn khó chịu thường hết trong khoảng một ngày, có thể lâu hơn. Người qua mốc đó mà vẫn đau nhiều, hoặc đau dữ dội kèm nôn, lú lẫn, cần đi khám thay vì tự đoán. Nếu có dấu hiệu trong danh sách ngộ độc ở trên, người đó hoặc người ở cạnh cần gọi 115 ngay.

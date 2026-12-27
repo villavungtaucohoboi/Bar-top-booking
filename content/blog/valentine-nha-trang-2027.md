@@ -23,7 +23,7 @@ Nha Trang có cả hai kiểu quán, nhưng bàn, giờ nhạc và cách tính t
 
 ## Skylight hay Altitude: hai rooftop khác nhau thế nào?
 
-[Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43, là rooftop beach club, nhộn hơn, có DJ và Skywalk nhìn xuống phố. [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) ở tầng 28 của Sheraton, nhìn rộng khoảng 270 độ, yêu cầu smart casual, tức trang phục gọn gàng, chỉn chu cho buổi tối.
+[Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43, là rooftop beach club, nhộn hơn, có DJ và Skywalk nhìn xuống phố. [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) ở tầng 28 của Sheraton, nhìn rộng khoảng 270 độ, trang phục smart casual, tức gọn gàng, chỉn chu cho buổi tối.
 
 | | Skylight Nha Trang | Altitude Rooftop Bar |
 |---|---|---|

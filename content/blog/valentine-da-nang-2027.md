@@ -42,7 +42,7 @@ Các quán dưới đây có hướng ngồi khác nhau để hai người cân 
 ![Sân thượng Brilliant Top Bar nhìn ra sông Hàn lúc chiều tối, Đà Nẵng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-05-topchill.webp)
 *Khu ngoài trời của Brilliant Top Bar, Hải Châu.*
 
-Brilliant Top Bar vừa là nhà hàng vừa là bar. Thực đơn có cocktail, bia tươi cùng salad, hàu, steak, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar). Trang khách sạn ghi có nhạc sống thứ Bảy hằng tuần và các ngày lễ. Ngày 14/02 là Chủ nhật, nên người đặt không được mặc định đêm đó có nhạc. Trang này cũng ghi quán nhận tiệc đôi nhìn sông Hàn; bạn cần hỏi thêm khi đặt.
+Brilliant Top Bar vừa là nhà hàng vừa là bar. Thực đơn có cocktail, bia tươi cùng salad, hàu, steak, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar). Trang khách sạn ghi có nhạc sống thứ Bảy hằng tuần và các ngày lễ. Ngày 14/02 là Chủ nhật, nên người đặt không nên mặc định đêm đó có nhạc. Trang này cũng ghi quán nhận tiệc đôi nhìn sông Hàn; bạn cần hỏi thêm khi đặt.
 
 Brilliant còn có khu trong nhà để cân nhắc khi trời mưa, nhưng việc đổi bàn vẫn cần quán xác nhận.
 

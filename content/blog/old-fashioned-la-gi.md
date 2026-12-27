@@ -38,7 +38,7 @@ Người muốn bớt ngọt hay bớt đắng có thể nói rõ với bartende
 
 ## Nặng cỡ nào?
 
-Người mới dễ thấy ly thấp mà quên bên trong có 45 ml whiskey, chỉ thêm vài giọt nước và phần đá tan dần. Ly gần như không có nước ngọt hay soda để làm loãng như gin tonic, nên người uống cần nhâm nhi và đừng gọi liền hai ly.
+Ly trông nhỏ và thấp nên người mới dễ quên bên trong có 45 ml whiskey, chỉ thêm vài giọt nước và phần đá tan dần. Ly gần như không có nước ngọt hay soda để làm loãng như gin tonic, nên người uống cần nhâm nhi và đừng gọi liền hai ly.
 
 ## Lần đầu thử whisky thì có nên gọi Old Fashioned không?
 
