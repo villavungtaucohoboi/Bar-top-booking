@@ -3,7 +3,7 @@ title: "Đặt bàn bar không cọc: cách gửi yêu cầu qua TopChill"
 description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian The Alchemist Cocktail Bar, Hà Nội, quán đặt bàn bar không cọc qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
@@ -11,6 +11,8 @@ bars: [aplus-hanoi, hero-club]
 author: "Ban biên tập TopChill"
 ---
 **Đặt bàn bar không cọc** qua TopChill giúp bạn gửi yêu cầu giữ chỗ mà không phải chuyển khoản cọc trước buổi đi. Khi đặt bàn qua TopChill, bạn không cần đặt cọc tại toàn bộ quán trên nền tảng. Cứ chọn quán, báo ngày giờ cùng số khách rồi chờ xác nhận bàn trước khi đến.
+
+Chưa có quán trong đầu thì xem thử ba chỗ này. [APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình, Hà Nội mở 21:00–03:00, mức chi khoảng 300.000đ–1.000.000đ mỗi người. [Chill Skybar](/bar/chill-skybar/) ở Quận 1, Sài Gòn mở 17:30–01:30, khoảng 350.000đ–1.250.000đ. [On The Radio](/bar/on-the-radio-bar/) ở Hải Châu, Đà Nẵng mở 19:30–02:00, khoảng 350.000đ–1.250.000đ. Mức chi là ước tính của TopChill, chưa phải bảng giá của quán.
 
 **[Chọn bar Hà Nội](/bar-ha-noi/) · [Chọn bar Sài Gòn](/bar-sai-gon/) · [Chọn bar Đà Nẵng](/bar-da-nang/)**
 

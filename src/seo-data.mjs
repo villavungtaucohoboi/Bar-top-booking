@@ -34,7 +34,7 @@ export const CITY_SEO = {
   },
   dn: {
     description: 'Bar Đà Nẵng: beach bar biển Mỹ Khê, rooftop ngắm cầu Rồng, pub An Thượng. Giá tham khảo, kinh nghiệm và đặt bàn không cần cọc qua TopChill.',
-    intro: 'Bar Đà Nẵng gắn với biển: beach club Mỹ Khê có pool party cuối tuần, rooftop bên sông Hàn nhìn thẳng cầu Rồng phun lửa. Giá dễ chịu hơn Hà Nội và Sài Gòn.',
+    intro: 'Mức chi ở bar Đà Nẵng, TopChill ước tính khoảng 300.000đ–1.250.000đ mỗi người. Bạn gọi 0838 000 222, báo tên quán, ngày, giờ và số người để tổng đài giữ bàn.',
     areas: [
       ['Biển Mỹ Khê, Sơn Trà', 'Beach club, hồ bơi vô cực, DJ từ 20h. Hợp đi từ chiều để tắm biển rồi ở lại tiệc tối.'],
       ['Sông Hàn, Hải Châu', 'Rooftop và lounge nhìn cầu Rồng, cầu Tình Yêu. 21h tối thứ 7 và chủ nhật cầu Rồng phun lửa, nên đặt bàn sát kính.'],

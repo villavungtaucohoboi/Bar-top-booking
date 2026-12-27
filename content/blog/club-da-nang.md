@@ -54,7 +54,7 @@ ADM gây chú ý nhờ **hệ thống ánh sáng hiện đại và kiến trúc 
 
 Hợp khách du lịch muốn kéo dài cuộc vui sau nửa đêm. Muốn thêm chỗ chơi khuya, xem [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/).
 
-![New Golden Pine Pub & Club Đà Nẵng: mặt tiền góc phố có biển đèn GOLDEN PINE xanh, trang trí nơ đỏ dịp Giáng sinh, xe máy đỗ dọc vỉa hè](/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-07-topchill.webp)
+![New Golden Pine Pub & Club Đà Nẵng: mặt tiền góc phố có biển đèn GOLDEN PINE xanh, trang trí nơ đỏ dịp Giáng sinh](/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-07-topchill.webp)
 
 ### Koto Club Da Nang – Sơn Trà
 

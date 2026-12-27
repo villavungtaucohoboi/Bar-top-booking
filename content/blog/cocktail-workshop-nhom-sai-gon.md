@@ -40,7 +40,7 @@ Hai con số này quyết định gần hết việc còn lại, nên chốt s�
 - **Thời lượng:** hỏi buổi kéo dài bao lâu và bắt đầu lúc mấy giờ. Buổi chiều khác buổi tối ở chỗ cả nhóm còn tỉnh táo để nghe hướng dẫn, và dễ sắp xếp chuyện về nhà hơn.
 - **Ai cùng đi:** có người không uống rượu bia không? Có người dị ứng nguyên liệu nào không? Nói trước đi, đừng để đến lúc cầm dụng cụ mới báo.
 
-![The Enigma Mansion, cocktail bar ở Sài Gòn: chim vàng treo trần, sofa da, quầy dài (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+![The Enigma Mansion Sài Gòn: ảnh minh họa quầy bar dài, ghế sofa và hình chim vàng treo trần](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
 
 ## Kiểm nội dung buổi học và những gì đã gồm
 
@@ -67,7 +67,7 @@ Có ba kiểu nơi thường tổ chức, và mỗi kiểu cho cảm giác khác
 
 Điều kiện tham gia cũng nên hỏi một lượt: độ tuổi, số người tối thiểu hoặc tối đa của một buổi, thời hạn phải báo trước, và quy định khi nhóm đổi giờ hoặc đổi số người. Mỗi nơi một khác, và thông tin có thể thay đổi, nên xác nhận lại đúng ngày bạn định đi.
 
-![Drinking & Healing, cocktail bar ở Sài Gòn: đèn ống treo, bàn cao và ghế đẩu (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Drinking & Healing Sài Gòn: ảnh minh họa quầy bar đèn vàng, bàn cao, ghế và khung thép trong quán](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ## Hỏi nhận đặt nhóm và xin xác nhận bằng văn bản
 
