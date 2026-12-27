@@ -51,7 +51,7 @@ Pub thường có khách lẻ ngồi quầy nên không lạ gì. [Standing Bar]
 
 **Quán nhạc sống: không cần nói nhiều**
 
-Đi một mình mà ngại ngồi im thì quán có nhạc là cứu cánh, ai cũng quay về phía sân khấu. [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) sau Nhà hát Lớn, Hà Nội có thường có jazz sống từ khoảng 21:00. Tối mùng 9 Tết giờ có thể khác, nên gọi hỏi quán trước khi đi.
+Đi một mình mà ngại ngồi im thì quán có nhạc là cứu cánh, ai cũng quay về phía sân khấu. [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) sau Nhà hát Lớn, Hà Nội thường có jazz sống từ khoảng 21:00. Tối mùng 9 Tết giờ có thể khác, nên gọi hỏi quán trước khi đi.
 
 ![Mặt tiền Binh Minh Jazz Club buổi tối, cây cọ và lẵng hoa trước cửa kính, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-04-topchill.webp)
 *Mặt tiền Binh Minh Jazz Club vào buổi tối.*

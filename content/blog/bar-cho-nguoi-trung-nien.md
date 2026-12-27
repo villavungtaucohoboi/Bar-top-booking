@@ -20,7 +20,7 @@ Quán yên hay ồn tuỳ tối đó có gì hơn là tuỳ tuổi. Dưới đâ
 | Kiểu quán | Hợp khi | Ví dụ trong bài |
 |---|---|---|
 | Lounge, bar khách sạn | Muốn chỗ ngồi thoải mái, ghế êm, có người phục vụ tận bàn | Le Club Bar, Angelina, 2 Lam Son |
-| Quán có nhạc sống | Muốn nghe đàn hát, không cần DJ | Le Club Bar, 2 Lam Son |
+| Quán có nhạc sống | Muốn nghe nhạc sống, nên hỏi trước lịch từng tối | Le Club Bar, 2 Lam Son |
 | Bar whisky, cocktail nhỏ | Đi hai ba người, nói chuyện nhỏ | Firkin Bar, Tadioto |
 
 Chọn theo cái bạn muốn nghe. Muốn tiếng đàn thì chọn quán nhạc sống, muốn gần như im lặng thì chọn quán nhỏ.
