@@ -191,7 +191,6 @@ bar/twinkle-japanese-bar-va-lounge/  # Twinkle Japanese Bar & Lounge, Hà Nội 
 bar/xu-restaurant-va-lounge/  # XU Restaurant & Lounge, Sài Gòn — tạm đóng cải tạo từ 03/10/2026
 bar/aura-bar/  # Aura Bar, Sài Gòn — chưa xác minh quán có thật
 bar/den-haag-bar/  # Den Haag Bar, Sài Gòn — chưa xác minh quán có thật
-bar/love-drunkery-cocktail-va-more/  # Love Drunkery - Cocktail & More, Hạ Long — trùng quán với /bar/love-drunkery-cocktail-bar/ (cùng địa chỉ), giữ trang có mô tả thật
 
 # 26/12/2026: quán đã đóng, đổi tên hoặc ngừng nhận bàn (status trong content/data.json). Quán mở lại: xoá status và dòng ở đây.
 bar/the-grand-anan-hotel-nightclub/  # The Grand ANAN Hotel Nightclub, Cần Thơ — đã đổi tên

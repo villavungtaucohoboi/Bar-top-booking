@@ -1194,6 +1194,33 @@ function areaRedirect(A) {
 </html>
 `);
 }
+/* Quán nhập trùng (28/12/2026): bản trùng trong data.json đặt "hidden": true và "redirectTo": "<slug quán giữ lại>".
+   Quán trùng rời mọi danh sách, số đếm, form, dữ liệu nhúng, sitemap, llms.txt (nhờ hidden), còn URL cũ /bar/<slug cũ>/ không thành 404:
+   trang chuyển hướng cùng kiểu areaRedirect (meta refresh 0 + canonical về trang đích + noindex, không vào sitemap).
+   Slug cũ tính từ tên quán trùng, đích phải là quán đang hiện, không thì dừng build. */
+function dupRedirects() {
+  for (const d of DATA.bars.filter(b => b.hidden && b.redirectTo)) {
+    const to = BARS.find(b => b.slug === d.redirectTo);
+    if (!to) throw new Error(`content/data.json: quán trùng "${d.name}" (mã ${d.id}) chuyển về "${d.redirectTo}" nhưng không có quán đang hiện với slug này.`);
+    const old = `bar/${slugify(d.name)}/`;
+    if (BARS.some(b => b.path === old)) throw new Error(`content/data.json: URL cũ ${old} của quán trùng "${d.name}" đang là trang của quán khác.`);
+    write(old + 'index.html', `<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>${esc(to.name)} – TopChill</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${url(to.path)}">
+<meta http-equiv="refresh" content="0; url=${href(to.path)}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>Trang đã chuyển. <a href="${href(to.path)}">Xem ${esc(to.name)}</a>.</p>
+</body>
+</html>
+`);
+  }
+}
 function areaPage(A) {
   const c = cityOf(A.city), bars = hubBars(A), n = bars.length, X = HUB_SEO[A.path] || {}, N = nhanh(A.path, bars, `bar ${A.name}`);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [`Bar ${A.name}`, A.path]];
@@ -2459,6 +2486,7 @@ for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8'
 for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8', images: HUB_IMGS.get(A.path) }); }
 { const none = [...HUB_POSTS].filter(([, n]) => !n).map(([p]) => p); console.log(`Cẩm nang liên quan: ${HUB_POSTS.size - none.length}/${HUB_POSTS.size} trang hub có bài${none.length ? '. Không có bài phù hợp: ' + none.join(', ') : ''}.`); }
 for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
+dupRedirects();
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
