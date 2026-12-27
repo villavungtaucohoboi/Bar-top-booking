@@ -11,28 +11,28 @@ city: sg
 bars: [dram-bar, firkin-bar, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** **Cách gọi đồ uống ở quầy bar** cho người mới là chọn chỗ trống bartender nhìn thấy, rồi nhìn sang hoặc giơ nhẹ menu. Nhóm đi lúc quán đông nên gọi gộp theo lượt, còn cocktail pha lâu thì gọi riêng. Người gọi cần hỏi cách tính tiền ngay ly đầu và giữ hoá đơn tới lúc rời quán.
+> **Trả lời nhanh:** Ra quầy bar thì đứng ở góc quầy trống, nơi bartender nhìn thấy mình, rồi giao tiếp bằng mắt hoặc giơ nhẹ menu. Quán đông thì gọi gộp theo lượt, cocktail pha lâu thì gọi riêng. Hỏi ngay ly đầu là tính từng lượt hay cuối buổi, và giữ hoá đơn đến khi rời quán.
 
-Bạn lần đầu ra quầy có thể ngại nhất là không biết đứng đâu và chờ ai hỏi món. Ở đây, khách cần chủ động bước tới thay vì cứ chờ phục vụ như lúc ngồi bàn. Chỗ đứng không chắn người khác sẽ giúp việc gọi đồ bớt lúng túng.
+Gọi đồ ở quầy khác với ngồi bàn gọi phục vụ. Không ai mang menu ra, không ai hỏi bạn muốn gì, bạn tự bước tới. Lần đầu nhiều người đứng ngay giữa quầy rồi bị người khác lách qua. Chuyện đó tránh được.
 
-## Đứng đâu để bartender dễ thấy?
+## Đứng ở đâu thì bartender thấy mình?
 
-Bạn chọn một chỗ quầy còn trống, đứng sát mép nơi bartender dễ nhìn thấy. Chỗ đó cần tránh lưng ghế của khách đang ngồi và lối nhân viên bưng ly ra.
+Tìm chỗ quầy còn trống rồi đứng sát mép, đối diện chỗ bartender hay đi qua. Đừng đứng ngay sau lưng người đang ngồi, và đừng chắn lối nhân viên bưng ly ra.
 
-Ghế quầy còn trống là lựa chọn dễ nhất cho người chưa quen, vì bartender thường quay lại hỏi khách gọi gì. Khi quán hết ghế, người gọi có thể đứng ở đầu quầy gần máy tính tiền, miễn chỗ đó không chắn lối làm việc.
+Có ghế quầy thì ngồi luôn. Ngồi quầy là cách dễ nhất, vì bartender thường quay lại ngay chỗ khách ngồi để hỏi gọi gì. Quán đông, hết ghế thì đứng ở đầu quầy gần máy tính tiền, chỗ nhân viên đi qua nhiều nhất.
 
 ![Quầy bar cong với kệ rượu cao và ghế bọc da ở Dram Bar, Thảo Điền, Sài Gòn, TopChill](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Dram Bar, quầy cong quanh khu pha chế, kệ rượu phía sau.*
 
 ## Ra hiệu thế nào cho lịch sự?
 
-Bạn nhìn về phía bartender rồi chờ họ nhìn lại; một cái gật đầu hoặc menu giơ nhẹ là đủ ra hiệu. Bartender đang pha dở có thể ra dấu “chờ chút”, lúc đó khách cứ đợi tới lượt.
+Nhìn thẳng vào bartender và chờ họ nhìn lại. Khi họ nhìn, gật đầu hoặc giơ menu lên một chút là đủ. Bartender đang pha ly dở thì họ sẽ ra hiệu "chờ chút", cứ đứng đợi.
 
-Khách không nên vẫy tiền, gõ quầy, búng tay, huýt sáo hay gọi to qua đầu người khác. Tiếng nhạc lớn cũng khiến lời gọi khó nghe, nên ra hiệu bằng mắt sẽ lịch sự hơn.
+Mấy kiểu nên bỏ: vẫy tiền, gõ lên quầy, búng tay, huýt sáo, kêu to "anh ơi" qua đầu người khác. Quán nhạc to thì càng không ai nghe.
 
 ## Gọi gộp hay gọi lẻ?
 
-Bartender vẫn phải pha từng ly, nhưng nhóm gọi gộp sẽ đỡ phải chen quầy và chờ lại nhiều lần. Người đứng ra gọi có thể chia lượt như sau:
+Ly nào cũng phải pha từng ly, nhưng gọi gộp thì cả nhóm chỉ tốn một lần chờ tới lượt. Cứ theo bảng này:
 
 | Tình huống | Nên gọi |
 |---|---|
@@ -42,31 +42,31 @@ Bartender vẫn phải pha từng ly, nhưng nhóm gọi gộp sẽ đỡ phải
 | Bia chai, soda, nước lọc | Gọi kèm luôn trong lượt đầu cho đỡ gọi lại |
 | Chưa biết uống gì | Nhường người đã chọn xong gọi trước, rồi nhờ bartender gợi ý |
 
-Mình khuyên một người đứng ra gọi, người còn lại giữ chỗ. Trước khi người đó ra quầy, cả nhóm thống nhất ai trả lượt đầu và có cần tách tiền không; gọi chung chưa có nghĩa một người phải tự chịu cả hoá đơn.
+Mình thấy một người đứng ra gọi, người còn lại giữ chỗ là cách đỡ chen nhất.
 
 ## Trả tiền lúc nào?
 
-Quán thường tính theo một trong hai cách, nên người gọi cần hỏi ngay từ đầu:
+Có hai kiểu, mỗi quán theo một kiểu:
 
 - **Trả ngay từng lượt.** Hay gặp ở quán đông, pub, club. Bartender đưa ly là tính tiền ngay.
 - **Mở tab, trả cuối buổi.** Hay gặp ở bar ngồi bàn, bar khách sạn, lounge. Mọi thứ gộp vào một hoá đơn.
 
-Bạn chưa quen thì có thể hỏi khi gọi ly đầu: "Quán tính tiền từng lượt hay cuối buổi ạ?". Mở tab nghĩa là gom đồ uống vào một hoá đơn để thanh toán cuối buổi.
+Mỗi quán một kiểu nên cách chắc nhất là hỏi luôn khi gọi ly đầu: "Quán tính tiền từng lượt hay cuối buổi ạ?".
 
-Nhóm muốn quán tách hoá đơn cần nói ngay lúc gọi, thay vì chờ in xong mới nhờ sửa. Cách này khác với việc một người trả chung rồi cả nhóm chuyển lại cho nhau.
+Nếu đi nhóm mà muốn chia tiền về sau, nói ngay lúc gọi. Đừng đợi hoá đơn in ra rồi mới nhờ tách.
 
 ## Giữ hoá đơn để làm gì?
 
-Người thanh toán nên giữ hoá đơn tới khi rời quán và kiểm từng dòng số ly, đơn giá trước khi trả. Giá menu có thể chưa gồm thuế và phí phục vụ, nên tổng tiền khác số nhẩm chưa chắc là tính sai. Câu hỏi về thuế, phí cần được nói trước lúc gọi món.
+Giữ cho đến khi bước ra khỏi quán. Cuối buổi, đọc từng dòng: số ly, giá từng ly, có tính nhầm ly nào không. Giá trên menu có thể chưa gồm thuế và phí phục vụ, nên tổng có thể lệch so với con số bạn nhẩm. Hỏi trước khi gọi sẽ đỡ bất ngờ.
 
-Bạn cần xuất hoá đơn VAT cho công ty thì báo quán ngay trong tối đó, không để hôm sau. Phần tiền tip và phí phục vụ có ở [tiền tip, phí phục vụ khi đi bar](/blog/tien-tip-phi-phuc-vu-di-bar/), còn cách chia tiền theo đầu người ở [chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/).
+Cần xuất hoá đơn VAT cho công ty thì nói với quán ngay trong tối đó, không để hôm sau. Phần tiền tip và phí phục vụ có ở [tiền tip, phí phục vụ khi đi bar](/blog/tien-tip-phi-phuc-vu-di-bar/), còn cách chia tiền theo đầu người ở [chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/).
 
 ![Quầy dài với ghế cao và tủ rượu sát tường ở Firkin Bar, Quận 1, Sài Gòn, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp)
 *Firkin Bar, quầy dài một dãy ghế, tủ rượu sát tường.*
 
-## Quán nào dễ gọi đồ khi chưa quen?
+## Quán nào hợp để tập đứng quầy?
 
-Người mới sẽ dễ hỏi món ở quán yên một chút hơn là chỗ đông nghẹt. Ba quán dưới đây có quầy rõ ràng để cân nhắc.
+Chọn quán yên một chút thì dễ hơn chỗ đông nghẹt. Ba quán dưới đây có quầy rõ ràng, bạn có thể thử khi chưa quen.
 
 [Firkin Bar](/bar/firkin-bar/) ở Quận 1 mở 18:00–01:00. Quán nhỏ, đi lên bằng cầu thang hẹp, hợp hai ba người.
 
@@ -77,7 +77,7 @@ Người mới sẽ dễ hỏi món ở quán yên một chút hơn là chỗ đ
 ![Quầy bar với ghế bọc xanh lá trên nền gạch hoa ở Angelina, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Angelina, quầy bar với ghế xanh lá, nền gạch hoa.*
 
-Người muốn xem thêm quán có thể mở [bar Sài Gòn](/bar-sai-gon/) hoặc [bar Hà Nội](/bar-ha-noi/).
+Cần chọn quán thì mở [bar Sài Gòn](/bar-sai-gon/) hoặc [bar Hà Nội](/bar-ha-noi/).
 
 :::cta
 Giữ bàn hoặc chỗ ngồi quầy
@@ -90,16 +90,16 @@ Nội dung dành cho người từ 18 tuổi. Uống vừa phải, xen nước l
 
 ### Tới quầy mà bartender đang bận thì có nên gọi to không?
 
-Không, người gọi nên đợi bartender nhìn sang rồi mới nói món. Tiếng gọi to không giúp ly được pha nhanh hơn.
+Không. Chờ họ nhìn sang rồi mới gọi. Gọi to không làm ly ra nhanh hơn.
 
 ### Gọi xong có phải đứng chờ ở quầy không?
 
-Tuỳ quán; người gọi cần hỏi nhân viên sẽ đưa ly ở đâu. Quán nhỏ thường giao tận tay tại quầy, còn quán có phục vụ bàn thì khách báo rõ chỗ ngồi để nhân viên mang ra.
+Tuỳ quán. Quán nhỏ thì thường bartender đưa ly tận tay, đứng chờ ở quầy cho tiện. Quán có bàn phục vụ thì nói với nhân viên chỗ bạn ngồi để họ mang ra.
 
 ### Một người gọi cho cả nhóm, ai trả tiền?
 
-Người gọi thường trả lúc nhận ly rồi cả nhóm chuyển lại sau. Nếu mở tab, nhóm cũng nên để một người đứng tên và thống nhất cách chia trước khi uống.
+Người gọi thường là người trả lúc nhận ly, rồi cả nhóm chuyển lại sau. Nếu mở tab thì cũng nên để một người đứng tên, còn cách chia thì thống nhất trước khi uống.
 
 ### Nhân viên tính sai hoá đơn thì xử lý sao?
 
-Bạn chỉ vào đúng dòng cần kiểm tra rồi hỏi nhân viên nhẹ nhàng. Hoá đơn còn trong tay sẽ giúp hai bên đối chiếu ly nào bị tính nhầm.
+Chỉ vào dòng bị sai và hỏi lại nhẹ nhàng. Có hoá đơn trong tay thì bạn chỉ ra được đúng ly nào bị tính nhầm.
