@@ -19,7 +19,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 
 Nếu pháo hoa là lý do bạn đi, hãy đợi thông báo của ban tổ chức. Báo Thanh Niên (08/12, dẫn Phó chủ tịch UBND tỉnh Lâm Đồng) viết cả đêm khai mạc 20/12 lẫn đêm bế mạc 31/12 đều có màn pháo hoa tầm thấp dài 15 phút tại Quảng trường Lâm Viên. Nhưng bản cập nhật trước đó của Lâm Đồng Tours (25/11) ghi việc bắn pháo hoa đêm 31/12 "cần chờ thông báo chính thức". Còn Đà Lạt Đây (14/12) và Tạp chí Hàng không (20/12, đưa tin đêm khai mạc) chỉ nhắc pháo hoa ngày 20/12.
 
-Cho nên đêm 31/12 coi như dự kiến, chưa chắc. Hai bài mới hơn, Tuổi Trẻ ngày 16/12 và báo Pháp luật Việt Nam ngày 24/12, tả đêm bế mạc mà không nhắc pháo hoa. Giờ bắn, kể cả khi có, cũng chưa ai công bố.
+Vì vậy, pháo hoa đêm 31/12 mới là dự kiến, chưa chắc có. Hai bài mới hơn, Tuổi Trẻ ngày 16/12 và báo Pháp luật Việt Nam ngày 24/12, tả đêm bế mạc mà không nhắc pháo hoa. Giờ bắn, kể cả khi có, cũng chưa ai công bố.
 
 Đường xá cũng cùng tình trạng. Tạp chí Hàng không (19/12) cho biết CSGT tỉnh Lâm Đồng đã có phương án phân luồng từ xa cho cả đêm 20/12 và đêm bế mạc 31/12. Khung giờ cấm đường cụ thể cho đêm 31/12 thì tới 27/12 chưa thấy công bố, nên đi sớm và chừa thời gian để đi bộ.
 
@@ -68,7 +68,7 @@ Mình chưa tìm thấy trang chính thức hay bài báo nào nêu vé, combo h
 3. Chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
 4. Hỏi quán có mở qua nửa đêm không, và hỏi chỗ gọi xe sau khi tan.
 
-Nếu hết bàn phút chót, đọc [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/). Còn đường về xem [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/). Ban đêm Đà Lạt lạnh, mang thêm áo ấm, xem [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/). Không lái xe sau khi uống rượu bia; chốt người đưa về hoặc xe gọi trước, và uống có trách nhiệm.
+Nếu hết bàn phút chót, đọc [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/). Còn đường về xem [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/). Ban đêm Đà Lạt lạnh, bạn nên mang thêm áo ấm và xem [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/). Người đã uống rượu bia không được lái xe; cả nhóm cần chốt người đưa về hoặc xe gọi trước và uống có trách nhiệm.
 
 Muốn so với nơi khác, đọc [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/) hoặc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/). Nếu lỡ đêm 31/12, vẫn có [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 

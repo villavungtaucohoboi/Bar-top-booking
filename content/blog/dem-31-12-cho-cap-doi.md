@@ -26,7 +26,7 @@ Giá và chương trình đêm 31/12 dưới đây chỉ lấy từ trang chính
 
 ## Kiểu 1: ăn tối rồi về trước giờ đếm ngược
 
-Hợp nếu một trong hai người không thích đông hoặc phải dậy sớm ngày 01/01.
+Bữa tối rồi về sớm hợp với cặp đôi có một người không thích đông hoặc phải dậy sớm ngày 01/01.
 
 ### Angelina (Sofitel Legend Metropole), Hoàn Kiếm
 
@@ -44,7 +44,7 @@ Nguồn: [Sofitel Legend Metropole, chương trình lễ hội 2026](https://www
 
 ## Kiểu 2: ngồi rooftop chờ đếm ngược
 
-Hợp với cặp muốn có chút không khí tiệc mà vẫn có bàn riêng. Đổi lại, bạn trả theo gói và phải chốt sớm.
+Rooftop hợp với cặp muốn có chút không khí tiệc mà vẫn có bàn riêng; đổi lại, bạn trả theo gói và phải chốt sớm.
 
 ### Cloud Sky Bar, Hoàn Kiếm, Hà Nội
 
@@ -64,7 +64,7 @@ Nguồn: [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-se
 
 ### Social Club Rooftop Bar, Quận 3, Sài Gòn
 
-Tầng 24 Hôtel des Arts Saigon (khu Quận 3 cũ). Countdown Party 2027 bắt đầu từ 21:00 đến khuya, có DJ và hiệu ứng hình ảnh. Vé vào cửa 3.500.000 đồng nett/người, gồm 2 đồ uống, đã có VAT và phí phục vụ. Hai người là 7.000.000 đồng. Bàn đặt riêng có mức chi tối thiểu 20.000.000++ đồng/bàn; ký hiệu "++" thường hiểu là chưa gồm phí phục vụ và thuế. Bàn ngồi được mấy người thì cặp đôi nên hỏi trước khi chọn bàn.
+Social Club Rooftop Bar nằm ở tầng 24 Hôtel des Arts Saigon (khu Quận 3 cũ). Countdown Party 2027 bắt đầu từ 21:00 đến khuya, có DJ và hiệu ứng hình ảnh. Vé vào cửa 3.500.000 đồng nett/người, gồm 2 đồ uống, đã có VAT và phí phục vụ. Hai người là 7.000.000 đồng. Bàn đặt riêng có mức chi tối thiểu 20.000.000++ đồng/bàn; ký hiệu "++" thường hiểu là chưa gồm phí phục vụ và thuế. Bàn ngồi được mấy người thì cặp đôi nên hỏi trước khi chọn bàn.
 
 ![Social Club Rooftop Sài Gòn: trời tím sau hoàng hôn, quầy gỗ dài và ghế đẩu mây dưới mái lam](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
 

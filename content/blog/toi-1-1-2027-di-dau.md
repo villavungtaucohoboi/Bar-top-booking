@@ -16,9 +16,9 @@ Hỏi **tối 1/1/2027 đi đâu** nghe giống hỏi đêm 31/12, nhưng là ha
 
 ## Trước hết, cả nhóm muốn gì?
 
-Ngắm cảnh, nghe nhạc hay chủ yếu ngồi nói chuyện: chọn một. Đừng đặt rooftop chỉ vì ảnh đẹp nếu cả nhóm thật ra muốn xem ban nhạc.
+Cả nhóm nên chọn một việc chính: ngắm cảnh, nghe nhạc hay ngồi nói chuyện. Nếu thật ra muốn xem ban nhạc, cả nhóm đừng đặt rooftop chỉ vì ảnh đẹp.
 
-Mỗi nhóm một quán chính, kèm một chỗ dự phòng gọi được ngay. Xếp ba bốn điểm hẹn khi chưa biết giờ mở cửa, giờ nhận khách cuối, bàn đêm lễ ra sao là dễ kẹt giữa đường nhất.
+Mỗi nhóm nên chọn một quán chính, kèm một chỗ dự phòng gọi được ngay. Xếp ba bốn điểm hẹn khi chưa biết giờ mở cửa, giờ nhận khách cuối, bàn đêm lễ ra sao là dễ kẹt giữa đường nhất.
 
 ## Hà Nội: Cloud Sky Bar, ngồi trên cao nhìn phố cổ
 
@@ -60,7 +60,7 @@ Bàn đặt rơi vào trong nhà hay ngoài trời, quán có xác nhận vị t
 
 Khi gọi, bạn nhắc đủ ngày, tháng, năm và chữ "buổi tối", kẻo quán hiểu nhầm sang đêm 31/12. Bốn mốc cần biết: giờ mở cửa, giờ nhận khách cuối, giờ nhận món cuối, giờ kết thúc chương trình. Lịch tối thứ Sáu thường ngày không suy ra được tối lễ.
 
-Xin luôn thực đơn ngày lễ, hỏi có vé vào cửa hay mức chi tối thiểu không, và tổng tiền sau thuế, phí là bao nhiêu. Cả nhóm cử một người liên hệ, hẹn giờ gặp và chốt cách về. Chưa quen đi bar, đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Còn nếu cả kỳ nghỉ 1–3/1 đều đi chơi, xem [Tết Dương lịch 2027 đi chơi đêm ở đâu](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
+Bạn nên xin luôn thực đơn ngày lễ, hỏi có vé vào cửa hay mức chi tối thiểu không và tổng tiền sau thuế, phí là bao nhiêu. Cả nhóm cử một người liên hệ, hẹn giờ gặp và chốt cách về. Chưa quen đi bar, đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Còn nếu cả kỳ nghỉ 1–3/1 đều đi chơi, xem [Tết Dương lịch 2027 đi chơi đêm ở đâu](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 Tin nhắn có thể gửi như sau:
 

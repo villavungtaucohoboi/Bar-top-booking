@@ -56,7 +56,7 @@ Ba quán này mình tìm chưa thấy lịch riêng cho đêm 31/12. Gọi 0838 
 
 *Bàn DJ đặt giữa phòng ở D-Rave, ghế da quây xung quanh dưới vòng đèn trần.*
 
-Mê Vinahouse thì nhắm [Canalis Club](/bar/canalis-club/) bên Quận 3, sân khấu nằm giữa quán, có DJ và vũ công, đặt theo chai được. Quán này ngày thường mở sớm hơn, 20:30–03:30.
+Ai mê Vinahouse có thể chọn [Canalis Club](/bar/canalis-club/) bên Quận 3; sân khấu nằm giữa quán, có DJ và vũ công, đặt theo chai được. Quán này ngày thường mở sớm hơn, 20:30–03:30.
 
 [The View Rooftop Bar](/bar/the-view-rooftop-bar/) là chỗ để ngồi chứ không phải để nhảy, sân thượng treo đèn lồng hình trái tim, nhìn ra nhà cao tầng Quận 1.
 
@@ -90,7 +90,7 @@ Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdo
 3. Đợi xác nhận. Yêu cầu vừa gửi chưa phải là đã có bàn đâu.
 4. Có bàn rồi, hỏi tiếp chi phí, quán giữ bàn bao lâu, đổi hoặc huỷ thế nào.
 
-Đi đông thì cử một người nói chuyện với quán thôi, và hẹn sẵn một điểm gặp phòng khi lạc nhau. Có thêm mẹo ở bài [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/). Lỡ sát giờ mà chưa có chỗ, xem [hết bàn phút chót làm gì](/blog/countdown-khong-dat-ban-truoc/).
+Nhóm đông nên cử một người nói chuyện với quán và hẹn sẵn một điểm gặp phòng khi lạc nhau. Có thêm mẹo ở bài [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/). Lỡ sát giờ mà chưa có chỗ, xem [hết bàn phút chót làm gì](/blog/countdown-khong-dat-ban-truoc/).
 
 :::cta
 Giữ bàn countdown ở Sài Gòn
@@ -99,7 +99,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 ## Khuya đó về bằng gì?
 
-Tính trước khi uống, và uống có trách nhiệm. Đã uống rượu bia thì không lái xe. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html). Sau pháo hoa, công ty metro dự kiến có tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son, theo [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm). Mới là dự kiến, nên sát ngày xem lại.
+Cả nhóm cần tính đường về trước khi uống và uống có trách nhiệm. Người đã uống rượu bia không được lái xe. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html). Sau pháo hoa, công ty metro dự kiến có tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son, theo [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm). Mới là dự kiến, nên sát ngày xem lại.
 
 Thành phố chưa công bố sẽ cấm những đường nào. Cách hẹn xe đón nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 

@@ -21,7 +21,7 @@ Mấy giờ mở cửa dưới đây là giờ ngày thường, trừ chỗ ghi 
 
 ## Hà Nội
 
-Chắc chân nhất là ở lại Cloud Sky Bar, chương trình đêm 31/12 ở đây chạy đến 01:30. Bàn ngoài trời và VIP hết rồi, còn vài bàn trong nhà, vé đứng có hạn. Quẩy khuya hơn nữa thì có mấy club bên dưới.
+Chắc chân nhất là ở lại Cloud Sky Bar, chương trình đêm 31/12 ở đây chạy đến 01:30. Bàn ngoài trời và VIP hết rồi, còn vài bàn trong nhà, vé đứng có hạn. Ai muốn quẩy khuya hơn nữa có thể chọn mấy club bên dưới.
 
 | Quán | Giờ |
 |---|---|
@@ -36,7 +36,7 @@ Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong l�
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới 27/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới 27/12 chưa công bố. Nếu quán nằm trong vùng đó, bạn nên hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
 
 ## Sài Gòn
 
@@ -88,6 +88,6 @@ Nên. Đêm này quán kín nhanh, Cloud Sky Bar đã hết bàn ngoài trời. 
 
 ### Đã uống thì về thế nào?
 
-Gọi xe công nghệ hoặc nhờ người không uống chở. Không tự lái xe. Uống chậm, xen nước lọc.
+Người đã uống nên gọi xe công nghệ hoặc nhờ người không uống chở, không được tự lái xe. Trong buổi đi quán, bạn nên uống chậm và xen nước lọc.
 
 Cần chọn quán, gọi 0838 000 222. Xem thêm [bar Hà Nội](/bar-ha-noi/), [club Sài Gòn](/club-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) và [đêm 31/12 cho cặp đôi](/blog/dem-31-12-cho-cap-doi/). Và nhớ đặt xe từ lúc còn ngồi ở bàn.

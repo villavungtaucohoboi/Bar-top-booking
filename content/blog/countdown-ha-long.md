@@ -17,7 +17,7 @@ Chương trình ngoài quảng trường hết lúc 0h05, trong khi rooftop ở 
 
 ## Ngoài quảng trường có gì?
 
-Thành phố Quảng Ninh làm đêm nghệ thuật chào năm mới ở Quảng trường 30/10. Mở màn 21h35 ngày 31/12, kết thúc 0h05 ngày 01/01, khoảng 150 phút. Dự kiến khoảng 30.000 người, từ đại biểu, người dân đến du khách. Nội dung có ca nhạc, múa, xiếc, sân khấu hóa, ánh sáng, mapping và một màn pháo hoa nổ tầm cao. Căn cứ là Kế hoạch số 517/KH-UBND ngày 04/12.
+Thành phố Quảng Ninh làm đêm nghệ thuật chào năm mới ở Quảng trường 30/10. Đêm nghệ thuật mở màn 21h35 ngày 31/12, kết thúc 0h05 ngày 01/01, khoảng 150 phút. Dự kiến khoảng 30.000 người, từ đại biểu, người dân đến du khách. Nội dung có ca nhạc, múa, xiếc, sân khấu hóa, ánh sáng, mapping và một màn pháo hoa nổ tầm cao. Căn cứ là Kế hoạch số 517/KH-UBND ngày 04/12.
 
 Bên Bãi Cháy có thêm một chương trình khác: dạ tiệc trên 60 du thuyền ở Cảng tàu khách quốc tế Hạ Long, 17:00 đến 21:00, có bắn pháo hoa từ du thuyền ([Đại Đoàn Kết](https://daidoanket.vn/60-du-thuyen-hoi-tu-tai-da-tiec-phao-hoa-don-nam-moi-tren-vinh-ha-long.html)). Chương trình này xong trước khi quảng trường mở màn.
 
@@ -65,7 +65,7 @@ Buffet có nhạc violin chơi trực tiếp. Vé do quán bán, điều kiện 
 
 Nguồn: [trang On The Rocks](https://sc-foodieshalong.com/on-the-rocks/), xem ngày 25/12.
 
-Love Drunkery, Circle Mixology và New Square Bar chưa có trang hay bài báo nào nêu vé hoặc lịch diễn đêm 31/12 tính đến 25/12, nên chưa rõ quán nào có DJ hay show. Gặp tờ vé "countdown tại quán" nào cũng kiểm tra xem nó đến từ trang hay kênh chính thức của quán chưa.
+Love Drunkery, Circle Mixology và New Square Bar chưa có trang hay bài báo nào nêu vé hoặc lịch diễn đêm 31/12 tính đến 25/12, nên chưa rõ quán nào có DJ hay show. Khi gặp tờ vé "countdown tại quán", bạn nên kiểm tra xem vé đến từ trang hay kênh chính thức của quán chưa.
 
 ## Một đêm 30.000 người
 
@@ -81,7 +81,7 @@ Cách đặt:
 - Đặt qua TopChill không cần cọc. Nếu quán có gói sự kiện riêng, điều kiện thanh toán theo quán.
 - Chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
 
-Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm. Cần hiểu quy tắc giữ bàn, đọc [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/). Điểm biển khác có [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/) và [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); gần Hạ Long còn có [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/). Còn ngày đầu năm, xem [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
+Bạn nhớ uống có trách nhiệm; người đã uống rượu bia không được lái xe. Cần hiểu quy tắc giữ bàn, đọc [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/). Điểm biển khác có [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/) và [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); gần Hạ Long còn có [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/). Còn ngày đầu năm, xem [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 :::cta
 Cần giữ bàn đêm 31/12 ở Hạ Long?

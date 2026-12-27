@@ -38,7 +38,7 @@ Cả nhóm ở Bình Dương và hôm sau dậy sớm thì ở lại thường n
 
 ## Ở lại: chọn kiểu quán nào
 
-Chọn theo kiểu quán nhóm cần:
+Cả nhóm nên chọn theo kiểu quán mình cần:
 
 - **Lounge, có ca sĩ hoặc DJ:** hợp nhóm muốn có nhạc, nhưng đêm 31/12 thường kín bàn, cần giữ chỗ sớm.
 - **Pub, quán bia:** hợp nhóm đông, ngồi lâu, nói chuyện. Hỏi trước quán có đổi thực đơn hay giới hạn bàn không.
@@ -48,7 +48,7 @@ Trang [bar Bình Dương](/bar-binh-duong/) liệt kê quán theo từng kiểu.
 
 ## Năm câu hỏi trước khi đặt bàn
 
-Hỏi thẳng cho chắc, đừng đoán thay quán:
+Bạn nên hỏi thẳng cho chắc, đừng đoán thay quán:
 
 1. Đêm 31/12 quán có mở không, mở đến mấy giờ, có đóng sớm hơn ngày thường không?
 2. Có chương trình hay nghệ sĩ riêng đêm đó không?
@@ -84,7 +84,7 @@ Ba quán ở Sài Gòn dưới đây cho bạn hình dung các kiểu không kh�
 
 Danh sách đầy đủ ở trang [bar Sài Gòn](/bar-sai-gon/); chương trình từng quán xem bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
 
-Sáng 31/12, đọc lại tin cấm đường và giờ metro; trước ly đầu tiên, chốt người lái hoặc xe về.
+Sáng 31/12, bạn nên đọc lại tin cấm đường và giờ metro; trước ly đầu tiên, cả nhóm cần chốt người lái hoặc xe về.
 
 :::cta
 Giữ bàn đêm 31/12
