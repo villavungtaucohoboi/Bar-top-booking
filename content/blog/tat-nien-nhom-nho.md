@@ -76,7 +76,7 @@ Giữa tuần dễ có bàn hơn, thứ Sáu và thứ Bảy là đông nhất. 
 
 Không cần lịch chặt như tất niên công ty. Khoảng 30–45 phút đầu để mọi người đến đủ, gọi đồ uống và một hai món chia nhau; ai đến trễ cứ vào thẳng bàn có sẵn. Phần dài nhất là ngồi kể chuyện, mỗi người một điều đáng nhớ trong năm là đủ vui, khỏi cần trò chơi, và đừng lấy rượu bia làm hình phạt. Nửa tiếng cuối thì xem hoá đơn, chia tiền theo cách đã thống nhất từ trước ([chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/)), rồi gọi xe.
 
-Nhóm có người không uống cồn thì gọi đồ cho họ ngay từ vòng đầu, xem [mocktail ở bar](/blog/mocktail-do-uong-khong-con-o-bar/).
+Nhóm có người không uống cồn thì gọi đồ cho họ ngay từ vòng đầu, xem [mocktail ở bar](/blog/mocktail-do-uong-khong-con-o-bar/). Nếu nhóm ở Hà Nội muốn đi hát tiếp, bài [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/) có sẵn sáu câu cần hỏi khi gọi giữ phòng.
 
 ## Tin nhắn đặt bàn mẫu
 

@@ -71,7 +71,7 @@ Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục v
 
 1. **Mang CCCD:** club đều [chỉ nhận khách từ 18 tuổi](/blog/bao-nhieu-tuoi-duoc-vao-bar/), quên giấy tờ dễ bị chặn ở cửa.
 2. **Đêm có DJ khách mời** quy định thường chặt hơn ngày thường.
-3. **Đi nhóm** nên thống nhất trang phục, một người mặc sai cả nhóm phải chờ.
+3. **Đi nhóm** nên thống nhất trang phục, một người mặc sai cả nhóm phải chờ. Nếu bạn đi với công ty dịp cuối năm, bài [mặc gì đi tất niên ở bar](/blog/mac-gi-di-tat-nien-o-bar/) có gợi ý theo từng kiểu quán.
 4. **Đặt bàn VIP** không miễn dress code, bảo vệ vẫn kiểm tra.
 
 Xem thêm [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/), [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/) và [club Hà Nội](/club-ha-noi/).

@@ -83,7 +83,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi quán c�
 ## Giữ an toàn khi đi bar một mình
 
 1. **Báo người thân** bạn đi đâu và mấy giờ về.
-2. **Không rời mắt khỏi ly đồ uống,** không nhận đồ uống từ người lạ.
+2. **Không rời mắt khỏi ly đồ uống,** không nhận đồ uống từ người lạ. Bài [giữ đồ uống an toàn ở bar](/blog/giu-do-uong-an-toan-o-bar/) có dấu hiệu cần để ý và việc nên làm ngay.
 3. **Đặt giới hạn số ly** trước khi đi và uống nước lọc xen kẽ.
 4. **Về bằng taxi hoặc xe công nghệ,** không tự lái xe sau khi uống rượu bia.
 5. **Mang CCCD,** nhiều quán chỉ phục vụ khách từ 18 tuổi.

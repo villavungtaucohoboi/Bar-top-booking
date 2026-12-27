@@ -78,7 +78,7 @@ Chưa biết đi quán nào? Xem [top bar Hà Nội](/bar-ha-noi/) hoặc danh s
 ## An toàn khi đi bar
 
 - **Không lái xe sau khi uống rượu bia.** Gọi taxi hoặc xe công nghệ về nhà.
-- **Không nhận đồ uống từ người lạ** và không để ly ngoài tầm mắt.
+- **Không nhận đồ uống từ người lạ** và [không để ly ngoài tầm mắt](/blog/giu-do-uong-an-toan-o-bar/).
 - **Đi nhóm, hẹn điểm gặp** và giữ điện thoại đủ pin.
 - Người dưới 18 tuổi không được mua rượu bia, và nhiều quán kiểm tra giấy tờ ở cửa.
 
