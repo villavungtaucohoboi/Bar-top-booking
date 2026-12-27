@@ -803,7 +803,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
 .nw-perks span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,79,163,.6);color:#ffc6e2;background:rgba(255,79,163,.1);box-shadow:0 0 12px rgba(255,79,163,.18)}
 .nw-side{display:flex;flex-direction:column;align-items:center;gap:14px}
 .nw-open{font-family:'Fredoka','Fredoka Fallback','Fredoka Fallback R',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,74px);letter-spacing:.2em;padding:16px 26px 8px 40px;border:4px solid #4fe3ff;border-radius:18px;color:#d9fbff;
-  text-shadow:0 0 8px #4fe3ff,0 0 22px #4fe3ff;box-shadow:0 0 16px #4fe3ff,0 0 40px rgba(79,227,255,.4),inset 0 0 16px rgba(79,227,255,.6);animation:powerOn 1.6s .6s ease-out both,flick 8s 3s infinite}
+  text-shadow:0 0 8px #4fe3ff,0 0 22px #4fe3ff;box-shadow:0 0 16px #4fe3ff,0 0 40px rgba(79,227,255,.4),inset 0 0 16px rgba(79,227,255,.6);animation:flick 8s 3s infinite}
+.nw-on{animation:powerOn 1.6s .6s ease-out both}
 .nw-hours{font-family:var(--font-body);font-size:20px;letter-spacing:.24em;color:#ffd98a;text-shadow:0 0 10px #ffb347}
 .nw-glass{width:120px;height:150px;margin-top:6px;overflow:visible}
 .nw-glass path,.nw-glass circle{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2s .8s ease-out forwards}
@@ -1187,6 +1188,9 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 #fxBg{will-change:auto}
 @media (max-width:720px),(pointer:coarse){#fxBg{display:none}}
 
+/* 27/12: điện thoại, các khối sau #perksSec chỉ dàn trang khi cuộn tới (không đặt lên rankSec/perksSec vì nút data-jump nhảy tới đó). Chiều cao tạm đo thật ở 360 và 412px; auto nhớ cao thật sau lần hiện đầu. */
+@media (max-width:720px){#perksSec~section{content-visibility:auto;contain-intrinsic-size:auto 498px}#perksSec+section+section{contain-intrinsic-size:auto 747px}#perksSec+section+section+section{contain-intrinsic-size:auto 3495px}#perksSec+section+section+section+section{contain-intrinsic-size:auto 2046px}#perksSec+section+section+section+section+section{contain-intrinsic-size:auto 498px}#perksSec+section+section+section+section+section+section{contain-intrinsic-size:auto 351px}}
+@media (max-width:389px){#perksSec~section{contain-intrinsic-size:auto 480px}#perksSec+section+section{contain-intrinsic-size:auto 669px}#perksSec+section+section+section{contain-intrinsic-size:auto 3388px}#perksSec+section+section+section+section{contain-intrinsic-size:auto 2463px}#perksSec+section+section+section+section+section{contain-intrinsic-size:auto 547px}}
 /* 22/12: mobile gọn, nêu lợi ích khi gọi */
 .mq-why{display:none}
 .bn-why{flex:1 1 100%;text-align:center;font-size:11.5px;font-weight:700;color:#ffd98a;padding:4px 0 0;line-height:1.2}
@@ -1271,7 +1275,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
         <div class="nw-perks"><span>Giảm đến __PROMO_MAX__% bill</span><span>Hỗ trợ 24/7</span><span>0đ tiền cọc</span><span>Huỷ miễn phí trước 18:00</span></div>
       </div>
       <div class="nw-side" aria-hidden="true">
-        <div class="nw-open">OPEN</div>
+        <div class="nw-on"><div class="nw-open">OPEN</div></div>
         <div class="nw-hours">18:00 – 04:00</div>
         <svg class="nw-glass" viewBox="0 0 120 150"><path class="g1" d="M14 22 H106 L60 78 Z M60 78 V128 M34 132 H86"/><path class="g2" d="M30 40 H90"/><circle class="g3" cx="78" cy="34" r="7"/><path class="g4" d="M78 34 L96 8"/></svg>
       </div>
@@ -1660,7 +1664,7 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}"${/-w800\.webp$/.test(k.i)?` srcset="${escH(k.i.replace(/-w800\.webp$/,'-w400.webp'))} 400w, ${escH(k.i)} 800w" sizes="238px"`:''} alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
@@ -1694,7 +1698,7 @@ function renderPerks(){
     ['1569529465841-dfecdab7503b','-8%','','Vàng (Gold)','Chi tiêu từ 80 triệu',['Giảm 8% bill','Rượu quà tặng sinh nhật'],12,40],
     ['1492684223066-81342ee5ff30','-10%','n','Platinum','Chi tiêu từ 150 triệu',['Giảm 10% bill','Tích điểm hàng tháng','Chương trình tặng rượu, ưu đãi riêng tại bar'],14,300],
   ];
-  const html=P.map(p=>`<div class="perk"><div class="perk-ph">${imgTag([p[0],POOL.club[p[6]%7]],600,p[6],p[7],p[3])}<span class="perk-v ${p[2]}">${p[1]}</span></div><div class="perk-b"><h3>${p[3]}</h3><p class="perk-min">${p[4]}</p><ul class="perk-ul">${p[5].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+  const html=P.map(p=>`<div class="perk"><div class="perk-ph">${imgTag([p[0],POOL.club[p[6]%7]],400,p[6],p[7],p[3])}<span class="perk-v ${p[2]}">${p[1]}</span></div><div class="perk-b"><h3>${p[3]}</h3><p class="perk-min">${p[4]}</p><ul class="perk-ul">${p[5].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
   ['perks','perks2'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html});
 }
 function renderCityTiles(){
