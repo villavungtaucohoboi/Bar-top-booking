@@ -3,7 +3,7 @@ title: "Đón năm mới yên tĩnh: chọn lounge, cocktail bar đêm 31/12"
 description: "Muốn đón năm mới yên tĩnh, không ồn? Cách đọc mô tả quán, 5 câu nên hỏi trước khi đặt bàn và 5 cocktail bar, lounge ở Hà Nội, Sài Gòn hợp ngồi nói chuyện."
 keyword: "đón năm mới yên tĩnh"
 date: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Tadioto Hà Nội: phòng dài tường gạch treo tranh, ghế bành gỗ hai bên và quầy gỗ tối màu"
 tags: [Đêm 31/12, Lounge, Cocktail bar]
@@ -18,7 +18,7 @@ Quán mở nhạc nhẹ quanh năm vẫn có thể bán vé đếm ngược và 
 
 ## Quán dễ chịu có thể đổi tính chỉ trong một đêm
 
-Social Club Rooftop là ví dụ. Ngày thường đầu tối quán vốn có nhạc nhẹ, nhưng đêm 31/12 có Countdown Party từ 21:00 đến khuya, vé vào cửa 3.500.000 đồng nett mỗi người, gồm hai đồ uống (theo trang Hôtel des Arts Saigon, xem lại ngày 25/12/2026). Quán này không nằm trong năm quán dưới đây, nhưng đủ để thấy một chỗ dễ chịu đổi hẳn trong một đêm.
+Social Club Rooftop là ví dụ. Ngày thường đầu tối quán vốn có nhạc nhẹ, nhưng đêm 31/12 có Countdown Party từ 21:00 đến khuya, vé vào cửa 3.500.000 đồng nett mỗi người, gồm hai đồ uống (theo trang Hôtel des Arts Saigon, xem lại ngày 27/12/2026). Quán này không nằm trong năm quán dưới đây, nhưng đủ để thấy một chỗ dễ chịu đổi hẳn trong một đêm.
 
 Cách đoán sơ qua cũng có. Quán nhỏ, ít bàn khó biến thành tiệc đứng. Quán tả mình bằng chữ "yên tĩnh", "ấm cúng", "đĩa than" đáng tin hơn quán dùng chữ "sôi động", "bùng nổ". Quán chưa công bố vé sự kiện cũng dễ giữ nếp ngày thường, nhưng đó mới chỉ là khả năng. Còn phân vân nên chọn kiểu quán nào, đọc [cách chọn lounge Hà Nội](/blog/lounge-ha-noi/), [lounge Sài Gòn](/lounge-sai-gon/) và [listening bar Hà Nội](/blog/listening-bar-ha-noi/).
 

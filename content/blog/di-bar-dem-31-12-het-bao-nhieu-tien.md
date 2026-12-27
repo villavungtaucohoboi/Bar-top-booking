@@ -3,20 +3,20 @@ title: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá 2027 có nguồn"
 description: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 đã công bố có nguồn, mức chi ngày thường để tham khảo, ví dụ cộng phí phục vụ và VAT cho từng mức chi."
 keyword: "đi bar đêm 31/12 hết bao nhiêu tiền"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng về đêm, pháo sáng phun trên quầy tròn dưới biển hiệu quán"
 tags: [Giá, Countdown, Giao thừa]
 bars: [horizon-bar, cloud-sky-bar, ink-360-rooftop-bar, social-club-rooftop-bar, angelina-sofitel-legend-metropole, heart-of-darkness-craft-brewery, the-haflington, te-cocktail-bar, le-club-bar-sofitel-legend-metropole, skylight-nha-trang, oasky-restaurant-va-lounge, on-the-rocks]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đi bar đêm 31/12 hết bao nhiêu tiền là tuỳ quán: tiệc đón năm 2027 đã công bố giá từ 250.000 đồng NET/khách (On The Rocks ở Hạ Long, gồm 1 đồ uống và 1 ly sparkling) đến 6.900.000 đồng/khách chưa phí và thuế (bữa tối Angelina kèm rượu vang ở Hà Nội). Ở giữa có vé đứng BlackOut Đà Nẵng từ 499.000 đồng, CINÉ Saigon 550.000 đồng, vé đứng Cloud Sky Bar 825.000 đồng chưa thuế phí, Horizon Đà Nẵng 1.500.000 đồng nett và Social Club Rooftop Sài Gòn 3.500.000 đồng nett. Muốn biết tổng tiền của một quán cụ thể, bạn gọi 0838 000 222 trước khi chốt bàn.
+> **Trả lời nhanh:** Đi bar đêm 31/12 hết bao nhiêu tiền là tuỳ quán: tiệc đón năm 2027 đã công bố giá từ 250.000 đồng NET/khách (On The Rocks ở Hạ Long, gồm 1 đồ uống và 1 ly sparkling) đến 6.900.000 đồng/khách chưa phí và thuế (bữa tối Angelina kèm rượu vang ở Hà Nội). Ở giữa có vé đứng BlackOut Đà Nẵng từ 499.000 đồng, vé đứng Cloud Sky Bar 825.000 đồng chưa thuế phí, CINÉ Saigon 850.000 đồng, Horizon Đà Nẵng 1.500.000 đồng nett và Social Club Rooftop Sài Gòn 3.500.000 đồng nett. Muốn biết tổng tiền của một quán cụ thể, bạn gọi 0838 000 222 trước khi chốt bàn.
 
 Khi tính **đi bar đêm 31/12 hết bao nhiêu tiền**, đừng trộn hai loại số. Một là giá sự kiện đêm 31/12 do quán hoặc khách sạn công bố, tính theo khách, theo combo hoặc theo gói bàn. Hai là mức chi ngày thường của từng quán, con số TopChill ước tính, chỉ để hình dung ngân sách. Hai loại này không cộng vào nhau, và đi đúng dịp lễ nên hỏi lại quán. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Giá đêm 31/12 đã công bố, quán nào bao nhiêu?
 
-Giá lấy từ trang của quán hoặc khách sạn, xem ngày 25/12. Hai chỗ cần dè chừng: giá ở Đà Nẵng lấy từ trang du lịch dẫn lại khách sạn nên hỏi lại khách sạn trước khi thanh toán, còn giá On The Rocks (Hạ Long) nằm trong bài đăng Instagram hiện trên trang của quán, nên hỏi lại quán cho chắc. Mỗi dòng ghi đúng đơn vị tính của nơi bán: theo khách, theo vé hay theo bàn.
+Giá lấy từ trang của quán hoặc khách sạn, xem lại ngày 27/12. Hai chỗ cần dè chừng: giá Horizon và BlackOut ở Đà Nẵng lấy từ trang du lịch dẫn lại khách sạn nên hỏi lại khách sạn trước khi thanh toán, còn giá On The Rocks (Hạ Long) nằm trong bài đăng Instagram hiện trên trang của quán, nên hỏi lại quán cho chắc. Mỗi dòng ghi đúng đơn vị tính của nơi bán: theo khách, theo vé hay theo bàn.
 
 | Quán | Mục | Giá | Đơn vị | Phí và thuế |
 |---|---|---|---|---|
@@ -25,14 +25,17 @@ Giá lấy từ trang của quán hoặc khách sạn, xem ngày 25/12. Hai ch�
 | BlackOut Rooftop Bar, Radisson RED (Đà Nẵng) | Vé đứng, kèm 2 đồ uống | Từ 499.000 đồng | Mỗi vé | Chưa rõ |
 | BlackOut Rooftop Bar | Đặt bàn, trừ hết vào đồ ăn uống | Từ 1.499.000 đồng | Mỗi bàn | Chưa rõ |
 | [Horizon](/bar/horizon-bar/), Four Points (Đà Nẵng) | Tiệc đếm ngược từ 21:00, đồ uống không giới hạn, món nhẹ | 1.500.000 đồng nett | Mỗi khách | Giá nett |
+| [Sky 21](/bar/sky-21-bar-va-bistro/) (Đà Nẵng) | Tiệc 19:00 đến 01:00, đồ uống không giới hạn 21:00 đến 00:00 | 1.500.000 đồng net | Mỗi khách | Giá net |
+| [Brilliant Top Bar](/bar/brilliant-top-bar/) (Đà Nẵng) | Tiệc từ 22:00, canapé buffet, champagne và vang không giới hạn | 1.090.000 đồng | Mỗi khách | Chưa rõ |
 | [INK 360](/bar/ink-360-rooftop-bar/) (Phú Quốc) | Tiệc đếm ngược từ 21:00 | 2.200.000++ đồng | Mỗi khách | "++" thường là chưa gồm phí và thuế |
 | AURA Beach Club, Mövenpick (Phú Quốc) | Tiệc 23:00 đến 01:00, giá người lớn | 1.100.000 đồng nett | Mỗi khách | Giá nett |
 | Sky Bar, La Vela Hue Hotel (Huế) | Tiệc 18:00 đến 00:00, có buffet và ban nhạc | 1.098.000 đồng | Mỗi khách | Chưa rõ |
 | Vivu Sky Bar, Grand Mercure Hanoi (Hà Nội) | Tiệc 22:00 đến 00:00 | 699.000++ đồng | Mỗi người lớn | Chưa gồm phí và thuế |
+| [Top of Hanoi](/bar/top-of-hanoi/) (Hà Nội) | Vé đứng, tiệc từ 19:00, kèm 1 chai Heineken | 650.000 đồng net | Mỗi khách | Giá net |
 | [Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội) | Vé đứng, kèm 1 ly bia, số vé có hạn | 825.000 đồng | Mỗi người | Chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% |
 | Cloud Sky Bar | Combo 2 người: 1 chai vang đỏ, buffet, 2 nước khoáng | Từ 3.199.000 đồng | Mỗi combo | Như trên |
 | Cloud Sky Bar | Combo bàn 3 đến 4 người | Từ 5.799.000 đồng | Mỗi combo | Như trên |
-| [CINÉ Saigon](/bar/cine-saigon/) (Sài Gòn) | Tiệc 22:00 đến 04:00, gồm 2 bia | 550.000 đồng | Mỗi vé | Chưa rõ |
+| [CINÉ Saigon](/bar/cine-saigon/) (Sài Gòn) | Tiệc 22:00 đến 04:00; hạng vé 550.000 đồng đã hết | 850.000 đồng | Mỗi vé | Chưa rõ |
 | [Chill Skybar](/bar/chill-skybar/) (Sài Gòn) | Tiệc từ 20:00, gồm 1 ly champagne | 1.500.000 đồng | Mỗi vé | Đã gồm thuế và phí |
 | [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Caravelle (Sài Gòn) | Buffet hải sản, 18:00 đến khuya | Từ 2.588.000++ đồng | Mỗi khách | "++" thường là chưa gồm phí và thuế |
 | [Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn) | Vé Countdown Party, gồm 2 đồ uống | 3.500.000 đồng nett | Mỗi người | Đã gồm VAT và phí phục vụ |
@@ -42,7 +45,7 @@ Giá lấy từ trang của quán hoặc khách sạn, xem ngày 25/12. Hai ch�
 | [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội) | Buffet giao thừa từ 18:30, không phải countdown | 4.600.000 đồng; 5.700.000 đồng kèm gói rượu vang | Mỗi khách | Chưa gồm 5% phí phục vụ và thuế |
 | [Skylight Nha Trang](/bar/skylight-nha-trang/) | Tiệc đếm ngược, mở 17:00 đến 01:00 | Chưa công bố | Chưa rõ | Chưa rõ |
 
-Nguồn: [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Skylight Nha Trang](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/); [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027) cho Horizon; [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/) cho BlackOut; [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [InterContinental Phu Quoc](https://phuquoc.intercontinental.com/festive-2026-2027/) cho INK 360; [La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%f0%9d%97%a6%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%9e%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a1%f0%9d%97%9c%f0%9d%97%9a%f0%9d%97%9b%f0%9d%97%a7-%f0%9d%97%96-2/); [On The Rocks](https://sc-foodieshalong.com/on-the-rocks/); [The IMPERIAL](https://countdownparty.imperialhotel.vn/); [Grand Mercure Hanoi](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/) cho Vivu Sky Bar; [vé CINÉ Saigon trên Ticketbox](https://ticketbox.vn/roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-3112-26940); [Chill Skybar](https://book.chillsaigon.com/english/); [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/) cho Saigon Saigon.
+Nguồn: [LOTTE Hotel Hanoi](https://app.lottehotel.com/hanoi-hotel/vi/offers/dining/countdown-2027) cho Top of Hanoi; [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Skylight Nha Trang](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/); [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027) cho Horizon; [Parosand Danang](https://parosanddanang.com/vi/offer/countdown-party-da-nang-2027-sky-21/) cho Sky 21; [Brilliant Hotel](https://brillianthotel.vn/news/brilliant-countdown-party-to-2027-dem-tiec-dem-nguoc-don-nam-moi-2027/); [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/) cho BlackOut; [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [InterContinental Phu Quoc](https://phuquoc.intercontinental.com/festive-2026-2027/) cho INK 360; [La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%f0%9d%97%a6%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%9e%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a1%f0%9d%97%9c%f0%9d%97%9a%f0%9d%97%9b%f0%9d%97%a7-%f0%9d%97%96-2/); [On The Rocks](https://sc-foodieshalong.com/on-the-rocks/); [The IMPERIAL](https://countdownparty.imperialhotel.vn/); [Grand Mercure Hanoi](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/) cho Vivu Sky Bar; [vé CINÉ Saigon trên Ticketbox](https://ticketbox.vn/roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-3112-26940); [Chill Skybar](https://book.chillsaigon.com/english/); [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/) cho Saigon Saigon.
 
 Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện của quán. Trong [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html) xem ngày 25/12, bàn ngoài trời đã hết; các combo trong bảng chỉ còn cho bàn trong nhà, nơi quán ghi rõ không diễn ra tiệc đếm ngược. Nên gọi quán xác nhận trước khi chuyển tiền. Angelina và Le Club Bar đều yêu cầu đặt trước và thanh toán trước. Riêng Angelina, đừng lấy 6.600.000 đồng chia cho số người, vì chưa rõ một gói ngồi được mấy người; hỏi thẳng sức chứa và tổng tiền sau phí.
 
@@ -79,7 +82,7 @@ Có ba giá sự kiện đã công bố: On The Rocks Hạ Long 250.000 đồng 
 
 ### Từ 500 nghìn đến 1 triệu đồng/người
 
-CINÉ Saigon ở Sài Gòn bán vé 550.000 đồng kèm 2 bia. Vivu Sky Bar ở Hà Nội niêm yết 699.000++ đồng/người lớn, chưa gồm phí và thuế. Vé đứng Cloud Sky Bar niêm yết 825.000 đồng, nhưng cộng phí như ví dụ trên sẽ hơi vượt 1 triệu đồng. Quán có mức chi ngày thường trong khoảng này:
+CINÉ Saigon ở Sài Gòn còn vé 850.000 đồng, hạng 550.000 đồng đã hết. Vivu Sky Bar ở Hà Nội niêm yết 699.000++ đồng/người lớn, chưa gồm phí và thuế. Vé đứng Cloud Sky Bar niêm yết 825.000 đồng, nhưng cộng phí như ví dụ trên sẽ hơi vượt 1 triệu đồng. Quán có mức chi ngày thường trong khoảng này:
 
 - [Tê Cocktail Bar](/bar/te-cocktail-bar/), Hải Châu, Đà Nẵng: 400.000 đến 800.000 đồng/người.
 - [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu: 400.000 đến 700.000 đồng/người.
@@ -95,7 +98,9 @@ CINÉ Saigon ở Sài Gòn bán vé 550.000 đồng kèm 2 bia. Vivu Sky Bar ở
 - Cloud Sky Bar, Hà Nội: vé đứng sau phí ước tính 1,03 đến 1,04 triệu đồng, gồm 1 ly bia; combo 2 người ở bàn trong nhà, sau phí khoảng 2 triệu đồng mỗi người.
 - Sky Bar La Vela, Huế: 1.098.000 đồng/khách, có buffet; thuế phí hỏi khách sạn.
 - AURA Beach Club, Phú Quốc: 1.100.000 đồng nett/người lớn.
+- Brilliant Top Bar, Đà Nẵng: 1.090.000 đồng/khách, có canapé buffet, champagne và vang không giới hạn; thuế phí hỏi khách sạn.
 - Horizon, Đà Nẵng: 1.500.000 đồng nett/khách, đồ uống không giới hạn.
+- Sky 21, Đà Nẵng: 1.500.000 đồng net/khách, đồ uống không giới hạn từ 21:00 đến 00:00.
 - Chill Skybar, Sài Gòn: 1.500.000 đồng/vé, đã gồm thuế và phí, kèm 1 ly champagne.
 - INK 360, Phú Quốc: 2.200.000++ đồng/khách, chưa gồm phí và thuế.
 - Saigon Saigon Rooftop Bar, Sài Gòn: từ 2.588.000++ đồng/khách, có buffet hải sản.

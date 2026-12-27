@@ -3,7 +3,7 @@ title: "Countdown Hạ Long 2027: đêm 31/12 ở Bãi Cháy hay Hồng Gai"
 description: "Countdown Hạ Long 2027: chương trình 21h35 tại Quảng trường 30/10, pháo hoa dự kiến, tiệc On The Rocks vé 250.000đ, quán Bãi Cháy, Hồng Gai và đường về."
 keyword: "countdown hạ long 2027"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-01-topchill.webp
 coverAlt: "On The Rocks Hạ Long: ảnh ghép ban công nhìn xuống thành phố lúc hoàng hôn và một ly cocktail trên bàn"
 tags: [Countdown, Giao thừa, Hạ Long]
@@ -11,7 +11,7 @@ city: ql
 bars: [on-the-rocks, new-square-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Hạ Long 2027 diễn ra ở Quảng trường 30/10, phường Hạ Long, từ 21h35 ngày 31/12/2026 đến 0h05 ngày 01/01/2027, quy mô khoảng 30.000 người, theo kế hoạch của UBND thành phố Quảng Ninh. Có pháo hoa nổ tầm cao (dự kiến). Ba bài báo về chương trình chưa nêu vị trí bắn pháo hoa, vé hay cấm đường. Muốn ngồi quán, On The Rocks ở Bãi Cháy có tiệc đếm ngược 20:00 – 00:00, vé 250.000 đồng/khách; các quán khác chưa công bố gì tính đến 25/12, bạn gọi 0838 000 222 để hỏi.
+> **Trả lời nhanh:** Countdown Hạ Long 2027 diễn ra ở Quảng trường 30/10, phường Hạ Long, từ 21h35 ngày 31/12/2026 đến 0h05 ngày 01/01/2027, quy mô khoảng 30.000 người, theo kế hoạch của UBND thành phố Quảng Ninh. Có pháo hoa nổ tầm cao (dự kiến). Tới 27/12 chưa thấy công bố vị trí bắn pháo hoa, vé hay cấm đường. Muốn ngồi quán, On The Rocks ở Bãi Cháy có tiệc đếm ngược 20:00 – 00:00, vé 250.000 đồng/khách; các quán khác chưa công bố gì tính đến 25/12, bạn gọi 0838 000 222 để hỏi.
 
 Chương trình ngoài quảng trường hết lúc 0h05, trong khi rooftop ở Bãi Cháy ngày thường đóng 23:00, cuối tuần mới đến 00:00. Đó mới là chỗ vướng của **countdown Hạ Long 2027**, chứ không phải chuyện chọn quán nào. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -19,9 +19,11 @@ Chương trình ngoài quảng trường hết lúc 0h05, trong khi rooftop ở 
 
 Thành phố Quảng Ninh làm đêm nghệ thuật chào năm mới ở Quảng trường 30/10. Mở màn 21h35 ngày 31/12, kết thúc 0h05 ngày 01/01, khoảng 150 phút. Dự kiến khoảng 30.000 người, từ đại biểu, người dân đến du khách. Nội dung có ca nhạc, múa, xiếc, sân khấu hóa, ánh sáng, mapping và một màn pháo hoa nổ tầm cao. Căn cứ là Kế hoạch số 517/KH-UBND ngày 04/12.
 
-Báo nào cũng ghi "dự kiến", tức mới là kế hoạch. Pháo hoa bắn ở điểm nào, có bán vé không, cấm đường ra sao, ba bài báo đều không nói. Sáng 31/12 bạn mở lại tin của thành phố cho chắc.
+Bên Bãi Cháy có thêm một chương trình khác: dạ tiệc trên 60 du thuyền ở Cảng tàu khách quốc tế Hạ Long, 17:00 đến 21:00, có bắn pháo hoa từ du thuyền ([Đại Đoàn Kết](https://daidoanket.vn/60-du-thuyen-hoi-tu-tai-da-tiec-phao-hoa-don-nam-moi-tren-vinh-ha-long.html)). Chương trình này xong trước khi quảng trường mở màn.
 
-Nguồn: [VTV](https://vtv.vn/quang-ninh-du-kien-to-chuc-chuong-trinh-chao-nam-moi-2027-thu-hut-khoang-30000-nguoi-tham-du-100261211160103484.htm) đăng 12/12; [Báo Văn Hóa](https://baovanhoa.vn/quang-ninh-don-nam-moi-2027-voi-dai-tiec-countdown-quy-mo-30-000-nguoi.html) và [VOV](https://vov.vn/van-hoa/chuong-trinh-countdown-hoanh-trang-tai-quang-ninh-chao-don-nam-moi-2027-post1356643.vov) cùng đăng 08/12. Xem lại ngày 25/12.
+Với đêm nghệ thuật ở quảng trường, báo nào cũng ghi "dự kiến", tức mới là kế hoạch. Pháo hoa bắn ở điểm nào, có bán vé không, cấm đường ra sao, ba bài báo đều không nói. Sáng 31/12 bạn mở lại tin của thành phố cho chắc.
+
+Nguồn: [VTV](https://vtv.vn/quang-ninh-du-kien-to-chuc-chuong-trinh-chao-nam-moi-2027-thu-hut-khoang-30000-nguoi-tham-du-100261211160103484.htm) đăng 12/12; [Báo Văn Hóa](https://baovanhoa.vn/quang-ninh-don-nam-moi-2027-voi-dai-tiec-countdown-quy-mo-30-000-nguoi.html) và [VOV](https://vov.vn/van-hoa/chuong-trinh-countdown-hoanh-trang-tai-quang-ninh-chao-don-nam-moi-2027-post1356643.vov) cùng đăng 08/12. Xem lại ngày 27/12.
 
 ## Hết chương trình lúc 0h05, còn quán nào mở?
 
@@ -102,4 +104,4 @@ Ba bài báo về chương trình không nêu vé. Trang sự kiện khác có t
 
 ### Hạ Long đêm 31/12 có cấm đường không?
 
-Tính đến 25/12, chưa có thông báo cấm đường hay phân luồng cho đêm 31/12. Thông báo thường ra sát ngày, sáng 31/12 bạn xem lại tin của thành phố Quảng Ninh.
+Tính đến 27/12, chưa có thông báo cấm đường hay phân luồng cho đêm 31/12. Thông báo thường ra sát ngày, sáng 31/12 bạn xem lại tin của thành phố Quảng Ninh.

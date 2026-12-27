@@ -3,7 +3,7 @@ title: "Countdown Đà Lạt 2027: đêm 31/12 đi đâu, quán nào mở khuya"
 description: "Countdown Đà Lạt 2027: chương trình chào năm mới ở Quảng trường Lâm Viên, pháo hoa chưa xác nhận, quán nhạc nhẹ và quán mở khuya theo giờ ngày thường."
 keyword: "countdown đà lạt 2027"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp
 coverAlt: "Rain Night Club Đà Lạt: sân khấu dưới giàn đèn và đèn chùm, khách ngồi kín các bàn phía trước"
 tags: [Countdown, Giao thừa, Đà Lạt]
@@ -11,7 +11,7 @@ city: dl
 bars: [woody-classic-bar, the-balcony-speakeasy-bar, fox-s-den, rain-night-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Đà Lạt 2027 dự kiến diễn ra đêm 31/12/2026 qua chương trình nghệ thuật chào năm mới kết hợp bế mạc Festival Hoa tại Quảng trường Lâm Viên (phường Xuân Hương - Đà Lạt); giờ bắt đầu dự kiến là 20:00 theo Lâm Đồng Tours. Pháo hoa tầm thấp 15 phút mới là kế hoạch, theo báo Thanh Niên ngày 08/12; giờ bắn chưa thấy công bố, bạn đừng coi là chắc. Quán bar ở Đà Lạt trên TopChill mình chưa thấy công bố vé hay chương trình riêng, nên bạn gọi 0838 000 222 để hỏi giờ và giữ bàn.
+> **Trả lời nhanh:** Countdown Đà Lạt 2027 dự kiến diễn ra đêm 31/12/2026 qua chương trình nghệ thuật chào năm mới kết hợp bế mạc Festival Hoa tại Quảng trường Lâm Viên (phường Xuân Hương - Đà Lạt); báo Pháp luật Việt Nam ghi 18:30, Lâm Đồng Tours ghi 20:00, nên tới trước 18:30 cho chắc. Pháo hoa tầm thấp 15 phút mới là kế hoạch, theo báo Thanh Niên ngày 08/12; giờ bắn chưa thấy công bố, bạn đừng coi là chắc. Quán bar ở Đà Lạt trên TopChill mình chưa thấy công bố vé hay chương trình riêng, nên bạn gọi 0838 000 222 để hỏi giờ và giữ bàn.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -19,19 +19,19 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 
 Nếu pháo hoa là lý do bạn đi, hãy đợi thông báo của ban tổ chức. Báo Thanh Niên (08/12, dẫn Phó chủ tịch UBND tỉnh Lâm Đồng) viết cả đêm khai mạc 20/12 lẫn đêm bế mạc 31/12 đều có màn pháo hoa tầm thấp dài 15 phút tại Quảng trường Lâm Viên. Nhưng bản cập nhật trước đó của Lâm Đồng Tours (25/11) ghi việc bắn pháo hoa đêm 31/12 "cần chờ thông báo chính thức". Còn Đà Lạt Đây (14/12) và Tạp chí Hàng không (20/12, đưa tin đêm khai mạc) chỉ nhắc pháo hoa ngày 20/12.
 
-Cho nên đêm 31/12 coi như dự kiến, chưa chắc. Giờ bắn, kể cả khi có, cũng chưa ai công bố.
+Cho nên đêm 31/12 coi như dự kiến, chưa chắc. Hai bài mới hơn, Tuổi Trẻ ngày 16/12 và báo Pháp luật Việt Nam ngày 24/12, tả đêm bế mạc mà không nhắc pháo hoa. Giờ bắn, kể cả khi có, cũng chưa ai công bố.
 
-Đường xá cũng cùng tình trạng. Tạp chí Hàng không (19/12) cho biết CSGT tỉnh Lâm Đồng đã có phương án phân luồng từ xa cho cả đêm 20/12 và đêm bế mạc 31/12. Khung giờ cấm đường cụ thể cho đêm 31/12 thì đến nay chưa thấy công bố, nên đi sớm và chừa thời gian để đi bộ.
+Đường xá cũng cùng tình trạng. Tạp chí Hàng không (19/12) cho biết CSGT tỉnh Lâm Đồng đã có phương án phân luồng từ xa cho cả đêm 20/12 và đêm bế mạc 31/12. Khung giờ cấm đường cụ thể cho đêm 31/12 thì tới 27/12 chưa thấy công bố, nên đi sớm và chừa thời gian để đi bộ.
 
-Nguồn mở lại ngày 25/12: [Thanh Niên](https://thanhnien.vn/di-dau-choi-gi-trong-festival-hoa-da-lat-2026-185261208125124137.htm); [Tạp chí Hàng không](https://tapchihangkhong.vn/di-festival-hoa-da-lat-2026-can-luu-y-gi-d16034.html).
+Nguồn: [Thanh Niên](https://thanhnien.vn/di-dau-choi-gi-trong-festival-hoa-da-lat-2026-185261208125124137.htm); [Tạp chí Hàng không](https://tapchihangkhong.vn/di-festival-hoa-da-lat-2026-can-luu-y-gi-d16034.html).
 
 ## Chương trình ở Quảng trường Lâm Viên
 
-Lễ bế mạc Festival Hoa Đà Lạt 2026 kết hợp chào năm mới 2027 dự kiến diễn ra tối 31/12 ở Quảng trường Lâm Viên. Lâm Đồng Tours (cập nhật 25/11) ghi 20:00, cũng là dự kiến. Đà Lạt Đây (14/12) và Tạp chí Hàng không (20/12) mới nói buổi tối, chưa nêu giờ. Tạp chí Hàng không có nhắc phần đếm ngược, còn Đà Lạt Đây dặn "lịch có thể thay đổi". Giờ kết thúc chưa có.
+Lễ bế mạc Festival Hoa Đà Lạt 2026 kết hợp chào năm mới 2027 dự kiến diễn ra tối 31/12 ở Quảng trường Lâm Viên. Tin mới nhất là [báo Pháp luật Việt Nam](https://baophapluat.vn/festival-hoa-da-lat-2026-bien-doi-dien-mao-san-khau-san-sang-chao-nam-moi-2027.html) ngày 24/12, ghi 18:30. [Tuổi Trẻ](https://tuoitre.vn/festival-hoa-da-lat-2026-di-dau-xem-gi-luc-nao-100261216093313698.htm) ngày 16/12 ghi quảng trường có hoạt động từ 18:00 đến 24:00: nhảy hiện đại, bế mạc festival, rồi nối sang chương trình chào năm mới. Lâm Đồng Tours, cập nhật từ 25/11, thì ghi 20:00. Ngay sau đếm ngược, trên hồ Xuân Hương còn có màn jetski và flyboard, cũng theo báo Pháp luật Việt Nam.
 
 Nguồn: [Đà Lạt Đây](https://dalatday.com/blog/festival-hoa-da-lat-2026/); [Lâm Đồng Tours](https://lamdongtours.com/kinh-nghiem-du-lich-da-lat/festival-hoa-da-lat/); [Tạp chí Hàng không](https://tapchihangkhong.vn/don-cho-man-phao-hoa-thap-sang-festival-hoa-da-lat-2026-d16041.html).
 
-## Quán nào cho kịp chương trình 20:00?
+## Quán nào cho kịp chương trình ở quảng trường?
 
 Bạn có thể chia đêm làm hai nửa: xem chương trình trước, vào quán sau. Giờ mở bên dưới là giờ ngày thường, không phải giờ đêm 31/12, nên khi giữ bàn bạn hỏi lại. Mức chi là con số TopChill ước tính cho ngày thường, đêm lễ có thể cao hơn.
 
@@ -83,7 +83,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 Mới là kế hoạch, chưa chắc có và chưa thấy công bố giờ bắn. Báo Thanh Niên (08/12) ghi đêm bế mạc 31/12 có 15 phút pháo hoa tầm thấp ở Quảng trường Lâm Viên, nhưng bản tin trước đó của Lâm Đồng Tours (25/11) nói còn chờ thông báo chính thức. Bạn nên theo dõi thông báo của ban tổ chức.
 
 ### Chương trình countdown Đà Lạt bắt đầu mấy giờ?
-Lâm Đồng Tours ghi dự kiến 20:00 tối 31/12 tại Quảng trường Lâm Viên. Lịch này có thể đổi, giờ kết thúc cũng chưa có.
+Báo Pháp luật Việt Nam ngày 24/12 ghi 18:30 tối 31/12 tại Quảng trường Lâm Viên, còn Lâm Đồng Tours ghi 20:00. Tuổi Trẻ ghi hoạt động ở quảng trường kéo từ 18:00 đến 24:00. Lịch còn có thể đổi.
 
 ### Đà Lạt quán bar nào mở khuya?
 Theo giờ ngày thường, Rain Night Club mở đến 02:00, Fox's Den đến 00:00. Giờ đêm 31/12 chưa có, bạn gọi 0838 000 222 để hỏi.

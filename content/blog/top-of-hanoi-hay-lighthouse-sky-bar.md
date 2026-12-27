@@ -3,7 +3,7 @@ title: "Top of Hanoi hay Lighthouse Sky Bar: chọn view nào?"
 description: "Top of Hanoi nhìn toàn cảnh từ nóc Lotte, mở 17:00–00:00; Lighthouse ở tầng 10–11 giữa phố cổ. So cảnh, trang phục, mức chi và ai hợp chỗ nào."
 keyword: "Top of Hanoi hay Lighthouse Sky Bar"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar cong ngoài trời của Top of Hanoi nhìn toàn cảnh thành phố Hà Nội"
 tags: [Hà Nội, Rooftop, So sánh]
@@ -26,7 +26,7 @@ Cả hai quán đều là sân thượng ngoài trời, khách lên uống cockt
 | Mức chi một người | 450.000–1.050.000 đồng | 500.000–900.000 đồng |
 | Trang phục | Smart casual, không dép lê, không áo ba lỗ | Nên mặc smart casual |
 
-Giờ và mức chi trên là của ngày thường, mức chi do TopChill ước tính. Riêng đêm 31/12, Lighthouse có tiệc đếm ngược từ 17:00 đến 01:00, bán theo gói combo. Top of Hanoi đêm đó mở thế nào, bạn gọi 0838 000 222 để tổng đài hỏi giúp.
+Giờ và mức chi trên là của ngày thường, mức chi do TopChill ước tính. Riêng đêm 31/12, Lighthouse có tiệc đếm ngược từ 17:00 đến 01:00, bán theo gói combo. Top of Hanoi có tiệc từ 19:00, vé đứng 650.000 đồng net.
 
 ## Top of Hanoi: cả thành phố dưới chân
 

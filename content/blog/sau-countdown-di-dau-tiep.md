@@ -3,7 +3,7 @@ title: "Sau countdown đi đâu tiếp: quán mở khuya đến 2–3h sáng"
 description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya ở Hà Nội, Sài Gòn, Đà Nẵng kèm giờ mở cửa, cách di chuyển và lúc nào nên về nhà."
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
@@ -30,13 +30,13 @@ Chắc chân nhất là ở lại Cloud Sky Bar, chương trình đêm 31/12 ở
 | [Cosmos Club](/bar/cosmos-club/) | 21:00–04:00 |
 | [Weeknd Hanoi](/bar/weeknd-hanoi/) | Thứ Năm 21:30–01:30; thứ Sáu đến Chủ nhật 21:30–02:30 |
 
-Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong lịch mở. APLUS và Weeknd đều chưa thấy đăng chương trình riêng cho đêm đó, nên giờ trên là giờ thường. Hỏi lại giờ và địa chỉ trước khi đi.
+Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong lịch mở. APLUS đã đưa "Countdown 2027" vào [lịch tháng 12](https://aplushanoi.com/news/coming-up-december-events/) nhưng chưa ghi giờ và giá, còn Weeknd chưa thấy đăng chương trình riêng, nên giờ trên là giờ thường. Hỏi lại giờ và địa chỉ trước khi đi.
 
 ![Sàn nhảy đông khách dưới đèn tím và xanh tại Cosmos Club, Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp)
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới 27/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
 
 ## Sài Gòn
 
@@ -45,7 +45,7 @@ Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm
 | [Canalis Club](/bar/canalis-club/) | Khoảng 20:30–03:30 |
 | [Drinking & Healing](/bar/drinking-va-healing/) | 17:00–02:00 |
 | [Social Club Rooftop](/bar/social-club-rooftop-bar/) | Tiệc countdown từ 21:00 đến "late"; ngày thường thứ Năm đóng 00:00 |
-| [CINÉ Saigon](/bar/cine-saigon/) | Tiệc đêm 31/12: 22:00–04:00, vé 550.000đ |
+| [CINÉ Saigon](/bar/cine-saigon/) | Tiệc đêm 31/12: 22:00–04:00, vé 850.000đ (hạng 550.000đ đã hết) |
 | [D-Rave Club SGN](/bar/d-rave-club-sgn/) | 22:00–04:00 |
 
 Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi. Social Club ghi tiệc kéo đến khuya, chưa nói kết thúc lúc mấy giờ.
@@ -62,7 +62,7 @@ Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm b�
 
 ## Đà Nẵng
 
-Chương trình ở phố đi bộ Bạch Đằng kéo dài đến 00:15, rồi cả đám đông rời cùng một lúc. Quẩy tiếp được ở [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) 19:30–03:00 và [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) 20:00–04:00.
+Chương trình ở phố đi bộ Bạch Đằng kéo dài đến 00:15, rồi cả đám đông rời cùng một lúc. Quẩy tiếp được ở [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) 19:30–03:00 và [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) 20:00–04:00. Hai quán nằm hai bên bờ sông: ADM ở Hải Châu, Golden Pine ở Sơn Trà. Giải chạy qua cầu Rồng và cầu Nguyễn Văn Trỗi kéo tới 01:00, nên chọn quán cùng bờ với chỗ bạn đang đứng ([thông báo trên cổng du lịch Đà Nẵng](https://danangfantasticity.com/vi/tin-tuc/thong-bao-khu-vuc-tam-dung-luu-thong-phuc-vu-le-hoi-chao-nam-moi-da-nang-2027)).
 
 Theo [bản tin xu thế ra ngày 24/12 của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia](https://www.nchmf.gov.vn/kttv/vi-VN/1/ban-tin-du-bao-canh-bao-xu-the-thoi-tiet-tren-dat-lien-thoi-han-den-10-ngay-tu-dem-24-12-den-ngay-03-01-post55159.html), từ chiều tối 31/12 khu vực từ Quảng Trị đến Đà Nẵng có mưa rào rải rác, có nơi dông. Đây chưa phải dự báo chi tiết và còn có thể đổi, nên mang áo mưa mỏng và sáng 31/12 xem lại.
 

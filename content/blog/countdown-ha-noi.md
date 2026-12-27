@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng lúc chạng vạng với quầy bar và biển hiệu sáng đèn, trăng trên phố cổ"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -26,7 +26,7 @@ author: "Ban biên tập TopChill"
 | [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) và [Moonlight Sky Bar](/bar/moonlight-sky-bar/) (Hoàn Kiếm) | Tiệc đếm ngược | 17:00 ngày 31/12 đến 01:00 | Bán theo gói combo, giá xem ở trang đặt chỗ của từng quán |
 | Vivu Sky Bar (Grand Mercure Hanoi, tầng 16) | Tiệc countdown | 22:00–00:00 | 699.000++đ/người lớn, bia và nước ngọt không giới hạn 2 giờ |
 
-Nguồn (mở lại ngày 25/12/2026): [Sofitel Legend Metropole – 2026 festive programme](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [JM Marvel Hotel – festive season 2026](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar – Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [CafeF về The Summit](https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn); [Grand Mercure Hanoi – Tiệc Countdown 2027](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/). Lịch và giá Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện của quán, xem ngày 09/12/2026, nên gọi quán xác nhận lại trước khi chuyển tiền.
+Nguồn (mở lại ngày 27/12/2026): [Sofitel Legend Metropole – 2026 festive programme](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [JM Marvel Hotel – festive season 2026](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar – Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [CafeF về The Summit](https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn); [Grand Mercure Hanoi – Tiệc Countdown 2027](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/). Lịch và giá Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện của quán, xem ngày 09/12/2026, nên gọi quán xác nhận lại trước khi chuyển tiền.
 
 Giá Sofitel tính theo khách, chưa gồm 5% phí phục vụ và thuế. Gói bàn countdown của Angelina chưa có số người ngồi, nên đừng tự lấy giá chia đầu người; hỏi khách sạn sức chứa và tổng tiền sau phí, thuế.
 
@@ -60,7 +60,7 @@ The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy s
 
 *Bàn cao ngoài trời ở The Summit, nhìn thẳng ra mặt hồ lúc mặt trời xuống.*
 
-Vivu Sky Bar là phương án rẻ nhất trong danh sách. Vé gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên hỏi khách sạn tổng tiền.
+Vivu Sky Bar có giá vé thấp nhất trong bảng trên; ngoài bảng, vé đứng Top of Hanoi còn rẻ hơn, 650.000 đồng net. Vé gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên hỏi khách sạn tổng tiền.
 
 **Early Bird:** khách sạn giảm 15% nếu đặt trước ít nhất 5 ngày và trả trước tiền đặt cọc. Đây là điều kiện của khách sạn, không phải của TopChill. Quán chưa có trang trên TopChill, vé đặt trực tiếp với khách sạn, và hỏi khách sạn xem quán có nhìn thấy pháo hoa không.
 
@@ -70,7 +70,7 @@ Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ H
 
 Ở Mỹ Đình, Heineken Countdown Hanoi 2027 đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
 
-Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến tối 26/12 vẫn chưa có giờ bắn chi tiết, nên chưa thể nói quán nào nhìn được pháo hoa. Thành phố đã giao phường Hoàn Kiếm lo an toàn giao thông, công an lo an ninh, nhưng chưa thấy danh sách đường cấm.
+Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến 27/12 vẫn chưa có giờ bắn chi tiết, nên chưa thể nói quán nào nhìn được pháo hoa. Thành phố đã giao phường Hoàn Kiếm lo an toàn giao thông, công an lo an ninh, nhưng chưa thấy danh sách đường cấm. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
 
 Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm); [VOV, "Hà Nội tổ chức Lễ hội chào đón năm mới 2027 tại phố đi bộ hồ Hoàn Kiếm"](https://vov.vn/xa-hoi/ha-noi-to-chuc-le-hoi-chao-don-nam-moi-2027-tai-pho-di-bo-ho-hoan-kiem-post1801251.vov).
 
@@ -78,13 +78,13 @@ Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/t
 
 Mức chi và giờ mở cửa dưới đây là của ngày thường, TopChill ước tính, không phải giá đêm 31/12. Đêm 31/12 có thể khác, nên gọi 0838 000 222 hỏi trước khi chốt.
 
-Muốn ngồi rooftop, xem ba quán này. [Top of Hanoi](/bar/top-of-hanoi/) ở Ba Đình mở 17:00–00:00, mức chi 450.000–1.050.000đ/người, smart casual, không dép lê, không áo ba lỗ. [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở Hoàn Kiếm, 500.000–900.000đ/người, tiệc đếm ngược 17:00–01:00: mở cửa 17:00, tiệc bắt đầu 21:00, DJ 22:00–00:30 kèm bốc thăm, đếm ngược lúc 00:00 ([trang đặt chỗ](https://countdown.lasiestahotels.com/lighthouse-sky-bar)). Vé bán theo gói combo, giá xem ở trang đặt chỗ hoặc gọi hỏi. [Moonlight Sky Bar](/bar/moonlight-sky-bar/) cũng ở Hoàn Kiếm, 400.000–1.000.000đ/người, tiệc đếm ngược cùng khung 17:00–01:00, DJ 22:00–00:30, bán theo gói combo ([trang đặt chỗ](https://countdown.lasiestahotels.com/moonlight-sky-bar)). Ngày thường cả ba đóng lúc 00:00, nên với quán nào chưa có tiệc thì hỏi có mở qua giờ chuyển năm không.
+Muốn ngồi rooftop, xem ba quán này. [Top of Hanoi](/bar/top-of-hanoi/) ở Ba Đình mở 17:00–00:00, mức chi 450.000–1.050.000đ/người, smart casual, không dép lê, không áo ba lỗ. Quán có Countdown Party 2027 làm cùng Heineken đêm 31/12 từ 19:00: vé đứng 650.000 đồng net mỗi khách, kèm 1 chai Heineken; bàn từ 4.200.000 đồng net, tối đa 4 khách ([trang khách sạn LOTTE](https://app.lottehotel.com/hanoi-hotel/vi/offers/dining/countdown-2027), xem ngày 27/12). [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở Hoàn Kiếm, 500.000–900.000đ/người, tiệc đếm ngược 17:00–01:00: mở cửa 17:00, tiệc bắt đầu 21:00, DJ 22:00–00:30 kèm bốc thăm, đếm ngược lúc 00:00 ([trang đặt chỗ](https://countdown.lasiestahotels.com/lighthouse-sky-bar)). Vé bán theo gói combo, giá xem ở trang đặt chỗ hoặc gọi hỏi. [Moonlight Sky Bar](/bar/moonlight-sky-bar/) cũng ở Hoàn Kiếm, 400.000–1.000.000đ/người, tiệc đếm ngược cùng khung 17:00–01:00, DJ 22:00–00:30, bán theo gói combo ([trang đặt chỗ](https://countdown.lasiestahotels.com/moonlight-sky-bar)). Ngày thường cả ba đóng lúc 00:00, nên với quán nào chưa có tiệc thì hỏi có mở qua giờ chuyển năm không.
 
 ![Moonlight Sky Bar Hà Nội: quầy bar bát giác đông khách về đêm, tia sáng chiếu lên trời và biển hiệu sáng](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp)
 
 *Quầy bát giác giữa sân thượng Moonlight Sky Bar vào giờ đông khách.*
 
-Muốn nhảy qua nửa đêm, phải sang club. [APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình chơi EDM, Trance, Techno, hạng 43 DJ Mag Top 100 Clubs 2026, chứa khoảng 800 khách, mở 21:00–03:00, mức chi 300.000–1.000.000đ/người. [Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm nghiêng về house và tech house, 500.000–1.300.000đ/người, thường mở 21:00–04:00 (nên gọi hỏi lại). [1900 Le Théâtre](/bar/1900-le-theatre/) chứa 1.500 khách (DJ Mag 2024), có DJ quốc tế và live band, 600.000–1.100.000đ/người, mở 21:00–03:00 theo Google Maps (nên gọi hỏi lại); vé thứ Sáu và thứ Bảy ngày thường là 200.000đ kèm 1 đồ uống, còn giá vé đêm 31/12 thì chưa rõ. [Track 42](/bar/track-42/) ở Ba Đình thiên về mainstream và EDM, 500.000–1.200.000đ/người, giờ mở cửa cần hỏi. Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/). Ngoài Lighthouse và Moonlight, các quán trong mục này chưa thấy nguồn nêu chương trình, vé hay giờ đêm 31/12.
+Muốn nhảy qua nửa đêm, phải sang club. [APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình chơi EDM, Trance, Techno, hạng 43 DJ Mag Top 100 Clubs 2026, chứa khoảng 800 khách, mở 21:00–03:00, mức chi 300.000–1.000.000đ/người. [Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm nghiêng về house và tech house, 500.000–1.300.000đ/người, thường mở 21:00–04:00 (nên gọi hỏi lại). [1900 Le Théâtre](/bar/1900-le-theatre/) chứa 1.500 khách (DJ Mag 2024), có DJ quốc tế và live band, 600.000–1.100.000đ/người, mở 21:00–03:00 theo Google Maps (nên gọi hỏi lại); vé thứ Sáu và thứ Bảy ngày thường là 200.000đ kèm 1 đồ uống, còn giá vé đêm 31/12 thì chưa rõ. [Track 42](/bar/track-42/) ở Ba Đình thiên về mainstream và EDM, 500.000–1.200.000đ/người, giờ mở cửa cần hỏi. Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/). APLUS đã đưa "Countdown 2027" vào [lịch tháng 12](https://aplushanoi.com/news/coming-up-december-events/) nhưng chưa ghi giờ và giá. Cosmos Club, 1900 Le Théâtre và Track 42 thì chưa thấy nguồn nêu chương trình, vé hay giờ đêm 31/12.
 
 ![APLUS Hà Nội: giàn đèn cam xếp tầng trên trần, sân khấu phía trước và khách ngồi kín các bàn](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
@@ -125,4 +125,4 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên hỏi tổ
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-APLUS HANOI (21:00–03:00) và Cosmos Club (thường 21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12 các quán này có chương trình gì, bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).
+APLUS HANOI (21:00–03:00) và Cosmos Club (thường 21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12, APLUS có "Countdown 2027" nhưng chưa ghi giờ và giá; hai quán kia bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).

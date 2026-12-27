@@ -3,14 +3,14 @@ title: "Tối 1/1/2027 đi đâu: chọn quán tại ba thành phố"
 description: "Tối 1/1/2027 đi đâu ở Hà Nội, Sài Gòn, Đà Nẵng? Chọn rooftop hoặc nhạc sống theo nhu cầu, kiểm lịch tối thứ Sáu và gửi mẫu hỏi đặt bàn."
 keyword: "tối 1/1/2027 đi đâu"
 date: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: quầy bar và biển hiệu sáng đèn trên sân thượng lúc chạng vạng, trăng phía trên"
 tags: [Tết Dương lịch 2027, Rooftop, Nhạc sống]
 bars: [cloud-sky-bar, carmen-bar, sky-21-bar-va-bistro]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Tối 1/1/2027 rơi vào thứ Sáu. Ngắm phố cổ Hà Nội có Cloud Sky Bar, nghe nhạc sống ở Sài Gòn có Carmen Bar, còn rooftop ở Đà Nẵng có Sky 21 Bar & Bistro. Tính đến 25/12 vẫn chưa có lịch lễ của cả ba quán, nên bạn gọi hỏi trước khi đi.
+> **Trả lời nhanh:** Tối 1/1/2027 rơi vào thứ Sáu. Ngắm phố cổ Hà Nội có Cloud Sky Bar, nghe nhạc sống ở Sài Gòn có Carmen Bar, còn rooftop ở Đà Nẵng có Sky 21 Bar & Bistro. Sky 21 đã công bố đêm nhạc 1/1, vào cửa miễn phí, mở 17:00 đến 24:00. Hai quán kia tính đến 27/12 chưa có lịch lễ, nên bạn gọi hỏi trước khi đi.
 
 Hỏi **tối 1/1/2027 đi đâu** nghe giống hỏi đêm 31/12, nhưng là hai buổi khác nhau. Tiệc countdown chạy qua nửa đêm không có nghĩa là tối hôm sau quán vẫn có chương trình, nên hai buổi phải hỏi riêng. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -30,6 +30,8 @@ Quán có bàn cao, quầy bar và chỗ ngồi ngoài trời. Ai không quen gh
 
 *Các vòng ghế sọc trên sân thượng Cloud Sky Bar, phía dưới là phố cổ.*
 
+Nhớ tính đường vào: 1/1 là thứ Sáu, khu phố đi bộ và chợ đêm Hoàn Kiếm cấm xe từ 19:00 đến 24:00 các tối thứ Sáu, thứ Bảy, Chủ nhật. Cũng từ hôm đó, xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)). Đi ô tô hoặc xe máy điện thì xuống ở rìa khu cấm rồi đi bộ vào.
+
 Trang quán có [thông báo Countdown 2027 ngày 31/12](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html), nhưng đó là đêm 31/12, không phải tối 1/1. Đi cả hai buổi, đọc [countdown Hà Nội](/blog/countdown-ha-noi/) và nhớ ghi rõ ngày khi đặt.
 
 Tối đó vào phố bằng xe buýt hay tàu đều được, vì Hà Nội miễn vé từ 1/1 đến hết 3/1 cho xe buýt có trợ giá, tuyến Cát Linh – Hà Đông và đoạn trên cao của tuyến Nhổn – ga Hà Nội ([VTV](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm)). Mình chưa thấy công bố giờ tàu riêng cho ngày 1/1; lịch thường chạy đến 22 giờ, ngồi khuya hơn thì gọi xe về.
@@ -46,7 +48,7 @@ Chương trình tối 1/1 phải gọi hỏi mới biết. Nhóm định trò ch
 
 ## Đà Nẵng: Sky 21, rooftop cho ai thích ngắm
 
-[The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/sky-21-bar-and-bistro.html) mô tả [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) ở Sơn Trà là rooftop tầng 21, có khu trong nhà và sân hiên, nhìn ra thành phố và vịnh. Trang này còn ghi quán có chương trình giải trí hằng ngày, nên hỏi luôn tối 1/1 có gì. Không phải bàn nào cũng cùng hướng nhìn; bạn muốn ngồi sát mép sân thì nói từ lúc đặt.
+[The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/sky-21-bar-and-bistro.html) mô tả [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) ở Sơn Trà là rooftop tầng 21, có khu trong nhà và sân hiên, nhìn ra thành phố và vịnh. Tối 1/1 quán mở 17:00 đến 24:00, có DJ từ 20:30 đến 22:30 và vào cửa miễn phí, theo [trang của khách sạn Parosand](https://parosanddanang.com/vi/offer/dia-diem-vui-choi-nam-moi-da-nang-2027/) xem ngày 27/12. Không phải bàn nào cũng cùng hướng nhìn; bạn muốn ngồi sát mép sân thì nói từ lúc đặt.
 
 ![Sky 21 ở Đà Nẵng: sân thượng lúc chạng vạng, bàn ghế trắng, đèn nến và biển hiệu quán phát sáng](/img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-01-topchill.webp)
 
@@ -78,7 +80,7 @@ Chưa chắc. Tiệc đêm 31/12 và buổi tối 1/1 là hai buổi, mỗi bu�
 
 ### Cloud Sky Bar, Carmen Bar và Sky 21 đã báo mở tối 1/1 chưa?
 
-Tính đến 25/12 chưa có lịch lễ của cả ba quán. Gọi 0838 000 222, tổng đài hỏi giúp từng quán.
+Sky 21 đã báo: mở 17:00 đến 24:00, DJ 20:30 đến 22:30, vào cửa miễn phí. Cloud Sky Bar và Carmen Bar tính đến 27/12 chưa có lịch lễ, bạn gọi 0838 000 222, tổng đài hỏi giúp.
 
 ### Tối 1/1 nên đặt một quán hay nhiều quán?
 

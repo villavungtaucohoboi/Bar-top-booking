@@ -3,7 +3,7 @@ title: "Đi countdown không đặt bàn trước: còn vào được không?"
 description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót."
 keyword: "đi countdown không đặt bàn trước"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: quầy bar ngoài trời và biển hiệu lên đèn lúc chạng vạng, trăng trên cao"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
@@ -18,7 +18,7 @@ Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc 
 
 ## Quán nào bắt buộc đặt trước, quán nào có vé đứng
 
-Giờ và giá xem ngày 25/12/2026, có thể đổi, bạn hỏi lại khi gọi. Riêng BlackOut và Horizon là giá do trang du lịch đăng, nên hỏi thẳng khách sạn rồi mới trả tiền.
+Giờ và giá xem ngày 27/12/2026, có thể đổi, bạn hỏi lại khi gọi. Riêng BlackOut và Horizon là giá do trang du lịch đăng, nên hỏi thẳng khách sạn rồi mới trả tiền.
 
 - **[Angelina](/bar/angelina-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội):** countdown từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, chưa gồm 5% phí phục vụ và thuế. Nhớ hỏi một gói ngồi được mấy người. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình đêm 31/12. Nguồn: [trang chương trình lễ hội của Sofitel](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
 - **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, số vé có hạn. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), bàn ngoài trời đã hết, nên hỏi vé đứng còn hay không rồi mới lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
@@ -54,7 +54,7 @@ Bốn hướng, hướng nào cũng có cái giá của nó.
 
 **3. Đổi sang quán ít tên tuổi hơn, hoặc quán xa trung tâm.** Khi hai ba quán đầu đã kín, nhờ tổng đài hỏi giúp quán ở khu khác trong cùng thành phố. Đường về từ khu ngoài vùng cấm xe thường cũng dễ hơn.
 
-**4. Đến sớm, tránh giờ cao điểm.** Ngày thường [Top of Hanoi](/bar/top-of-hanoi/) mở 17:00 – 00:00, Skylight Nha Trang 17:00 – 00:45. Đêm 31/12 Skylight cũng mở từ 17:00, còn Top of Hanoi phải gọi hỏi. Nếu quán nhận khách sớm, bạn ngồi luôn từ chiều, vừa dễ có chỗ vừa né đoạn đường kẹt nhất. Tin cấm đường có khi sát ngày mới ra, sáng 31/12 bạn xem lại thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+**4. Đến sớm, tránh giờ cao điểm.** Ngày thường [Top of Hanoi](/bar/top-of-hanoi/) mở 17:00 – 00:00, Skylight Nha Trang 17:00 – 00:45. Đêm 31/12 Skylight cũng mở từ 17:00, còn Top of Hanoi có tiệc đếm ngược từ 19:00, vé đứng 650.000 đồng net. Nếu quán nhận khách sớm, bạn ngồi luôn từ chiều, vừa dễ có chỗ vừa né đoạn đường kẹt nhất. Tin cấm đường có khi sát ngày mới ra, sáng 31/12 bạn xem lại thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Skylight Nha Trang: khu quầy đỏ dưới chân ngọn hải đăng lúc đông khách, chùm sáng xanh quét trên cao](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
@@ -76,8 +76,8 @@ Hết bàn không có nghĩa là mất đêm countdown. Mỗi thành phố đề
 
 - **Hà Nội:** dự kiến countdown ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và đường đua F1; pháo hoa dự kiến ở 4 trận địa. Chưa có giờ bắn chi tiết. Xem [countdown Hà Nội](/blog/countdown-ha-noi/).
 - **Sài Gòn:** đếm ngược tại phố đi bộ Nguyễn Huệ từ 28 đến 31/12, pháo hoa dự kiến 0:00 – 0:15 rạng sáng 01/01. Xem [countdown Sài Gòn](/blog/countdown-sai-gon/).
-- **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15, cầu Rồng phun lửa, pháo hoa không nổ. Xem [countdown Đà Nẵng](/blog/countdown-da-nang/).
-- **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
+- **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15, cầu Rồng phun lửa, pháo hoa không nổ. Thành phố còn bắn pháo hoa ở cầu Nguyễn Văn Trỗi và phường Hội An lúc 0 giờ. Xem [countdown Đà Nẵng](/blog/countdown-da-nang/).
+- **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Nhiều đoạn quanh Quảng trường 2 Tháng 4 cấm xe từ 16:00. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
 - **Vũng Tàu và Phú Quốc:** lịch công cộng và quán có chương trình nằm ở [countdown Vũng Tàu](/blog/countdown-vung-tau/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/).
 - **Đà Lạt và Hạ Long:** xem [countdown Đà Lạt](/blog/countdown-da-lat/) và [countdown Hạ Long](/blog/countdown-ha-long/).
 - **Hải Phòng, Cần Thơ và Huế:** xem [countdown Hải Phòng](/blog/countdown-hai-phong/), [countdown Cần Thơ](/blog/countdown-can-tho/) và [countdown Huế](/blog/countdown-hue/).

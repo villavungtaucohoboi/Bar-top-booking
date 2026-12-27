@@ -3,7 +3,7 @@ title: "Đêm 31/12 đi một mình: ngồi quầy, ghép bàn, về thế nào"
 description: "Đêm 31/12 đi một mình có ổn không? Chọn quầy bar hay ghép bàn, đến giờ nào, 4 quán hợp khách lẻ ở Hà Nội, Sài Gòn và cách về nhà an toàn sau nửa đêm."
 keyword: "đêm 31/12 đi một mình"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Gallery Bespoke Cocktail Bar Hà Nội: quầy gỗ nhìn chính diện, kệ rượu nhiều tầng cao sát trần"
 tags: [Đêm 31/12, Đi một mình, Kinh nghiệm]
@@ -65,7 +65,7 @@ Qua Sài Gòn có [Carmen Bar](/bar/carmen-bar/), quán nhạc sống lâu năm.
 
 ## Rooftop bán vé: khách lẻ phải hỏi gì?
 
-Đêm 31/12 rooftop có thể bán vé hoặc bàn. [Social Club Rooftop](/bar/social-club-rooftop-bar/) là ví dụ: Countdown Party từ 21:00 đến khuya, vé vào cửa 3.500.000 đồng nett mỗi người, gồm hai đồ uống, đã có VAT và phí phục vụ. Bàn đặt riêng tối thiểu 20.000.000++ đồng, chữ "++" nghĩa là chưa gồm phí phục vụ và thuế. Vé tính theo đầu người, nhưng có bán cho đúng một người không, phải gọi hỏi thẳng. Nguồn: [Hôtel des Arts Saigon, festive season 2026](https://www.hoteldesartssaigon.com/festive-season-2026/), xem lại ngày 25/12/2026.
+Đêm 31/12 rooftop có thể bán vé hoặc bàn. [Social Club Rooftop](/bar/social-club-rooftop-bar/) là ví dụ: Countdown Party từ 21:00 đến khuya, vé vào cửa 3.500.000 đồng nett mỗi người, gồm hai đồ uống, đã có VAT và phí phục vụ. Bàn đặt riêng tối thiểu 20.000.000++ đồng, chữ "++" nghĩa là chưa gồm phí phục vụ và thuế. Vé tính theo đầu người, nhưng có bán cho đúng một người không, phải gọi hỏi thẳng. Nguồn: [Hôtel des Arts Saigon, festive season 2026](https://www.hoteldesartssaigon.com/festive-season-2026/), xem lại ngày 27/12/2026.
 
 ![Social Club Rooftop Sài Gòn: quầy bar gỗ dài với ghế đẩu mây dưới mái lam, trời tím lúc hoàng hôn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
 

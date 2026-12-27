@@ -3,7 +3,7 @@ title: "Đêm 31/12 đi đâu cho cặp đôi: 3 kiểu tối, quán gợi ý"
 description: "Đêm 31/12 đi đâu cho cặp đôi? So ba kiểu tối: ăn tối về sớm, rooftop chờ đếm ngược, cocktail yên tĩnh. Có giá công bố kèm nguồn và câu hỏi nên hỏi khi đặt bàn."
 keyword: "đêm 31/12 đi đâu cho cặp đôi"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng chạng vạng, quầy bar sáng đèn dưới biển hiệu và vầng trăng"
 tags: [Cặp đôi, Countdown, Giao thừa]
@@ -14,7 +14,7 @@ author: "Ban biên tập TopChill"
 
 Hai người ăn tối ở Angelina hết 10.000.000 đồng, chưa gồm phí phục vụ và thuế. Hai vé vào Social Club Rooftop là 7.000.000 đồng. Một buổi ở quán cocktail nhỏ ngày thường tầm 300.000 đến 1.050.000 đồng mỗi người, nhưng chưa quán nào công bố giá riêng cho đêm 31/12. Ba kiểu tối này chênh nhau gần chục triệu, nên hỏi nhau muốn gì trước khi nhìn tên quán: bữa tối yên rồi về, ngồi trên cao đợi đồng hồ điểm 0 giờ, hay một chỗ ít người.
 
-Giá và chương trình đêm 31/12 dưới đây chỉ lấy từ trang chính thức của khách sạn hoặc quán, có link nguồn ngay sau mỗi mục, xem lại ngày 25/12/2026. Giờ mở cửa và mức chi ghi "ngày thường" là số tham khảo của TopChill, không phải lịch đêm giao thừa. Nội dung dành cho người từ 18 tuổi trở lên.
+Giá và chương trình đêm 31/12 dưới đây chỉ lấy từ trang chính thức của khách sạn hoặc quán, có link nguồn ngay sau mỗi mục, xem lại ngày 27/12/2026. Giờ mở cửa và mức chi ghi "ngày thường" là số tham khảo của TopChill, không phải lịch đêm giao thừa. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Ba kiểu tối cho hai người
 
