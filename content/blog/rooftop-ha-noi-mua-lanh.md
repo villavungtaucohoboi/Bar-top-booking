@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, lighthouse-sky-bar, moonlight-sky-bar, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bạn vẫn có thể đi **rooftop Hà Nội mùa lạnh**, nhưng quán không phải lúc nào cũng có sưởi. Nhóm định ngồi lâu nên đặt bàn trong nhà hoặc khu có mái che, mang áo khoác và hỏi quán chỗ nào kín gió.
+> **Trả lời nhanh:** Bạn vẫn có thể đi **rooftop Hà Nội mùa lạnh**, nhưng bạn đừng mặc định quán nào cũng có sưởi. Nhóm định ngồi lâu nên đặt bàn trong nhà hoặc khu có mái che, mang áo khoác và hỏi quán chỗ nào kín gió.
 
 Một buổi tối trên rooftop Hà Nội có thể rất lạnh nếu bàn nằm ngay hướng gió. Bạn rủ nhóm ngồi lâu thì cần hỏi chỗ kín gió trước, rồi mang áo đủ ấm cho cả lúc ra về. Nội dung dành cho người từ 18 tuổi.
 
@@ -30,7 +30,7 @@ Sân thượng trống trải có thể khiến người ngồi thấy lạnh h�
 | Đi cùng người lớn tuổi | Trong nhà | Dễ chịu hơn nhiều |
 | Ngày rét đậm | Trong nhà, hoặc dời sang hôm khác | Ngoài trời có thể không ngồi nổi |
 
-Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong nhà để dễ trò chuyện. Cặp đôi muốn ngắm hoàng hôn có thể ngồi ngoài, nhưng cần hỏi quán trước về việc đổi vào trong. Bàn có mái che chưa chắc đã kín gió, nên cả nhóm cần phân biệt mái che với phòng trong nhà khi đặt chỗ.
+Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong nhà để đỡ gió. Cặp đôi muốn ngắm hoàng hôn có thể ngồi ngoài, nhưng cần hỏi quán trước về việc đổi vào trong. Bàn có mái che chưa chắc đã kín gió, nên cả nhóm cần phân biệt mái che với phòng trong nhà khi đặt chỗ.
 
 ## Quán nào có khu trong nhà hoặc mái che?
 
@@ -43,7 +43,7 @@ Solar Sky Bar và Sunset Sky Bar cũng có khu trong nhà lẫn chỗ có mái c
 
 [The Summit](/bar/the-summit-pan-pacific-hanoi/) có phòng lounge trong nhà và một sân hiên ngoài trời ngắm hồ, theo The Rooftop Guide.
 
-Hai quán còn lại thiên về ngồi ngoài: [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) là sân thượng hai tầng, yêu cầu smart casual, tức trang phục lịch sự nhưng không cần vest, còn [Moonlight Sky Bar](/bar/moonlight-sky-bar/) có sân sàn gỗ nhìn xuống phố cổ. Bạn muốn biết hai chỗ này có bàn trong nhà không thì gọi 0838 000 222, mình hỏi giúp.
+Hai quán còn lại thiên về ngồi ngoài: [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) là sân thượng hai tầng, khách ăn mặc smart casual, tức trang phục lịch sự nhưng không cần vest, còn [Moonlight Sky Bar](/bar/moonlight-sky-bar/) có sân sàn gỗ nhìn xuống phố cổ. Bạn muốn biết hai chỗ này có bàn trong nhà không thì gọi 0838 000 222, mình hỏi giúp.
 
 ![Sân thượng Moonlight Sky Bar nhìn từ trên cao, sàn gỗ, bàn ghế cao và bóng cọ, rooftop bar Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp)
 *Moonlight Sky Bar, rooftop ở Hà Nội: sàn gỗ ngoài trời nhìn từ cầu thang.*

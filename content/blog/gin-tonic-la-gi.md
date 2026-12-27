@@ -64,7 +64,7 @@ Bạn muốn thử nhiều kiểu có thể ghé [Drinking & Healing](/bar/drink
 ![Quầy gỗ thắp nến, đèn chùm và kệ rượu kín tường ở Stir, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Quầy của Stir, Quận 1, Sài Gòn.*
 
-[Dram Bar](/bar/dram-bar/) ở Thảo Điền lại mạnh về whisky. Mình nghiêng về whisky khi đến đây, còn gin tonic dành cho quán có nhiều lựa chọn hơn. Nhóm có thể tìm thêm ở [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
+[Dram Bar](/bar/dram-bar/) ở Thảo Điền lại mạnh về whisky. Mình nghiêng về whisky khi đến đây, còn gin tonic để dành cho quán khác. Nhóm có thể tìm thêm ở [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
 
 ![Quầy tròn, ghế da, đèn chùm và kệ rượu vây quanh ở Dram Bar, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Dram Bar, Thảo Điền, Sài Gòn.*

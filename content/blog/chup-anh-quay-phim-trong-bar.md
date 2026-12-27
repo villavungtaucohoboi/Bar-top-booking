@@ -72,4 +72,4 @@ Các quán thường cho chụp ảnh, nhưng mỗi nơi có quy định riêng.
 Bạn đã uống thì không lái xe, dù chỉ một ly. Cả nhóm thu xếp xe công nghệ hoặc nhờ người không uống chở về.
 
 ### Lỡ có người lạ lọt vào ảnh, làm sao?
-Người chụp nên cắt hoặc làm mờ người lạ trước khi đăng. Nếu họ yêu cầu xoá, bạn nên xoá thay vì tranh cãi.
+Người chụp nên cắt hoặc làm mờ người lạ trước khi đăng, và vẫn cần nghĩ tới quyền riêng tư của họ. Nếu họ yêu cầu xoá, bạn nên xoá thay vì tranh cãi.
