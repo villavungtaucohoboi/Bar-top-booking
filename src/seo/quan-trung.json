@@ -1,0 +1,4 @@
+{
+ "_ghi_chu": "Quán liệt kê trùng: id quán → trang quán chính. Quán trùng rời mọi danh sách và số đếm, trang riêng vẫn build. Đọc ở build.mjs (TRUNG_ID). Muốn trả lại: xoá dòng của quán.",
+ "301": "bar/love-drunkery-cocktail-bar/"
+}

@@ -232,7 +232,12 @@ const prepBar = b => {
   x.tc = tcScore(x);
   return x;
 };
-const LIVE_BARS = DATA.bars.filter(b => !b.hidden && !b.status).map(prepBar);
+/* Quán liệt kê trùng (27/12/2026). src/seo/quan-trung.json: id quán → trang quán chính (cùng quán, cùng địa chỉ). Quán trùng không vào BARS nên rời mọi danh sách và số đếm
+   (thành phố, loại hình, trang chủ, sơ đồ, form đặt bàn); trang riêng vẫn build như cũ (noindex theo noindex-s3.txt). Không xoá bản ghi trong content/data.json. */
+const TRUNG_ID = (() => { const p = path.join(ROOT, 'src/seo/quan-trung.json'); if (!fs.existsSync(p)) return new Set();
+  return new Set(Object.keys(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(k => !k.startsWith('_')).map(Number)); })();
+const LIVE_BARS = DATA.bars.filter(b => !b.hidden && !b.status && !TRUNG_ID.has(b.id)).map(prepBar);
+const TRUNG_BARS = DATA.bars.filter(b => !b.hidden && !b.status && TRUNG_ID.has(b.id)).map(prepBar); // chỉ để dựng trang riêng
 const OFF_BARS = DATA.bars.filter(b => !b.hidden && b.status).map(prepBar);
 let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
 { const a = APP.indexOf('const BARS=['), marker = APP.indexOf('const pad=', a), z = APP.lastIndexOf('];', marker);
@@ -379,7 +384,7 @@ function thucDonBlock(b) {
     ${t.mo ? `<p>${esc(t.mo)}</p>` : ''}${tbl}${t.ghiChu ? `<p>${esc(t.ghiChu)}</p>` : ''}
     <p class="muted" style="font-size:12px">${nguon}</p></div>`;
 }
-const ALL_BARS = [...BARS, ...OFF_BARS]; // cả quán đang ngừng: slug, chữ ảnh, nguồn ảnh
+const ALL_BARS = [...BARS, ...OFF_BARS, ...TRUNG_BARS]; // cả quán đang ngừng: slug, chữ ảnh, nguồn ảnh
 for (const b of ALL_BARS) {
   if (!P(b)) { b.deal = 0; b.gpct = 0; b.bonus = ''; b.rating = null; b.reviews = 0; }
   const o = +b.hours.slice(0, 2); let c = +b.hours.slice(8, 10); if (c <= o) c += 24;
@@ -2464,6 +2469,7 @@ ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
 if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: HUB_IMGS.get(k.path) || k.imageSeo || [] }); } }
 for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
+for (const b of TRUNG_BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
 for (const b of OFF_BARS) { offBarPage(b); pages.push({ path: b.path, priority: '0.3', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
 if (OFF_BARS.length) console.log(`Quán ngừng nhận đặt bàn (status trong content/data.json): ${OFF_BARS.map(b => `${b.name} [${b.status}]`).join(', ')}.`);
 blogIndex(); pages.push({ path: 'blog/', priority: '0.8' });
