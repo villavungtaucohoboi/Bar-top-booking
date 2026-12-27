@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Chọn **cocktail cho Valentine** theo khẩu vị của cả hai, không theo tên ly. Thích chua mát thì Daiquiri, ngọt trái cây thì Bellini hoặc Spritz, thích béo thì Piña Colada, cà phê thì Espresso Martini, đậm ấm thì Old Fashioned. Mỗi người gọi một kiểu khác nhau rồi nếm thử của nhau sẽ vui hơn.
 
-Nội dung dành cho người từ 18 tuổi trở lên. Đã uống rượu thì không lái xe, gọi xe, hoặc để một trong hai người không uống giọt nào chở về.
+Nội dung dành cho người từ 18 tuổi trở lên. Đã uống rượu thì không lái xe: gọi xe, hoặc để một trong hai người không uống giọt nào chở về.
 
 ## Hai người nên gọi ly nào?
 

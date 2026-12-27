@@ -3,7 +3,7 @@ title: "Đổi số người đặt bàn bar: báo lúc nào, báo thế nào?"
 description: "Đổi số người đặt bàn bar khi nhóm tăng hoặc giảm: báo ai, báo lúc nào, vì sao quán nhỏ khó nhận thêm người, và cách chốt lại bàn bằng xác nhận rõ ràng."
 keyword: "đổi số người đặt bàn bar"
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Chữ Lighthouse Sky Bar trên tường cây nhìn ra mái nhà phố cổ Hà Nội lúc hoàng hôn, TopChill"
 tags: [Đặt bàn, Nhóm bạn, Đổi lịch]
@@ -48,7 +48,7 @@ Muốn lên rooftop thì có [Moonlight Sky Bar](/bar/moonlight-sky-bar/), tần
 
 [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) có sân thượng hai tầng, quán khuyên ai muốn ngồi sát lan can lúc hoàng hôn nên đặt trước. Nhóm mà thêm người thì chỗ sát lan can dễ mất đầu tiên, nên đừng chỉ hỏi còn mấy ghế, hỏi luôn bàn nằm ở đâu.
 
-![Quầy bar dài với ghế gỗ và kệ rượu ở Polite & Co, Hà Nội](/img/bars/hn/84-polite-co/polite-co-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+![Quầy gỗ tối màu, kệ rượu sáng đèn và tường gạch ở Polite & Co, Hà Nội](/img/bars/hn/84-polite-co/polite-co-cocktail-bar-ha-noi-khong-gian-04-topchill.webp)
 *Polite & Co, quán bar kiểu cổ điển cạnh hồ Hoàn Kiếm.*
 
 Ngồi quầy ở [Polite & Co](/bar/polite-va-co/) cũng nên đặt trước. Quầy hợp nhóm nhỏ, nên nếu thêm một hai người, hãy hỏi trước xem quán có xếp sang bàn khác được không.

@@ -20,7 +20,7 @@ Theo một bệnh viện thuộc hệ thống NHS của Anh, vài thói quen gi�
 
 Cố gắng cầm ly trên tay. Có đặt xuống cũng phải trong tầm mắt, tránh chỗ đông người qua lại. Đi vệ sinh thì mang ly theo hoặc nhờ bạn thân giữ. Ly nào đã bỏ đó không ai trông, đừng uống nữa, gọi ly mới. Cả nhóm để ý ly cho nhau, nhất là lúc một người đi lấy đồ. Mỗi người một ly, không chia, không đổi, không uống phần thừa. Người mình không tin mời đồ uống, cứ cảm ơn rồi từ chối, hoặc tự ra quầy gọi. Uống vừa phải và ở gần bạn bè.
 
-![Quầy bar dài với ghế gỗ và kệ rượu, TopChill](/img/bars/hn/84-polite-co/polite-co-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+![Quầy bar gỗ dài với hàng ghế da và kệ rượu cao, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp)
 *Ảnh minh họa không gian quầy bar, không liên quan đến sự việc nào.*
 
 ## Dấu hiệu nào cần chú ý?
