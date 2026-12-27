@@ -13911,7 +13911,7 @@
       "desc": "Love Drunkery Cocktail Bar là quán cocktail tại số 154 Tô Hiến Thành, khu Hồng Gai, Hạ Long. Quán có không gian ấm cúng với ghế ngồi êm ái, mở cửa đến khuya. Phù hợp cho cặp đôi hoặc nhóm bạn nhỏ muốn thưởng thức cocktail trong không khí riêng tư.",
       "rating": null,
       "reviews": 0,
-      "deal": 0,
+      "deal": 5,
       "gpct": 0,
       "bonus": "",
       "bonusNote": "",
@@ -13929,7 +13929,8 @@
         "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
-      "partner": false,
+      "partner": true,
+      "source9lifeId": "1056910772",
       "sources": [
         "https://vinwonders.com/en/wonderpedia/news/bars-in-ha-long/"
       ],
@@ -28862,7 +28863,8 @@
         "/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-06-topchill.webp",
         "/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-08-topchill.webp"
       ],
-      "hidden": false,
+      "hidden": true,
+      "redirectTo": "love-drunkery-cocktail-bar",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/love-drunkery-cocktail-more-154-to-hien-thanh"
@@ -35576,7 +35578,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "TOP BEACH Club được ghi ở phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng, nhưng TopChill chưa xác nhận được quán còn mở. Gọi 0838 000 222 hỏi trước khi rủ nhóm.",
+      "desc": "TOP BEACH Club được ghi ở phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng, nhưng TopChill chưa xác nhận được quán còn mở.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -35589,6 +35591,7 @@
       "menu": [],
       "images": [],
       "hidden": false,
+      "status": "paused",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/top-beach-club-51-vo-nguyen-giap"
