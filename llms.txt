@@ -1,6 +1,6 @@
 # TopChill
 
-> TopChill (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài 0838 000 222, không cần đặt cọc. TopChill có 329 bar, club, lounge ở 12 thành phố và danh sách 164 quán karaoke ở Hà Nội. Địa chỉ chính xác: gọi hoặc nhắn Zalo 0838 000 222 để nhận.
+> TopChill (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài 0838 000 222, không cần đặt cọc. TopChill có 327 bar, club, lounge ở 12 thành phố và danh sách 164 quán karaoke ở Hà Nội. Địa chỉ chính xác: gọi hoặc nhắn Zalo 0838 000 222 để nhận.
 
 - Hotline đặt bàn: 0838 000 222 (gọi, Zalo)
 - Đặt bàn không cọc, tổng đài gọi lại xác nhận
@@ -122,6 +122,7 @@
 - [Yumi Counter & Lounge](https://topchill.vn/bar/yumi-counter-va-lounge/): Lounge, Sơn Trà. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 400.000đ–1.000.000đ/người. Điểm TopChill 8.2/10
 - [Kong72 Speakeasy](https://topchill.vn/bar/kong72-speakeasy/): Lounge, Ngũ Hành Sơn. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 400.000đ–1.000.000đ/người. Điểm TopChill 8.1/10
 - [The Trip 66](https://topchill.vn/bar/the-trip-66/): Pub, Ngũ Hành Sơn. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 300.000đ–800.000đ/người. Điểm TopChill 8.1/10
+- [Airdrop Club](https://topchill.vn/bar/airdrop-club/): Club, Hải Châu. Giờ: có nguồn ghi 21:00 – 04:00, các nguồn ghi khác nhau, bạn gọi 0838 000 222 hỏi trước khi đi. Mức chi khoảng 500.000đ–1.100.000đ/người
 
 ## Bar Nha Trang
 
@@ -250,6 +251,7 @@
 - [Chill Beach Bar](https://topchill.vn/bar/chill-beach-bar/): Beach club, Bãi Cháy. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 500.000đ–900.000đ/người. Điểm TopChill 8.5/10
 - [New Hạ Long Club](https://topchill.vn/bar/new-ha-long-club/): Club, Yết Kiêu. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 600.000đ–1.500.000đ/người. Nhạc: Nhạc dance sôi động. Sức chứa khoảng 1.500 khách. Điểm TopChill 8.3/10
 - [Circle Social Club](https://topchill.vn/bar/circle-social-club/): Club, Hồng Gai. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 550.000đ–1.100.000đ/người. Điểm TopChill 8.3/10
+- [Love Drunkery Cocktail Bar](https://topchill.vn/bar/love-drunkery-cocktail-bar/): Cocktail bar, Hồng Gai. Giờ: 20:00 – 02:00. Mức chi khoảng 300.000đ–600.000đ/người. Điểm TopChill 8.1/10
 - [Level Club](https://topchill.vn/bar/level-club/): Club, Thành phố Móng Cái. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 550.000đ–1.100.000đ/người. Điểm TopChill 8.1/10
 - [Sixteen Saloon Móng Cái](https://topchill.vn/bar/sixteen-saloon-mong-cai/): Cocktail bar, Thành phố Móng Cái. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 300.000đ–900.000đ/người. Điểm TopChill 8.1/10
 - [DG Lounge](https://topchill.vn/bar/dg-lounge/): Lounge, Hồng Hà. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 400.000đ–1.000.000đ/người. Điểm TopChill 8.0/10
@@ -261,7 +263,6 @@
 - [New Square Bar](https://topchill.vn/bar/new-square-bar/): Club, Bãi Cháy. Giờ: 20:00 – 00:00. Mức chi khoảng 550.000đ–1.050.000đ/người. Điểm TopChill 8.3/10
 - [Skylight Restaurant & Pool Bar](https://topchill.vn/bar/skylight-restaurant-va-pool-bar/): Rooftop, Hùng Thắng / Bãi Cháy. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 500.000đ–900.000đ/người. Điểm TopChill 8.3/10
 - [Sky Bar – Royal Lotus Hạ Long](https://topchill.vn/bar/sky-bar-royal-lotus-ha-long/): Rooftop, Bãi Cháy. Giờ: chưa có nguồn xác nhận. Mức chi khoảng 400.000đ–800.000đ/người. Điểm TopChill 8.3/10
-- [Love Drunkery Cocktail Bar](https://topchill.vn/bar/love-drunkery-cocktail-bar/): Cocktail bar, Hồng Gai. Giờ: 20:00 – 02:00. Mức chi khoảng 300.000đ–600.000đ/người. Điểm TopChill 8.0/10
 - [Circle Mixology & Bar](https://topchill.vn/bar/circle-mixology-va-bar/): Cocktail bar, Hồng Gai. Giờ: 20:00 – 01:00. Mức chi khoảng 400.000đ–900.000đ/người. Điểm TopChill 7.9/10
 
 ## Bar Cần Thơ
