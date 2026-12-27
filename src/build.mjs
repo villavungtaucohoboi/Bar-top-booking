@@ -479,6 +479,10 @@ const IMGSET = {
   card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) and (min-resolution:2.5dppx) 55vw, (max-width:720px) calc(100vw - 53px), (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
   list: { widths: [400, 800], sizes: '(max-width:720px) 132px, 400px' },
+  // Thẻ bài cẩm nang trên trang chủ (.grid auto-fill minmax(270px,1fr), .wrap 1180px, lề 16px, khe 18px; 28/12/2026). Không cắt ảnh (không có crop).
+  // Ô thật: dưới 590px 1 cột = 100vw-32px (đo 358px ở 390px); 590–877px 2 cột = 50vw-25px; từ 878px 3–4 cột, ô 270–370px.
+  // Máy 3x ở điện thoại: 60vw (~234px ở 390px) để lấy bản 800 (2,2 lần ô) thay vì ảnh gốc 1238–1440px.
+  cm: { widths: [400, 800], sizes: '(max-width:589px) and (min-resolution:2.5dppx) 60vw, (max-width:589px) calc(100vw - 34px), (max-width:877px) calc(50vw - 25px), 370px' },
   // ảnh chính trang karaoke .kv-dt .kv-img.big: dưới 860px rộng hết màn hình, từ 860px là cột 1.1fr của .kv-head (~560px).
   // Ảnh đầu gallery dùng chung bộ này nên trình duyệt lấy lại đúng tệp đã tải.
   ktv: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, (max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
@@ -2242,7 +2246,7 @@ function homePage() {
   ];
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
-    <div class="grid">${POSTS.filter(p => postIndexed(p) && !cdSet.has(p)).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
+    <div class="grid">${POSTS.filter(p => postIndexed(p) && !cdSet.has(p)).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}"${(ss => ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : '')(SITEMAP_IMG_SKIP.has(String(p.cover).replace(/^https?:\/\/[^/]+/, '')) ? null : imgSet(p.cover, 'cm', 700))} data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
     <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${noelPost ? `
     <p style="margin:18px 0 0"><a class="lnk" href="${href(noelPost.path)}">Noel 24/12 đi bar ở đâu: giờ và giá đã công bố →</a></p>` : ''}${countdownLinks.length ? `
