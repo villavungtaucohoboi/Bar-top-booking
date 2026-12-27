@@ -10,47 +10,47 @@ tags: [An toàn, Đi nhóm, Uống có trách nhiệm]
 bars: []
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Giữ đồ uống an toàn ở bar gói trong ba việc: giữ ly trong tầm mắt, không uống ly bị bỏ lại, không đổi ly với người lạ. Ai say nhanh bất thường, chóng mặt, buồn ngủ đột ngột: dừng uống, báo nhân viên quán, đừng để người đó một mình. Khó thở, co giật hoặc gọi không tỉnh: gọi cấp cứu 115.
+> **Trả lời nhanh:** Giữ đồ uống an toàn ở bar gói trong ba việc: bạn giữ ly trong tầm mắt, không uống ly đã bị bỏ lại, và không đổi ly với người lạ. Nếu ai say nhanh bất thường, chóng mặt hoặc buồn ngủ đột ngột, cả nhóm dừng uống, báo nhân viên quán và không để người đó ở một mình. Khi người đó khó thở, co giật hoặc gọi không tỉnh, bạn gọi cấp cứu 115 ngay.
 
-Mấy thói quen dưới đây là để bạn đi chơi yên tâm hơn, không phải để sợ. Nếu có chuyện bất thường thì lỗi thuộc về người gây ra, không bao giờ thuộc về người bị hại. Nội dung dành cho người từ 18 tuổi trở lên. Phần dấu hiệu và cách xử trí dựa trên hướng dẫn của cơ quan y tế Anh.
+Mấy thói quen dưới đây giúp bạn đi chơi yên tâm hơn, chứ mình không muốn dọa ai. Nếu có chuyện bất thường thì lỗi thuộc về người gây ra, không bao giờ thuộc về người bị hại. Nội dung dành cho người từ 18 tuổi trở lên. Phần dấu hiệu và cách xử trí dựa trên hướng dẫn của cơ quan y tế Anh.
 
 ## Thói quen nhỏ khi đi nhóm
 
 Theo một bệnh viện thuộc hệ thống NHS của Anh, vài thói quen giúp giảm nguy cơ ([NHS Gloucestershire Hospitals: Spiking](https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/spiking/)).
 
-Cố gắng cầm ly trên tay. Có đặt xuống cũng phải trong tầm mắt, tránh chỗ đông người qua lại. Đi vệ sinh thì mang ly theo hoặc nhờ bạn thân giữ. Ly nào đã bỏ đó không ai trông, đừng uống nữa, gọi ly mới. Cả nhóm để ý ly cho nhau, nhất là lúc một người đi lấy đồ. Mỗi người một ly, không chia, không đổi, không uống phần thừa. Người mình không tin mời đồ uống, cứ cảm ơn rồi từ chối, hoặc tự ra quầy gọi. Uống vừa phải và ở gần bạn bè.
+Bạn nên cầm ly trên tay. Nếu phải đặt xuống thì chọn chỗ trong tầm mắt, tránh lối đông người qua lại. Khi đi vệ sinh, bạn mang ly theo hoặc nhờ bạn thân giữ giúp. Ly nào đã bị bỏ đó mà không ai trông thì đừng uống nữa, cứ gọi ly mới. Cả nhóm cũng nên để ý ly cho nhau, nhất là lúc một người đi lấy đồ. Mỗi người dùng một ly riêng, không chia, không đổi và không uống phần thừa của người khác. Khi người mình không tin mời đồ uống, bạn cứ cảm ơn rồi từ chối, hoặc tự ra quầy gọi. Uống vừa phải và ở gần bạn bè cũng nằm trong lời khuyên này.
 
 ![Quầy bar gỗ dài với hàng ghế da và kệ rượu cao, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp)
 *Ảnh minh họa không gian quầy bar, không liên quan đến sự việc nào.*
 
 ## Dấu hiệu nào cần chú ý?
 
-Theo nguồn trên, người bị bỏ thêm thứ gì đó vào đồ uống thường trông giống say rượu, và mỗi người một khác. Dấu hiệu có thể gồm say đột ngột, chóng mặt, mệt mỏi, khó đi lại, buồn nôn hoặc nôn, nhìn mờ, lú lẫn, quên những việc vừa xảy ra. Vì giống say rượu nên rất khó tự phân biệt, và bạn **không cần chắc chắn** mới hành động. Chỉ cần nghi ngờ là đủ để dừng lại và nhờ giúp.
+Theo tài liệu của NHS, người bị bỏ thêm thứ gì đó vào đồ uống thường trông giống người say rượu, và biểu hiện mỗi người một khác. Dấu hiệu có thể gồm say đột ngột, chóng mặt, mệt mỏi, khó đi lại, buồn nôn hoặc nôn, nhìn mờ, lú lẫn, quên những việc vừa xảy ra. Vì giống say rượu nên rất khó tự phân biệt, và bạn **không cần chắc chắn** mới hành động. Chỉ cần nghi ngờ là đủ để dừng lại và nhờ giúp.
 
 Dịch vụ Cứu thương London ([London Ambulance Service](https://www.londonambulance.nhs.uk/2026/12/23/london-paramedic-warns-what-to-do-if-you-think-a-friends-drink-has-been-spiked/)) nêu thêm các dấu hiệu nặng: khó thở, co giật, mất ý thức.
 
 ## Nghi có chuyện thì làm ngay những gì?
 
-Các bước dưới đây tổng hợp từ hai nguồn trên.
+Khi nghi có chuyện, bạn và người đi cùng làm lần lượt các bước dưới đây, được tổng hợp từ hai nguồn trên.
 
-1. **Dừng uống.** Không cho người đó uống thêm rượu bia.
+1. **Dừng uống.** Cả nhóm không cho người đó uống thêm rượu bia.
 2. **Không để họ một mình.** Theo nhân viên cứu thương, đây là việc quan trọng nhất.
 3. **Báo nhân viên quán** hoặc quản lý.
-4. **Đưa họ đến chỗ an toàn cùng người đáng tin.** Không có ai thì nhờ quán gọi người thân đến đón.
-5. **Theo dõi** tình trạng của họ.
+4. **Đưa họ đến chỗ an toàn cùng người đáng tin.** Nếu không có ai đi cùng, bạn nhờ quán gọi người thân đến đón.
+5. Bạn **theo dõi** tình trạng của họ.
 6. **Báo công an (113).** Nguồn của NHS khuyên báo càng sớm càng tốt, vì nhiều chất rời khỏi cơ thể sau thời gian ngắn.
 7. **Nói thật với nhân viên y tế** về rượu, thuốc hoặc chất đã dùng, để họ điều trị đúng.
 
-Nếu họ khó thở, co giật, hoặc gọi mà không đáp lại, gọi cấp cứu **115** ngay. Trong lúc chờ, nếu họ bất tỉnh nhưng vẫn thở bình thường, đặt họ nằm nghiêng an toàn (tư thế hồi phục). Không cố làm người đó nôn.
+Nếu họ khó thở, co giật, hoặc gọi mà không đáp lại, bạn gọi cấp cứu **115** ngay. Trong lúc chờ, nếu họ bất tỉnh nhưng vẫn thở bình thường, bạn đặt họ nằm nghiêng an toàn (tư thế hồi phục). Bạn không cố làm người đó nôn.
 
 ![Ly cocktail màu hổ phách cài hoa khô đặt trên quầy bar, TopChill](/img/bars/dl/49-fox-s-den/fox-s-den-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
 *Ảnh minh họa một ly cocktail, không liên quan đến sự việc nào.*
 
-**Ở Việt Nam,** số cấp cứu là 115. Theo [báo Sài Gòn Giải Phóng](https://www.sggp.org.vn/quy-dinh-moi-ve-tiep-nhan-dieu-phoi-cap-cuu-ngoai-vien-qua-dau-so-113-post879531.html), từ 01/11/2026 (Thông tư 42/2026/TT-BYT), các cuộc gọi y tế tới 113 cũng được chuyển đến nhân viên y tế trực. Các dấu hiệu và cách xử trí ở trên theo hướng dẫn của y tế Anh, không phải quy định của Việt Nam. Đọc thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/) để biết cách chăm người say.
+**Ở Việt Nam,** số cấp cứu là 115. Theo [báo Sài Gòn Giải Phóng](https://www.sggp.org.vn/quy-dinh-moi-ve-tiep-nhan-dieu-phoi-cap-cuu-ngoai-vien-qua-dau-so-113-post879531.html), từ 01/11/2026 (Thông tư 42/2026/TT-BYT), các cuộc gọi y tế tới 113 cũng được chuyển đến nhân viên y tế trực. Các dấu hiệu và cách xử trí ở trên theo hướng dẫn của y tế Anh, không phải quy định của Việt Nam. Nếu bạn cần biết cách chăm người say, đọc thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/).
 
 ## Cả nhóm giữ an toàn cho nhau
 
-Chọn một người không uống làm "người tỉnh": họ để mắt đến cả nhóm, nhớ ai đi cùng ai và gọi xe cuối buổi. Hẹn trước một tín hiệu, như vỗ vai hoặc câu "ra ngoài chút". Đừng tách nhau, đi vệ sinh theo cặp, không để ai đi lẻ trong quán đông. Gửi vị trí cho một người thân ngoài nhóm. Nhóm cần chỗ gần lối ra hoặc dễ nhìn thấy nhau thì nói rõ lúc đặt bàn.
+Nhóm bạn nên chọn một người không uống làm "người tỉnh". Người tỉnh này để mắt đến cả nhóm, nhớ ai đi cùng ai và gọi xe cuối buổi. Cả nhóm hẹn trước một tín hiệu, như vỗ vai hoặc câu "ra ngoài chút". Mọi người không tách nhau, đi vệ sinh theo cặp, và không để ai đi lẻ trong quán đông. Bạn cũng nên gửi vị trí cho một người thân ngoài nhóm. Nếu nhóm cần chỗ gần lối ra hoặc dễ nhìn thấy nhau, bạn nói rõ điều đó lúc đặt bàn.
 
 Đọc thêm [ghép bàn đi bar](/blog/ghep-ban-di-bar/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
 
@@ -59,7 +59,7 @@ Chọn một người không uống làm "người tỉnh": họ để mắt đ�
 
 ## Về nhà an toàn
 
-Trước khi rời quán, chốt cách về cho từng người. Người đã uống thì không lái xe: đặt xe công nghệ hoặc nhờ người không uống đưa về, rồi nhắn nhau khi tới nơi. Ai say hơn bình thường thì đừng để về một mình.
+Trước khi rời quán, cả nhóm chốt cách về cho từng người. Người đã uống thì không lái xe, mà đặt xe công nghệ hoặc nhờ người không uống đưa về, rồi nhắn nhau khi tới nơi. Ai say hơn bình thường thì không để về một mình.
 
 :::cta
 Đặt bàn và dặn trước nhu cầu của nhóm
@@ -84,12 +84,12 @@ Không. Theo tài liệu y tế của NHS, nhiều chất không màu, không m�
 
 ### Thấy mình say nhanh bất thường thì làm gì?
 
-Dừng uống, báo nhân viên quán, nhờ người bạn tin tưởng ở cạnh. Nếu rất buồn ngủ hoặc thấy ảo giác, tìm hỗ trợ y tế ngay.
+Bạn dừng uống, báo nhân viên quán và nhờ người bạn tin tưởng ở cạnh. Nếu bạn rất buồn ngủ hoặc thấy ảo giác thì tìm hỗ trợ y tế ngay.
 
 ### Có nên giữ ly nghi ngờ lại không?
 
-Đừng uống tiếp và báo nhân viên quán ngay. Theo tài liệu của NHS, có quán kiểm tra được đồ uống, còn công an có thể cần lấy mẫu máu hoặc nước tiểu, nên báo càng sớm càng tốt. Sau đó làm theo hướng dẫn của công an.
+Bạn đừng uống tiếp và báo nhân viên quán ngay. Theo tài liệu của NHS, có quán kiểm tra được đồ uống, còn công an có thể cần lấy mẫu máu hoặc nước tiểu, nên báo càng sớm càng tốt. Sau đó bạn làm theo hướng dẫn của công an.
 
 ### Ai chịu trách nhiệm nếu có chuyện xảy ra?
 
-Người gây ra hành vi đó. Người bị hại không có lỗi, dù đã uống bao nhiêu.
+Người bỏ thêm thứ gì vào đồ uống của người khác là người chịu trách nhiệm. Người bị hại không có lỗi, dù đã uống bao nhiêu.

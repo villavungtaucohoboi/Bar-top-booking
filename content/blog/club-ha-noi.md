@@ -34,7 +34,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: EDM, trance, techno
 - Mức chi tham khảo: từ 300.000đ/người
 
-![APLUS HANOI: sân khấu lớn với màn LED, nghệ sĩ múa vòng treo trên cao, khói CO2 trắng hai bên, chữ APLUS HANOI ở bàn DJ, đám đông phía dưới, Hà Nội](/img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-07-topchill.webp)
+![APLUS HANOI, Hà Nội: nghệ sĩ múa vòng treo trên cao, khói trắng và đám đông trước sân khấu](/img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-07-topchill.webp)
 
 ### Hero Club
 
