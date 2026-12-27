@@ -396,6 +396,10 @@ for (const c of CITIES) { c.n = BARS.filter(b => b.city === c.id).length; c.slug
 const cityOf = id => CITIES.find(c => c.id === id);
 for (const b of ALL_BARS) if (ALL_BARS.some(x => x !== b && slugify(x.name) === slugify(b.name))) { b.slug = slugify(b.name) + '-' + slugify(cityOf(b.city).name); b.path = `bar/${b.slug}/`; }
 APP = APP.replace('const SLUGS={};', 'const SLUGS=' + JSON.stringify(Object.fromEntries(BARS.map(b => [b.id, b.slug]))) + ';');
+/* Link cũ /?dat=<id|slug> của quán trùng (quan-trung.json) mở form của quán chính. */
+{ const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/seo/quan-trung.json'), 'utf8')), al = {};
+  for (const b of TRUNG_BARS) { const m = BARS.find(x => x.path === src[b.id]); if (m) { al[b.id] = m.id; al[b.slug] = m.id; } }
+  APP = APP.replace('const DAT_ALIAS={};', 'const DAT_ALIAS=' + JSON.stringify(al) + ';'); }
 const rankOrder = { top: 0, hot: 1, null: 2 };
 const pinOf = b => b.pin || 999;
 const ranked = list => list.slice().sort((a, b) => (pinOf(a) - pinOf(b)) || (rankOrder[a.boost] - rankOrder[b.boost]) || (P(b) - P(a)) || (b.rating || 0) - (a.rating || 0) || ((b.tc?.s || 0) - (a.tc?.s || 0)));
@@ -827,7 +831,7 @@ const NAV = [['bar-ha-noi/', 'Bar Hà Nội'], ['bar-sai-gon/', 'Bar Sài Gòn']
 /* Nút đặt bàn đầu trang: trang quán mở đặt đúng quán, bài viết và trang thành phố tới danh sách quán đúng thành phố, trang khác về trang chủ. */
 const headBook = o => {
   if (o.book) return o.book;
-  const b = /^bar\//.test(o.pathRel || '') && BARS.find(x => x.path === o.pathRel);
+  const b = /^bar\//.test(o.pathRel || '') && [...BARS, ...TRUNG_BARS].find(x => x.path === o.pathRel); // quán trùng: nút đầu trang vẫn trỏ ?dat=<id>, DAT_ALIAS đổi sang quán chính
   if (b) return `data-booklink="${esc(b.name)}" href="${bookHref(b)}"`;
   const c = o.active && !o.noindex && CITIES.find(x => x.path === o.active);
   return `href="${c ? href('kham-pha/') + '?tp=' + c.id : href('')}"`;
