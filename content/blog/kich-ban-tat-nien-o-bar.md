@@ -64,7 +64,7 @@ Cần thêm lựa chọn, xem [bar Hà Nội](/bar-ha-noi/) hoặc [bar Nha Tran
 
 ## Trò chơi và phương án trễ giờ
 
-Nên chọn trò đoán kỷ niệm trong năm, hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Nếu nhóm ở Hà Nội thích hát hơn chơi trò chơi, bạn xem [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/). Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
+Nên chọn trò đoán kỷ niệm trong năm, hoặc viết lời cảm ơn ẩn danh. Ai cũng được bỏ lượt, và đừng lấy rượu bia làm hình phạt. Nếu nhóm ở Hà Nội thích hát hơn chơi trò chơi, bạn có thể đổi sang phòng hát, cách chọn phòng nằm trong bài [karaoke tất niên Hà Nội](/blog/karaoke-tat-nien-ha-noi/). Đón khách trễ, rút ngắn trò chơi trước; giữ nguyên thời gian ăn và 30 phút cuối để kiểm tiền, lấy đồ, gọi xe.
 
 ## Mẫu tin nhắn đặt bàn
 
