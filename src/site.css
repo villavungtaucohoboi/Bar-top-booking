@@ -672,5 +672,3 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   body:has(.mcta.mcta2) .tcc-fab .badge{min-width:16px;height:16px;padding:0 4px;font-size:10px;top:-5px;right:-3px}
   body:has(.mcta.mcta2) .tcc-fab::before{inset:-2px}
 }
-/* 27/12: điện thoại, khối .sec từ thứ ba trở đi, chỉ ở trang có danh sách quán (.blist), chỉ dàn trang khi cuộn tới. Bỏ khối có id (đích của neo #...) cho khỏi lệch vị trí khi nhảy tới. */
-@media (max-width:720px){main:has(.blist)>.sec~.sec~.sec:not([id]){content-visibility:auto;contain-intrinsic-size:auto 600px}}
