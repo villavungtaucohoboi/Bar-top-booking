@@ -1,0 +1,88 @@
+---
+title: "Valentine Phú Quốc 2027: bar biển hay rooftop cho 2 người?"
+description: "Valentine Phú Quốc 2027 rơi vào Chủ nhật mùng 9 Tết. So bar biển với rooftop cho hai người, giờ mặt trời lặn 18:12 và điều nên hỏi quán trước khi đặt."
+keyword: "valentine phú quốc 2027"
+date: 2027-01-04
+updated: 2027-01-04
+cover: /img/bars/pq/141-chuon-chuon-bistro-skybar/chuon-chuon-bistro-skybar-rooftop-phu-quoc-khong-gian-01-topchill.webp
+coverAlt: "TopChill: sân gỗ nhìn xuống thị trấn Dương Đông của Chuồn Chuồn Bistro & Skybar, Phú Quốc"
+tags: [Valentine, Phú Quốc, Hoàng hôn]
+city: pq
+bars: [chuon-chuon-bistro-va-skybar, ocsen-beach-bar-va-club, ink-360-rooftop-bar, sunset-sanato-beach-club]
+author: "Ban biên tập TopChill"
+---
+> **Trả lời nhanh:** **Valentine Phú Quốc 2027** rơi vào Chủ nhật 14/02, tức mùng 9 Tết. Hai người thích ngồi sát nước, có nhạc sống thì chọn bar biển; muốn yên tĩnh, nhìn trọn hoàng hôn thì lên rooftop. Mặt trời lặn khoảng 18:12, nên có mặt từ 17:15. Chưa quán nào công bố set Valentine, bạn cần hỏi trước.
+
+Nội dung dành cho người từ 18 tuổi trở lên. Đã uống rượu bia thì không lái xe: gọi xe, hoặc để một người trong hai bạn nhịn rượu để chở về.
+
+## Bar biển hay rooftop, tối đó nên chọn gì?
+
+Mình nghiêng về rooftop nếu hai bạn muốn nói chuyện, và bar biển nếu muốn có không khí. Bar biển thì ghế lười hướng ra sóng, có người đi qua đi lại, tối có khi có nhạc. Lên cao thì gió thoáng, cảnh trải rộng, dễ nghe nhau hơn, trừ những chỗ có DJ như INK 360.
+
+| Quán | Ngồi ở đâu | Hợp với | Giờ mở thường ngày | Mức chi (TopChill ước tính, mỗi người) |
+|---|---|---|---|---|
+| [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/) | Bãi Trường – Dương Tơ, ghế lười trên cát | Đôi thích nhạc sống, múa lửa buổi tối | 16:00 – 01:00 | 350.000đ – 950.000đ |
+| [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/) | Đồi Sao Mai, Dương Đông, nhìn xuống thị trấn | Đôi muốn ngắm hoàng hôn, đi sớm | 07:30 – 23:00 | 450.000đ – 1.150.000đ |
+| [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) | Tầng 19 InterContinental Long Beach | Đôi thích nơi sang, có DJ | 17:00 – 23:00 | 450.000đ – 1.050.000đ |
+
+Giờ ở bảng là giờ thường ngày. Mùng 9 Tết quán có đổi giờ hay không thì chưa có nguồn nào cho biết, gọi xác nhận trước khi đi. INK 360 nằm trong khách sạn nên giờ có thể đổi theo lượng khách.
+
+![Ghế lười trên cát nhìn ra hoàng hôn tại OCSEN Beach Bar & Club, Phú Quốc, ảnh TopChill](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-02-topchill.webp)
+*Ghế lười trên cát hướng ra biển tại OCSEN Beach Bar & Club, Phú Quốc.*
+
+## Mặt trời lặn lúc mấy giờ ngày 14/02?
+
+Khoảng 18:12, trời còn sáng thêm chừng 20 phút nữa rồi tắt hẳn quanh 18:33. Số này tính theo toạ độ đảo từ [sunrise-sunset.org](https://api.sunrise-sunset.org/json?lat=10.2&lng=103.96&date=2027-02-14&formatted=0), mở ngày 27/12/2026, chênh vài phút tuỳ chỗ đứng.
+
+Nghĩa là bạn nên ngồi vào bàn trước 17:15 để gọi nước kịp lúc ánh vàng đổ xuống. Khung này dễ kín bàn đẹp, nên giữ chỗ trước chứ đừng đến rồi mới tính.
+
+Chuồn Chuồn nằm trên đồi, sân gỗ nhìn xuống Dương Đông nên tầm nhìn rộng, hợp để ngồi đợi trời chuyển màu. Bên bar biển, bạn ngồi sát mép nước và nghe sóng.
+
+![Tầng bar mang phong cách thuỷ cung của INK 360 Rooftop Bar, Phú Quốc, ảnh TopChill](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-02-topchill.webp)
+*Quầy bar hình vòng cung trên tầng 19 của INK 360 Rooftop Bar, Phú Quốc.*
+
+## Muốn chụp ảnh đôi thì đứng ở đâu?
+
+[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) nổi vì những bức tượng đứng trong nước và cây cầu gỗ ra biển, rất dễ lên hình. Chiều 14/02 có thể nhiều đôi cũng nghĩ giống bạn, nên đến sớm hơn giờ lặn một chút sẽ dễ chụp hơn.
+
+Mấy quán này nằm rải rác, mà đảo thì rộng. Đừng xếp hai nơi sát nhau trong một buổi chiều.
+
+![Tượng voi đứng trong nước lúc hoàng hôn tại Sunset Sanato Beach Club, Phú Quốc, ảnh TopChill](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-05-topchill.webp)
+*Hoàng hôn sau những bức tượng ở Sunset Sanato Beach Club, Phú Quốc.*
+
+## Quán có chương trình Valentine không?
+
+Đến ngày 27/12/2026, mình chưa thấy quán nào ở Phú Quốc công bố set hay chương trình cho Valentine 2027. Vì vậy mọi con số về set, giá, hoa, nhạc đều phải hỏi trực tiếp, đừng tin các bài đăng không ghi nguồn.
+
+Khi gọi, bạn nên hỏi bốn việc:
+
+1. Tối 14/02 quán có mở không, mở đến mấy giờ.
+2. Có bán set riêng hay chỉ gọi món như ngày thường, và nếu có thì giá bao nhiêu.
+3. Quán có thu mức chi tối thiểu hay vé vào không. Khoản này là của quán, TopChill không thu.
+4. Bàn sát biển hay sát lan can còn không, giữ bàn đến mấy giờ.
+
+Muốn gửi một lần cho nhiều quán, bạn có thể gọi tổng đài TopChill 0838 000 222, đặt qua TopChill không cọc.
+
+![Khoảng nước chiều muộn nhìn từ bàn tại Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc, ảnh TopChill](/img/bars/pq/148-sunset-beach-bar-restaurant/sunset-beach-bar-restaurant-beach-club-phu-quoc-khong-gian-02-topchill.webp)
+*Khách ngồi sát biển lúc hoàng hôn tại Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc.*
+
+Muốn xem thêm lựa chọn, vào [rooftop bar Phú Quốc](/rooftop-bar-phu-quoc/) hoặc [beach club Phú Quốc](/beach-club-phu-quoc/). Ai ở lại cả tối nên đọc thêm [ngắm hoàng hôn ở Phú Quốc](/blog/ngam-hoang-hon-phu-quoc/) và [đặt bàn Valentine](/blog/dat-ban-valentine/).
+
+:::cta
+Giữ bàn hoàng hôn Phú Quốc
+Gọi 0838 000 222 để hỏi bàn ngày 14/02, báo số người và giờ đến. Đặt qua TopChill không cần cọc.
+:::
+
+## Câu hỏi thường gặp
+
+### Mùng 9 Tết các bar Phú Quốc có mở không?
+Chưa có quán nào trong danh sách này công bố lịch Tết. Giờ mở ở trang từng quán là giờ thường ngày. Bạn gọi xác nhận trước ngày đi.
+
+### Người không uống rượu nên ngồi ở đâu?
+Bạn xin menu đồ uống không cồn, hoặc nhờ bartender pha một ly theo vị mình thích; có làm được hay không tuỳ quán. Gợi ý các món phổ biến ở [mocktail là gì](/blog/mocktail-do-uong-khong-con-o-bar/).
+
+### Đi hai người thì nên ăn tối trước hay sau khi ngắm hoàng hôn?
+Nếu bàn giữ từ 17:15 thì ăn nhẹ trước, ngắm xong rồi gọi thêm. Quán gọi món theo bàn thì hỏi trước có yêu cầu gọi tối thiểu không.
+
+### Có cần mang theo gì khi đến bar biển?
+Một chiếc áo khoác mỏng cho gió biển buổi tối và điện thoại sạc đầy để chụp ảnh là đủ. Quy định trang phục thì hỏi riêng từng quán, đặc biệt các quán trong khách sạn.
