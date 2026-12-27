@@ -1188,9 +1188,6 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 #fxBg{will-change:auto}
 @media (max-width:720px),(pointer:coarse){#fxBg{display:none}}
 
-/* 27/12: điện thoại, các khối sau #perksSec chỉ dàn trang khi cuộn tới (không đặt lên rankSec/perksSec vì nút data-jump nhảy tới đó). Chiều cao tạm đo thật ở 360 và 412px; auto nhớ cao thật sau lần hiện đầu. */
-@media (max-width:720px){#perksSec~section{content-visibility:auto;contain-intrinsic-size:auto 498px}#perksSec+section+section{contain-intrinsic-size:auto 747px}#perksSec+section+section+section{contain-intrinsic-size:auto 3495px}#perksSec+section+section+section+section{contain-intrinsic-size:auto 2046px}#perksSec+section+section+section+section+section{contain-intrinsic-size:auto 498px}#perksSec+section+section+section+section+section+section{contain-intrinsic-size:auto 351px}}
-@media (max-width:389px){#perksSec~section{contain-intrinsic-size:auto 480px}#perksSec+section+section{contain-intrinsic-size:auto 669px}#perksSec+section+section+section{contain-intrinsic-size:auto 3388px}#perksSec+section+section+section+section{contain-intrinsic-size:auto 2463px}#perksSec+section+section+section+section+section{contain-intrinsic-size:auto 547px}}
 /* 22/12: mobile gọn, nêu lợi ích khi gọi */
 .mq-why{display:none}
 .bn-why{flex:1 1 100%;text-align:center;font-size:11.5px;font-weight:700;color:#ffd98a;padding:4px 0 0;line-height:1.2}
