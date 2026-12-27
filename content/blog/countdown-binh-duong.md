@@ -38,7 +38,7 @@ Cả nhóm ở Bình Dương và hôm sau dậy sớm thì ở lại thường n
 
 ## Ở lại: chọn kiểu quán nào
 
-Cả nhóm nên chọn theo kiểu quán mình cần:
+Cả nhóm nên chọn theo kiểu quán cả nhóm cần:
 
 - **Lounge, có ca sĩ hoặc DJ:** hợp nhóm muốn có nhạc, nhưng đêm 31/12 thường kín bàn, cần giữ chỗ sớm.
 - **Pub, quán bia:** hợp nhóm đông, ngồi lâu, nói chuyện. Hỏi trước quán có đổi thực đơn hay giới hạn bàn không.

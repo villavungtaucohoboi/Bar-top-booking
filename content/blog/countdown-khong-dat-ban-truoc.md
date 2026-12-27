@@ -44,7 +44,7 @@ Các vé và gói trên đều do quán bán, thanh toán theo điều kiện c�
 
 Bốn hướng, hướng nào cũng có cái giá của nó.
 
-**1. Nhóm ít người hoặc người đi một mình có thể mua vé đứng thay vì giữ bàn. Đổi lại là số vé có hạn (như Cloud Sky Bar) và không có chỗ ngồi cố định. Nhóm trên 4 người đứng cả đêm sẽ mệt, bàn vẫn đáng giữ hơn.
+**1. Mua vé đứng thay vì giữ bàn.** Cách này hợp với nhóm ít người hoặc người đi một mình. Đổi lại là số vé có hạn (như Cloud Sky Bar) và không có chỗ ngồi cố định. Nhóm trên 4 người đứng cả đêm sẽ mệt, bàn vẫn đáng giữ hơn.
 
 ![Cloud Sky Bar Hà Nội: sân thượng về đêm, pháo sáng phun quanh quầy tròn dưới biển hiệu quán](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp)
 

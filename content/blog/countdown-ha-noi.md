@@ -60,7 +60,7 @@ The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy s
 
 *Bàn cao ngoài trời ở The Summit, nhìn thẳng ra mặt hồ lúc mặt trời xuống.*
 
-Vivu Sky Bar có giá vé thấp nhất trong bảng trên. Vé Vivu gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Ngoài bảng, vé đứng Top of Hanoi còn rẻ hơn, 650.000 đồng net, nhưng chỉ kèm 1 chai Heineken. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên hỏi khách sạn tổng tiền.
+Vivu Sky Bar có giá vé thấp nhất trong bảng trên. Vé Vivu gồm DJ, bia và nước ngọt không giới hạn trong 2 giờ, kèm một khay đồ ăn nhẹ. Ngoài bảng, vé đứng Top of Hanoi còn rẻ hơn, 650.000 đồng net, nhưng chỉ kèm 1 chai Heineken. Dấu "++" ở giá Vivu nghĩa là chưa gồm thuế và phí phục vụ, nên bạn hỏi khách sạn tổng tiền.
 
 **Early Bird:** khách sạn giảm 15% nếu đặt trước ít nhất 5 ngày và trả trước tiền đặt cọc. Đây là điều kiện của khách sạn, không phải của TopChill. Quán chưa có trang trên TopChill, vé đặt trực tiếp với khách sạn, và hỏi khách sạn xem quán có nhìn thấy pháo hoa không.
 

@@ -66,7 +66,7 @@ Trên tầng 10 một tòa nhà ở Phạm Ngũ Lão là [Banana Mama Rooftop Ba
 
 ## Về lúc cả khu cùng ra
 
-Điểm đón xe nên cách quán một đoạn, ở đường rộng, đừng đứng giữa lòng phố đông. Bạn nên đặt xe sớm hơn mình nghĩ vì quanh nửa đêm cả khu cùng gọi; nếu ngại chờ, bạn có thể ngồi thêm một lúc cho phố thưa. Đi bộ về khách sạn, nhớ đi theo nhóm, chọn đường sáng, nhắn người thân điểm đến. Đã uống rượu bia là không lái xe: để xe qua đêm và hỏi quán chỗ gửi.
+Điểm đón xe nên cách quán một đoạn, ở đường rộng, đừng đứng giữa lòng phố đông. Bạn nên đặt xe sớm hơn dự định vì quanh nửa đêm cả khu cùng gọi; nếu ngại chờ, bạn có thể ngồi thêm một lúc cho phố thưa. Đi bộ về khách sạn, nhớ đi theo nhóm, chọn đường sáng, nhắn người thân điểm đến. Đã uống rượu bia là không lái xe: để xe qua đêm và hỏi quán chỗ gửi.
 
 Metro đừng tính vội. [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) đăng 01/12: tuyến số 1 chạy đến 23 giờ ngày 31/12. Còn [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm) đăng 07/12 lại nói từ 0 giờ 30 đến 2 giờ sáng, tàu dự kiến chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son. Hai tin không khớp nhau, và chưa nơi nào nói rõ có chở khách sau nửa đêm hay không. Muốn biết, sáng 31/12 xem thông báo của Metro số 1 hoặc hỏi nhân viên ga Bến Thành.
 
