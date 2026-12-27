@@ -17,7 +17,7 @@ Không kỳ đâu. Đêm cuối năm ai cũng đi nhóm, bàn nào cũng đặt 
 
 ## Ngồi quầy hay ghép bàn?
 
-Muốn yên, muốn nói chuyện với bartender thì ngồi quầy. Ghế quầy thường không đặt riêng được, nên hỏi quán, và quán đông là quầy kín từ sớm. Cocktail bar, pub bia thủ công và quán nhạc sống là mấy kiểu hợp nhất.
+Ai muốn yên và muốn nói chuyện với bartender nên ngồi quầy. Ghế quầy thường không đặt riêng được, nên hỏi quán, và quán đông là quầy kín từ sớm. Cocktail bar, pub bia thủ công và quán nhạc sống là mấy kiểu hợp nhất.
 
 Ghép bàn dành cho ai muốn có người cùng đếm ngược. Trên TopChill, bạn đăng bàn ở trang [ghép bàn](/ghep-ban/), nhóm khác bấm xin vào, chủ bàn duyệt rồi hai bên mới thấy số của nhau; các bước kỹ hơn nằm ở bài [ghép bàn đi bar](/blog/ghep-ban-di-bar/). Cái khó là bàn ghép có thể không đủ người. Ghép bàn xoay quanh bàn có mức chi tối thiểu, nên hợp club và rooftop có bàn nhóm hơn quán nhỏ.
 
@@ -33,7 +33,7 @@ Giờ ở đây là giờ ngày thường. Mức chi là con số TopChill ướ
 
 ### The Haflington, phố cổ Hà Nội
 
-Quầy bar ở [The Haflington](/bar/the-haflington/) là chỗ ngồi tự nhiên cho khách lẻ. Quán cocktail này nằm ở tầng trên một ngôi nhà cũ, nổi tiếng với bộ xương khủng long treo ngay trên quầy. Mở 15:00 đến 00:00, mỗi người khoảng 300.000 đến 700.000 đồng. Đêm 31/12 quán mở thế nào, gọi hỏi trước cho chắc.
+Quầy bar ở [The Haflington](/bar/the-haflington/) là chỗ ngồi tự nhiên cho khách lẻ. Quán cocktail này nằm ở tầng trên một ngôi nhà cũ, nổi tiếng với bộ xương khủng long treo ngay trên quầy. The Haflington mở 15:00 đến 00:00, mỗi người khoảng 300.000 đến 700.000 đồng. Đêm 31/12 quán mở thế nào, gọi hỏi trước cho chắc.
 
 ![The Haflington Hà Nội: quầy bar dài với hàng ghế bành da, hai bartender đang lắc rượu, một khách ngồi quầy](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
@@ -75,7 +75,7 @@ Chưa đặt bàn mà vẫn muốn đi countdown: đọc [đi countdown không �
 
 ## Về nhà thế nào sau nửa đêm?
 
-Đi một mình không ai nhắc mình dừng, nên đặt luật cho mình trước khi vào quán:
+Người đi một mình không có ai nhắc dừng, nên bạn cần đặt giới hạn cho mình trước khi vào quán:
 
 1. Nhắn cho một người thân tên quán và giờ dự kiến về.
 2. Chốt phương tiện về trước ly đầu tiên. Đã uống thì không lái xe.
@@ -101,6 +101,6 @@ Theo mức chi của bốn quán ở trên, khoảng 300.000 đến 1.300.000 đ
 
 ### Ghép bàn có an toàn không?
 
-Trên TopChill, số điện thoại ẩn cho đến khi chủ bàn duyệt, và hai bên gặp nhau ở quán có nhân viên. Dù vậy vẫn báo người thân, giữ ly trong tầm mắt và tự chốt đường về.
+Trên TopChill, số điện thoại ẩn cho đến khi chủ bàn duyệt, và hai bên gặp nhau ở quán có nhân viên. Dù vậy, bạn vẫn nên báo người thân, giữ ly trong tầm mắt và tự chốt đường về.
 
 Uống có trách nhiệm, đã uống thì không lái xe, và nội dung này chỉ dành cho người đủ 18 tuổi.

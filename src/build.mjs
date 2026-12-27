@@ -289,7 +289,7 @@ const P = b => b.partner !== false;
 const hoursOk = b => b.hoursKnown === true;
 /* Giờ khác nhau theo ngày: facts.openDays ghi phần khác, facts.ld là openingHours cho JSON-LD (vd On The Rocks). */
 const hoursFull = b => b.facts?.ld && b.facts.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
-const hoursTxt = b => hoursOk(b) ? b.hours : b.guide?.hoursCell || (b.guide?.hoursNote ? 'Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi' : 'Mở tối đến khuya, gọi xác nhận');
+const hoursTxt = b => hoursOk(b) ? b.hours : b.guide?.hoursCell || b.hoursCell || (b.guide?.hoursNote ? 'Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi' : 'Mở tối đến khuya, gọi xác nhận');
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
 const priceTxtS = b => b.priceKnown === false ? 'Gọi để giữ bàn' : `${b.priceEst ? 'Khoảng ' : ''}${b.price[0]}k–${b.price[1]}k/người`;
@@ -443,7 +443,7 @@ const EVENTS = (DATA.events || []).map(e => ({ ...e, bar: BARS.find(b => b.id ==
   .sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
 const barImgs = b => { if (b.images && b.images.length) return b.images.concat((POOL[TYPE_POOL[b.type]] || POOL.cocktail).slice(0, 1)); const p = POOL[TYPE_POOL[b.type]] || POOL.cocktail; const k = b.id % p.length; return p.slice(k).concat(p.slice(0, k)).slice(0, 3); };
 /* Quán chưa có ảnh thật (images rỗng) dùng ảnh minh hoạ theo loại hình: alt, title ghi rõ không phải ảnh của quán (27/12/2026). Trả về chuỗi, hoặc null khi quán có ảnh thật. */
-const stockAlt = b => (b.images || []).length ? null : `Ảnh minh họa ${String(b.type || 'quán').toLowerCase()}, không phải ảnh của ${b.name}`;
+const stockAlt = b => (b.images || []).length ? null : String(b.stockImage?.alt || '').trim() || `Ảnh minh họa ${String(b.type || 'quán').toLowerCase()}, không phải ảnh của ${b.name}`;
 const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
@@ -970,6 +970,16 @@ function nhanh(pathRel, bars, cho) {
   ].filter(Boolean);
   const hang = (N.chon || []).map(r => ({ nhu: r.nhu, q: r.quan.map(bySlug).filter(Boolean), t: r.trang })).filter(r => r.q.length || r.t);
   const link = r => [...r.q.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`), ...(r.t ? [`<a href="${href(r.t[0])}">Xem tất cả: ${esc(r.t[1])}</a>`] : [])].join(', ');
+  /* Bảng "bang" (tuỳ chọn): mỗi quán một hàng, có khu, giờ, mức chi. Có "bang" thì thay bảng 2 cột; link "trang" trong N.chon gom vào dòng Xem tất cả. */
+  const giaTxt = b => b.priceKnown !== false && b.price && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ` : 'Gọi hỏi';
+  const bangHang = (N.bang || []).map(r => ({ nhu: r.nhu, ghi: r.ghi || '', q: (r.quan || []).map(bySlug).filter(Boolean) })).filter(r => r.q.length);
+  const coGhi = bangHang.some(r => r.ghi);
+  const bangHtml = () => {
+    const rows = bangHang.map(r => r.q.map((b, i) => `<tr>${i ? '' : `<td${r.q.length > 1 ? ` rowspan="${r.q.length}"` : ''}>${esc(r.nhu)}</td>`}<td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(hoursOk(b) ? gioNgay(b) : 'Gọi hỏi')}</td><td>${esc(giaTxt(b))}</td>${coGhi && !i ? `<td${r.q.length > 1 ? ` rowspan="${r.q.length}"` : ''}>${esc(r.ghi)}</td>` : ''}</tr>`).join('')).join('');
+    const tc = [], seen = new Set();
+    for (const r of N.chon || []) if (r.trang && !seen.has(r.trang[0])) { seen.add(r.trang[0]); tc.push(`<a href="${href(r.trang[0])}">${esc(r.trang[1])}</a>`); }
+    return `<div class="tbl"><table><thead><tr><th>Bạn muốn</th><th>Quán</th><th>Khu</th><th>Giờ mở</th><th>Mức chi/người (tham khảo)</th>${coGhi ? '<th>Ghi chú</th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div>${tc.length ? `\n  <p>Xem tất cả: ${tc.join(', ')}</p>` : ''}`;
+  };
   const faq = (N.faq || []).map(f => {
     let ok = (f.can || []).every(bySlug);
     const a = f.a.replace(/\{gio:([^}]+)\}/g, (_, s) => { const b = bySlug(s); if (!b || !hoursOk(b)) { ok = false; return ''; } return gioNgay(b); });
@@ -978,9 +988,9 @@ function nhanh(pathRel, bars, cho) {
   }).filter(Boolean);
   return { title: N.title && thay(N.title), desc: N.desc && thay(N.desc), h1: N.h1 && thay(N.h1), mo: N.mo && thay(N.mo), faq,
     tick: `<ul class="nhanh">${dong.map(x => `<li>${x}</li>`).join('')}</ul>`,
-    chon: lead => hang.length ? `<section class="sec"><div class="wrap narrow">
+    chon: lead => (N.bang ? bangHang.length : hang.length) ? `<section class="sec"><div class="wrap narrow">
   <h2>Chọn nhanh ${esc(cho)} theo nhu cầu</h2>
-  <div class="prose chon"><div class="tbl"><table><thead><tr><th>Bạn muốn</th><th>Quán gợi ý</th></tr></thead><tbody>${hang.map(r => `<tr><td>${esc(r.nhu)}</td><td>${link(r)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="prose chon">${N.bang ? bangHtml() : `<div class="tbl"><table><thead><tr><th>Bạn muốn</th><th>Quán gợi ý</th></tr></thead><tbody>${hang.map(r => `<tr><td>${esc(r.nhu)}</td><td>${link(r)}</td></tr>`).join('')}</tbody></table></div>`}
   <p>${lead}</p></div>
 </div></section>` : '' };
 }
@@ -1354,6 +1364,16 @@ ${hubGallery(H, 'Ảnh không gian bar, club có thể chọn khi ghép bàn')}
 
 /* ================= KARAOKE / KTV (tách riêng khỏi bar) ================= */
 const KTV_SEG = ['Đối tác', 'VIP', 'Tầm trung', 'Bình dân'];
+/* Nghị định 54/2019/NĐ-CP, khoản 2 Điều 7: karaoke không hoạt động từ 0 giờ đến 8 giờ sáng. Giờ ghi 24/7, 24/24, cả ngày, hoặc đóng từ 00:01 đến 07:59 thì coi như chưa có giờ (24:00 và 00:00 hợp lệ). */
+const ktvGioSai = h => {
+  if (!h) return false;
+  if (/24\s*\/\s*(7|24)|cả\s*ngày/i.test(h)) return true;
+  const t = [...String(h).matchAll(/(\d{1,2})\s*[:h]\s*(\d{2})/g)];
+  if (t.length < 2) return false;
+  const ph = +t[t.length - 1][1] * 60 + +t[t.length - 1][2];
+  return ph >= 1 && ph <= 479;
+};
+const ktvGio = k => { if (!ktvGioSai(k.hours)) return k; console.warn(`karaoke ${k.name}: giờ "${k.hours}" trái Nghị định 54/2019/NĐ-CP (không hoạt động 0–8 giờ), bỏ giờ khi dựng.`); return { ...k, hours: '' }; };
 const ktvClean = k => ({ ...k, segRank: KTV_SEG.indexOf(k.segment), segment: ktvSeg(k),
   desc: String(k.desc || '').split(/(?<=[.!?])\s+/).filter(no9).join(' '),
   features: (k.features || []).filter(f => no9(f) && !(/đối tác/i.test(f) && ktvSeg(k) !== 'Đối tác')) });
@@ -1361,6 +1381,7 @@ const segLabel = sg => sg === 'Đối tác' ? '⭐ TOP ĐỐI TÁC' : sg;
 const ktvArea = a => String(a || '').replace(/^(Quận|Huyện|Thị xã|Q\.|H\.)\s*/i, '').trim();
 const ktvSlug = k => k.slug || slugify(k.name + (k.addr ? '-' + k.addr.split(',')[0] : ''));
 const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ktvClean({ ...k, area: ktvArea(k.area), addr: String(k.addr || '').replace(/,?\s*(TP\.?|Thành phố)\s*Hà Nội\s*$/i, ''), slug: ktvSlug(k), path: `karaoke/${ktvSlug(k)}/`, images: (k.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p) }))
+  .map(ktvGio)
   .sort((a, b) => ((a.pin || 999) - (b.pin || 999)) || (a.segRank - b.segRank));
 /* alt, title, chú thích riêng cho từng ảnh (src/anh-chu-thich.mjs). content/data.json đã có sẵn (scripts/seo-image-captions.mjs);
    đây là lưới an toàn khi quán mới hoặc ảnh mới thêm từ /quan-ly/ chưa có imageSeo khớp với images. */
@@ -1505,7 +1526,7 @@ function ktvCard(k, i) {
   <a class="kv-img" href="${href(k.path)}">${ktvPh(k)}${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}${i != null ? `<span class="kv-no">#${i + 1}</span>` : ''}</a>
   <div class="kv-b"><h3><a href="${href(k.path)}">${esc(k.name)}</a></h3>
   <p class="kv-ad">📍 ${esc(ktvAddr(k))}</p>
-  <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}${k.ref ? `<span>${esc(ktvRef(k).trim())}</span>` : ''}</p>
+  <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}${k.ref && (k.hours || (k.price && k.price.length === 2)) ? `<span>${esc(ktvRef(k).trim())}</span>` : ''}</p>
   <div class="kv-acts"><a class="kv-call" href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi ngay</a>${LINK_AN[k.path] !== undefined ? `<a class="kv-book" href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener nofollow">Đặt phòng</a>` : `<a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a>`}</div></div></article>`;
 }
 function ktvListPage() {
@@ -1516,7 +1537,7 @@ function ktvListPage() {
   const faq = [
     { q: 'Karaoke ở Hà Nội giá bao nhiêu một giờ?', a: 'Tuỳ phân khúc. Quán bình dân thường khoảng 100.000–200.000đ/giờ, tầm trung 100.000–300.000đ/giờ, phòng VIP từ khoảng 350.000đ/giờ trở lên. Giá thay đổi theo giờ và ngày, gọi tổng đài để được báo giá chính xác.' },
     { q: 'Đặt phòng karaoke qua TopChill có cần cọc không?', a: `Không. Gọi ${CFG.hotline} hoặc để lại số trên trang quán, tổng đài giữ phòng và gọi lại xác nhận.` },
-    { q: 'Karaoke Hà Nội nào mở xuyên đêm?', a: 'Một số quán mở 24/7 hoặc đến 2–4 giờ sáng. Xem giờ mở cửa trên từng thẻ quán và gọi tổng đài để xác nhận.' }];
+    { q: 'Karaoke Hà Nội mở cửa đến mấy giờ?', a: `Theo Nghị định 54/2019/NĐ-CP, quán karaoke không được hoạt động từ 0 giờ đến 8 giờ sáng. Giờ nhận khách mỗi quán một khác, bạn gọi ${CFG.hotline} để tổng đài hỏi giúp trước khi đến.` }];
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Karaoke Hà Nội', itemListElement: KTV.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: url(k.path), name: k.name })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
   const H = hubImages('karaoke-ha-noi/', KTV, { crop: false });
@@ -1536,7 +1557,7 @@ function ktvListPage() {
 ${hubGallery(H, 'Không gian phòng karaoke Hà Nội')}
 <section class="sec"><div class="wrap narrow prose">
   <h2>Chọn quán karaoke Hà Nội thế nào?</h2>
-  <ul><li><b>Đi nhóm đông, tổ chức sinh nhật, tiếp khách:</b> chọn quán VIP có phòng lớn, âm thanh tốt, phục vụ đồ ăn.</li><li><b>Nhóm bạn, sinh viên:</b> quán bình dân, tầm trung ở Cầu Giấy, Đống Đa giá mềm, nhiều phòng.</li><li><b>Hát xuyên đêm:</b> ưu tiên quán mở 24/7 hoặc đến 2–4 giờ sáng.</li></ul>
+  <ul><li><b>Đi nhóm đông, tổ chức sinh nhật, tiếp khách:</b> chọn quán VIP có phòng lớn, âm thanh tốt, phục vụ đồ ăn.</li><li><b>Nhóm bạn, sinh viên:</b> quán bình dân, tầm trung ở Cầu Giấy, Đống Đa giá mềm, nhiều phòng.</li><li><b>Đi hát buổi tối:</b> gọi hỏi giờ nhận khách cuối, vì quán karaoke phải nghỉ từ 0 giờ.</li></ul>
   <h2>Câu hỏi thường gặp</h2>${faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}
   <p>Muốn đi bar sau khi hát? Xem <a href="${href('bar-ha-noi/')}">bar Hà Nội</a> hoặc <a href="${href('blog/club-ha-noi/')}">club Hà Nội</a>.</p>
 </div></section>
@@ -1580,7 +1601,7 @@ function ktvPage(k) {
   <div class="kv-head"><div class="kv-img big">${ktvPh(kv, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
     <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · ${HIDE_ADDR ? `<a href="${ZALO_URL}" target="_blank" rel="noopener">Nhắn lấy địa chỉ</a>` : `<a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a>`}</p></div></div>
   <div class="kv-side">
-  <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.ref ? `<div><small>Giờ, giá tham khảo</small><b>${esc(k.ref)}</b></div>` : ''}${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
+  <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi giờ nhận khách')}</b></div>${k.ref && (k.hours || (k.price && k.price.length === 2)) ? `<div><small>Giờ, giá tham khảo</small><b>${esc(k.ref)}</b></div>` : ''}${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
   ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
   ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ phòng')}<div class="kv-cta"><a class="kv-book big" href="#dat-phong">📝 Đặt phòng online</a></div>
   <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
@@ -1591,7 +1612,7 @@ ${k.images && k.images.length > 1 ? galleryHtml(kv.images, i => imageSeo(kv, i, 
   <h2>Giới thiệu ${esc(k.name)}</h2>${k.desc ? `<p>${esc(k.desc)}</p>` : ''}
   ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
   ${k.features && k.features.length ? `<h3>Điểm nổi bật</h3><ul>${k.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-  <table class="kv-tb"><tr><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(ktvAddr(k))}, Hà Nội${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng${k.ref ? '' : ' tham khảo'}</th><td>${esc(ktvPriceRef(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${k.hours ? esc(k.hours + ktvRef(k)) : 'Gọi tổng đài để xác nhận'}</td></tr></table>
+  <table class="kv-tb"><tr><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(ktvAddr(k))}, Hà Nội${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng${k.ref ? '' : ' tham khảo'}</th><td>${esc(ktvPriceRef(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${k.hours ? esc(k.hours + ktvRef(k)) : 'Gọi hỏi giờ nhận khách'}</td></tr></table>
   ${k.seo && k.seo.bang ? `<h3>Giá phòng theo số người${esc(ktvRef(k))}</h3><table class="kv-tb">${k.seo.bang.map(x => `<tr><th>${esc(x[0])}</th><td>${esc(x[1])}</td></tr>`).join('')}</table>` : ''}
   <p class="kv-note">Thông tin tổng hợp từ nguồn công khai, giá và giờ có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận trước khi đến.${k.seo && k.seo.src.length ? ` Tham khảo: ${k.seo.src.map(x => `<a href="${esc(x.u)}" target="_blank" rel="nofollow noopener">${esc(x.n)}</a>`).join(', ')} (xem 23/12/2026).` : ''}</p>
 </div></section>
@@ -1693,15 +1714,16 @@ function cityPage(c) {
     .filter((p, i, a) => postIndexed(p) && a.indexOf(p) === i).slice(0, postBySlug('countdown-' + slugify(c.name)) ? 7 : 6);
   const list = bitems(bars, c);
   const H = hubImages(c.path, bars);
+  const nut = `<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>`;
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, cityImgs(c), `Bar ${c.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${fmt(c.n)} bar · cập nhật ${fmtDate(TODAY)}</span>
       ${c.id === 'hn' && KTV.length ? `<div class="kv-switch"><a class="on bar" href="${href(c.path)}" aria-current="page">🍸 Đi Bar</a><a href="${href('karaoke-ha-noi/')}">🎤 Hát Karaoke</a></div>` : ''}
-      <h1>Bar ${esc(c.name)}</h1>
+      <h1>Bar ${esc(c.name)}</h1>${moHtml(N.mo, nut)}
       ${N.tick || `<p class="lead">${lead}</p>`}
-      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
+      ${N.mo ? '' : nut}
     </div>
   </section>
 </div>
@@ -2360,8 +2382,25 @@ function misc(pages) {
   console.log(`Sitemap: ${[...SM].map(([k, ps]) => `${k} ${ps.length}`).join(', ')}.`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
-    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có khu vực, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp. Địa chỉ chính xác: gọi hoặc nhắn Zalo ${CFG.hotline} để nhận.`, '',
-      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, ''];
+    const gioL = b => {
+      const f = b.facts || {}, g = b.guide || {};
+      if (hoursOk(b)) return b.hours + (f.openDays ? ` (${f.openDays})` : '');
+      if (/\d/.test(g.hoursNote || '')) return g.hoursNote.replace(/\.$/, '');
+      if (f.hoursNote) return `nguồn công khai ghi khoảng ${f.hoursNote}, các nguồn ghi khác nhau`;
+      if (b.hoursCell) return b.hoursCell.replace(/\.$/, '');
+      return 'chưa có nguồn xác nhận';
+    };
+    const tienL = n => String(n * 1000).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ';
+    const chiL = b => b.priceKnown === false ? 'Mức chi: gọi hỏi' : `Mức chi khoảng ${tienL(b.price[0])}–${tienL(b.price[1])}/người`;
+    const khuL = s => String(s).replace(/Quận (?=\p{Lu})/gu, '');
+    const quanL = b => `- [${b.name}](${url(b.path)}): ${b.type}, ${khuL(b.area)}. Giờ: ${gioL(b)}. ${chiL(b)}${b.music ? '. Nhạc: ' + b.music : ''}${b.facts?.capacity ? `. Sức chứa khoảng ${String(b.facts.capacity).replace(/\B(?=(\d{3})+(?!\d))/g, '.')} khách` : ''}${b.facts?.vip ? '. Có khu VIP' : ''}${b.tc ? `. Điểm TopChill ${b.tc.s.toFixed(1)}/10` : ''}`;
+    const ktvL = k => `- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${k.price && k.price.length === 2 ? `Giá phòng ${tienL(k.price[0])}–${tienL(k.price[1])}/giờ${ktvRef(k)}` : 'Giá phòng: gọi hỏi'}`;
+    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. ${CFG.siteName} có ${BARS.length} bar, club, lounge ở ${CITIES.length} thành phố và danh sách ${KTV.length} quán karaoke ở Hà Nội. Địa chỉ chính xác: gọi hoặc nhắn Zalo ${CFG.hotline} để nhận.`, '',
+      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, `- Cập nhật: ${TODAY.split('-').reverse().join('/')}`, '',
+      '## Cách đọc thông tin quán', '',
+      '- Giờ mở cửa: quán ghi "chưa có nguồn xác nhận" là quán TopChill chưa tìm được nguồn đủ tin. Giờ có thể đổi vào ngày lễ hoặc đêm có sự kiện.',
+      '- Mức chi: đây là mức tham khảo cho mỗi người, không phải bảng giá của quán.',
+      `- [Điểm TopChill](${url('diem-topchill/')}): đây là điểm biên tập thang 10, không phải đánh giá của khách.`, ''];
     // Chỉ link trang đang index: cùng nguồn quyết định với sitemap (isNoindex = cờ noindex của trang + src/seo/noindex-s3.txt).
     const NOIDX = new Set([...pages.filter(isNoindex).map(p => p.path), ...NOINDEX_FOLLOW]);
     let llmsCut = 0;
@@ -2371,12 +2410,14 @@ function misc(pages) {
       const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25);
       section(`## Bar ${c.name}`, [
         okL(c.path) && `- [Tất cả bar ${c.name}](${url(c.path)})`,
+        ...AREAS.filter(A => A.city === c.id).map(A => okL(A.path) && `- [Bar ${A.name}](${url(A.path)})`),
+        ...Object.values(LAND).filter(x => x.city === c.id).map(x => okL(x.path) && `- [${x.name}](${url(x.path)})`),
         ...NEEDS.filter(x => x.city === c.id).map(N => okL(N.path) && `- [${N.name}](${url(N.path)}): ${N.bars.filter(b => !NOIDX.has(b.path)).slice(0, 5).map(b => b.name).join(', ')}`),
-        ...list.map(b => okL(b.path) && `- [${b.name}](${url(b.path)})${b.tc ? ` (Điểm TopChill ${b.tc.s.toFixed(1)}/10, điểm biên tập)` : ''}${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.area}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`)]);
+        ...list.map(b => okL(b.path) && quanL(b))]);
     }
-    if (KTV.length) section('## Karaoke Hà Nội', [okL('karaoke-ha-noi/') && `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`, ...KTV.slice(0, 25).map(k => okL(k.path) && `- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${ktvPrice(k)}`)]);
+    if (KTV.length) section('## Karaoke Hà Nội', [okL('karaoke-ha-noi/') && `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`, ...KTV.map(k => okL(k.path) && ktvL(k))]);
     section('## Cẩm nang', POSTS.map(p => okL(p.path) && `- [${p.title}](${url(p.path)}): ${p.description}`));
-    section('## Khác', ['ghep-ban/', 'so-do-web/', 'gioi-thieu/'].map(x => okL(x) && `- [${{ 'ghep-ban/': 'Ghép bàn đi bar', 'so-do-web/': 'Sơ đồ web', 'gioi-thieu/': 'Giới thiệu' }[x]}](${url(x)})`));
+    section('## Khác', [['ghep-ban/', 'Ghép bàn đi bar'], ['so-do-web/', 'Sơ đồ web'], ['gioi-thieu/', 'Giới thiệu'], ['thanh-vien/', 'Hạng thành viên'], ['chu-bar/', 'Dành cho chủ bar']].map(([x, t]) => okL(x) && `- [${t}](${url(x)})`));
     console.log(`llms.txt: bỏ ${llmsCut} link trang noindex.`);
     write('llms.txt', L.join('\n'));
   }

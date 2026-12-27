@@ -3,7 +3,7 @@ title: "Rooftop đêm 31/12 trời mưa: hỏi quán gì, chọn quán nào"
 description: "Đã đặt rooftop đêm 31/12 mà trời mưa hoặc lạnh: những câu cần hỏi quán trước, quán nào có khu trong nhà, dự báo mới nhất và phương án dự phòng."
 keyword: "rooftop đêm 31/12 trời mưa"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Dãy bàn bày sẵn trên sân thượng Sky36 nhìn ra thành phố và biển dưới trời nhiều mây, Đà Nẵng, TopChill"
 tags: [Rooftop, Thời tiết, Đêm 31/12]
@@ -17,7 +17,7 @@ Mưa chưa chắc phá đêm của bạn, nếu biết trước quán sẽ xử 
 
 ## Gọi quán hỏi gì
 
-Hỏi theo thứ tự này cho khỏi sót.
+Bạn nên hỏi quán theo thứ tự này cho khỏi sót.
 
 - Bàn mình ngoài trời hay trong nhà? Nếu ngoài trời, có mái che hay lò sưởi không?
 - Trời mưa, quán làm gì: dời khách vào trong, đóng một phần sân, hay hủy chương trình ngoài trời? Dời vào trong rồi còn thấy pháo hoa không, câu này chỉ quán trả lời được.
@@ -41,7 +41,7 @@ Bản tin chỉ nói theo vùng, chưa có số liệu từng thành phố, nên
 
 ### Cloud Sky Bar, Hà Nội
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) chia hai khu. Ngoài trời có tiệc, DJ và pháo hoa. Trong nhà là khu nhà hàng, yên tĩnh, ngồi xem pháo hoa được nhưng tiệc countdown không diễn ra ở đó. Đi để quẩy mà gặp mưa phải vào trong là mất không khí tiệc. Bàn ngoài trời và VIP đang hết, còn một số bàn trong nhà, số này đổi liên tục nên gọi hỏi.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) chia hai khu. Ngoài trời có tiệc, DJ và pháo hoa. Trong nhà là khu nhà hàng, yên tĩnh, quán nói ngồi đây xem được pháo hoa, nhưng tiệc countdown không diễn ra ở đó. Đi để quẩy mà gặp mưa phải vào trong là mất không khí tiệc. Bàn ngoài trời và VIP đang hết, còn một số bàn trong nhà, số này đổi liên tục nên gọi hỏi.
 
 ![Sân thượng Cloud Sky Bar với sofa sọc đen trắng nhìn xuống mái nhà phố cổ, Hoàn Kiếm, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
@@ -71,7 +71,7 @@ Bản tin chỉ nói theo vùng, chưa có số liệu từng thành phố, nên
 
 Đi để quẩy, đừng đặt bàn trong nhà ở Cloud Sky Bar, mất vui. Còn ai cần khô ráo và ấm thì ngược lại, cứ giữ bàn trong nhà. Ở Cloud Sky Bar, ngoài bàn trong nhà chỉ còn vé đứng.
 
-Chọn quán có cả hai khu như Sky36 hoặc Horizon cũng đỡ lo. Cách khác là kiếm sẵn một quán B trong nhà gần quán đã đặt, nhưng đừng đoán giờ mở của nó giống ngày thường, gọi hỏi luôn. Mang áo mưa gọn và áo ấm; ô cầm dễ vướng giữa chỗ đông. Chưa chốt được bàn trong nhà thì đọc [countdown khi không đặt bàn trước](/blog/countdown-khong-dat-ban-truoc/).
+Chọn quán có cả hai khu như Sky36 hoặc Horizon cũng đỡ lo. Cách khác là kiếm sẵn một quán B trong nhà gần quán đã đặt, nhưng đừng đoán giờ mở của nó giống ngày thường, gọi hỏi luôn. Bạn nên mang áo mưa gọn và áo ấm; ô cầm dễ vướng giữa chỗ đông. Chưa chốt được bàn trong nhà thì đọc [countdown khi không đặt bàn trước](/blog/countdown-khong-dat-ban-truoc/).
 
 Muốn đổi quán, xem [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 

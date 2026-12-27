@@ -51,7 +51,7 @@ Mức chi dưới đây là con số TopChill ước tính cho ngày thường, 
 
 ### Rooftop nhìn biển
 
-[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) ở Thắng Tam là rooftop cạnh hồ bơi, nhìn ra Bãi Sau, có những đêm DJ. Thường mở 15:30 đến 23:00, mỗi người 400.000đ đến 1.300.000đ. Qua Phường 2 có [Breeze Rooftop Bar](/bar/breeze-rooftop-bar/) trong khách sạn Fusion Suites, hồ bơi vô cực nhìn ra biển lẫn thành phố; mở 07:30 đến 23:00, 500.000đ đến 900.000đ. [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), cũng ở Thắng Tam, nhìn bao quát thành phố và biển, quán giới thiệu tối cuối tuần thường có sự kiện. Mở 16:00 đến 00:00, 400.000đ đến 700.000đ.
+[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) ở Thắng Tam là rooftop cạnh hồ bơi, nhìn ra Bãi Sau, có những đêm DJ. Thường mở 15:30 đến 23:00, mỗi người 400.000đ đến 1.300.000đ. Qua Phường 2 có [Breeze Rooftop Bar](/bar/breeze-rooftop-bar/) trong khách sạn Fusion Suites, hồ bơi vô cực nhìn ra biển lẫn thành phố; mở 07:30 đến 23:00, 500.000đ đến 900.000đ. [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), cũng ở Thắng Tam, nhìn bao quát thành phố và biển, quán giới thiệu tối cuối tuần thường có sự kiện. OASKY mở 16:00 đến 00:00, mức chi 400.000đ đến 700.000đ.
 
 ![On The Top Bar Vũng Tàu: quầy bar hình quả dứa sáng hồng về đêm, khách ngồi quanh quầy, đèn khối trên sân](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-03-topchill.webp)
 
@@ -71,7 +71,7 @@ Qua 0 giờ mà vẫn muốn ngồi, chỉ còn mấy quán mở đến 02:00. [
 
 *Quầy dài ánh đỏ của U.S Bar, ghế cao xếp sát quầy.*
 
-Nhạc nhẹ hơn, ngồi nói chuyện được là [Déjà Vu Cocktail Bar](/bar/deja-vu-cocktail-bar/) ở Phường 1, không gian ấm cúng, nhạc vừa phải. Mở 18:30 đến 02:00, 350.000đ đến 650.000đ.
+Nhạc nhẹ hơn, ngồi nói chuyện được là [Déjà Vu Cocktail Bar](/bar/deja-vu-cocktail-bar/) ở Phường 1, không gian ấm cúng, nhạc vừa phải. Déjà Vu Cocktail Bar mở 18:30 đến 02:00, mức chi 350.000đ đến 650.000đ.
 
 ![Déjà Vu Cocktail Bar Vũng Tàu: quầy gỗ dài, đèn bàn nhỏ trên mặt quầy và kệ rượu phía sau](/img/bars/vt/201-deja-vu-cocktail-bar/deja-vu-cocktail-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp)
 
@@ -81,7 +81,7 @@ Thích nhạc sàn, xem [club Vũng Tàu](/club-vung-tau/) và gọi hỏi quán
 
 ## Nên chọn kiểu nào?
 
-Đi đôi, lấy On The Top Bar hoặc Breeze và đến sớm để còn chỗ nhìn biển. Nhóm bạn có thể ăn ở khu ẩm thực Thùy Vân (đóng 22:00) rồi sang U.S Bar hoặc Déjà Vu, hai quán mở đến 02:00 vào ngày thường. Ai từ TP.HCM xuống nên nghĩ trước chuyện về hay ở lại, vì chương trình ở quảng trường kết thúc sau 01:00.
+Cặp đôi nên chọn On The Top Bar hoặc Breeze và đến sớm để còn chỗ nhìn biển. Nhóm bạn có thể ăn ở khu ẩm thực Thùy Vân (đóng 22:00) rồi sang U.S Bar hoặc Déjà Vu, hai quán mở đến 02:00 vào ngày thường. Ai từ TP.HCM xuống nên nghĩ trước chuyện về hay ở lại, vì chương trình ở quảng trường kết thúc sau 01:00.
 
 Còn đang phân vân giữa các thành phố, đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Giá so với các thành phố khác nằm ở [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/); ngoài ra có bài [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/) và [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/). Hết bàn phút chót có [hết bàn thì làm gì](/blog/countdown-khong-dat-ban-truoc/), và đi tiếp đêm 1–3/1 thì có [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 

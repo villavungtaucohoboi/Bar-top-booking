@@ -32,11 +32,11 @@ Bảng dưới là gợi ý của TopChill dựa trên cách đêm lễ thườn
 | Quanh nửa đêm | Đông nhất, cả khu cùng ra về | Không có việc cần thì đừng đứng ngoài phố |
 | Sau nửa đêm | Dòng người thưa dần | Đợi phố vãn rồi mới ra, lúc đó gọi xe |
 
-Chill Skybar là quán duy nhất đã đăng giờ đêm 31/12: tiệc từ 20:00 và qua 0 giờ còn tiếp, giá và chương trình ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/). Ba quán còn lại chưa đăng giờ, bạn gọi 0838 000 222, tổng đài hỏi giúp. Muốn ngồi cao mà không cần đúng khu Bùi Viện thì xem [các rooftop khác ở Sài Gòn](/rooftop-bar-sai-gon/).
+Chill Skybar là quán duy nhất đã đăng giờ đêm 31/12: tiệc từ 20:00 (có chỗ trên trang quán ghi 20:30) và qua 0 giờ còn tiếp, giá và chương trình ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/). Ba quán còn lại chưa đăng giờ, bạn gọi 0838 000 222, tổng đài hỏi giúp. Muốn ngồi cao mà không cần đúng khu Bùi Viện thì xem [các rooftop khác ở Sài Gòn](/rooftop-bar-sai-gon/).
 
 ## Ngồi mặt phố, trong hẻm hay rooftop?
 
-Ngại chen, rooftop dễ chịu nhất: ngồi một chỗ, có tầm nhìn, ít người đi ngang bàn. Đổi lại phải đặt trước, và lên xuống bằng thang máy. Mặt phố có không khí hơn, ra vào dễ, nhưng ồn, đông, đồ dễ bị chạm khi người chen qua; đi cùng người hay say hoặc mang nhiều đồ thì đừng chọn chỗ này. Trong hẻm hay trong nhà bớt ồn, có điều lối ra hẹp mà giờ tan cả khu cùng ra một lúc.
+Ai ngại chen có thể thấy rooftop dễ chịu nhất vì được ngồi một chỗ, có tầm nhìn và ít người đi ngang bàn. Đổi lại phải đặt trước, và lên xuống bằng thang máy. Mặt phố có không khí hơn, ra vào dễ, nhưng ồn, đông, đồ dễ bị chạm khi người chen qua; đi cùng người hay say hoặc mang nhiều đồ thì đừng chọn chỗ này. Trong hẻm hay trong nhà bớt ồn, có điều lối ra hẹp mà giờ tan cả khu cùng ra một lúc.
 
 Bốn quán dưới đây ở phố Tây hoặc sát đó. Mức chi là con số TopChill ước tính cho ngày thường, đêm lễ bạn hỏi lại.
 
@@ -66,13 +66,13 @@ Trên tầng 10 một tòa nhà ở Phạm Ngũ Lão là [Banana Mama Rooftop Ba
 
 ## Về lúc cả khu cùng ra
 
-Điểm đón xe nên cách quán một đoạn, ở đường rộng, đừng đứng giữa lòng phố đông. Đặt xe sớm hơn bạn nghĩ, vì quanh nửa đêm cả khu cùng gọi. Ngại chờ cứ ngồi thêm một lúc cho phố thưa. Đi bộ về khách sạn, nhớ đi theo nhóm, chọn đường sáng, nhắn người thân điểm đến. Đã uống rượu bia là không lái xe: để xe qua đêm và hỏi quán chỗ gửi.
+Điểm đón xe nên cách quán một đoạn, ở đường rộng, đừng đứng giữa lòng phố đông. Bạn nên đặt xe sớm hơn dự định vì quanh nửa đêm cả khu cùng gọi; nếu ngại chờ, bạn có thể ngồi thêm một lúc cho phố thưa. Đi bộ về khách sạn, nhớ đi theo nhóm, chọn đường sáng, nhắn người thân điểm đến. Đã uống rượu bia là không lái xe: để xe qua đêm và hỏi quán chỗ gửi.
 
 Metro đừng tính vội. [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) đăng 01/12: tuyến số 1 chạy đến 23 giờ ngày 31/12. Còn [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm) đăng 07/12 lại nói từ 0 giờ 30 đến 2 giờ sáng, tàu dự kiến chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son. Hai tin không khớp nhau, và chưa nơi nào nói rõ có chở khách sau nửa đêm hay không. Muốn biết, sáng 31/12 xem thông báo của Metro số 1 hoặc hỏi nhân viên ga Bến Thành.
 
 ## Giữ đồ khi phố đông
 
-Đeo túi chéo ra phía trước, khoá kéo quay vào trong. Điện thoại đừng để mép bàn sát lối đi, và đừng cầm chìa ra lề đường khi gọi xe. Chỉ mang tiền và giấy tờ cần dùng, giấy tờ chính để ở nơi lưu trú. Cả nhóm hẹn sẵn điểm gặp nếu lạc, vì sóng điện thoại có thể chập chờn khi đông. Gặp người say, đừng để họ đi một mình, xem thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/).
+Bạn nên đeo túi chéo ra phía trước, để khoá kéo quay vào trong. Điện thoại đừng để mép bàn sát lối đi, và đừng cầm chìa ra lề đường khi gọi xe. Bạn chỉ nên mang tiền và giấy tờ cần dùng, còn giấy tờ chính thì để ở nơi lưu trú. Cả nhóm hẹn sẵn điểm gặp nếu lạc, vì sóng điện thoại có thể chập chờn khi đông. Gặp người say, đừng để họ đi một mình, xem thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/).
 
 :::cta
 Giữ bàn đêm 31/12 ở khu phố Tây

@@ -20,7 +20,7 @@ Giờ mở cửa và mức chi ngày thường ở dưới là con số TopChill
 
 Nhóm 6 đến 8 người lo nhất là bàn có đủ chỗ không, ghế dài hay ghế rời. Một đầu mối là đủ: người đó nói chuyện với quán, chốt số người, mức chi mỗi người.
 
-Nhóm 10 đến 12 người thường phải ghép từ hai bàn trở lên, nên hỏi quán có xếp hai bàn cạnh nhau không và ai gọi món chung. Chia hai việc: một người liên hệ quán, một người giữ danh sách và thu tiền.
+Nhóm 10 đến 12 người thường phải ghép từ hai bàn trở lên, nên hỏi quán có xếp hai bàn cạnh nhau không và ai gọi món chung. Cả nhóm nên chia hai việc: một người liên hệ quán, một người giữ danh sách và thu tiền.
 
 Nhóm trên 15 người dễ hết chỗ liền kề nếu hỏi muộn. Gọi sớm nhất có thể, hỏi khu vực dành cho nhóm, và chia thành các nhóm nhỏ, mỗi nhóm một người phụ trách.
 
@@ -47,13 +47,13 @@ Về cọc: đặt qua TopChill không cần cọc. Nếu gói sự kiện do qu
 
 ## Chia tiền cho rõ ngay từ đầu
 
-Thống nhất trước ba điều: ai ứng tiền, mỗi người góp bao nhiêu, phần nào chia đều.
+Cả nhóm nên thống nhất trước ba điều: ai ứng tiền, mỗi người góp bao nhiêu, phần nào chia đều.
 
 - **Ước tính theo mức chi tham khảo:** chỉ để dự trù, chưa phải giá chốt. Nhóm 10 người ở Cosmos Club, mức tham khảo 500.000 đến 1.300.000 đồng/người, ra khoảng 5.000.000 đến 13.000.000 đồng cả nhóm. Đêm lễ có thể cao hơn.
 - **Gói theo bàn:** chia theo số người thật sự ngồi bàn đó, sau khi quán báo tổng tiền gồm phí và thuế.
 - **Người không uống:** nói luôn từ đầu là chia đều hay tính theo món, cuối đêm đỡ tranh luận.
 
-Lập danh sách tên và số tiền góp trước ngày 31/12, gửi vào nhóm chat.
+Người giữ danh sách nên ghi tên và số tiền góp trước ngày 31/12 rồi gửi vào nhóm chat.
 
 ## Quán gợi ý cho nhóm đông, theo thành phố
 
