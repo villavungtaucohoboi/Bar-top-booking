@@ -21,8 +21,8 @@ Tìm chỗ quầy còn trống rồi đứng sát mép, đối diện chỗ bart
 
 Có ghế quầy thì ngồi luôn. Ngồi quầy là cách dễ nhất, vì bartender thường quay lại ngay chỗ khách ngồi để hỏi gọi gì. Quán đông, hết ghế thì đứng ở đầu quầy gần máy tính tiền, chỗ nhân viên đi qua nhiều nhất.
 
-![Quầy bar tròn với kệ rượu cao và ghế bọc da ở Dram Bar, Thảo Điền, Sài Gòn, TopChill](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
-*Dram Bar, quầy tròn quanh kệ rượu, ghế bọc da.*
+![Quầy bar cong với kệ rượu cao và ghế bọc da ở Dram Bar, Thảo Điền, Sài Gòn, TopChill](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+*Dram Bar, quầy cong quanh khu pha chế, kệ rượu phía sau.*
 
 ## Ra hiệu thế nào cho lịch sự?
 
@@ -74,7 +74,7 @@ Chọn quán yên một chút thì dễ hơn chỗ đông nghẹt. Ba quán dư�
 
 [Angelina](/bar/angelina-sofitel-legend-metropole/) trong khách sạn Sofitel Legend Metropole, Hoàn Kiếm, mở 11:00–01:00, có quầy bar ở tầng trệt. Từ thứ Ba đến thứ Bảy có DJ lúc 21:30–23:30.
 
-![Quầy bar với ghế bọc nhung xanh lá trên nền gạch hoa ở Angelina, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar với ghế bọc xanh lá trên nền gạch hoa ở Angelina, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Angelina, quầy bar với ghế xanh lá, nền gạch hoa.*
 
 Cần chọn quán thì mở [bar Sài Gòn](/bar-sai-gon/) hoặc [bar Hà Nội](/bar-ha-noi/).
@@ -102,4 +102,4 @@ Người gọi thường là người trả lúc nhận ly, rồi cả nhóm chu
 
 ### Nhân viên tính sai hoá đơn thì xử lý sao?
 
-Chỉ vào dòng bị sai và hỏi lại nhẹ nhàng. Có hoá đơn trong tay thì bạn chỉ được đúng ly nào bị tính nhầm.
+Chỉ vào dòng bị sai và hỏi lại nhẹ nhàng. Có hoá đơn trong tay thì bạn chỉ ra được đúng ly nào bị tính nhầm.

@@ -16,7 +16,7 @@ Nội dung dành cho người từ 18 tuổi trở lên. Uống rượu bia thì
 
 ## Quán có cho mang hoa và bánh vào không?
 
-Tuỳ quán, và nhiều quán nêu rõ điều này. [Skylight Nha Trang](/bar/skylight-nha-trang/) viết trong trang hỏi đáp của quán: không mang đồ ăn thức uống từ ngoài vào, trừ bánh sinh nhật nếu báo trước. Một số quán khác thu phí mang đồ vào, như đã nói ở bài [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
+Tuỳ quán, mà phần lớn không đăng quy định này lên trang. [Skylight Nha Trang](/bar/skylight-nha-trang/) viết trong trang hỏi đáp của quán: không mang đồ ăn thức uống từ ngoài vào, trừ bánh sinh nhật nếu báo trước. Có quán tính phí khi khách mang rượu vào, như đã nói ở bài [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
 
 Với hoa, mình chưa thấy quán nào ghi quy định trên trang công khai. Cách chắc nhất là hỏi thẳng, vì bó hoa lớn chiếm chỗ trên bàn nhỏ và quán còn phải biết để cất ở đâu cho tới lúc bạn cần.
 
@@ -42,7 +42,7 @@ Gửi qua điện thoại hay tin nhắn đều được. Mỗi tin dưới đâ
 **Hỏi về bài hát**
 > Chào quán, mình đặt bàn 2 người tối 14/02. Quán có nhạc sống hoặc DJ không ạ? Nếu có, mình muốn nhờ phát một bài vào 20:00, nếu không thì quán có cho mình mở nhạc qua loa nhỏ không?
 
-Mỗi lần chỉ hỏi một việc. Như vậy bạn biết quán đồng ý việc nào.
+Cần cả ba thì gộp vào một tin, đánh số từng việc để quán trả lời từng mục.
 
 ![Dải đèn uốn lượn trên trần quầy bar Hybrid Nha Trang, ảnh TopChill](/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-03-topchill.webp)
 *Quầy bar nhỏ dưới trần đèn uốn lượn tại Hybrid Nha Trang.*

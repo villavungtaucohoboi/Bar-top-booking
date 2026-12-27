@@ -13,14 +13,14 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Không thích nhạc to thì chọn lounge trong khách sạn, quán jazz hoặc bar whisky nhỏ. Đến lúc 17:00–20:00, trước khi DJ lên, rồi ngồi góc xa loa hoặc ở quầy. Ví dụ Le Club Bar ở Hà Nội có jazz sống từ 20:00, Firkin Bar ở Sài Gòn thiên về không gian trầm.
 
-Tuổi không quyết định ai hợp quán nào. Có người ba mươi đã chán nhạc ầm ĩ, có người sáu mươi vẫn muốn nghe DJ. Mình viết cho ai muốn ngồi nói chuyện mà vẫn nghe rõ nhau, dù trẻ hay không.
+Quán yên hay ồn tuỳ tối đó có gì hơn là tuỳ tuổi. Dưới đây là mấy chỗ ngồi nói chuyện còn nghe rõ nhau.
 
 ## Quán yên có mấy kiểu?
 
 | Kiểu quán | Hợp khi | Ví dụ trong bài |
 |---|---|---|
 | Lounge, bar khách sạn | Muốn chỗ ngồi thoải mái, ghế êm, có người phục vụ tận bàn | Le Club Bar, Angelina, 2 Lam Son |
-| Quán nhạc sống nhẹ | Muốn có nhạc nhưng nghe rõ từng nhạc cụ | Le Club Bar, 2 Lam Son |
+| Quán có nhạc sống | Muốn nghe đàn hát, không cần DJ | Le Club Bar, 2 Lam Son |
 | Bar whisky, cocktail nhỏ | Đi hai ba người, nói chuyện nhỏ | Firkin Bar, Tadioto |
 
 Chọn theo cái bạn muốn nghe. Muốn tiếng đàn thì chọn quán nhạc sống, muốn gần như im lặng thì chọn quán nhỏ.
@@ -44,8 +44,8 @@ Khi đặt bàn, nói thẳng: "Mình muốn ngồi xa loa, chỗ nói chuyện 
 
 Angelina có lounge riêng cho whisky và xì gà, nên muốn ngồi yên thì hỏi riêng khu này.
 
-![Phòng lounge Angelina với sofa vàng, ghế bành đỏ và tường ốp gỗ, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-05-topchill.webp)
-*Phòng lounge của Angelina, sofa vàng chạy dọc tường.*
+![Một phòng ngồi ở Angelina với sofa vàng, ghế bành đỏ và tường ốp gỗ, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-05-topchill.webp)
+*Một phòng ngồi ở Angelina, sofa vàng chạy dọc tường.*
 
 ## Hà Nội và Sài Gòn có những quán nào?
 
@@ -53,7 +53,7 @@ Angelina có lounge riêng cho whisky và xì gà, nên muốn ngồi yên thì 
 
 Ở Sài Gòn, [Firkin Bar](/bar/firkin-bar/) ở Quận 1 mở 18:00–01:00, đi qua cửa sát vỉa hè rồi lên cầu thang hẹp. Không gian lấy cảm hứng từ các quán whisky kiểu Tokyo, trầm và không ồn, nhưng quán nhỏ nên hợp hai ba người hơn nhóm đông.
 
-[2 Lam Son](/bar/2-lam-son/) ở Quận 1 mở từ 17:00 đến 01:00, khách mặc smart casual là hợp. Quán có DJ vào vài tối, tối thứ Năm có jazz sống, thứ Sáu có Latin sống. Muốn yên thì né hai tối đó, hoặc hỏi lịch trước.
+[2 Lam Son](/bar/2-lam-son/) ở Quận 1 mở từ 17:00, giờ đóng cửa thì nên gọi hỏi trước. Khách mặc smart casual là hợp. Quán có DJ vào vài tối, tối thứ Năm có jazz sống, thứ Sáu có Latin sống. Muốn yên thì né hai tối đó, hoặc hỏi lịch trước.
 
 ![Góc ghế nệm, ghế cao bọc da và vách ngăn hoa văn ở 2 Lam Son, Quận 1, Sài Gòn, TopChill](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp)
 *2 Lam Son, chỗ ngồi khuất sau vách ngăn hoa văn.*

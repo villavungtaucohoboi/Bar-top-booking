@@ -5,7 +5,7 @@ keyword: "negroni là gì"
 date: 2027-01-06
 updated: 2027-01-06
 cover: /img/bars/hn/84-polite-co/polite-co-cocktail-bar-ha-noi-khong-gian-04-topchill.webp
-coverAlt: "Kệ rượu sáng đèn, tường gạch trần và cửa vòm có hình chân dung ở Polite & Co, cocktail bar Hoàn Kiếm, Hà Nội, TopChill"
+coverAlt: "Kệ rượu sáng đèn, tường gạch trần và ô vòm có hình chân dung ở Polite & Co, cocktail bar Hoàn Kiếm, Hà Nội, TopChill"
 tags: [Cocktail, Negroni, Công thức IBA]
 city: hn
 bars: [social-club-rooftop-bar, polite-va-co, firkin-bar, dram-bar]
@@ -31,7 +31,7 @@ Cách pha ghi trên trang: đổ tất cả vào ly old fashioned đã làm lạ
 
 Campari là rượu bitter, tên gọi của nhóm rượu vị đắng. Trong ly Negroni nó chiếm một phần ba, bằng gin và bằng vermouth, nên vị đắng lộ ra rõ chứ không bị nước ép hay soda che.
 
-Vị đắng này không phải lỗi pha chế. Nó là chính cái làm Negroni khác với những ly chua ngọt như Mojito hay Daiquiri.
+Vị đắng là đặc trưng của Negroni, khác với những ly chua ngọt như Mojito hay Daiquiri.
 
 Ly này cũng nặng. Cả ba nguyên liệu đều là rượu, không có phần nào là nước hoa quả hay soda, nên mình coi một ly là đủ cho một quãng dài. Nếu bạn quen gin tonic thì Negroni sẽ lạ hơn nhiều.
 
@@ -47,7 +47,7 @@ Hai ly dưới đây đều có công thức trên trang IBA, nên nói tên là
 
 | Muốn | Gọi | Khác với Negroni |
 |---|---|---|
-| Nhẹ cồn, đỡ gắt | [Americano](https://iba-world.com/iba-cocktail/americano/) | Bỏ gin, giữ Campari và vermouth đỏ, thêm soda |
+| Vị nhẹ hơn Negroni vì có soda | [Americano](https://iba-world.com/iba-cocktail/americano/) | Bỏ gin, giữ Campari và vermouth đỏ, thêm soda |
 | Hợp người thích whiskey | [Boulevardier](https://iba-world.com/iba-cocktail/boulevardier/) | Thay gin bằng bourbon hoặc rye, nhiều rượu nền hơn |
 | Vẫn là Negroni nhưng uống chậm | Negroni, xin thêm đá | Công thức vốn đã đầy đá, thêm đá để ly lạnh lâu |
 
@@ -64,11 +64,11 @@ Cách nói ở quầy: "Cho mình một Negroni, nhiều đá một chút", ho�
 
 [Firkin Bar](/bar/firkin-bar/) ở Quận 1 có cocktail cổ điển như Old Fashioned và Manhattan, mở 18:00–01:00. Negroni có trong thực đơn hay không thì phải hỏi quán. [Polite & Co](/bar/polite-va-co/) ở Hoàn Kiếm mở 17:00–00:00, cũng cần hỏi riêng về Negroni. [Dram Bar](/bar/dram-bar/) ở Thảo Điền nghiêng về whisky và cocktail cổ điển, gọi hỏi thử cũng đáng.
 
-![Dãy ghế sofa da và bàn thấp trong Firkin Bar, tường xanh dán áp phích, Quận 1, Sài Gòn, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-02-topchill.webp)
+![Dãy ghế sofa da và bàn thấp trong Firkin Bar, tường xanh treo tranh khung, Quận 1, Sài Gòn, TopChill](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-02-topchill.webp)
 *Firkin Bar, sofa da nâu cạnh tường xanh treo áp phích.*
 
-![Quầy tròn với ghế bọc da, kệ rượu cao và đèn chùm vàng ở Dram Bar, Thảo Điền, Sài Gòn, TopChill](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
-*Dram Bar, ghế da quây quanh quầy tròn dưới đèn chùm.*
+![Quầy cong với ghế bọc da, kệ rượu cao và đèn chùm vàng ở Dram Bar, Thảo Điền, Sài Gòn, TopChill](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+*Dram Bar, ghế da quây quanh quầy cong dưới đèn chùm.*
 
 Muốn xem thêm ly khác thì mở [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/). Danh sách quán thì ở [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
@@ -83,7 +83,7 @@ Nội dung dành cho người từ 18 tuổi. Uống chậm, xen nước lọc, 
 
 ### Negroni uống kèm gì?
 
-Hợp với đồ nhắm mặn như hạt hoặc phô mai. Dù ăn gì thì cũng đừng uống khi bụng đói.
+Mình thấy hợp với đồ nhắm mặn như hạt hoặc phô mai. Dù ăn gì thì cũng đừng uống khi bụng đói.
 
 ### Cam trong ly để làm gì?
 

@@ -31,15 +31,15 @@ Chọn quán có cái gì đó ngoài chuyện hai người nhìn nhau: một d�
 
 | Muốn gì | Nên thử | Ghi chú |
 |---|---|---|
-| Nhâm nhi bia, đi hai ba người | [Standing Bar](/bar/standing-bar/) (Hà Nội), [Heart of Darkness](/bar/heart-of-darkness-craft-brewery/) (Sài Gòn), [Imperial Craft Bia](/bar/imperial-craft-bia-brewpub/) (Huế) | Gọi ly nhỏ để thử nhiều loại |
-| Nghe nhạc sống | [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) (Hà Nội) | Nhạc sống từ khoảng 21:00 mỗi tối |
+| Nhâm nhi bia, đi hai ba người | [Standing Bar](/bar/standing-bar/) (Hà Nội), [Heart of Darkness](/bar/heart-of-darkness-craft-brewery/) (Sài Gòn), [Imperial Craft Bia](/bar/imperial-craft-bia-brewpub/) (Huế) | Có thể gọi ly nhỏ nếu muốn thử vài loại |
+| Nghe nhạc sống | [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) (Hà Nội) | Thường có nhạc sống từ khoảng 21:00, tối Tết nên gọi hỏi lại |
 | Ngồi nói chuyện, chơi bi-a | [Secret Lounge Hue](/bar/secret-lounge-hue/) (Huế) | Có hai bàn bi-a và khu vườn ngoài trời |
 
 **Pub bia thủ công: dễ nhất cho người đi lẻ**
 
-Pub là chỗ mà khách lẻ ngồi quầy không ai để ý. [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, Ba Đình, có gần 20 vòi bia từ các nhà nấu độc lập và đồ nhắm kiểu xiên nướng, tapas. Quán mở 15:00–00:00 ngày thường, thứ Bảy và Chủ nhật mở từ 12:00.
+Pub thường có khách lẻ ngồi quầy nên không lạ gì. [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, Ba Đình, có gần 20 vòi bia từ các nhà nấu độc lập và đồ nhắm kiểu xiên nướng, tapas. Quán mở 15:00–00:00 ngày thường, thứ Bảy và Chủ nhật mở từ 12:00.
 
-![Quầy của Standing Bar với bảng vòi bia treo trên tường gạch, pub bên hồ Trúc Bạch, Ba Đình, Hà Nội, TopChill](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
+![Quầy của Standing Bar với bảng vòi bia treo trên tường ốp gạch trắng, pub bên hồ Trúc Bạch, Ba Đình, Hà Nội, TopChill](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 *Standing Bar, bảng vòi bia treo trên quầy, tường gạch trần.*
 
 Ở Sài Gòn, [Heart of Darkness](/bar/heart-of-darkness-craft-brewery/) ở Quận 1 có hơn 30 loại bia tự nấu, mở 11:00–00:00. Quán rộng, bàn gỗ dài, hợp nhóm bạn đi chung hơn là đi đôi.
@@ -51,7 +51,7 @@ Pub là chỗ mà khách lẻ ngồi quầy không ai để ý. [Standing Bar](/
 
 **Quán nhạc sống: không cần nói nhiều**
 
-Đi một mình mà ngại ngồi im thì quán có nhạc là cứu cánh, ai cũng quay về phía sân khấu. [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) sau Nhà hát Lớn, Hà Nội có jazz sống mỗi tối từ khoảng 21:00, nên đi sau 21:00 là chắc có nhạc.
+Đi một mình mà ngại ngồi im thì quán có nhạc là cứu cánh, ai cũng quay về phía sân khấu. [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) sau Nhà hát Lớn, Hà Nội có thường có jazz sống từ khoảng 21:00. Tối mùng 9 Tết giờ có thể khác, nên gọi hỏi quán trước khi đi.
 
 ![Mặt tiền Binh Minh Jazz Club buổi tối, cây cọ và lẵng hoa trước cửa kính, Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-04-topchill.webp)
 *Mặt tiền Binh Minh Jazz Club vào buổi tối.*

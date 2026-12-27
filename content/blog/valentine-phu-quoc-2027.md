@@ -11,7 +11,7 @@ city: pq
 bars: [chuon-chuon-bistro-va-skybar, ocsen-beach-bar-va-club, ink-360-rooftop-bar, sunset-sanato-beach-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** **Valentine Phú Quốc 2027** rơi vào Chủ nhật 14/02, tức mùng 9 Tết. Hai người thích ngồi sát nước, có nhạc sống thì chọn bar biển; muốn yên tĩnh, nhìn trọn hoàng hôn thì lên rooftop. Mặt trời lặn khoảng 18:12, nên có mặt từ 17:15. Chưa quán nào công bố set Valentine, bạn cần hỏi trước.
+> **Trả lời nhanh:** **Valentine Phú Quốc 2027** rơi vào Chủ nhật 14/02, tức mùng 9 Tết. Hai người thích ngồi sát nước, có nhạc sống thì chọn bar biển; muốn yên tĩnh, nhìn trọn hoàng hôn thì lên rooftop. Mặt trời lặn khoảng 18:12, nên có mặt từ 17:15. Mình chưa thấy quán nào công bố set Valentine, bạn cần hỏi trước.
 
 Nội dung dành cho người từ 18 tuổi trở lên. Đã uống rượu bia thì không lái xe: gọi xe, hoặc để một người trong hai bạn nhịn rượu để chở về.
 
@@ -32,7 +32,7 @@ Giờ ở bảng là giờ thường ngày. Mùng 9 Tết quán có đổi giờ
 
 ## Mặt trời lặn lúc mấy giờ ngày 14/02?
 
-Khoảng 18:12, trời còn sáng thêm chừng 20 phút nữa rồi tắt hẳn quanh 18:33. Số này tính theo toạ độ đảo từ [sunrise-sunset.org](https://api.sunrise-sunset.org/json?lat=10.2&lng=103.96&date=2027-02-14&formatted=0), mở ngày 27/12/2026, chênh vài phút tuỳ chỗ đứng.
+Khoảng 18:12, trời còn sáng thêm chừng 20 phút nữa rồi tối dần từ quanh 18:33. Số này tính theo toạ độ đảo từ [sunrise-sunset.org](https://api.sunrise-sunset.org/json?lat=10.2&lng=103.96&date=2027-02-14&formatted=0), mở ngày 27/12/2026, chênh vài phút tuỳ chỗ đứng.
 
 Nghĩa là bạn nên ngồi vào bàn trước 17:15 để gọi nước kịp lúc ánh vàng đổ xuống. Khung này dễ kín bàn đẹp, nên giữ chỗ trước chứ đừng đến rồi mới tính.
 
@@ -43,9 +43,9 @@ Chuồn Chuồn nằm trên đồi, sân gỗ nhìn xuống Dương Đông nên 
 
 ## Muốn chụp ảnh đôi thì đứng ở đâu?
 
-[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) nổi vì những bức tượng đứng trong nước và cây cầu gỗ ra biển, rất dễ lên hình. Chiều 14/02 có thể nhiều đôi cũng nghĩ giống bạn, nên đến sớm hơn giờ lặn một chút sẽ dễ chụp hơn.
+[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) nổi vì những bức tượng đứng trong nước và cây cầu gỗ ra biển, rất dễ lên hình. Vé vào ngày thường 100.000đ mỗi người, dịp Tết nhớ hỏi lại. Chiều 14/02 có thể nhiều đôi cũng nghĩ giống bạn, nên đến sớm hơn giờ lặn một chút sẽ dễ chụp hơn.
 
-Mấy quán này nằm rải rác, mà đảo thì rộng. Đừng xếp hai nơi sát nhau trong một buổi chiều.
+Mấy quán này nằm rải rác, mà đảo thì rộng. Một buổi chiều chọn một nơi thôi.
 
 ![Tượng voi đứng trong nước lúc hoàng hôn tại Sunset Sanato Beach Club, Phú Quốc, ảnh TopChill](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-05-topchill.webp)
 *Hoàng hôn sau những bức tượng ở Sunset Sanato Beach Club, Phú Quốc.*
@@ -63,7 +63,7 @@ Khi gọi, bạn nên hỏi bốn việc:
 
 Muốn gửi một lần cho nhiều quán, bạn có thể gọi tổng đài TopChill 0838 000 222, đặt qua TopChill không cọc.
 
-![Khoảng nước chiều muộn nhìn từ bàn tại Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc, ảnh TopChill](/img/bars/pq/148-sunset-beach-bar-restaurant/sunset-beach-bar-restaurant-beach-club-phu-quoc-khong-gian-02-topchill.webp)
+![Khách ngồi kín bàn nhìn ra biển lúc hoàng hôn tại Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc, ảnh TopChill](/img/bars/pq/148-sunset-beach-bar-restaurant/sunset-beach-bar-restaurant-beach-club-phu-quoc-khong-gian-02-topchill.webp)
 *Khách ngồi sát biển lúc hoàng hôn tại Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc.*
 
 Muốn xem thêm lựa chọn, vào [rooftop bar Phú Quốc](/rooftop-bar-phu-quoc/) hoặc [beach club Phú Quốc](/beach-club-phu-quoc/). Ai ở lại cả tối nên đọc thêm [ngắm hoàng hôn ở Phú Quốc](/blog/ngam-hoang-hon-phu-quoc/) và [đặt bàn Valentine](/blog/dat-ban-valentine/).

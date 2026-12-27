@@ -5,7 +5,7 @@ keyword: "đi bar với sếp"
 date: 2027-01-06
 updated: 2027-01-06
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-03-topchill.webp
-coverAlt: "Zenith Bar với ghế bành, mảng cây xanh trên tường và vách kính nhìn ra bầu trời, rooftop Huế, TopChill"
+coverAlt: "Zenith Bar với ghế bành, mảng cây xanh trên tường và vách kính nhìn ra thành phố, rooftop Huế, TopChill"
 tags: [Đồng nghiệp, Tiếp khách, Công sở]
 city: hn
 bars: [social-club-rooftop-bar, the-summit-pan-pacific-hanoi, zenith-bar, blank-lounge]
@@ -17,7 +17,7 @@ Buổi đi bar với sếp khó ở chỗ ai cũng muốn thoải mái mà khôn
 
 ## Chọn quán nào?
 
-Chọn quán nơi nói chuyện nghe rõ nhau, có ghế êm và có đồ ăn nhẹ. Tránh quán DJ lớn hoặc quán đứng, vì sếp và đồng nghiệp sẽ phải hét để nói chuyện.
+Chọn quán nơi nói chuyện nghe rõ nhau, có ghế êm và có đồ ăn nhẹ. Tránh quán nhạc to hoặc quán đứng, vì sếp và đồng nghiệp sẽ phải hét để nói chuyện.
 
 | Quán | Thành phố | Giờ mở | Vì sao hợp |
 |---|---|---|---|
@@ -59,14 +59,14 @@ Vài câu dùng được ngay:
 
 Nếu bạn là sếp thì người ta nghe mình nói nhiều hơn mình nghĩ. Một câu "ai không uống thì cứ gọi ly khác nhé" ngay từ đầu buổi giúp cả bàn nhẹ người.
 
-![Sân thượng Social Club Rooftop Bar nhìn từ xa lúc hoàng hôn, khách ngồi kín bàn, Quận 3, Sài Gòn, TopChill](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
-*Sân thượng Social Club Rooftop Bar lúc hoàng hôn, nhìn từ một toà nhà gần đó.*
+![Sân thượng Social Club Rooftop Bar nhìn từ xa lúc hoàng hôn, khách ngồi rải rác, Quận 3, Sài Gòn, TopChill](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+*Sân thượng Social Club Rooftop Bar lúc hoàng hôn.*
 
 ## Về lúc nào?
 
 Mình thấy hai tiếng là vừa. Đủ để nói chuyện, chưa đủ để ai nói điều mình hối hận. Sếp đứng lên trước thì cả bàn đứng theo, còn sếp chưa đứng thì bạn có thể nhắc nhẹ về lịch ngày mai.
 
-Hãy gọi xe trước khi tính tiền và đảm bảo mọi người có cách về an toàn. Người đã uống thì không lái xe.
+Nên gọi xe trước khi tính tiền và đảm bảo mọi người có cách về an toàn. Người đã uống thì không lái xe.
 
 Chọn quán đóng cửa muộn cũng giúp. Blank Lounge nhận gọi món cuối lúc 23:30 nên bạn không bị giục giữa chừng, còn Zenith đóng lúc 23:00 nên buổi tối ở đây tự nhiên kết thúc sớm.
 
