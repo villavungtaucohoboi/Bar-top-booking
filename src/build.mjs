@@ -391,6 +391,9 @@ for (const c of CITIES) { c.n = BARS.filter(b => b.city === c.id).length; c.slug
 const cityOf = id => CITIES.find(c => c.id === id);
 for (const b of ALL_BARS) if (ALL_BARS.some(x => x !== b && slugify(x.name) === slugify(b.name))) { b.slug = slugify(b.name) + '-' + slugify(cityOf(b.city).name); b.path = `bar/${b.slug}/`; }
 APP = APP.replace('const SLUGS={};', 'const SLUGS=' + JSON.stringify(Object.fromEntries(BARS.map(b => [b.id, b.slug]))) + ';');
+/* Link cũ /?dat=<id|slug> của quán trùng (hidden + redirectTo trong data.json) mở form quán giữ lại. */
+{ const al = {}; for (const d of DATA.bars.filter(b => b.hidden && b.redirectTo)) { const m = BARS.find(b => b.slug === d.redirectTo); if (m) { al[d.id] = m.id; al[slugify(d.name)] = m.id; } }
+  APP = APP.replace('const DAT_ALIAS={};', 'const DAT_ALIAS=' + JSON.stringify(al) + ';'); }
 const rankOrder = { top: 0, hot: 1, null: 2 };
 const pinOf = b => b.pin || 999;
 const ranked = list => list.slice().sort((a, b) => (pinOf(a) - pinOf(b)) || (rankOrder[a.boost] - rankOrder[b.boost]) || (P(b) - P(a)) || (b.rating || 0) - (a.rating || 0) || ((b.tc?.s || 0) - (a.tc?.s || 0)));
