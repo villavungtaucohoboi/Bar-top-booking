@@ -11,13 +11,13 @@ city: sg
 bars: [firkin-bar, stir, drinking-va-healing]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Old Fashioned là cocktail cổ điển làm từ whiskey (bourbon hoặc rye), một viên đường, vài dash bitters Angostura và vài giọt nước, uống với đá, trang trí vỏ cam. Vị đậm, ngọt nhẹ, đắng thơm, và nặng hơn vẻ ngoài của nó. Đã uống thì không lái xe.
+> **Trả lời nhanh:** Old Fashioned là cocktail cổ điển làm từ whiskey (bourbon hoặc rye), một viên đường, vài dash bitters Angostura và vài giọt nước, uống với đá, trang trí vỏ cam. Ly có vị đậm, ngọt nhẹ, đắng thơm và có thể khiến người mới đánh giá thấp lượng rượu bên trong. Đã uống thì không lái xe.
 
-**Old Fashioned là gì** thì dễ trả lời: gần như chỉ có whiskey, thêm chút đường và chút đắng cho tròn vị. Chính vì ít nguyên liệu nên ly này lộ rõ chất lượng rượu nền. Nội dung dành cho người từ 18 tuổi trở lên.
+Bạn muốn thử cocktail mà vẫn nghe rõ vị whiskey thì có thể bắt đầu tìm hiểu **Old Fashioned là gì**. Ly này gần như chỉ có whiskey, thêm chút đường và vị đắng, nên rượu nền vẫn nổi bật. Mình sẽ giải thích vị, công thức và cách gọi ở quầy, dành cho người từ 18 tuổi trở lên.
 
 ## Old Fashioned gồm những gì?
 
-Công thức chuẩn lấy theo [IBA](https://iba-world.com/iba-cocktail/old-fashioned/), tổ chức bartender quốc tế:
+Công thức dưới đây lấy theo [IBA](https://iba-world.com/iba-cocktail/old-fashioned/), tổ chức bartender quốc tế:
 
 | Nguyên liệu | Lượng |
 |---|---|
@@ -28,25 +28,25 @@ Công thức chuẩn lấy theo [IBA](https://iba-world.com/iba-cocktail/old-fas
 | Đá | đổ đầy ly |
 | Trang trí | lát hoặc vỏ cam, cherry cocktail |
 
-Cách làm theo IBA: đặt viên đường vào ly old fashioned, thấm bitters, thêm vài giọt nước rồi nghiền cho tan. Đổ đầy đá, rót whiskey, khuấy nhẹ, trang trí. Quán nào cũng có cách làm riêng, nhưng khung chính vẫn thế.
+Theo IBA, người pha đặt viên đường vào ly old fashioned, thấm bitters, thêm vài giọt nước rồi nghiền cho tan. Sau đó, người pha đổ đầy đá, rót whiskey, khuấy nhẹ và trang trí. Bitters tạo vị đắng thơm; mỗi quán có thể có cách làm riêng, nên tên món không thay cho việc hỏi rượu nền.
 
 ## Vị ra sao?
 
-Phần ngọt rất nhẹ, vì chỉ có một viên đường. Bitters thêm vị đắng thơm kiểu gia vị, vỏ cam cho mùi tươi ở đầu mũi, còn thân ly là vị whiskey. Vì vậy người thích vị ngọt như nước ngọt thường thấy ly này khô và đậm.
+Vị ngọt thường nhẹ vì công thức chỉ có một viên đường. Bitters thêm vị đắng thơm kiểu gia vị, vỏ cam cho mùi tươi ở đầu mũi, còn thân ly là vị whiskey. Vì vậy người thích vị ngọt như nước ngọt thường thấy ly này khô và đậm.
 
-Muốn đỡ ngọt hay đỡ đắng thì cứ nói với bartender, họ chỉnh được.
+Người muốn bớt ngọt hay bớt đắng có thể nói rõ với bartender để nhờ điều chỉnh theo khẩu vị.
 
 ## Nặng cỡ nào?
 
-Nặng hơn vẻ ngoài của nó. Ly có 45 ml whiskey, chỉ thêm vài giọt nước và đá tan dần, nên gần như không có nước ngọt hay soda để làm loãng như gin tonic. Uống chậm, nhâm nhi, và đừng gọi liền hai ly.
+Ly trông nhỏ và thấp nên người mới dễ quên bên trong có 45 ml whiskey, chỉ thêm vài giọt nước và phần đá tan dần. Ly gần như không có nước ngọt hay soda để làm loãng như gin tonic, nên người uống cần nhâm nhi và đừng gọi liền hai ly.
 
 ## Lần đầu thử whisky thì có nên gọi Old Fashioned không?
 
-Có thể, nếu bạn đã quen vị whiskey đậm. Còn nếu chưa từng uống whisky, nên đọc [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) trước, hoặc xem [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/) để chọn ly nhẹ hơn.
+Có thể, nếu bạn đã quen vị whiskey đậm. Người chưa từng uống whisky nên đọc [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) trước, hoặc xem [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/) để chọn ly nhẹ hơn.
 
 ## Gọi Old Fashioned ở quầy thế nào?
 
-Nói "Old Fashioned, please" là đủ. Bartender có thể hỏi bạn dùng bourbon hay rye. Chưa biết chọn thì nói "Which would you recommend?" hoặc hỏi bằng tiếng Việt, "ở đây bạn gợi ý rượu nền nào?". Muốn ít ngọt thì nói "less sweet, please".
+Bạn có thể mở đầu bằng "Old Fashioned, please"; bartender có thể hỏi tiếp muốn dùng bourbon hay rye. Người chưa biết chọn có thể nói "Which would you recommend?" hoặc hỏi "ở đây quán gợi ý rượu nền nào?". Yêu cầu ít ngọt có thể nói ngắn gọn là "less sweet, please".
 
 ## Quán nào ở Sài Gòn để thử?
 
@@ -58,34 +58,34 @@ Nói "Old Fashioned, please" là đủ. Bartender có thể hỏi bạn dùng bo
 ![Quầy bar Drinking & Healing nhìn từ phía ghế ngồi, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
 *Quầy Drinking & Healing, kệ chai cao phía sau.*
 
-[Stir](/bar/stir/) làm cocktail cổ điển theo hướng hiện đại, hợp nhóm nhỏ ngồi quầy thong thả. [Drinking & Healing](/bar/drinking-va-healing/) pha cocktail theo tâm trạng của bạn và có hơn 50 loại gin. Hai quán này mình không chắc ly nào đang có trên thực đơn, nên khi gọi đặt bàn, bạn hỏi luôn "hôm nay có Old Fashioned không".
+[Stir](/bar/stir/) làm cocktail cổ điển theo hướng hiện đại, hợp nhóm nhỏ ngồi quầy thong thả. [Drinking & Healing](/bar/drinking-va-healing/) pha cocktail theo tâm trạng của bạn và có hơn 50 loại gin. Mình chưa chắc ly nào đang có trên thực đơn của hai quán này, nên người đặt bàn cần hỏi "hôm nay có Old Fashioned không". Sau khi quán xác nhận có món, bạn có thể hỏi tiếp dùng rượu nền gì rồi mới chọn theo gu.
 
 ![Quầy bar Stir với kệ rượu nhiều tầng phía sau và đèn chùm treo giữa quán, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Quầy bar của Stir, kệ rượu nhiều tầng phía sau.*
 
-Muốn so sánh thêm, xem nhóm [whisky bar Sài Gòn](/whisky-bar-sai-gon/).
+Bạn có thể so sánh thêm trong nhóm [whisky bar Sài Gòn](/whisky-bar-sai-gon/).
 
 :::cta
 Thử Old Fashioned ở quầy bar nhỏ
 Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, đặt qua TopChill không cần cọc.
 :::
 
-Uống chậm, xen nước lọc, và nhớ là đã uống thì không lái xe.
+Người uống cần nhâm nhi và xen nước lọc. Đã uống thì không lái xe.
 
 ## Câu hỏi thường gặp
 
 ### Bourbon và rye khác nhau chỗ nào?
 
-Cả hai đều là whiskey Mỹ và IBA cho dùng loại nào cũng được. Khác ở nguyên liệu chính: bourbon làm chủ yếu từ ngô, rye làm chủ yếu từ lúa mạch đen. Bạn nên để bartender gợi ý theo gu.
+Cả hai đều là whiskey Mỹ, và công thức IBA cho phép dùng một trong hai. Bourbon làm chủ yếu từ ngô, còn rye làm chủ yếu từ lúa mạch đen; bartender có thể gợi ý theo khẩu vị người gọi.
 
 ### Dùng Scotch hay whisky khác có được không?
 
-Được, nhưng công thức IBA chỉ nêu bourbon hoặc rye. Dùng loại khác là cách làm riêng của quán, nên vị sẽ khác. Cứ hỏi quán làm bằng rượu gì.
+Được, nhưng công thức IBA chỉ nêu bourbon hoặc rye. Quán dùng loại khác là đang làm một cách riêng, nên người gọi cần hỏi rượu nền để biết ly sẽ khác thế nào.
 
 ### Có gọi Old Fashioned không đá được không?
 
-Công thức IBA dùng đá đổ đầy ly, và đá tan từ từ cũng là phần làm dịu vị. Muốn bỏ đá thì cứ nói với bartender, nhưng khi đó ly sẽ đậm và nóng rượu hơn nên uống càng phải chậm.
+Có thể yêu cầu, nhưng công thức IBA dùng đá đổ đầy ly, và phần đá tan từ từ góp vào độ dịu của vị. Người muốn bỏ đá cần nói với bartender và uống càng chậm vì ly sẽ đậm, nóng rượu hơn.
 
 ### Uống một ly có lái xe về được không?
 
-Không. Ly có 45 ml whiskey là lượng cồn đáng kể. Nghị định 168/2024/NĐ-CP đã phạt cả mức nồng độ thấp nhất. Gọi xe công nghệ về, xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/) để tính đường về.
+Không. Ly có 45 ml whiskey là lượng cồn đáng kể. Nghị định 168/2024/NĐ-CP đã phạt cả mức nồng độ thấp nhất. Người uống cần gọi xe công nghệ về; các phương án khác có trong phần [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).

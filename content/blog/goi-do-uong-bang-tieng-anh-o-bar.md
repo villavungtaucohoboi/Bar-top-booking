@@ -11,56 +11,56 @@ city: hn
 bars: [angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, drinking-va-healing]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Gọi đồ uống bằng tiếng Anh ở bar chỉ cần vài mẫu ngắn: "Could I have a gin and tonic, please?" để gọi, "What would you recommend?" để nhờ chọn giúp, "Could we get the bill, please?" để tính tiền. Nói chậm, lịch sự, thêm "please" là đủ. Nội dung dành cho người từ 18 tuổi.
+> **Trả lời nhanh:** Gọi đồ uống bằng tiếng Anh ở bar chỉ cần vài mẫu ngắn: "Could I have a gin and tonic, please?" để gọi, "What would you recommend?" để nhờ chọn giúp, "Could we get the bill, please?" để tính tiền. Người gọi chỉ cần nói chậm, lịch sự và thêm "please". Nội dung dành cho người từ 18 tuổi.
 
-Nhiều người biết tiếng Anh vẫn đứng hình trước quầy bar, vì ở đó người ta nói ngắn, nhanh và dùng chữ riêng của nghề. Vậy nên mình gom lại những câu **gọi đồ uống bằng tiếng Anh ở bar** đủ dùng cho một buổi tối, kèm nghĩa tiếng Việt. Không cần câu dài, bartender hiểu câu ngắn tốt hơn.
+Bạn có thể giao tiếp ở chỗ làm nhưng vẫn lúng túng khi bartender hỏi về đá, vị hay loại rượu. Những câu **gọi đồ uống bằng tiếng Anh ở bar** dưới đây dành cho lúc ấy. Mình chọn mẫu ngắn kèm nghĩa tiếng Việt để người gọi nói rõ món muốn uống và biết cách từ chối ly thêm.
 
 ## Gọi đồ uống thế nào cho tự nhiên?
 
-Bartender không chấm điểm ngữ pháp. Họ cần biết bạn muốn gì, có đá hay không, và mấy ly. Dưới đây là bộ câu thông dụng nhất, đủ cho cả buổi tối.
+Bartender cần biết tên món, số ly và yêu cầu về đá hơn là nghe một câu thật dài. Người gọi có thể dùng các mẫu dưới đây từ lúc xin thực đơn đến lúc tính tiền.
 
 | Tình huống | Câu mẫu | Nghĩa |
 |---|---|---|
-| Xin thực đơn | Could I see the menu, please? | Cho mình xem thực đơn nhé. |
-| Gọi món | I'll have a gin and tonic, please. | Cho mình một ly gin tonic. |
-| Nhờ chọn giúp | What would you recommend? | Bạn gợi ý món nào? |
+| Xin thực đơn | Could I see the menu, please? | Cho tôi xem thực đơn nhé. |
+| Gọi món | I'll have a gin and tonic, please. | Cho tôi một ly gin tonic. |
+| Nhờ chọn giúp | What would you recommend? | Quán gợi ý món nào? |
 | Chọn theo vị | Something refreshing, not too sweet. | Món nào mát, không quá ngọt. |
-| Rượu mạnh nguyên chất | Whisky neat, please. | Cho mình whisky không đá. |
-| Rượu mạnh có đá | Whisky on the rocks, please. | Cho mình whisky với đá. |
+| Rượu mạnh nguyên chất | Whisky neat, please. | Cho tôi whisky không đá. |
+| Rượu mạnh có đá | Whisky on the rocks, please. | Cho tôi whisky với đá. |
 | Hỏi đồ không cồn | Do you have any non-alcoholic drinks? | Quán có đồ uống không cồn không? |
-| Xin nước lọc | Could I have a glass of water, please? | Cho mình một ly nước lọc. |
+| Xin nước lọc | Could I have a glass of water, please? | Cho tôi một ly nước lọc. |
 | Hỏi giờ gọi cuối | What time is last call? (hoặc last order) | Mấy giờ là lượt gọi cuối? |
 | Hỏi phí | Is service charge included? | Giá đã gồm phí phục vụ chưa? |
-| Tính tiền | Could we get the bill, please? | Cho bọn mình tính tiền. |
+| Tính tiền | Could we get the bill, please? | Cho chúng tôi tính tiền. |
 
-Câu hay bị bỏ qua nhất là "What would you recommend?". Hỏi vậy bạn thường được ly hợp khẩu vị hơn là tự đoán tên trên menu.
+Câu "What would you recommend?" hữu ích khi bạn chưa chọn được món trên thực đơn. Bartender sẽ dễ gợi ý hơn nếu người gọi nói thêm vị thích hoặc vị muốn tránh.
 
-## Nói thế nào khi mình chưa biết chọn gì?
+## Nói thế nào khi chưa biết chọn gì?
 
-Đừng cố nhớ tên cocktail. Chỉ cần mô tả vị bằng vài chữ: *sweet* là ngọt, *sour* là chua, *bitter* là đắng, *smoky* là có mùi khói, *dry* là ít ngọt, *refreshing* là mát và nhẹ. Ghép với "I like..." là xong, ví dụ "I like something sour and refreshing".
+Người chưa nhớ tên cocktail có thể bắt đầu từ vị: *sweet* là ngọt, *sour* là chua, *bitter* là đắng. Các từ *smoky*, *dry*, *refreshing* lần lượt gợi mùi khói, vị ít ngọt và cảm giác mát, dễ uống. Bạn có thể ghép với "I like...", chẳng hạn "I like something sour and refreshing".
 
-Muốn ly nhẹ hơn, nói "Could you make it lighter?". Muốn nhiều đá hay ít đá thì thêm "with lots of ice" hoặc "with less ice".
+Người muốn ly nhẹ hơn có thể nói "Could you make it lighter?", còn yêu cầu đá là "with lots of ice" hoặc "with less ice". Riêng *refreshing* chỉ tả cảm giác uống, không xác nhận ly có ít cồn. Nếu muốn tránh cồn, bạn cần nói rõ *non-alcoholic* thay vì chỉ nhờ pha nhẹ.
 
 ## Làm sao từ chối ly thêm cho lịch sự?
 
-Đây là câu ít người học nhưng dùng nhiều. Cả tối uống chậm là chuyện tốt, và bạn không cần giải thích dài:
+Người được mời thêm có thể từ chối ngắn gọn mà vẫn lịch sự. Các câu dưới đây là lời mẫu của khách:
 
-- "I'm good for now, thanks." (Mình ổn rồi, cảm ơn.)
-- "Just water for me, thanks." (Cho mình nước lọc thôi.)
-- "I'm driving tonight." (Tối nay mình lái xe.)
+- "I'm good for now, thanks." (Tôi ổn rồi, cảm ơn.)
+- "Just water for me, thanks." (Cho tôi nước lọc thôi.)
+- "I'm driving tonight." (Tối nay tôi lái xe.)
 
-Câu cuối cùng quan trọng. Đã uống thì không lái xe, và nói thẳng ra là cách từ chối dễ nhất. Chọn xe công nghệ để về, đừng chọn "ly cuối cho vui".
+Câu cuối phù hợp với người đã chọn không uống để lái xe tối đó. Đã uống thì không lái xe; người đã uống cần gọi xe công nghệ về, thay vì nhận thêm "ly cuối cho vui".
 
 ## Luyện ở đâu cho đỡ run?
 
-Chọn quán có nhịp chậm thì dễ nói hơn quán ồn. Ba chỗ dưới đây hợp để tập nói chuyện với bartender.
+Mình nghiêng về quán có chỗ ngồi yên để tập nói, vì người gọi và bartender sẽ dễ nghe nhau hơn. Các quán dưới đây là những lựa chọn để cân nhắc.
 
 [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) trong khách sạn Sofitel Legend Metropole, Hoàn Kiếm, hợp người thích nghe hơn là quẩy. Jazz và swing sống từ 20:00, thứ Ba đến Chủ nhật, không gian nhìn ra vườn khách sạn. Quán mở 06:00–23:00.
 
 ![Quầy bar dài với kệ rượu, ghế bành và bàn thấp trong Le Club Bar, jazz bar Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp)
 *Quầy bar và khu ghế bành của Le Club Bar, trần ô vuông, sàn gỗ sẫm.*
 
-[Angelina](/bar/angelina-sofitel-legend-metropole/) trong cùng khách sạn mở 11:00–01:00, có sân hiên, quầy bar tầng trệt và một lounge riêng cho whisky, xì gà. Từ thứ Ba đến thứ Bảy có DJ lúc 21:30–23:30. Muốn tập nói về whisky, ngồi lounge là hợp.
+[Angelina](/bar/angelina-sofitel-legend-metropole/) trong cùng khách sạn mở 11:00–01:00, có sân hiên, quầy bar tầng trệt và một lounge riêng cho whisky, xì gà. Từ thứ Ba đến thứ Bảy có DJ lúc 21:30–23:30. Người muốn tập nói về whisky có thể chọn chỗ ngồi trong lounge.
 
 ![Phòng lounge có ghế sofa nhung đỏ, vàng và đèn vòm vàng ấm trong Angelina, whisky bar Hoàn Kiếm, Hà Nội, TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-05-topchill.webp)
 *Lounge của Angelina, sofa nhung và đèn vàng ấm.*
@@ -70,20 +70,20 @@ Chọn quán có nhịp chậm thì dễ nói hơn quán ồn. Ba chỗ dưới 
 ![Quầy bar Drinking & Healing nhìn từ phía ghế ngồi, kệ chai rượu cao phía sau, cocktail bar Quận 1, Sài Gòn, TopChill](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp)
 *Quầy Drinking & Healing, kệ chai cao phía sau.*
 
-Xem thêm [bar ở Hà Nội](/bar-ha-noi/), cách [đưa khách nước ngoài đi bar](/blog/dua-khach-nuoc-ngoai-di-bar/) và [nên uống gì khi đi bar](/blog/di-bar-nen-uong-gi/).
+Bạn có thể xem thêm [bar ở Hà Nội](/bar-ha-noi/), cách [đưa khách nước ngoài đi bar](/blog/dua-khach-nuoc-ngoai-di-bar/) và [nên uống gì khi đi bar](/blog/di-bar-nen-uong-gi/).
 
 :::cta
 Giữ bàn trước khi tập nói
 Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, đặt qua TopChill không cần cọc.
 :::
 
-Uống vừa phải, xen nước lọc, và nhớ là đã uống thì không lái xe.
+Người uống cần giữ mức vừa phải và xen nước lọc. Đã uống thì không lái xe.
 
 ## Câu hỏi thường gặp
 
 ### "Neat", "on the rocks" và "straight up" (hay "up") khác nhau thế nào?
 
-*Neat* là rượu rót thẳng vào ly, không đá, không pha. *On the rocks* là rượu rót lên đá. *Straight up* hay *up* thường dùng với cocktail: lắc hoặc khuấy với đá cho lạnh, rồi lọc bỏ đá, chỉ rót phần nước đã lạnh vào ly. Không chắc thì nói rõ "no ice".
+*Neat* là rượu rót thẳng vào ly, không đá, không pha. *On the rocks* là rượu rót lên đá. *Straight up* hay *up* thường dùng với cocktail: lắc hoặc khuấy với đá cho lạnh, rồi lọc bỏ đá, chỉ rót phần nước đã lạnh vào ly. Người chưa chắc thuật ngữ nên nói rõ "no ice" khi muốn ly được phục vụ không kèm đá.
 
 ### Nên nói "bill" hay "check"?
 
@@ -91,8 +91,8 @@ Cả hai đều được hiểu. "Check" quen thuộc hơn ở Mỹ, còn "bill"
 
 ### Muốn gọi một ly không cồn thì nói sao?
 
-Nói "I'd like a mocktail, please" hoặc "Something non-alcoholic, please". Mocktail là đồ uống pha như cocktail nhưng không có cồn. Nếu không có sẵn trong thực đơn, hỏi bartender có làm được không.
+Bạn có thể nói "I'd like a mocktail, please" hoặc "Something non-alcoholic, please". Mocktail là đồ uống pha như cocktail nhưng không có cồn. Nếu thực đơn không ghi sẵn, người gọi cần hỏi bartender có pha được không.
 
 ### Nếu nghe không kịp, hỏi lại thế nào?
 
-Cứ nói "Sorry, could you say that again?" hoặc "Could you speak a bit slower, please?". Hỏi lại là chuyện bình thường ở quầy.
+Bạn có thể nói "Sorry, could you say that again?" hoặc "Could you speak a bit slower, please?". Người gọi có thể hỏi lại đến khi hiểu rõ món sắp nhận, thay vì đồng ý cho qua.
