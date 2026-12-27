@@ -803,7 +803,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
 .nw-perks span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,79,163,.6);color:#ffc6e2;background:rgba(255,79,163,.1);box-shadow:0 0 12px rgba(255,79,163,.18)}
 .nw-side{display:flex;flex-direction:column;align-items:center;gap:14px}
 .nw-open{font-family:'Fredoka','Fredoka Fallback','Fredoka Fallback R',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,74px);letter-spacing:.2em;padding:16px 26px 8px 40px;border:4px solid #4fe3ff;border-radius:18px;color:#d9fbff;
-  text-shadow:0 0 8px #4fe3ff,0 0 22px #4fe3ff;box-shadow:0 0 16px #4fe3ff,0 0 40px rgba(79,227,255,.4),inset 0 0 16px rgba(79,227,255,.6);animation:powerOn 1.6s .6s ease-out both,flick 8s 3s infinite}
+  text-shadow:0 0 8px #4fe3ff,0 0 22px #4fe3ff;box-shadow:0 0 16px #4fe3ff,0 0 40px rgba(79,227,255,.4),inset 0 0 16px rgba(79,227,255,.6);animation:flick 8s 3s infinite}
+.nw-on{animation:powerOn 1.6s .6s ease-out both}
 .nw-hours{font-family:var(--font-body);font-size:20px;letter-spacing:.24em;color:#ffd98a;text-shadow:0 0 10px #ffb347}
 .nw-glass{width:120px;height:150px;margin-top:6px;overflow:visible}
 .nw-glass path,.nw-glass circle{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2s .8s ease-out forwards}
@@ -1271,7 +1272,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
         <div class="nw-perks"><span>Giảm đến __PROMO_MAX__% bill</span><span>Hỗ trợ 24/7</span><span>0đ tiền cọc</span><span>Huỷ miễn phí trước 18:00</span></div>
       </div>
       <div class="nw-side" aria-hidden="true">
-        <div class="nw-open">OPEN</div>
+        <div class="nw-on"><div class="nw-open">OPEN</div></div>
         <div class="nw-hours">18:00 – 04:00</div>
         <svg class="nw-glass" viewBox="0 0 120 150"><path class="g1" d="M14 22 H106 L60 78 Z M60 78 V128 M34 132 H86"/><path class="g2" d="M30 40 H90"/><circle class="g3" cx="78" cy="34" r="7"/><path class="g4" d="M78 34 L96 8"/></svg>
       </div>
