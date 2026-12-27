@@ -32,7 +32,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 
 ### Karaoke London Phú Lương (Hà Đông)
 
-[Karaoke London](/karaoke/karaoke-london-phu-luong/) nằm ở phường Phú Lương, quận Hà Đông. Khách ở phía nam Hà Đông đến quán này là gần nhất trong bốn quán đối tác.
+[Karaoke London](/karaoke/karaoke-london-phu-luong/) nằm ở phường Phú Lương, quận Hà Đông. Khách ở phía nam Hà Đông đi quán này tiện hơn.
 
 ## Phòng VIP, tiệc công ty
 
@@ -48,7 +48,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 
 ### Golden Crown Karaoke (Đống Đa)
 
-[Golden Crown](/karaoke/golden-crown-karaoke/) ở Đống Đa có **16 phòng nhiều kích cỡ**, sơn tông vàng ấm. Nhiều phòng đặt sân khấu ở giữa, nên nhóm nhỏ hay nhóm đông đều có phòng vừa.
+[Golden Crown](/karaoke/golden-crown-karaoke/) ở Đống Đa có **16 phòng nhiều kích cỡ**, theo tông vàng ấm. Nhiều phòng đặt sân khấu ở giữa, nên nhóm nhỏ hay nhóm đông đều có phòng vừa.
 
 ![Phòng hát viền đèn neon xanh tím ở Golden Crown, karaoke Đống Đa, Hà Nội](/img/ktv/golden-crown-karaoke/golden-crown-karaoke-khong-gian-karaoke-ha-noi-topchill.webp)
 

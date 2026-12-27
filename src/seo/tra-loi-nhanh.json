@@ -556,7 +556,7 @@
     "faq": [
       {
         "q": "Cocktail bar nào ở Hà Nội gần Hồ Tây?",
-        "a": "Workshop14 nằm ở Quảng An, Tây Hồ, phía sau một cánh cổng gỗ nên lần đầu tới bạn dễ đi quá. Mức chi tham khảo ở quán khoảng 350.000đ–1.050.000đ mỗi người.",
+        "a": "Workshop14 nằm ở Quảng An, Tây Hồ, phía sau một cánh cổng gỗ. Mức chi tham khảo ở quán khoảng 350.000đ–1.050.000đ mỗi người.",
         "can": [
           "workshop14"
         ]
@@ -580,7 +580,7 @@
       {"q": "Ngồi quầy hay ngồi bàn ở cocktail bar?", "a": "Khách đi một hoặc hai người nên ngồi quầy, vì ngồi đó bạn xem được bartender pha và dễ nói mình thích vị gì. Nhóm từ bốn người nên lấy bàn và báo trước, vì cocktail bar thường ít chỗ."},
       {"q": "Nhóm đông có nên đi cocktail bar không?", "a": "Nhóm đông vẫn đi được, miễn là bạn chọn quán có bàn lớn và gọi trước. Nếu nhóm trên sáu người và muốn nói chuyện thoải mái, lounge hoặc pub sẽ dễ ngồi chung một bàn hơn."}
     ],
-    "mo": "Cocktail bar là quán lấy ly pha làm chính, nhạc vừa phải nên cả bàn vẫn nghe rõ nhau nói. Ở Hà Nội, Nê có ly cocktail Phở, The Haflington đặt bộ xương khủng long ngay trên quầy, còn Workshop14 đứng hạng 34 trong Asia's 50 Best Bars 2026. Mỗi người thường chi khoảng 300.000đ–1.100.000đ, theo ước tính của TopChill."
+    "mo": "Cocktail bar là quán lấy ly pha làm chính, nhạc vừa phải nên cả bàn vẫn nghe rõ nhau nói. Ở Hà Nội, Nê có ly cocktail Phở, The Haflington treo bộ xương khủng long phía trên chỗ ngồi, còn Workshop14 đứng hạng 34 trong Asia's 50 Best Bars 2026. Mỗi người thường chi khoảng 300.000đ–1.100.000đ, theo ước tính của TopChill."
   },
   "club-ha-noi/": {
     "title": "Club Hà Nội: {n} club theo khu vực, dòng nhạc ({nam})",
