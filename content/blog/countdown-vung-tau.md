@@ -3,7 +3,7 @@ title: "Countdown 2027 Vũng Tàu: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Vũng Tàu đêm 31/12/2026: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa dự kiến 0 giờ, rooftop, bar có DJ, cocktail bar và cách đặt bàn."
 keyword: "countdown 2027 vũng tàu"
 date: 2026-12-11
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/vt/195-breeze-rooftop-bar/breeze-rooftop-bar-rooftop-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Breeze Rooftop Bar Vũng Tàu: chòi sofa giữa hồ bơi vô cực, trời tím hoàng hôn trên mặt biển"
 tags: [Countdown, Giao thừa, Vũng Tàu]
@@ -26,9 +26,9 @@ Chương trình nghệ thuật "Khơi sóng bình minh" chạy từ 20:00 đến
 | Khu ẩm thực 50 đến 60 gian hàng: món vùng miền, hàng quốc tế, sản phẩm OCOP | Công viên Thùy Vân, đối diện khách sạn Victoria | 09:00 đến 22:00, từ 31/12 đến 03/01 |
 | Giải chạy "Coastal Sunrise Run" 21 km, 10 km, 5 km, dự kiến 3.000 đến 4.000 người | Xuất phát và về đích ở Quảng trường Tháp Tam Thắng | 01:00 đến 08:00 ngày 03/01 |
 
-Nguồn, xem ngày 25/12: [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html) và [VietNamNet Global, đăng 09/12, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html). Cả hai dẫn kế hoạch của UBND TP.HCM, nên đều là giờ dự kiến.
+Nguồn, xem ngày 27/12: [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html) và [VietNamNet Global, đăng 09/12, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html). Cả hai dẫn kế hoạch của UBND TP.HCM, nên đều là giờ dự kiến.
 
-Quảng trường có chương trình đến 01:00 nên đường quanh đó dễ đông. Nên chừa thêm thời gian đi lại và xem tin chính thức sáng 31/12.
+Quảng trường có chương trình đến 01:00 nên đường quanh đó dễ đông. Tới 27/12 chưa thấy thông báo cấm đường cho đêm này. Nên chừa thêm thời gian đi lại và xem tin chính thức sáng 31/12.
 
 ## Tiệc có giá công bố rõ nhất: The IMPERIAL, Bãi Sau
 

@@ -3,7 +3,7 @@ title: "Tết Dương lịch 2027 đi chơi đêm ở đâu: biển, Đà Lạt,
 description: "Tết Dương lịch 2027 đi chơi đêm ở đâu? Kỳ nghỉ 1–3/1 theo lịch đã kiểm, cách chọn biển, Đà Lạt hay ở lại thành phố, kèm giờ mở cửa tham khảo từng quán."
 keyword: "tết dương lịch 2027 đi chơi đêm ở đâu"
 date: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp
 coverAlt: "Woody Classic Bar Đà Lạt: mặt tiền màu đỏ gạch, bàn ghế gỗ trước hiên và biển hiệu WOODY"
 tags: [Tết Dương lịch, Kỳ nghỉ, Đi chơi đêm]
@@ -37,7 +37,9 @@ Ba ngày đừng chọn chuyến mất nửa ngày mới tới nơi, phí hết 
 
 Số giờ di chuyển mình không đưa vì còn tuỳ bạn xuất phát từ đâu. Tự tính từ nhà rồi quay lại chọn.
 
-Lịch riêng của các quán dưới đây cho 1–3/1 đến 23/12 vẫn chưa xác nhận được. Giờ mở cửa ghi ở dưới là giờ ngày thường, không phải giờ dịp lễ, nên trước khi đi gọi 0838 000 222 hỏi lại.
+Ra phố cổ Hà Nội thì để ý xe: cả ba tối 1, 2 và 3/1 rơi vào thứ Sáu tới Chủ nhật, khu phố đi bộ và chợ đêm Hoàn Kiếm cấm xe từ 19:00 đến 24:00. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html), xem ngày 27/12).
+
+Lịch riêng của các quán dưới đây cho 1–3/1 đến 27/12 vẫn chưa xác nhận được. Giờ mở cửa ghi ở dưới là giờ ngày thường, không phải giờ dịp lễ, nên trước khi đi gọi 0838 000 222 hỏi lại.
 
 ## Đêm biển
 

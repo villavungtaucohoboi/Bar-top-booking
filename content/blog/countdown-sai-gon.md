@@ -3,7 +3,7 @@ title: "Countdown 2027 Sài Gòn: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa dự kiến, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Social Club Rooftop Bar Sài Gòn: sân thượng khách sạn ban ngày, bàn ghế mây cạnh hồ bơi, nhà cao tầng phía xa"
 tags: [Countdown, Giao thừa, Sài Gòn]
@@ -11,7 +11,7 @@ city: sg
 bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, cine-saigon, canalis-club, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown 2027 Sài Gòn, trong các quán có trên TopChill mình tìm được bốn chỗ đã báo giá tiệc đêm 31/12. Rẻ nhất là CINÉ Saigon, vé 550.000đ kèm 2 bia. Chill Skybar 1.500.000đ, Saigon Saigon từ 2.588.000++ đồng có buffet hải sản, Social Club Rooftop 3.500.000 đồng. Không vào quán cũng được, phố đi bộ Nguyễn Huệ có chương trình đếm ngược từ 28 đến 31/12.
+> **Trả lời nhanh:** Countdown 2027 Sài Gòn, trong các quán có trên TopChill mình tìm được bốn chỗ đã báo giá tiệc đêm 31/12. Rẻ nhất là CINÉ Saigon, vé còn bán 850.000đ (hạng 550.000đ đã hết). Chill Skybar 1.500.000đ, Saigon Saigon từ 2.588.000++ đồng có buffet hải sản, Social Club Rooftop 3.500.000 đồng. Không vào quán cũng được, phố đi bộ Nguyễn Huệ có chương trình đếm ngược từ 28 đến 31/12.
 
 Bốn tiệc này khác nhau nhiều lắm, có chỗ nhảy tới 4 giờ sáng, có chỗ ngồi ăn hải sản từ 6 giờ tối. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -23,7 +23,7 @@ Bốn tiệc này khác nhau nhiều lắm, có chỗ nhảy tới 4 giờ sáng
 
 | Quán | Giờ đêm 31/12 | Giá một người | Giá đó gồm gì |
 |---|---|---|---|
-| [CINÉ Saigon](/bar/cine-saigon/), club ở Quận 1 | 22:00 đến 04:00 | 550.000đ | 2 bia |
+| [CINÉ Saigon](/bar/cine-saigon/), club ở Quận 1 | 22:00 đến 04:00 | 850.000đ, hạng 550.000đ đã hết | Trang vé không ghi có đồ uống kèm, nên hỏi trước |
 | [Chill Skybar](/bar/chill-skybar/), rooftop tầng 26 ở Quận 1 | Từ 20:00, qua 0 giờ còn tiệc tiếp | 1.500.000đ, đã gồm thuế và phí | 1 ly champagne |
 | [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), tầng 9 khách sạn Caravelle, Quận 1 | 18:00 đến khuya | Từ 2.588.000++ đồng | Buffet hải sản |
 | [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/), tầng 24 Hôtel des Arts Saigon, phường Xuân Hòa (khu Quận 3 cũ) | 21:00 đến khuya | 3.500.000 đồng nett, đã có VAT và phí phục vụ | 2 đồ uống |
@@ -32,7 +32,7 @@ Hai dấu "++" thường nghĩa là chưa tính phí phục vụ và thuế, nê
 
 Nếu phải chọn giúp bạn một chỗ, mình nghiêng về Chill Skybar. Giá đã gồm thuế phí, có DJ, vũ đoàn, đèn laser, mà lại ngay trung tâm. Có điều trên trang quán chỗ để 20:00, chỗ để 20:30, nên hỏi lại giờ vào cửa. Quán còn bàn đứng và sofa tính theo chai, giá bàn không công khai, cũng phải hỏi luôn.
 
-CINÉ rẻ thật, nhưng đêm đó chơi Hard Dance đến 4 giờ sáng. Không quen dòng nhạc này thì đừng mua chỉ vì vé rẻ.
+CINÉ vẫn rẻ nhất trong bốn chỗ, nhưng đêm đó chơi Hard Dance đến 4 giờ sáng. Không quen dòng nhạc này thì đừng mua chỉ vì vé rẻ.
 
 Saigon Saigon hợp với nhóm muốn ăn tối rồi ngồi luôn tới giao thừa, khỏi chạy hai nơi. Đêm đó có DJ và chương trình biểu diễn. Ăn ở ngoài trước rồi mới tới là phí suất buffet, lúc ấy chọn quán khác hơn.
 
@@ -44,7 +44,7 @@ Saigon Saigon hợp với nhóm muốn ăn tối rồi ngồi luôn tới giao t
 
 Tiền bàn, tiền vé ở các thành phố khác xem ở [đi bar đêm 31/12 hết bao nhiêu](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/). Đi hai người có bài riêng về [quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/).
 
-Nguồn, xem sáng 25/12/2026: [vé CINÉ Saigon trên Ticketbox](https://ticketbox.vn/roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-3112-26940), [Chill Skybar](https://book.chillsaigon.com/english/), [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/), [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/).
+Nguồn, xem ngày 27/12/2026: [vé CINÉ Saigon trên Ticketbox](https://ticketbox.vn/roadtrip-to-2027-22-countdown-party-kickcheeze-thursday-3112-26940), [Chill Skybar](https://book.chillsaigon.com/english/), [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/), [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/).
 
 ## The View, Canalis và D-Rave đêm đó có gì?
 
@@ -79,7 +79,7 @@ Chương trình đếm ngược của thành phố diễn ra ngay trên phố đ
 
 Pháo hoa theo kế hoạch bắn từ 0 giờ đến 0 giờ 15, có ba điểm tầm cao: đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương) và Quảng trường Tháp Tam Thắng (phường Vũng Tàu). Gần trung tâm nhất là điểm đầu hầm. Pháo hoa tầm thấp cũng có, nhưng thành phố mới nói "tại các địa điểm phù hợp" chứ chưa nêu chỗ nào.
 
-Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
+Đường cấm quanh khu trung tâm thì tới 27/12 thành phố chưa công bố. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
 
 Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html), [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), [Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm).
 

@@ -3,7 +3,7 @@ title: "Countdown Hải Phòng 2027: pháo hoa Đồi Rồng và bar đêm 31/12
 description: "Countdown Hải Phòng 2027: đêm nhạc miễn phí và pháo hoa tại Đồi Rồng, Đồ Sơn từ 19:00 ngày 31/12/2026, cùng 4 quán bar nội thành và cách hỏi bàn."
 keyword: "countdown Hải Phòng 2027"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Atelier Cocktail Bar Hải Phòng: ly cocktail màu vàng đào chụp cận trên nền đen, cụm hoa trắng đặt cạnh chân ly"
 tags: [Countdown, Giao thừa, Hải Phòng]
@@ -74,7 +74,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Chốt cách về trước khi đi, đừng lái xe sau khi uống rượu bia, và uống có trách nhiệm.
 
-Nguồn pháo hoa và chương trình Đồi Rồng mở lại ngày 25/12. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
+Nguồn pháo hoa và chương trình Đồi Rồng mở lại ngày 27/12. Tới hôm đó chưa thấy thành phố báo cấm đường hay bắn pháo hoa trong nội thành. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
 
 ## Câu hỏi thường gặp
 

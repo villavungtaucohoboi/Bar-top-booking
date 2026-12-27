@@ -3,7 +3,7 @@ title: "Rooftop xem pháo hoa Sài Gòn 2027: quán nào công bố?"
 description: "Rooftop xem pháo hoa Sài Gòn 2027: điểm bắn dự kiến, quán đã công bố tiệc đếm ngược có tầm nhìn pháo hoa, quán chưa công bố và 6 câu cần hỏi trước khi đặt."
 keyword: "rooftop xem pháo hoa sài gòn 2027"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Social Club Rooftop Bar Sài Gòn: quầy bar gỗ dài, ghế đẩu mây dưới mái lam gỗ, bầu trời tím lúc hoàng hôn"
 tags: [Countdown, Rooftop, Sài Gòn]
@@ -30,7 +30,7 @@ Quán có tiệc với quán thấy pháo hoa là hai chuyện khác nhau. Vé �
 
 Hai giá có "++" trong bảng chưa gồm 5% phí phục vụ và thuế.
 
-Nguồn, xem sáng 25/12/2026: [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/), [Chill Skybar](https://book.chillsaigon.com/english/), [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/), [Bay Hotel](https://www.bayhotelhcm.com/countdown-2027-celebrate-above-the-city-lights-at-propeller-rooftop/).
+Nguồn, xem ngày 27/12/2026: [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/), [Chill Skybar](https://book.chillsaigon.com/english/), [khách sạn Caravelle](https://www.caravellehotel.com/2024/11/21/countdown-saigon-bar-vie/), [Bay Hotel](https://www.bayhotelhcm.com/countdown-2027-celebrate-above-the-city-lights-at-propeller-rooftop/).
 
 ## Social Club hay Chill Skybar?
 
@@ -100,7 +100,7 @@ Phố đi bộ Nguyễn Huệ có đếm ngược từ 28 đến 31/12, nên g�
 
 ### Đêm 31/12 nên tới rooftop Sài Gòn lúc mấy giờ?
 
-Nên tới trước 21 giờ. Năm ngoái từ giờ đó nhiều đường trung tâm Sài Gòn bắt đầu [cấm xe](/blog/dem-31-12-ve-bang-gi/), năm nay chưa công bố. Riêng tiệc ở Social Club Rooftop 21:00 mới mở, nên bạn ăn tối quanh đó trước là vừa.
+Nên tới trước 21 giờ. Năm ngoái từ giờ đó nhiều đường trung tâm Sài Gòn bắt đầu [cấm xe](/blog/dem-31-12-ve-bang-gi/), năm nay tới 27/12 chưa công bố. Riêng tiệc ở Social Club Rooftop 21:00 mới mở, nên bạn ăn tối quanh đó trước là vừa.
 
 ### Không đặt được rooftop thì đón giao thừa ở đâu tại Sài Gòn?
 

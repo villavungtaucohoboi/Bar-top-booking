@@ -30,13 +30,13 @@ Chắc chân nhất là ở lại Cloud Sky Bar, chương trình đêm 31/12 ở
 | [Cosmos Club](/bar/cosmos-club/) | 21:00–04:00 |
 | [Weeknd Hanoi](/bar/weeknd-hanoi/) | Thứ Năm 21:30–01:30; thứ Sáu đến Chủ nhật 21:30–02:30 |
 
-Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong lịch mở. APLUS và Weeknd đều chưa thấy đăng chương trình riêng cho đêm đó, nên giờ trên là giờ thường. Hỏi lại giờ và địa chỉ trước khi đi.
+Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong lịch mở. APLUS đã đưa "Countdown 2027" vào [lịch tháng 12](https://aplushanoi.com/news/coming-up-december-events/) nhưng chưa ghi giờ và giá, còn Weeknd chưa thấy đăng chương trình riêng, nên giờ trên là giờ thường. Hỏi lại giờ và địa chỉ trước khi đi.
 
 ![Sàn nhảy đông khách dưới đèn tím và xanh tại Cosmos Club, Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp)
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới tối 26/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ, dự kiến từ 20 giờ, đường cấm thì tới 27/12 chưa công bố. Quán nằm trong vùng đó, hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
 
 ## Sài Gòn
 
@@ -45,7 +45,7 @@ Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm
 | [Canalis Club](/bar/canalis-club/) | Khoảng 20:30–03:30 |
 | [Drinking & Healing](/bar/drinking-va-healing/) | 17:00–02:00 |
 | [Social Club Rooftop](/bar/social-club-rooftop-bar/) | Tiệc countdown từ 21:00 đến "late"; ngày thường thứ Năm đóng 00:00 |
-| [CINÉ Saigon](/bar/cine-saigon/) | Tiệc đêm 31/12: 22:00–04:00, vé 550.000đ |
+| [CINÉ Saigon](/bar/cine-saigon/) | Tiệc đêm 31/12: 22:00–04:00, vé 850.000đ (hạng 550.000đ đã hết) |
 | [D-Rave Club SGN](/bar/d-rave-club-sgn/) | 22:00–04:00 |
 
 Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi. Social Club ghi tiệc kéo đến khuya, chưa nói kết thúc lúc mấy giờ.

@@ -3,7 +3,7 @@ title: "Countdown Huế 2027: đại nhạc hội, Sky Bar và bar đêm 31/12"
 description: "Countdown Huế 2027: tiệc Sky Bar La Vela 1.098.000đ, đại nhạc hội Quảng trường Văn hóa Thể thao và 4 bar trung tâm Huế (cần hỏi giờ đêm 31/12)."
 keyword: "countdown Huế 2027"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp
 coverAlt: "Zenith Bar Huế: hai dãy sofa mây đệm be cạnh tường cây xanh, cửa kính nhìn ra sông Hương"
 tags: [Countdown, Giao thừa, Huế]
@@ -23,7 +23,7 @@ Khi đặt, hỏi khách sạn giá đã gồm thuế và phí dịch vụ chưa
 
 ## Đại nhạc hội ở Quảng trường Văn hóa Thể thao
 
-"Huế Countdown 2027 – Bùng nổ đại nhạc hội, rực rỡ chào năm mới!" chạy từ 20:30 đến 00:30 rạng sáng 1/1, do UBND thành phố Huế phối hợp Công ty TNHH Bia Carlsberg Việt Nam tổ chức. Lên sân khấu có MONO, Kay Trần, Orange, Only C và Lou Hoàng. Chưa rõ vào xem có cần vé không, nên trước khi đi bạn xem lại thông báo của ban tổ chức.
+"Huế Countdown 2027 – Bùng nổ đại nhạc hội, rực rỡ chào năm mới!" chạy từ 20:30 đến 00:30 rạng sáng 1/1, do UBND thành phố Huế phối hợp Công ty TNHH Bia Carlsberg Việt Nam tổ chức. Lên sân khấu có MONO, Kay Trần, Orange, Only C và Lou Hoàng. Chưa rõ vào xem có cần vé không. Hai nguồn mình đọc cũng không nhắc pháo hoa hay cấm đường, nên trước khi đi bạn xem lại thông báo của ban tổ chức.
 
 Hai chương trình đều mang tên "Countdown 2027" nhưng khác chủ, khác chỗ, và giờ chồng lên nhau gần hết đêm. Mình nghĩ nên chọn một trong hai. Vé La Vela chỉ dùng cho tiệc trong khách sạn.
 
@@ -70,7 +70,7 @@ Cần hỏi giờ quán ở Huế đêm 31/12?
 Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi quán giúp bạn.
 :::
 
-Nguồn, mở lại ngày 25/12: [cổng thông tin xã Phú Hồ](https://phuho.hue.gov.vn/Du-khach/Thong-tin-du-khach/Su-kien/Chi-tiet-su-kien/mlid/9bf0d9f4-bfee-f111-9a81-1866dae8d0c9) và [trang chương trình của La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%f0%9d%97%a6%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%9e%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a1%f0%9d%97%9c%f0%9d%97%9a%f0%9d%97%9b%f0%9d%97%a7-%f0%9d%97%96-2/). Giờ mở các quán là giờ ngày thường.
+Nguồn, mở lại ngày 27/12: [VOV](https://vov.vn/van-hoa/mono-only-c-va-lou-hoang-cung-kay-tran-gop-mat-o-hue-countdown-2027-post1359277.vov), [cổng thông tin xã Phú Hồ](https://phuho.hue.gov.vn/Du-khach/Thong-tin-du-khach/Su-kien/Chi-tiet-su-kien/mlid/9bf0d9f4-bfee-f111-9a81-1866dae8d0c9) và [trang chương trình của La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%f0%9d%97%a6%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%9e%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a1%f0%9d%97%9c%f0%9d%97%9a%f0%9d%97%9b%f0%9d%97%a7-%f0%9d%97%96-2/). Giờ mở các quán là giờ ngày thường.
 
 ## Câu hỏi thường gặp
 

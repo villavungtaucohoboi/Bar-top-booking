@@ -3,7 +3,7 @@ title: "Đặt bàn nhóm đông đêm 31/12: cách chốt, mẫu tin nhắn"
 description: "Đặt bàn nhóm đông đêm 31/12 cho 6 đến 20 người: việc cần chốt theo cỡ nhóm, câu hỏi nên hỏi quán, cách chia tiền rõ ràng và mẫu tin nhắn đặt bàn chép dùng được."
 keyword: "đặt bàn nhóm đông đêm 31/12"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Cosmos Club Hà Nội: sàn nhảy dưới đèn tím, trần ô gương và biểu tượng quỹ đạo phát sáng"
 tags: [Nhóm đông, Countdown, Đặt bàn]
@@ -39,7 +39,7 @@ Bốn quán dưới đây đã có giá đêm 31/12, mỗi nơi tính một ki�
 
 *Bàn dọc sân thượng Social Club Rooftop, nhóm đông nên hỏi rõ ghép được mấy bàn.*
 
-Nguồn, xem ngày 25/12/2026: [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá Horizon xem trên trang du lịch [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), nên hỏi lại khách sạn rồi mới trả tiền.
+Nguồn, xem ngày 27/12/2026: [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá Horizon xem trên trang du lịch [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), nên hỏi lại khách sạn rồi mới trả tiền.
 
 Quán nào chưa có giá đêm 31/12, bạn gọi hỏi, đừng lấy mức chi ngày thường làm giá đêm lễ.
 

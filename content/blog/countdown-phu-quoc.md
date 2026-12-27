@@ -3,7 +3,7 @@ title: "Countdown 2027 Phú Quốc: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Phú Quốc đêm 31/12/2026: Mega Countdown ở Thị trấn Hoàng Hôn, giá vé, pháo hoa 0 giờ, tiệc ở INK 360, OCSEN, Sailing Club, AURA và cách đặt bàn."
 keyword: "countdown 2027 phú quốc"
 date: 2026-12-11
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "INK 360 Rooftop Bar Phú Quốc: sân thượng sàn sọc, dãy bàn ghế hướng ra hoàng hôn trên biển"
 tags: [Countdown, Giao thừa, Phú Quốc]
@@ -32,7 +32,7 @@ Mức chi của các quán ở phần chọn quán là con số TopChill ước 
 | New Year Dinner | 2.530.000 đồng |
 | Combo New Year Dinner & Countdown | 3.400.000 đồng |
 
-Giá lấy từ [trang Phu Quoc Mega Countdown 2027 của Sun World](https://sunworld.vn/phuquoc-mega-countdown-2027), xem ngày 25/12 và có thể đổi; thời lượng pháo hoa lấy từ [Báo Đầu tư](https://baodautu.vn/dai-tiec-countdown-lon-nhat-tu-truoc-den-nay-tai-phu-quoc-co-gi-dac-biet-d760845.html). Vé do Sun World bán, không phải gói của TopChill.
+Giá lấy từ [trang Phu Quoc Mega Countdown 2027 của Sun World](https://sunworld.vn/phuquoc-mega-countdown-2027), xem ngày 27/12 và có thể đổi. Theo [Dân trí](https://dantri.com.vn/du-lich/phu-quoc-se-ban-phao-hoa-tam-cao-gan-bang-thap-eiffel-don-nam-moi-2027-20261226193752066.htm) ngày 26/12, trước pháo hoa có 300 drone xếp hình đếm ngược, và pháo cỡ lớn nhất có thể lên cao khoảng 300 m. Thời lượng pháo hoa lấy từ [Báo Đầu tư](https://baodautu.vn/dai-tiec-countdown-lon-nhat-tu-truoc-den-nay-tai-phu-quoc-co-gi-dac-biet-d760845.html). Vé do Sun World bán, không phải gói của TopChill.
 
 ## Tiệc đếm ngược ở bar và beach club
 
@@ -45,9 +45,9 @@ Giá lấy từ [trang Phu Quoc Mega Countdown 2027 của Sun World](https://sun
 | AURA Beach Club, Mövenpick, bãi Ông Lang | 23:00 đến 01:00 | Người lớn 1.100.000 đồng nett; trẻ 6 đến dưới 12 tuổi 650.000 đồng nett |
 | Amber Sands Beach Club, Crowne Plaza Phu Quoc Starbay, Bãi Dài | 22:00 đến 01:00 | Người lớn 1.499.000++ đồng |
 
-Giá "++" thường là chưa gồm phí phục vụ và thuế, nên hỏi tổng tiền cuối. Với Sailing Club, bạn hỏi quán giá đã gồm thuế phí chưa. Riêng Amber Sands, giá lấy từ [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/), một blog du lịch chứ không phải trang khách sạn, vì vậy hỏi khách sạn trước khi thanh toán.
+Giá "++" thường là chưa gồm phí phục vụ và thuế, nên hỏi tổng tiền cuối. Với Sailing Club, bạn hỏi quán giá đã gồm thuế phí chưa. Giá Amber Sands lấy từ [tập giới thiệu mùa lễ của Crowne Plaza](https://phuquoc.crowneplaza.com/wp-content/uploads/2026/10/Festive-Brochure-2026-1.pdf), chưa gồm 5% phí phục vụ và VAT; vé có đồ uống không giới hạn, món nhẹ và múa lửa.
 
-Nguồn, xem ngày 25/12: [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [InterContinental Phu Quoc](https://phuquoc.intercontinental.com/festive-2026-2027/) cho INK 360; [Sailing Club Phu Quoc](https://sailingclubphuquoc.com/offers/); OCSEN và Sunset Beach Bar lấy từ trang bán vé OCSEN và Phu Quoc Pulse ở dưới.
+Nguồn, xem ngày 27/12: [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [InterContinental Phu Quoc](https://phuquoc.intercontinental.com/festive-2026-2027/) cho INK 360; [Sailing Club Phu Quoc](https://sailingclubphuquoc.com/offers/); OCSEN và Sunset Beach Bar lấy từ trang bán vé OCSEN và Phu Quoc Pulse ở dưới.
 
 Ba tiệc bên biển, mỗi nơi một kiểu:
 
