@@ -31,7 +31,7 @@ Dời cả khung sớm hơn cũng được, miễn giữ nguyên tổng 180 phú
 | 20:40–21:30 | Ăn thêm, trò chuyện tự do | Người giữ chi hỏi tổng tạm tính, kiểm giờ chốt món |
 | 21:30–22:00 | Kiểm bill, lấy đồ, gọi xe và ra về | Người giữ chi đối soát; người đón kiểm người cần hỗ trợ |
 
-Gửi lịch này vào nhóm trước buổi gặp, kèm gợi ý [mặc gì đi tất niên ở bar](/blog/mac-gi-di-tat-nien-o-bar/) để không ai bị chặn ở cửa. Ai đến muộn cứ vào thẳng phần đang diễn ra, không bắt cả bàn chờ hay phát biểu lại.
+Bạn nên gửi lịch này vào nhóm trước buổi gặp, kèm gợi ý [mặc gì đi tất niên ở bar](/blog/mac-gi-di-tat-nien-o-bar/) để không ai bị chặn ở cửa. Ai đến muộn cứ vào thẳng phần đang diễn ra, không bắt cả bàn chờ hay phát biểu lại.
 
 ## Gọi hỏi quán trước khi gửi lời mời
 
