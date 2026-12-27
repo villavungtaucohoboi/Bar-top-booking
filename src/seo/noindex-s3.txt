@@ -237,5 +237,5 @@ bar/ocean-bar-va-lounge/  # Ocean Bar & Lounge, Sài Gòn — đã đổi tên
 bar/rumor-lounge/  # Rumor Lounge, Đà Nẵng — tạm ngừng nhận bàn
 bar/xor-lounge/  # XOR Lounge, Sài Gòn — đã đóng
 
-# 27/12/2026: chưa xác minh được quán. Xác nhận quán còn mở: xoá dòng ở đây và ở link-trang-an.json.
-bar/top-beach-club/  # TOP BEACH Club, Đà Nẵng — không có trên Google Maps; 51 Võ Nguyên Giáp hiện có Kalà Kalà, Columbo và DanaBeach Color
+# 27/12/2026: chưa xác minh được quán. Xác nhận quán còn mở: xoá status trong data.json, dòng ở đây và ở link-trang-an.json.
+bar/top-beach-club/  # TOP BEACH Club, Đà Nẵng — tạm ngừng nhận bàn; không có trên Google Maps; 51 Võ Nguyên Giáp hiện có Kalà Kalà, Columbo và DanaBeach Color

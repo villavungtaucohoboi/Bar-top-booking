@@ -35578,7 +35578,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "TOP BEACH Club được ghi ở phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng, nhưng TopChill chưa xác nhận được quán còn mở. Gọi 0838 000 222 hỏi trước khi rủ nhóm.",
+      "desc": "TOP BEACH Club được ghi ở phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng, nhưng TopChill chưa xác nhận được quán còn mở.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -35591,6 +35591,7 @@
       "menu": [],
       "images": [],
       "hidden": false,
+      "status": "paused",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/top-beach-club-51-vo-nguyen-giap"
