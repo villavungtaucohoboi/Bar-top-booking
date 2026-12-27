@@ -3,7 +3,7 @@ title: "Chi phí tất niên ở bar: tính cho 10, 20 và 30 người"
 description: "Chi phí tất niên ở bar cho 10, 20, 30 người: bảng tính theo mức chi ngày thường, cách tách tiền ăn uống, phí phục vụ, VAT và tiền xe về."
 keyword: "chi phí tất niên ở bar"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Sân thượng có sofa trắng và bàn ngoài trời tại Banana Mama, Sài Gòn"
 tags: [Tất niên, Chi phí, Đặt bàn]
@@ -28,7 +28,7 @@ Mấy khoảng này chỉ để lọc ngân sách, không bảo đảm được 
 
 ## Bảng tính mẫu cho 10, 20 và 30 người
 
-Chọn lần lượt 400.000đ, 600.000đ và 700.000đ/người, đều nằm trong khoảng của từng quán ở trên. Ba mức này chỉ là giả định để tính, không phải ba gói quán đang bán. Đơn vị trong phép nhân là đồng.
+Nhóm có thể chọn lần lượt 400.000đ, 600.000đ và 700.000đ/người, đều nằm trong khoảng của từng quán ở trên. Ba mức này chỉ là giả định để tính, không phải ba gói quán đang bán. Đơn vị trong phép nhân là đồng.
 
 | Quán và mức chọn/người | 10 người | 20 người | 30 người |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Muốn chắc tay, nhóm có thể tự để dành thêm 20% tiền ăn uống 
 
 ## Chốt tiền trước, kiểm bill ngay trong buổi
 
-Ghi lại số khách xác nhận, phần công ty trả và phần tự gọi thêm. Ai đến muộn hay về sớm, chốt cách chia từ trước. Người giữ ngân sách nên xem tổng tạm tính giữa buổi, đừng đợi cuối tối mới biết đã vượt trần.
+Bạn nên ghi lại số khách xác nhận, phần công ty trả và phần tự gọi thêm. Cả nhóm cần chốt cách chia từ trước cho người đến muộn hay về sớm. Người giữ ngân sách nên xem tổng tạm tính giữa buổi, đừng đợi cuối tối mới biết đã vượt trần.
 
 ![Toàn cảnh bàn ghế và sofa trắng trên sân thượng Banana Mama, Sài Gòn](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp)
 *Sân thượng Banana Mama, Sài Gòn.*

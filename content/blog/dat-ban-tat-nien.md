@@ -3,7 +3,7 @@ title: "Đặt bàn tất niên ở bar, lounge, club Hà Nội và Sài Gòn"
 description: "Đặt bàn tất niên ở bar, lounge, club Hà Nội và Sài Gòn: chọn quán theo quy mô nhóm, mức chi tham khảo, thời điểm đặt bàn. Đặt qua TopChill không cần cọc."
 keyword: "đặt bàn tất niên"
 date: 2026-12-18
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Sofa trắng ban ngày và sân thượng lúc hoàng hôn tại Banana Mama, Sài Gòn"
 tags: [Tất niên, Hà Nội, Sài Gòn]
@@ -16,7 +16,7 @@ Tất niên năm nay rơi vào khoảng từ cuối tháng 12 đến trước T�
 
 ## Nhóm của bạn hợp kiểu quán nào?
 
-Trả lời ba câu trước: bao nhiêu người, có ăn tối ở quán không, [có ai không uống cồn](/blog/tat-nien-co-nguoi-khong-uong-ruou/) không.
+Bạn cần trả lời ba câu trước: bao nhiêu người, có ăn tối ở quán không, [có ai không uống cồn](/blog/tat-nien-co-nguoi-khong-uong-ruou/) không.
 
 Sáu đến mười người chỉ muốn ngồi nói chuyện: lounge hoặc cocktail bar là hợp nhất, nhạc vừa phải, ngồi lâu được, bàn đủ cho cả nhóm. Xem thêm [lounge Hà Nội](/lounge-ha-noi/) và [lounge Sài Gòn](/lounge-sai-gon/).
 
@@ -62,7 +62,7 @@ Maxx Bar & Lounge, còn gọi là New Fame Bar, ở Hoàn Kiếm, gần hồ và
 
 ### Gallery Bespoke: cocktail pha riêng sau phòng tranh
 
-Gallery Bespoke nằm phía sau một phòng trưng bày nghệ thuật nhỏ ở Hoàn Kiếm, quán anh em với Jigger. Sàn gỗ, tường gạch thô, sofa da êm nên không khí ấm. Nổi nhất là cocktail pha theo yêu cầu và Bespoke Bottles, ngoài ra còn cocktail signature, cổ điển, vang, bia thủ công và đồ uống không cồn. Hợp nhóm nhỏ muốn ngồi nói chuyện, mỗi người một khẩu vị. Giờ mở cửa: gọi 0838 000 222 xác nhận giờ. Quán cùng loại xem ở [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
+Gallery Bespoke nằm phía sau một phòng trưng bày nghệ thuật nhỏ ở Hoàn Kiếm, quán anh em với Jigger. Sàn gỗ, tường gạch thô, sofa da êm nên không khí ấm. Nổi nhất là cocktail pha theo yêu cầu và Bespoke Bottles, ngoài ra còn cocktail signature, cổ điển, vang, bia thủ công và đồ uống không cồn. Gallery Bespoke hợp với nhóm nhỏ muốn ngồi nói chuyện, mỗi người một khẩu vị. Giờ mở cửa: gọi 0838 000 222 xác nhận giờ. Quán cùng loại xem ở [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
 ![Gallery Bespoke Cocktail Bar Hoàn Kiếm: khách ngồi ghế da cạnh bàn tròn, tường gạch treo nhiều tranh](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
@@ -76,7 +76,7 @@ Standing Bar ở Ba Đình có ban công nhìn ra hồ Trúc Bạch và gần 20
 
 ### Banana Mama: rooftop ở Phạm Ngũ Lão
 
-Banana Mama ở tầng 10 tòa WMC Tower, khu Phạm Ngũ Lão, Quận 1, được nhiều hướng dẫn du lịch gợi ý là chỗ ngắm hoàng hôn. Chỗ rộng, có bàn sát lan can, bàn dài cho nhóm đông và sofa cho buổi tối nhẹ nhàng. Cuối tuần chơi nhạc house, funk, disco. Thực đơn có burger, món kiểu Pháp và cocktail Banana Mama, nên hợp tất niên vừa ăn vừa uống. Quán cùng loại xem ở [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
+Banana Mama ở tầng 10 tòa WMC Tower, khu Phạm Ngũ Lão, Quận 1, được nhiều hướng dẫn du lịch gợi ý là chỗ ngắm hoàng hôn. Chỗ rộng, có bàn sát lan can, bàn dài cho nhóm đông và sofa cho buổi tối nhẹ nhàng. Banana Mama chơi nhạc house, funk, disco vào cuối tuần. Thực đơn có burger, món kiểu Pháp và cocktail Banana Mama, nên hợp tất niên vừa ăn vừa uống. Quán cùng loại xem ở [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 
 ![Sofa trắng ban ngày và sân thượng lúc hoàng hôn tại Banana Mama, Sài Gòn](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
@@ -112,7 +112,7 @@ Mùa tất niên nhiều công ty cùng chọn một khung thời gian, nên bà
 
 ## Chuẩn bị trước khi gọi
 
-[Chốt số người trước](/blog/doi-so-nguoi-dat-ban-bar/) vì nó quyết định loại bàn. Chưa chắc chắn thì cứ nói khoảng dao động, ví dụ 12–15 người, tổng đài sẽ tư vấn. Rồi lấy mức chi ở bảng làm mốc ngân sách mỗi người, và hỏi lại mức chi tối thiểu theo loại bàn.
+Bạn cần [chốt số người trước](/blog/doi-so-nguoi-dat-ban-bar/) vì số người quyết định loại bàn. Chưa chắc chắn thì cứ nói khoảng dao động, ví dụ 12–15 người, tổng đài sẽ tư vấn. Rồi lấy mức chi ở bảng làm mốc ngân sách mỗi người, và hỏi lại mức chi tối thiểu theo loại bàn.
 
 Tiệc công ty có phát biểu hay trao thưởng thì hỏi quán có màn hình, micro không; có sẵn hay không là tuỳ từng quán. Cần hoá đơn cho công ty cũng hỏi trước khi đến. Thông tin phải gửi quán có ở bài [lấy hoá đơn VAT cho công ty](/blog/hoa-don-vat-di-bar-cong-ty/).
 

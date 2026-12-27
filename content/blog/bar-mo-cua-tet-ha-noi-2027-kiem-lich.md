@@ -3,7 +3,7 @@ title: "Bar mở cửa Tết Hà Nội 2027: cách kiểm lịch trước khi đ
 description: "Bar mở cửa Tết Nguyên đán Hà Nội 2027: bảng ngày Tết, ba quán khách sạn để gọi hỏi, câu cần hỏi quán nhỏ phố cổ và mẫu nhắn đặt bàn."
 keyword: "bar mở cửa tết nguyên đán hà nội"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "TopChill: biển chữ Lighthouse Sky Bar trên sân thượng phố cổ, Hà Nội"
 tags: [Hà Nội, Tết 2027, Đặt bàn]
@@ -48,7 +48,7 @@ Cả ba quán dưới đây đều nằm trong khách sạn, nên lịch Tết c
 
 ![Sân thượng nhiều tầng, sofa xanh và cây cảnh lúc hoàng hôn ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-Gọi quán khách sạn, hỏi bốn việc: ngày bạn chọn quán có mở không và đến mấy giờ; có thực đơn riêng dịp Tết thay cho menu thường không; có yêu cầu đặt trước hoặc chi tiêu tối thiểu cho ngày đó không; và nếu quán thuộc nhà hàng khách sạn thì nhận món cuối lúc mấy giờ.
+Khi gọi quán khách sạn, bạn nên hỏi bốn việc: ngày bạn chọn quán có mở không và đến mấy giờ; có thực đơn riêng dịp Tết thay cho menu thường không; có yêu cầu đặt trước hoặc chi tiêu tối thiểu cho ngày đó không; và nếu quán thuộc nhà hàng khách sạn thì nhận món cuối lúc mấy giờ.
 
 ## Quán nhỏ phố cổ thì hỏi khác
 
@@ -75,7 +75,7 @@ Mức chi tham khảo, như Top of Hanoi tầm 450.000đ – 1.050.000đ mỗi n
 > Cần xác nhận: quán có mở ngày này không, đến mấy giờ, có phụ thu hoặc menu riêng không.
 > Hỏi thêm: giờ nhận món cuối, giờ giữ bàn, có nhạc sống hoặc DJ không.
 
-Gửi mẫu này cho tổng đài TopChill hoặc kênh chính thức của quán, và đợi tin nhắn xác nhận rồi mới báo cả nhóm. Nên có sẵn một ngày dự phòng, vì ngày bạn chọn quán có thể nghỉ. Dịp Tết nhiều người đi xa, nên chốt xe công nghệ hoặc taxi cho cả nhóm từ trước, và không lái xe sau khi uống.
+Bạn nên gửi mẫu này cho tổng đài TopChill hoặc kênh chính thức của quán và đợi tin nhắn xác nhận rồi mới báo cả nhóm. Cả nhóm nên có sẵn một ngày dự phòng, vì ngày đã chọn quán có thể nghỉ. Dịp Tết nhiều người đi xa, nên chốt xe công nghệ hoặc taxi cho cả nhóm từ trước, và không lái xe sau khi uống.
 
 :::cta
 Hỏi lịch Tết và giữ bàn tại Hà Nội

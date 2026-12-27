@@ -72,7 +72,7 @@ Giữ phòng karaoke cho tất niên
 Gọi 0838 000 222, tổng đài TopChill giữ phòng đúng số người, báo giá theo khung giờ, không cần cọc.
 :::
 
-Uống có trách nhiệm. Đã uống thì không lái xe, đặt xe hoặc nhờ người không uống đưa cả nhóm về.
+Bạn nhớ uống có trách nhiệm; người đã uống không được lái xe. Cả nhóm nên đặt xe hoặc nhờ người không uống đưa về.
 
 ## Câu hỏi thường gặp
 

@@ -3,7 +3,7 @@ title: "Tất niên nhóm nhỏ 4–10 người: chọn bàn, quán và ngày đ
 description: "Tất niên nhóm nhỏ 4–10 người: đặt bàn thường hay khu riêng, quán nào biết trước cỡ bàn, câu hỏi gọi quán và buổi tối diễn ra thế nào để ai cũng vui."
 keyword: "tất niên nhóm nhỏ"
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Dãy sofa da bên tường treo tranh, đối diện quầy bar ở Gallery Bespoke, Hà Nội"
 tags: [Tất niên, Nhóm nhỏ, Đặt bàn]
@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tất niên nhóm nhỏ 4–6 người thường chỉ cần đặt một bàn sofa bình thường là đủ. Từ khoảng 8 người thì hỏi quán chuyện ghép bàn hoặc lấy khu riêng, nhớ nói rõ số người ngay từ đầu. Cỡ bàn của Astrix Saigon có ở dưới; quán khác thì gọi 0838 000 222, bên mình hỏi giúp.
 
-Tất niên nhóm nhỏ khác tất niên công ty ở chỗ không cần sân khấu hay micro, chỉ cần cả nhóm ngồi gần nhau và nghe được nhau nói. Nên cứ lo bàn đủ chỗ và nhạc đừng to quá đã, chứ quán nổi nhất chưa chắc đã hợp. Đông hơn 10 người thì xem [đặt bàn tất niên](/blog/dat-ban-tat-nien/). Nội dung dành cho người từ 18 tuổi trở lên.
+Tất niên nhóm nhỏ khác tất niên công ty ở chỗ không cần sân khấu hay micro, chỉ cần cả nhóm ngồi gần nhau và nghe được nhau nói. Bạn nên lo bàn đủ chỗ và nhạc đừng to quá trước, vì quán nổi nhất chưa chắc đã hợp. Đông hơn 10 người thì xem [đặt bàn tất niên](/blog/dat-ban-tat-nien/). Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Mấy người thì đặt kiểu bàn nào?
 
@@ -50,14 +50,14 @@ Quán nằm sau một phòng trưng bày nhỏ ở Hoàn Kiếm, có cocktail ph
 ![Khách đứng trên ban công cây xanh ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 *Mặt trước và ban công Standing Bar, Ba Đình.*
 
-Ban công nhìn hồ Trúc Bạch, gần 20 vòi bia thủ công, đồ ăn chủ yếu là xiên nướng và tapas. Hợp nhóm bạn muốn ngồi lâu, gọi món chia nhau. Có người không uống bia thì hỏi trước về đồ không cồn.
+Standing Bar có ban công nhìn hồ Trúc Bạch, gần 20 vòi bia thủ công, đồ ăn chủ yếu là xiên nướng và tapas, nên hợp với nhóm bạn muốn ngồi lâu, gọi món chia nhau. Có người không uống bia thì hỏi trước về đồ không cồn.
 
 ### Lighthouse Sky Bar: sân thượng, đi sớm
 
 ![Sân thượng nhiều tầng có ghế xanh và cây ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 *Sân thượng Lighthouse Sky Bar lúc hoàng hôn.*
 
-Sân thượng hai tầng nhìn ra hồ Hoàn Kiếm. Muốn ngồi sát lan can lúc hoàng hôn thì đặt trước, đi 8–10 người càng phải gọi sớm.
+Lighthouse Sky Bar có sân thượng hai tầng nhìn ra hồ Hoàn Kiếm. Người muốn ngồi sát lan can lúc hoàng hôn nên đặt trước, nhóm 8–10 người càng phải gọi sớm.
 
 ### Banana Mama: bàn dài cho nhóm đông hơn
 

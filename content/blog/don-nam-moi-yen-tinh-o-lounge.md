@@ -36,7 +36,7 @@ Giờ trong bảng là giờ ngày thường, mức chi là con số TopChill ư
 
 ### Workshop14, Tây Hồ
 
-Cánh cổng gỗ gần Hồ Tây dẫn vào [Workshop14](/bar/workshop14/), quán cocktail nhỏ từng là xưởng kiến trúc, không gian tối giản, nghiêng về yên tĩnh. Hợp đi hai, ba người. Tối cuối tuần nên giữ chỗ trước.
+Cánh cổng gỗ gần Hồ Tây dẫn vào [Workshop14](/bar/workshop14/), quán cocktail nhỏ từng là xưởng kiến trúc, không gian tối giản, nghiêng về yên tĩnh. Quán hợp với nhóm hai, ba người; nếu đi tối cuối tuần, bạn nên giữ chỗ trước.
 
 ![Workshop14 Hà Nội: bàn ghế gỗ dài, vách gỗ ánh đèn vàng, một bên mở ra khoảng sân có cây](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 

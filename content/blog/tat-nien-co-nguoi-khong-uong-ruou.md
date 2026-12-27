@@ -3,7 +3,7 @@ title: "Tất niên không uống rượu: chọn quán, gọi món, chia tiền
 description: "Tất niên có người lái xe, mang thai hay kiêng cồn? Cách chọn quán có đồ không cồn, gọi món, nâng ly và chia tiền để không ai bị ép uống hay trả dư."
 keyword: "tất niên không uống rượu"
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Ghế mây bên cửa kính nhìn sông Hàn về đêm ở Brilliant Top Bar, Đà Nẵng"
 tags: [Tất niên, Không cồn, Đi nhóm]
@@ -21,11 +21,11 @@ author: "Ban biên tập TopChill"
 - **Người đang mang thai:** theo CDC Hoa Kỳ, chưa có mức rượu nào được biết là an toàn khi mang thai, không có thời điểm nào của thai kỳ là an toàn, và mọi loại rượu đều có thể gây hại. Có gì băn khoăn về sức khoẻ thì hỏi bác sĩ của bạn. Nguồn: [CDC](https://www.cdc.gov/alcohol-pregnancy/about/index.html), trang "About Alcohol Use During Pregnancy", cập nhật tháng 4/2026, xem ngày 24/12/2026.
 - **Người kiêng cồn vì lý do riêng:** lý do là chuyện của họ, người đặt bàn không cần hỏi.
 
-Với cả ba thì đừng mời đi mời lại, đừng gặng hỏi, cũng đừng bắt họ trả tiền ly của người khác.
+Với cả ba nhóm người này, bạn đừng mời đi mời lại, đừng gặng hỏi, cũng đừng bắt họ trả tiền ly của người khác.
 
 ## Chọn quán nào cho nhóm có người không uống?
 
-Ba điều đáng hỏi: quán có thực đơn không cồn thật sự chứ không chỉ nước suối, có đồ ăn để người không uống còn gì mà gắp, và có cho gọi theo ly không hay phải lấy cả chai, cả tháp. Chuyện chai hay ly xem thêm ở [gọi chai hay gọi ly](/blog/goi-chai-hay-goi-ly/).
+Bạn nên hỏi ba điều: quán có thực đơn không cồn thật sự chứ không chỉ nước suối, có đồ ăn để người không uống còn gì mà gắp, và có cho gọi theo ly không hay phải lấy cả chai, cả tháp. Chuyện chai hay ly xem thêm ở [gọi chai hay gọi ly](/blog/goi-chai-hay-goi-ly/).
 
 Bốn quán dưới đây đều có mocktail hoặc đồ không cồn. Giá dưới đây là TopChill ước tính cho một người, ngày thường, không phải bảng giá của quán. Đi dịp tất niên thì gọi 0838 000 222, bên mình hỏi lại giá và giờ mở cửa giúp.
 
@@ -61,7 +61,7 @@ Chưa biết gọi mocktail gì thì đọc [mocktail là gì](/blog/mocktail-do
 
 ## Gọi món và nâng ly sao cho không ai bị ép
 
-Người đặt bàn nên nhắn trước một câu: "Tối nay có người lái xe và người không uống, ai uống thì tự gọi ly mình." Đồ ăn gọi chung, đồ uống ai nấy gọi. Nâng ly là nâng ly, ai cầm gì thì nâng cái đó. Và bỏ hẳn câu "chỉ một ly thôi" đi, nhất là với người lái xe.
+Người đặt bàn nên nhắn trước một câu: "Tối nay có người lái xe và người không uống, ai uống thì tự gọi ly mình." Đồ ăn gọi chung, đồ uống ai nấy gọi. Nâng ly là nâng ly, ai cầm gì thì nâng cái đó. Mọi người nên bỏ hẳn câu "chỉ một ly thôi", nhất là khi nói với người lái xe.
 
 ## Chia tiền thế nào cho công bằng?
 

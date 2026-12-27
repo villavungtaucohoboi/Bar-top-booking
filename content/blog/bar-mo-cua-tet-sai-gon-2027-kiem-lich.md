@@ -3,7 +3,7 @@ title: "Bar mở cửa Tết Sài Gòn 2027: chọn đêm theo lịch nhạc"
 description: "Bar mở cửa Tết Sài Gòn 2027: chọn theo kiểu đêm (nhạc sống, rooftop, lounge khách sạn), câu cần hỏi quán và mẫu nhắn đặt bàn đúng ngày."
 keyword: "bar mở cửa tết sài gòn"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-27
 cover: /img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: quầy bar với kệ rượu ánh xanh và quả cầu disco trong Snuffbox Speakeasy, Quận 1, Sài Gòn"
 tags: [Sài Gòn, Tết 2027, Đặt bàn]
@@ -71,7 +71,7 @@ Về tiền, mức chi tham khảo, như 2 Lam Son tầm 400.000đ – 1.000.000
 > Nếu quán có nhạc sống hoặc DJ: có biểu diễn ngày này không, bắt đầu lúc mấy giờ.
 > Hỏi thêm: phụ thu hoặc menu riêng, giờ giữ bàn, chính sách đổi hoặc hủy.
 
-Gửi cho tổng đài TopChill, rồi chờ tin nhắn xác nhận trước khi báo cả nhóm. Lượt về, đặt xe công nghệ hoặc taxi sớm. Uống có trách nhiệm và không lái xe sau khi uống rượu bia.
+Bạn nên gửi yêu cầu cho tổng đài TopChill rồi chờ tin nhắn xác nhận trước khi báo cả nhóm. Cả nhóm cần đặt xe công nghệ hoặc taxi sớm cho lượt về và uống có trách nhiệm; người đã uống rượu bia không được lái xe.
 
 :::cta
 Hỏi lịch Tết và giữ bàn tại Sài Gòn
