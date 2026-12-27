@@ -1318,11 +1318,6 @@
 /img/bars/sg/300-loco-complex/loco-complex-cocktail-bar-sai-gon-khong-gian-04-topchill.webp
 /img/bars/sg/300-loco-complex/loco-complex-cocktail-bar-sai-gon-khong-gian-06-topchill.webp
 /img/bars/sg/300-loco-complex/loco-complex-cocktail-bar-sai-gon-khong-gian-08-topchill.webp
-/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-01-topchill.webp
-/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-02-topchill.webp
-/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-04-topchill.webp
-/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-06-topchill.webp
-/img/bars/ql/301-love-drunkery-cocktail-va-more/love-drunkery-cocktail-va-more-cocktail-bar-ha-long-khong-gian-08-topchill.webp
 /img/bars/vt/302-lox/lox-club-vung-tau-khong-gian-01-topchill.webp
 /img/bars/vt/302-lox-vung-tau/lox-vung-tau-club-vung-tau-khong-gian-02-topchill.webp
 /img/bars/vt/302-lox-vung-tau/lox-vung-tau-club-vung-tau-khong-gian-04-topchill.webp

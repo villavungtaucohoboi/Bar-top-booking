@@ -11,23 +11,23 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Champagne là vang sủi làm ở vùng Champagne của Pháp, theo quy trình riêng; vang sủi là tên chung cho cả nhóm. Một chai 75 cl thường rót được khoảng 6 ly flute. Nếu vé đêm 31/12 ở bar đã kèm một ly, đừng vội gọi thêm champagne, hỏi xem ly kèm là loại gì đã.
+> **Trả lời nhanh:** Champagne là vang sủi làm ở vùng Champagne của Pháp, theo quy trình riêng; vang sủi là tên chung cho cả nhóm. Một chai 75 cl thường rót được khoảng 6 ly flute, loại ly cao và hẹp. Người có vé đêm 31/12 kèm sẵn một ly nên hỏi ly đó là gì trước khi gọi thêm champagne.
 
-Đêm giao thừa, thực đơn quán nào cũng có dòng "sparkling" và nhiều người gọi đại cho nhanh. Chọn **champagne hay vang sủi** không khó, miễn là bạn biết hai chữ này khác nhau chỗ nào. Nội dung dành cho người từ 18 tuổi.
+Bạn đang đặt bàn đếm ngược cho nhóm thì cứ hỏi ly kèm vé trước khi cân nhắc **champagne hay vang sủi**. Chữ “sparkling” trên menu chỉ có nghĩa là vang sủi, nên người gọi cần hỏi đúng tên rượu nếu muốn champagne. Nội dung dành cho người từ 18 tuổi.
 
 ## Champagne và vang sủi khác nhau chỗ nào?
 
-Champagne là tên được bảo hộ, theo Comité Champagne. Chỉ vang sủi làm ở vùng Champagne, đúng quy trình của vùng đó, mới được ghi chữ này trên nhãn. Vang được lên men lần hai ngay trong chai.
+Theo Comité Champagne, tên Champagne được bảo hộ cho vang sủi làm ở vùng Champagne và đúng quy trình của vùng đó. Champagne được lên men lần hai ngay trong chai.
 
-Vang sủi rộng hơn nhiều: mọi loại có bọt, làm ở nơi khác, đều nằm trong nhóm này. Prosecco, Cava hay vang sủi làm trong nước đều là vang sủi chứ không phải champagne. Chắc ăn nhất là đọc nhãn trên thực đơn, ghi "Champagne" mới đúng là champagne.
+Vang sủi là tên chung của cả nhóm rượu vang có bọt, trong đó có champagne. Prosecco, Cava và vang sủi làm trong nước thuộc nhóm này nhưng không mang tên Champagne. Nhãn chai phải ghi Champagne; nếu thực đơn chỉ ghi “sparkling” thì bạn cần hỏi lại tên rượu trước khi gọi.
 
-Vị và giá mỗi dòng mỗi khác, nên mình không so bừa ở đây.
+Mỗi nhãn rượu có vị và giá riêng, nên nhóm cần xem đúng chai quán đang bán trước khi quyết định.
 
 ## Một chai rót được mấy ly?
 
-Chai 75 cl, rót ly flute 12,5 cl thì trung bình ra khoảng 6 ly. Số này của Comité Champagne, và chính họ cũng nói đó chỉ là chỉ báo, ly to ly nhỏ sẽ khác. Họ gợi ý rót chừng hai phần ba ly.
+Một chai 75 cl rót vào ly flute 12,5 cl thì trung bình được khoảng 6 ly, theo Comité Champagne. Tổ chức này lưu ý số ly chỉ để tham khảo vì cỡ ly có thể khác, và gợi ý rót chừng hai phần ba ly.
 
-Gọi ly hay gọi chai đã có bài [vang theo ly hay chai ở bar](/blog/vang-theo-ly-hay-chai-o-bar/) tính kỹ rồi. Mình chỉ thêm một điều: nhóm đông chia chai, nhớ hỏi quán rót ly cỡ nào, đừng chia theo con số trung bình.
+Nhóm còn phân vân giữa hai cách gọi có thể xem [vang theo ly hay chai ở bar](/blog/vang-theo-ly-hay-chai-o-bar/). Trước khi chia chai, cả nhóm hỏi quán dùng ly cỡ nào để khỏi chia theo số ly trung bình rồi đến lượt cuối lại thiếu.
 
 ## Đi mấy người, gọi kiểu nào?
 
@@ -35,14 +35,14 @@ Gọi ly hay gọi chai đã có bài [vang theo ly hay chai ở bar](/blog/vang
 |---|---|---|
 | 2 người, uống ít | Gọi theo ly | Khỏi bỏ dở nửa chai |
 | 4–6 người, cùng uống | Gọi chai | Chia đều, tính tiền dễ |
-| Vé đã kèm một ly | Uống ly kèm vé trước, gọi thêm sau | Biết mình đã có gì |
+| Vé đã kèm một ly | Uống ly kèm vé trước, gọi thêm sau | Biết vé đã gồm đồ uống gì |
 | Không uống rượu | Nước có ga, nước ép | Vẫn có ly trên tay lúc đếm ngược |
 
-Mình nghiêng về gọi theo ly nếu chỉ có hai người. Một chai champagne đêm 31/12 dễ thành món uống vội cho kịp giờ, chứ không còn là thưởng thức.
+Mình chọn gọi theo ly nếu chỉ có hai người và cả hai đều uống ít. Nhóm đông cũng chỉ tính những người cùng uống khi cân nhắc gọi chai; người đang dùng ly kèm vé hoặc đồ không cồn chưa chắc muốn uống thêm. Một chai mở đêm 31/12 không đáng để cả bàn phải uống vội cho kịp giờ.
 
 ## Vé kèm một ly, hỏi quán gì?
 
-Ly kèm vé chưa chắc là champagne. Vé đứng của Cloud Sky Bar kèm một ly bia. Một quán ở Vũng Tàu ghi một ly vang sủi hoặc hai ly bia, một quán ở Hạ Long ghi một đồ uống và một ly sparkling.
+Ly kèm vé có thể là bia hoặc vang sủi, nên tên chương trình đếm ngược chưa đủ để biết sẽ được uống gì. Vé đứng của Cloud Sky Bar kèm một ly bia. Một quán ở Vũng Tàu ghi một ly vang sủi hoặc hai ly bia, còn một quán ở Hạ Long ghi một đồ uống và một ly sparkling.
 
 Trước khi trả tiền, bạn hỏi năm câu: ly đó là loại gì, tên cụ thể; có đổi sang thứ khác được không; uống lúc nào, có phải đúng giờ đếm ngược không; giá vé đã gồm thuế và phí phục vụ chưa; và tiền vé hay cọc này là của quán hay bên bán vé. Giá vé từng quán nằm ở bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), mức chi trong đó là ước tính của TopChill.
 
@@ -51,16 +51,16 @@ Trước khi trả tiền, bạn hỏi năm câu: ly đó là loại gì, tên c
 
 ## Quán nào hỏi được?
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) đêm 31/12 đã hết bàn ngoài trời và VIP, trong nhà còn một ít bàn, và có vé đứng số lượng có hạn. Tình trạng này đổi liên tục nên bạn gọi hỏi trước khi đi.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) đêm 31/12 đã hết bàn ngoài trời và VIP, trong nhà còn một ít bàn cùng vé đứng số lượng có hạn. Tình trạng bàn đổi liên tục, nên bạn cần hỏi lại quán trước khi quyết định.
 
-[Angelina](/bar/angelina-sofitel-legend-metropole/) có gói bữa tối 31/12 kèm vang. Vang loại nào, bạn hỏi quán.
+[Angelina](/bar/angelina-sofitel-legend-metropole/) có gói bữa tối 31/12 kèm vang, còn bạn cần hỏi quán tên vang cụ thể.
 
-Menu vang sủi của [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) chưa thấy đăng công khai, giá phải hỏi quán. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
+Bạn cần hỏi [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) về menu vang sủi cùng giá, vì mình chưa thấy quán đăng công khai. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
 
 ![Toàn cảnh về đêm từ The Summit Pan Pacific Hà Nội nhìn xuống mặt hồ và các toà nhà ven hồ, lounge Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 *Cảnh đêm nhìn từ The Summit Pan Pacific Hanoi, Hà Nội.*
 
-Muốn xem thêm quán cùng kiểu, có [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [lounge Hà Nội](/lounge-ha-noi/). Quán đếm ngược theo từng gu nằm ở bài [countdown Hà Nội](/blog/countdown-ha-noi/).
+Nhóm thích ngồi trên cao có thể tìm thêm ở [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), còn nhóm muốn ghế ngồi lâu xem [lounge Hà Nội](/lounge-ha-noi/). Những lựa chọn đếm ngược theo từng gu nằm ở [countdown Hà Nội](/blog/countdown-ha-noi/).
 
 :::cta
 Giữ bàn đêm đếm ngược
@@ -71,12 +71,12 @@ Gọi 0838 000 222, tổng đài hỏi chỗ giúp bạn. Đặt qua TopChill kh
 
 ### Champagne và vang sủi, giá chênh nhau bao nhiêu?
 
-Tuỳ nhãn và tuỳ quán, nên xem thẳng thực đơn quán bạn định đến, hoặc gọi 0838 000 222 nhờ hỏi giúp.
+Giá chênh lệch tùy nhãn rượu và từng quán, nên bạn cần xem đúng thực đơn của nơi định đến. Tổng đài 0838 000 222 có thể hỏi giúp phần này.
 
 ### Uống rồi về nhà thế nào?
 
-Đã uống thì không lái xe. Đặt xe công nghệ hoặc nhờ người không uống chở về, và đừng uống quá mức mình kiểm soát được.
+Bạn đã uống thì không được lái xe, và mỗi người đừng uống quá mức mình kiểm soát được. Cả nhóm thu xếp xe công nghệ hoặc nhờ người không uống chở về trước buổi hẹn.
 
 ### Vé có một ly, đổi sang champagne được không?
 
-Tuỳ quán. Hỏi trước khi mua vé, và nhờ quán trả lời bằng tin nhắn để khỏi cãi nhau sau.
+Quy định đổi đồ uống tùy từng quán, nên bạn cần hỏi trước khi mua vé. Quán trả lời bằng tin nhắn thì nhóm có căn cứ để đối chiếu khi nhận ly.
