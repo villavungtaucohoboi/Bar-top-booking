@@ -3,12 +3,12 @@ title: "Countdown Cần Thơ 2027: pháo hoa sông Hậu và bar đêm 31/12"
 description: "Countdown Cần Thơ 2027: đại nhạc hội 20:00 ngày 31/12/2026 và pháo hoa lúc 0 giờ tại Công viên Sông Hậu, kèm rooftop, cocktail bar và cách hỏi bàn."
 keyword: "countdown Cần Thơ 2027"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp
 coverAlt: "Iris Sky Bar Cần Thơ: sân thượng về đêm giăng đèn dây, khách ngồi sát lan can nhìn ra thành phố"
 tags: [Countdown, Giao thừa, Cần Thơ]
 city: ct
-bars: [iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar]
+bars: [iris-sky-bar, deja-vu-cocktail-va-wine-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Countdown Cần Thơ 2027 diễn ra tại Công viên Sông Hậu, phường Cái Khế: đại nhạc hội ánh sáng từ 20:00 ngày 31/12/2026, pháo hoa tầm cao dự kiến lúc 0 giờ, theo tin cuộc họp chuẩn bị trên Báo Cần Thơ (22/12). Các quán bar ở dưới mình chưa tìm thấy lịch đêm 31/12, nên hãy gọi hỏi quán trước khi đi.
@@ -33,15 +33,13 @@ Ai muốn xem trọn nhạc hội từ 20:00 đến pháo hoa nên ăn tối s�
 
 *Buổi chiều ở Iris Sky Bar, ghế xếp dọc lan can nhìn ra sông.*
 
-## Ba quán và cách chọn
+## Hai quán và cách chọn
 
 [Iris Sky Bar](/bar/iris-sky-bar/) là rooftop ở phường Xuân Khánh, 16:00 đến 22:00 theo Google Maps, hợp ngồi ngắm hoàng hôn trước khi đi xem nhạc hội.
 
 ![Iris Sky Bar Cần Thơ: bàn tròn sát lan can kính, mặt trời lặn trên mái nhà thành phố](/img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp)
 
 *Hoàng hôn nhìn từ dãy bàn sát lan can của Iris Sky Bar.*
-
-[Holiday One Sky Bar](/bar/holiday-one-sky-bar/) cũng là rooftop, ở phường Cái Khế, cùng phường với Công viên Sông Hậu. Mình chưa xác nhận được quán còn nhận khách, nên gọi hỏi trước rồi hẵng tính.
 
 Mình đoán rooftop đêm này sẽ đông, vì ai cũng muốn một chỗ nhìn ra thành phố. Gọi sớm, hỏi cả chỗ ngồi lẫn giờ nhận khách cuối.
 
