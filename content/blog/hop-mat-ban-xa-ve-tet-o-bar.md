@@ -64,7 +64,7 @@ Nếu có người đổi ý vào phút cuối, người hẹn nên nhắn quán
 
 ## Kiểm lịch quán mở Tết thế nào?
 
-Đến 25/12/2026 mình chưa thấy quán nào báo lịch Tết. Bạn gọi quán hoặc tổng đài 0838 000 222 để hỏi đúng ngày định đi, giờ nhận gọi món cuối và có phụ thu hay không. Bài [bar mở cửa Tết Sài Gòn 2027](/blog/bar-mo-cua-tet-sai-gon-2027-kiem-lich/) có thêm mẫu câu hỏi quán. Với nhóm đông hơn, bài [bar họp lớp, chọn nơi nói chuyện được](/blog/bar-hop-lop-chon-noi-de-noi-chuyen/) gợi ý thêm cách chọn nơi.
+Lần kiểm gần nhất, ngày 25/12/2026, mình chưa thấy quán nào báo lịch Tết; bạn gọi quán trước khi chốt. Bạn gọi quán hoặc tổng đài 0838 000 222 để hỏi đúng ngày định đi, giờ nhận gọi món cuối và có phụ thu hay không. Bài [bar mở cửa Tết Sài Gòn 2027](/blog/bar-mo-cua-tet-sai-gon-2027-kiem-lich/) có thêm mẫu câu hỏi quán. Với nhóm đông hơn, bài [bar họp lớp, chọn nơi nói chuyện được](/blog/bar-hop-lop-chon-noi-de-noi-chuyen/) gợi ý thêm cách chọn nơi.
 
 :::cta
 Cần giữ bàn cho buổi gặp bạn cũ?
