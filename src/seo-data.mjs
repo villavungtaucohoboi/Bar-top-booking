@@ -15,6 +15,8 @@ export const CITY_SEO = {
       'Đến sớm, khoảng 17h–19h, để chọn được chỗ đẹp trước khi quán đông.',
       'Club phố cổ có thể kiểm tra giấy tờ tuỳ thân ở cửa. Mang theo CCCD.',
       'Mùa đông Hà Nội lạnh, rooftop thường có lò sưởi nhưng vẫn nên mang áo khoác.',
+      'Nhóm thích bia thủ công nên so trước [taproom Hà Nội theo dàn vòi và số người](/blog/taproom-bia-thu-cong-ha-noi/).',
+      'Vé đêm giao thừa có thể kèm một ly. Bạn hỏi rõ ly đó là gì, rồi xem [champagne và vang sủi khác nhau ra sao](/blog/champagne-hay-vang-sui-dem-giao-thua/) trước khi gọi thêm.',
     ],
   },
   sg: {
@@ -27,9 +29,10 @@ export const CITY_SEO = {
     ],
     tips: [
       'Mưa chiều mùa mưa (tháng 5–11) có thể làm rooftop đóng tầng ngoài. Hỏi bar về khu có mái che khi đặt.',
-      'Bùi Viện đông và ồn. Giữ điện thoại, ví cẩn thận và hẹn điểm gặp lại nếu đi nhóm.',
+      'Bùi Viện đông và ồn. Giữ điện thoại, ví cẩn thận và hẹn điểm gặp lại nếu đi nhóm. Lỡ bỏ quên thì làm theo bài [để quên đồ ở bar phải gọi ai](/blog/de-quen-do-o-bar/).',
       'Rooftop Quận 1 nhận khách theo dress code. Nam nên mặc giày kín, áo có cổ.',
-      'Đi xe công nghệ về sau khi uống. Không lái xe máy.',
+      'Đi xe công nghệ về sau khi uống. Không lái xe máy. Ngủ một đêm cũng chưa chắc đã hết cồn, lý do có trong bài [uống hôm trước, hôm sau lái xe được chưa](/blog/uong-dem-31-12-sang-1-1-lai-xe/).',
+      'Chưa biết gọi ly nào, bạn mượn [câu nói khẩu vị với bartender](/blog/bar-pha-cocktail-theo-khau-vi-sai-gon/) rồi đổi theo ý mình.',
     ],
   },
   dn: {
@@ -42,6 +45,7 @@ export const CITY_SEO = {
     tips: [
       'Mùa du lịch hè (tháng 5–8) beach club rất đông, nên đặt bàn trước 2–3 ngày.',
       'Mang đồ bơi nếu đi beach club có hồ bơi.',
+      'Muốn giữ ngân sách, bạn so mức chi cao nhất của từng quán trong bài [bar giá mềm Đà Nẵng](/blog/bar-gia-mem-da-nang/).',
       'Tháng 10–12 là mùa mưa bão, kiểm tra thời tiết trước khi đặt bàn ngoài trời.',
     ],
   },
