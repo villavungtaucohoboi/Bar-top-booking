@@ -95,7 +95,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 
 ### Bình Dương có countdown chào năm 2027 không?
 
-Theo kế hoạch của TP.HCM, công viên Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12, và khu này bắn pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ngày 01/01. Thành phố đã chốt giờ và điểm bắn pháo hoa ngày 27/12.
+Theo kế hoạch của TP.HCM, công viên Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12, và khu này bắn pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ngày 01/01. UBND TP.HCM đã có văn bản chốt giờ và điểm bắn, theo Thanh Niên đăng ngày 27/12.
 
 ### Đặt bàn đêm 31/12 nên hỏi quán điều gì?
 

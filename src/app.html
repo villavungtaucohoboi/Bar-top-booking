@@ -1320,7 +1320,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   <!--SEO_HOME-->
   <section class="block"><div class="wrap">
     <div class="owner">
-      <img class="owner-bg" src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=1400&q=70" width="1400" height="980" alt="" aria-hidden="true" onerror="this.remove()">
+      <img class="owner-bg" src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=900&q=70 900w, https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=1400&q=70 1400w" sizes="(max-width:430px) and (min-resolution:2.5dppx) 300px, (max-width:430px) 430px, min(calc(100vw - 32px), 1148px)" loading="lazy" decoding="async" width="1400" height="980" alt="" aria-hidden="true" onerror="this.remove()">
       <div class="owner-in">
         <div class="eyebrow" style="color:#ffd98a">Dành cho chủ bar</div>
         <h2>Đưa bar của bạn lên Top 1 thành phố</h2>
@@ -1605,9 +1605,9 @@ const POOL={
 };
 const TYPE_POOL={'Rooftop':'rooftop','Lounge':'lounge','Club':'club','Cocktail bar':'cocktail','Beach club':'beach','Pub':'lounge','Jazz bar':'lounge','Whisky bar':'whisky','Garden bar':'cocktail'};
 const CITY_IMG={hn:['1509030450996-dd1a26dda07a','1477959858617-67f85cf4f1df'],sg:['1583417319070-4a69db38a482','1519501025264-65ba15a82390'],dn:['1559592413-7cec4d0cae2b','1514933651103-005eec06c04b'],nt:['1507525428034-b723cf961d3e'],pq:['1506929562872-bb421503ef21','1540541338287-41700207dee6'],dl:['1569529465841-dfecdab7503b'],hp:['1572116469696-31de0f17cc34'],vt:['1540541338287-41700207dee6'],ql:['1528127269322-539801943592'],ct:['1519671482749-fd09be7ccebf'],hue:['1551024709-8f23befc6f87'],bd:['1566417713940-fe7c737a9ef2']};
-function imgTag(ids,w,seed,hue,alt){return `<img class="ph" alt="${alt||''}" loading="lazy" decoding="async" src="${UNS(ids[0],w)}" data-c="${ids.slice(1).join('|')}" data-w="${w}" data-seed="${seed}" data-hue="${hue}">`}
+function imgTag(ids,w,seed,hue,alt,ws,sizes){const ss=ws&&sizes&&!/^(https?:|\/|data:|blob:)/.test(ids[0])?` srcset="${ws.map(x=>UNS(ids[0],x)+' '+x+'w').join(', ')}" sizes="${sizes}"`:'';return `<img class="ph" alt="${alt||''}" loading="lazy" decoding="async" src="${UNS(ids[0],w)}"${ss} data-c="${ids.slice(1).join('|')}" data-w="${w}" data-seed="${seed}" data-hue="${hue}">`}
 function barImg(b,w){if(b.images&&b.images.length)return imgTag(b.images.concat((POOL[TYPE_POOL[b.type]]||POOL.cocktail).slice(0,1)),w||800,b.id,b.hue,b.name);const p=POOL[TYPE_POOL[b.type]]||POOL.cocktail;const k=b.id%p.length;const ids=p.slice(k).concat(p.slice(0,k));return imgTag(ids.slice(0,3),w||800,b.id,b.hue,b.name)}
-function imgFail(el){const r=(el.dataset.c||'').split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.src=UNS(r[0],el.dataset.w);return}
+function imgFail(el){const r=(el.dataset.c||'').split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.removeAttribute('srcset');el.removeAttribute('sizes');el.src=UNS(r[0],el.dataset.w);return}
   const c=document.createElement('canvas');c.className='ph';drawArt(c,+el.dataset.seed||1,+el.dataset.hue||300);el.replaceWith(c)}
 document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.classList.contains('ph'))imgFail(t)},true);
 
@@ -1661,7 +1661,7 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}"${/-w800\.webp$/.test(k.i)?` srcset="${escH(k.i.replace(/-w800\.webp$/,'-w400.webp'))} 400w, ${escH(k.i)} 800w" sizes="238px"`:''} alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}"${/-w800\.webp$/.test(k.i)?` srcset="${escH(k.i.replace(/-w800\.webp$/,'-w400.webp'))} 400w, ${k.m?escH(k.i.replace(/-w800\.webp$/,'-w600.webp'))+' 600w, ':''}${escH(k.i)} 800w" sizes="${k.m?'(min-resolution:2.5dppx) 190px, ':''}238px"`:''} alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
@@ -1700,7 +1700,7 @@ function renderPerks(){
 }
 function renderCityTiles(){
   const el=document.getElementById('cityTiles');
-  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name)}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar</small></span></button>`).join('');
+  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name,[400,600],'(max-width:430px) and (min-resolution:2.5dppx) 130px, (max-width:720px) calc(50vw - 21px), (max-width:980px) calc((100vw - 56px) / 3), 280px')}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar</small></span></button>`).join('');
   el.onclick=e=>{const b=e.target.closest('.ctile');if(b)setCity(b.dataset.c)};
 }
 

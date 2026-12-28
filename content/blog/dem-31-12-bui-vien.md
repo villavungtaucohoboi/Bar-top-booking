@@ -83,7 +83,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 
 ### Pháo hoa TP.HCM đêm 31/12 bắn lúc mấy giờ?
 
-Từ 0 giờ đến 0 giờ 15 ngày 1/1, ở 8 điểm. Gần Bùi Viện nhất là hai điểm bên sông Sài Gòn: đầu đường hầm sông Sài Gòn và tòa tháp Saigon Marina IFC.
+Từ 0 giờ đến 0 giờ 15 ngày 1/1, ở 8 điểm. Nhìn trên bản đồ, gần Bùi Viện nhất là hai điểm bên sông Sài Gòn: đầu đường hầm sông Sài Gòn và tòa tháp Saigon Marina IFC.
 
 ### Đêm 31/12 ở Bùi Viện gửi xe ở đâu?
 

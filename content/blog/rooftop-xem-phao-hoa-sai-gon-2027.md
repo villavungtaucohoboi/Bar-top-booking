@@ -50,7 +50,7 @@ Bên Social Club, khách sạn viết là "panoramic views of the city's New Yea
 
 Vì 8 điểm bắn năm nay nằm rất xa nhau. Bốn điểm tầm cao là đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm thành phố mới (phường Bình Dương), Quảng trường Tam Thắng (phường Vũng Tàu) và địa đạo Củ Chi. Bốn điểm tầm thấp là tòa tháp Saigon Marina IFC (phường Sài Gòn), công viên Đầm Sen, khu biệt thự Kim Long ở Nhà Bè và The Grand Hồ Tràm. Với rooftop trung tâm, hai điểm đáng hỏi nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC.
 
-Pháo hoa tầm thấp dễ bị nhà cao tầng che, nên bàn ở xa Saigon Marina IFC có thể chỉ thấy phần bắn từ đầu hầm. Cả 8 điểm bắn cùng lúc, từ 0 giờ đến 0 giờ 15 ([Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm)). Các bài báo đầu tháng 12 mới ghi ba điểm, nên bạn đọc tin nào cũng nhìn ngày đăng trước.
+Mình đoán pháo hoa tầm thấp dễ bị nhà cao tầng che, nên bạn cần hỏi quán bàn của mình nhìn về điểm bắn nào. Cả 8 điểm bắn trong khung từ 0 giờ đến 0 giờ 15 ([Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm)). Các bài báo đầu tháng 12 mới ghi ba điểm, nên bạn đọc tin nào cũng nhìn ngày đăng trước.
 
 ## Hỏi quán những gì trước khi đặt?
 
