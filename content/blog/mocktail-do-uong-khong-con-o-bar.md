@@ -77,7 +77,7 @@ Xem thêm bài [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/) và [các lo
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
-Danh sách quán để ngồi lâu, nói chuyện: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/), [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
+Danh sách quán để ngồi lâu, nói chuyện: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/), [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/). Nếu ở TP.HCM và muốn xem rộng hơn ngoài cocktail bar, bạn mở bảng [bar Sài Gòn theo nhu cầu](/bar-sai-gon/) để so nhanh loại quán, rồi hỏi tổng đài quán nào có nhiều món không cồn.
 
 ## Câu hỏi thường gặp
 

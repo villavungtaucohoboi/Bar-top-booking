@@ -17,7 +17,7 @@ author: "Ban biên tập TopChill"
 
 ## Jazz bar Hà Nội
 
-Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe nhạc xong bạn [đi bộ sang quán khác](/blog/hai-quan-trong-mot-dem/) được. Lộ trình cả buổi tối có ở bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
+Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe nhạc xong bạn [đi bộ sang quán khác](/blog/hai-quan-trong-mot-dem/) được. Lộ trình cả buổi tối có ở bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/). Nếu tối bạn đi không trúng lịch nhạc sống, ví dụ thứ Hai ở Le Club Bar, bạn đổi sang quán khác trong [danh sách bar Hà Nội](/bar-ha-noi/).
 
 ### Binh Minh Jazz Club
 

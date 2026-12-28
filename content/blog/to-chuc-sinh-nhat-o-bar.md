@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 **Tổ chức sinh nhật ở bar** ngày càng phổ biến: không phải dọn dẹp, có sẵn nhạc, đồ uống, không gian đẹp để chụp ảnh, và nhiều quán hỗ trợ mang bánh, trang trí bàn. Dưới đây là cách chọn quán, đặt bàn, ước tính chi phí, kèm 7 bar, lounge, pub thường được chọn để tổ chức sinh nhật.
 
-Nếu đã biết thành phố, bạn xem luôn danh sách quán hợp tổ chức sinh nhật ở [Hà Nội](/bar-sinh-nhat-ha-noi/), [Sài Gòn](/bar-sinh-nhat-sai-gon/) và [Đà Nẵng](/bar-sinh-nhat-da-nang/).
+Nếu đã biết thành phố, bạn xem luôn danh sách quán hợp tổ chức sinh nhật ở [Hà Nội](/bar-sinh-nhat-ha-noi/), [Sài Gòn](/bar-sinh-nhat-sai-gon/) và [Đà Nẵng](/bar-sinh-nhat-da-nang/). Ở TP.HCM, nhóm nhỏ không cần bàn riêng thì chọn rộng hơn trong [các quán bar Sài Gòn](/bar-sai-gon/).
 
 ## Chọn kiểu quán theo nhóm của bạn
 
