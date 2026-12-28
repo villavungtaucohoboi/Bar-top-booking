@@ -56,8 +56,28 @@ const HUB_SEO = (() => { const p = path.join(ROOT, 'src/seo/hub-seo.json'); retu
 const NHANH = (() => { const p = path.join(ROOT, 'src/seo/tra-loi-nhanh.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
 /* Chữ H1 và đoạn mở viết tay. Lưới ẩn số nhà ở write() bỏ qua <h1> nên H1 viết tay phải lọc tại đây; đoạn mở được lọc ở write() như các đoạn khác. */
 const h1Tay = t => esc(anSoNha(t));
-const moHtml = (t, nut) => t ? `<p class="mo">${esc(t)}</p>${nut}` : ''; // có đoạn mở thì nút Đặt Bàn Ngay đứng ngay sau, để vẫn nằm ở màn hình đầu điện thoại
-const moLech = (h1, mo) => { const n = String(mo || '').trim().split(/\s+/).filter(Boolean).length;
+/* Link nội bộ nằm trong câu (28/12/2026): chữ thường có thể chứa [chữ neo](/duong-dan/). Phần chữ vẫn qua esc(); chỉ nhận đường dẫn bắt đầu bằng "/" (không nhận http, javascript:, //).
+   /blog/<slug>/ mà bài chưa lên web (hẹn ngày, nháp, bị giữ) thì in riêng chữ neo, không link, để không ra trang 404; slug không có file nào thì dừng build.
+   Đường dẫn nội bộ khác được ghi vào CAU_PATHS và kiểm ở cuối build: không có trang thì dừng build. Dùng ở đoạn mở (mo), mẹo ở trang thành phố (S.tips) và b.cauLink của quán. */
+const CAU_PATHS = new Map();
+const cauText = t => String(t ?? '').replace(/\[([^\]]+)\]\(\/[^)\s]*\)/g, '$1'); // chữ trần, không dấu ngoặc: dùng nơi không có HTML (đếm chữ, mô tả, dữ liệu có cấu trúc)
+const cauLink = (t, where = '') => {
+  const s = String(t ?? ''); let out = '', last = 0, m; const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  while ((m = re.exec(s))) {
+    out += esc(s.slice(last, m.index)); last = re.lastIndex;
+    const [, a, u] = m;
+    if (!/^\/(?![/\\])/.test(u) || /[\\\u0000-\u001f]/.test(u)) throw new Error(`Link trong câu${where ? ' (' + where + ')' : ''}: "${m[0]}" không hợp lệ, chỉ nhận đường dẫn nội bộ bắt đầu bằng một dấu "/".`);
+    const b = u.match(/^\/blog\/([^/#?]+)\/?(?:[#?].*)?$/);
+    if (b) {
+      if (!BLOG_ALL.has(b[1])) throw new Error(`Link trong câu${where ? ' (' + where + ')' : ''}: không có bài blog "${b[1]}" (${m[0]}).`);
+      if (!postBySlug(b[1])) { out += esc(a); continue; } // bài chưa đăng: chỉ chữ neo
+    } else if (!CAU_PATHS.has(u)) CAU_PATHS.set(u, where || 'câu có link');
+    out += `<a href="${esc(href(u))}">${esc(a)}</a>`;
+  }
+  return out + esc(s.slice(last));
+};
+const moHtml = (t, nut) => t ? `<p class="mo">${cauLink(t, 'mo')}</p>${nut}` : ''; // có đoạn mở thì nút Đặt Bàn Ngay đứng ngay sau, để vẫn nằm ở màn hình đầu điện thoại
+const moLech = (h1, mo) => { const n = cauText(mo).trim().split(/\s+/).filter(Boolean).length;
   return [h1 && h1.length > 60 ? `h1 ${h1.length} ký tự` : '', mo && (n < 30 || n > 55) ? `mo ${n} chữ` : ''].filter(Boolean); };
 const hubBars = o => { const q = HUB_SEO[o.path]?.quan; return q ? q.map(s => BARS.find(b => b.path === `bar/${s}/`) || (() => { throw new Error(`hub-seo.json: không có quán ${s}`); })()) : o.bars; };
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
@@ -268,7 +288,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
 /* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources)
    và imageSeo (app không dùng). Giữ priceEst: app dùng để hiện "(tham khảo)" cạnh giá ước tính. Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
    trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
-{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom', 'thucDon', 'hoiThem'];
+{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom', 'thucDon', 'hoiThem', 'cauLink'];
   const appBar = b => {
     const x = Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
     // facts.sources: URL nguồn, nhiều slug có số nhà, tên đường. App không dùng.
@@ -591,11 +611,15 @@ function parseFront(src) {
   }
   return { meta, body };
 }
+/* Bài blog có trong content/blog/ (BLOG_ALL) và bài đang lên web (BLOG_LIVE: không nháp, không hẹn ngày, không bị tạm dừng). Đọc trước khi md() chạy, vì lúc đó POSTS chưa có. */
+let BLOG_ALL = null, BLOG_LIVE = null;
 function inline(s) {
   s = esc(s);
   s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*(?!\s)(.+?)\*/g, '$1<em>$2</em>');
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => {
     const ext = /^https?:/.test(u) && !u.startsWith(SITE);
+    const bl = BLOG_ALL && u.replace(SITE, '').match(/^\/blog\/([^/#?]+)\/?(?:[#?].*)?$/);
+    if (bl && BLOG_ALL.has(bl[1]) && !BLOG_LIVE.has(bl[1])) return t; // bài chưa đăng (hẹn ngày, nháp, bị giữ): chỉ chữ neo, không ra trang 404
     const h = u.startsWith('/') ? href(u) : u;
     return `<a href="${h}"${ext ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`;
   });
@@ -655,6 +679,12 @@ function md(src) {
 }
 
 /* ---------- 3. Bài viết ---------- */
+BLOG_ALL = new Set(); BLOG_LIVE = new Set();
+for (const f of fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.endsWith('.md'))) {
+  const { meta } = parseFront(fs.readFileSync(path.join(ROOT, 'content/blog', f), 'utf8'));
+  const slug = meta.slug || f.replace(/\.md$/, ''); BLOG_ALL.add(slug);
+  if (meta.draft !== 'true' && !postHeld({ slug, date: meta.date || TODAY })) BLOG_LIVE.add(slug);
+}
 const ALL_POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.endsWith('.md')).map(f => {
   const { meta, body } = parseFront(fs.readFileSync(path.join(ROOT, 'content/blog', f), 'utf8'));
   const r = md(body);
@@ -1770,7 +1800,7 @@ ${S.areas ? `<section class="sec"><div class="wrap narrow">
 </div></section>` : ''}
 ${S.tips ? `<section class="sec"><div class="wrap narrow">
   <h2>Kinh nghiệm đi bar ${esc(c.name)}</h2>
-  <div class="prose"><ul>${S.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+  <div class="prose"><ul>${S.tips.map(t => `<li>${cauLink(t, 'tips ' + c.name)}</li>`).join('')}</ul></div>
 </div></section>` : ''}
 ${bars.length ? hubGallery(H, `Ảnh không gian bar ${c.name}`) : ''}
 ${faq.length ? `<section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(c.name)}</h2>${faqHtml(faq)}</div></section>` : ''}
@@ -1908,7 +1938,7 @@ function barPage(b) {
 <section class="sec"><div class="wrap grid2">
   <div>
     <h2>Giới thiệu ${esc(b.name)}</h2>
-    <div class="prose"><p>${esc(ov && ov.descReplace ? b.desc.replace(ov.descReplace[0], ov.descReplace[1]) : b.desc)}</p>${ov && ov.afterDesc ? `<p>${esc(ov.afterDesc)}</p>` : ''}</div>
+    <div class="prose"><p>${esc(ov && ov.descReplace ? b.desc.replace(ov.descReplace[0], ov.descReplace[1]) : b.desc)}</p>${ov && ov.afterDesc ? `<p>${esc(ov.afterDesc)}</p>` : ''}${b.cauLink ? `<p>${cauLink(b.cauLink, 'cauLink ' + b.slug)}</p>` : ''}</div>
     ${quickFacts(b, c)}
     ${thucDonBlock(b)}${tcBlock(b)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
@@ -2385,6 +2415,8 @@ function misc(pages) {
     if (warn.length) console.log(`H1, đoạn mở viết tay (src/seo/tra-loi-nhanh.json). Cần xem: ${warn.join('; ')}.`); }
   let imgSkipped = 0;
   const LM = lastmodMap(pages);
+  for (const [u, where] of CAU_PATHS) { const rel = u.replace(/[#?].*$/, '').replace(/^\//, ''), f = path.join(OUT, rel);
+    if (!(fs.existsSync(path.join(f, 'index.html')) || (rel && !rel.endsWith('/') && fs.existsSync(f) && fs.statSync(f).isFile()))) throw new Error(`Link trong câu (${where}): trang ${u} không có trong bản dựng.`); }
   LINK_DM.forEach((r, i) => { if (LINK_DM_DONE.has(i) && !fs.existsSync(path.join(OUT, r.den.replace(/^\//, ''), 'index.html'))) console.warn(`link-trang-danh-muc.json #${i + 1}: trang đích ${r.den} không có trong bản dựng (link đã chèn, cần xem lại).`); });
   console.log(`Link trang danh mục: chèn ${LINK_DM_DONE.size}/${LINK_DM.length} dòng.`);
   for (const k of Object.keys(FAQ_NC)) if (!FAQ_NC_DONE.has(k) || !fs.existsSync(path.join(OUT, k, 'index.html'))) console.warn(`faq-trang-nhu-cau.json: không có trang ${k} trong bản dựng`);
