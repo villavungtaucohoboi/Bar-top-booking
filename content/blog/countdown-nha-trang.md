@@ -3,7 +3,7 @@ title: "Countdown 2027 Nha Trang: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Nha Trang đêm 31/12/2026: pháo hoa 23:59 ở Quảng trường 2 Tháng 4, tiệc đếm ngược Skylight tầng 43, rooftop, club, beach club và cách đặt bàn."
 keyword: "countdown 2027 nha trang"
 date: 2026-12-11
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp
 coverAlt: "Skylight Nha Trang: toàn bộ sân thượng nhìn từ trên cao, ngọn hải đăng phát sáng giữa thành phố đêm"
 tags: [Countdown, Giao thừa, Nha Trang]
@@ -19,10 +19,10 @@ Ngoài Skylight còn rooftop, club, beach club và cocktail bar ở dưới. M�
 
 | Địa điểm | Giờ | Có gì |
 |---|---|---|
-| Quảng trường 2 Tháng 4, phường Nha Trang | Pháo hoa từ 23:59 | Đêm nhạc đếm ngược; 90 giàn pháo hoa tầm thấp, bắn 12 đến 15 phút |
+| Quảng trường 2 Tháng 4, phường Nha Trang | Đêm nhạc 16:00 đến 00:30; pháo hoa từ 23:59 | HIEUTHUHAI, Tlinh, Hoàng Dũng, MIN và DJ KSHMR, xem miễn phí; 90 giàn pháo hoa tầm thấp, bắn 12 đến 15 phút |
 | Quảng trường 16 Tháng 4, phường Đông Hải | Pháo hoa từ 23:59 | Đêm nhạc đếm ngược; 50 giàn pháo hoa tầm thấp, bắn 5 đến 6 phút |
 
-Pháo hoa ở cả hai điểm là loại tầm thấp, tầm bắn không quá 120 m. Chỗ ngồi bị nhà cao tầng che có thể không thấy trọn màn bắn, nên trước khi đặt bàn nên hỏi quán xem hướng nhìn ra quảng trường thế nào. Giờ bắt đầu đêm nhạc chưa được công bố, bạn theo dõi thông báo của tỉnh gần ngày.
+Pháo hoa ở cả hai điểm là loại tầm thấp, tầm bắn không quá 120 m. Chỗ ngồi bị nhà cao tầng che có thể không thấy trọn màn bắn, nên trước khi đặt bàn nên hỏi quán xem hướng nhìn ra quảng trường thế nào. Báo dự kiến hơn 16.000 người đến quảng trường, nên nhóm muốn đứng gần sân khấu cần có mặt từ chiều.
 
 ### Đường nào cấm xe?
 
@@ -36,7 +36,7 @@ Cảnh sát giao thông Khánh Hòa đã báo lịch cấm quanh Quảng trườ
 
 Từ 06:00 ngày 29/12, nửa lòng đường Trần Phú phía biển ở đoạn này cũng bị rào. Quán nằm trong đoạn cấm thì hẹn xe đón ở phía Hùng Vương trở vào, và hỏi quán lối đi bộ. Khu Quảng trường 16 Tháng 4 chưa thấy thông báo.
 
-Nguồn, xem ngày 27/12: [thông báo của Phòng CSGT Khánh Hòa](https://www.vietnam.vn/thong-bao-thoi-gian-cam-duong-phuc-vu-chuong-trinh-chao-nam-moi-2027); [Thanh Niên, dẫn UBND tỉnh Khánh Hòa ngày 17/12](https://thanhnien.vn/xem-ban-phao-hoa-chao-nam-moi-2027-o-khanh-hoa-tai-dau-185261217150842228.htm); [Tuổi Trẻ](https://tuoitre.vn/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027-100261220145742973.htm); [VTV](https://vtv.vn/hoa-nhip-countdown-ngam-phao-hoa-don-nam-moi-tai-khanh-hoa-100261221204407246.htm).
+Nguồn, xem ngày 28/12: [Thanh Niên về đêm nhạc và đường cấm, đăng 27/12](https://thanhnien.vn/hieuthuhai-tlinh-dien-tren-san-khau-360-do-dem-chao-nam-moi-2027-o-nha-trang-185261227110028091.htm); [thông báo của Phòng CSGT Khánh Hòa](https://www.vietnam.vn/thong-bao-thoi-gian-cam-duong-phuc-vu-chuong-trinh-chao-nam-moi-2027); [Thanh Niên, dẫn UBND tỉnh Khánh Hòa ngày 17/12](https://thanhnien.vn/xem-ban-phao-hoa-chao-nam-moi-2027-o-khanh-hoa-tai-dau-185261217150842228.htm); [Tuổi Trẻ](https://tuoitre.vn/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027-100261220145742973.htm); [VTV](https://vtv.vn/hoa-nhip-countdown-ngam-phao-hoa-don-nam-moi-tai-khanh-hoa-100261221204407246.htm).
 
 ## Skylight Nha Trang: tiệc đếm ngược trên tầng 43
 

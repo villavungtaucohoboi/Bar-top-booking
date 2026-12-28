@@ -3,7 +3,7 @@ title: "Đi countdown không đặt bàn trước: còn vào được không?"
 description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót."
 keyword: "đi countdown không đặt bàn trước"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: quầy bar ngoài trời và biển hiệu lên đèn lúc chạng vạng, trăng trên cao"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
@@ -72,15 +72,16 @@ Bạn nên chuẩn bị ba thứ: số người chắc chắn, một khoảng ng
 
 ## Nếu đã thử mà vẫn hết chỗ
 
-Hết bàn không có nghĩa là mất đêm countdown. Mỗi thành phố đều có sự kiện công cộng ngoài trời. Bạn đến đó trước, sau pháo hoa còn quán nào trống thì vào. Lịch dưới đây mới là kế hoạch, sát ngày vẫn có thể đổi:
+Hết bàn không có nghĩa là mất đêm countdown. Mỗi thành phố đều có sự kiện công cộng ngoài trời. Bạn đến đó trước, sau pháo hoa còn quán nào trống thì vào. Lịch dưới đây xem ngày 28/12, sát ngày vẫn có thể đổi:
 
-- **Hà Nội:** dự kiến countdown ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và đường đua F1; pháo hoa dự kiến ở 4 trận địa. Chưa có giờ bắn chi tiết. Xem [countdown Hà Nội](/blog/countdown-ha-noi/).
-- **Sài Gòn:** đếm ngược tại phố đi bộ Nguyễn Huệ từ 28 đến 31/12, pháo hoa dự kiến 0:00 – 0:15 rạng sáng 01/01. Xem [countdown Sài Gòn](/blog/countdown-sai-gon/).
+- **Hà Nội:** đếm ngược ở Quảng trường phía Đông hồ Hoàn Kiếm (từ 20:00) và đường đua F1 (từ 18:00); pháo hoa bắn lúc 0 giờ ở 5 khu vực. Xem [countdown Hà Nội](/blog/countdown-ha-noi/).
+- **Sài Gòn:** đếm ngược tại phố đi bộ Nguyễn Huệ từ 28 đến 31/12, pháo hoa 0:00 – 0:15 rạng sáng 01/01 ở 8 điểm. Xem [countdown Sài Gòn](/blog/countdown-sai-gon/).
 - **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15, cầu Rồng phun lửa, pháo hoa không nổ. Thành phố còn bắn pháo hoa ở cầu Nguyễn Văn Trỗi và phường Hội An lúc 0 giờ. Xem [countdown Đà Nẵng](/blog/countdown-da-nang/).
 - **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Nhiều đoạn quanh Quảng trường 2 Tháng 4 cấm xe từ 16:00. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
 - **Vũng Tàu và Phú Quốc:** lịch công cộng và quán có chương trình nằm ở [countdown Vũng Tàu](/blog/countdown-vung-tau/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/).
 - **Đà Lạt và Hạ Long:** xem [countdown Đà Lạt](/blog/countdown-da-lat/) và [countdown Hạ Long](/blog/countdown-ha-long/).
-- **Hải Phòng, Cần Thơ và Huế:** xem [countdown Hải Phòng](/blog/countdown-hai-phong/), [countdown Cần Thơ](/blog/countdown-can-tho/) và [countdown Huế](/blog/countdown-hue/).
+- **Hải Phòng:** đại nhạc hội ở Quảng trường Nhà hát thành phố từ 20:00, có 8 phút pháo hoa.
+- **Hải Phòng, Cần Thơ và Huế, lịch đầy đủ:** xem [countdown Hải Phòng](/blog/countdown-hai-phong/), [countdown Cần Thơ](/blog/countdown-can-tho/) và [countdown Huế](/blog/countdown-hue/).
 
 Muốn chọn quán theo thành phố, xem danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/). Giờ mở cửa ghi trên trang quán là giờ thường ngày.
 

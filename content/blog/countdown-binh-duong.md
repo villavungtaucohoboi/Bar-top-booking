@@ -1,9 +1,9 @@
 ---
 title: "Countdown 2027 ở Bình Dương: ở lại hay lên Sài Gòn?"
-description: "Countdown 2027 Bình Dương: pháo hoa dự kiến 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
+description: "Countdown 2027 Bình Dương: pháo hoa 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Carmen Bar Sài Gòn: ban nhạc và ca sĩ trên sân khấu nhỏ, tường gạch, ô cửa sắt giăng đèn"
 tags: [Bình Dương, Đêm 31/12, Countdown]
@@ -20,9 +20,9 @@ author: "Ban biên tập TopChill"
 Đã có kế hoạch. Theo kế hoạch đón Tết Dương lịch của UBND TP.HCM ([Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), đăng 03/12), khu Trung tâm thành phố mới, phường Bình Dương, có hai hoạt động:
 
 - **19 giờ 30 ngày 31/12:** chương trình nghệ thuật ngoài trời tại công viên Trung tâm thành phố mới.
-- **0 giờ đến 0 giờ 15 ngày 01/01/2027:** pháo hoa tầm cao, một trong ba điểm bắn tầm cao của TP.HCM.
+- **0 giờ đến 0 giờ 15 ngày 01/01/2027:** pháo hoa tầm cao, một trong tám điểm bắn của TP.HCM.
 
-Đây là kế hoạch, giờ có thể đổi sát ngày. Tính đến 27/12/2026, mình chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An, và cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, nên sáng 31/12 bạn xem lại tin địa phương. Chuyện về nhà sau khi uống nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Điểm bắn và giờ pháo hoa đã có trong văn bản mới của UBND TP.HCM ([Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm)). Tính đến sáng 28/12/2026, mình chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An, và cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, nên sáng 31/12 bạn xem lại tin địa phương. Chuyện về nhà sau khi uống nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 Bình Dương ở đây gồm cả Thủ Dầu Một, Thuận An, Dĩ An, như trang [bar Bình Dương](/bar-binh-duong/). Phường Bình Dương nói ở trên nay thuộc TP.HCM.
 
@@ -30,7 +30,7 @@ Bình Dương ở đây gồm cả Thủ Dầu Một, Thuận An, Dĩ An, như t
 
 | Tiêu chí | Ở lại Bình Dương | Lên Sài Gòn |
 |---|---|---|
-| Không khí đêm giao thừa | Nhạc và pháo hoa ở Trung tâm thành phố mới (dự kiến); chương trình ở quán phải hỏi | Đếm ngược ở phố đi bộ Nguyễn Huệ, nhiều quán hơn |
+| Không khí đêm giao thừa | Nhạc và pháo hoa ở Trung tâm thành phố mới; chương trình ở quán phải hỏi | Đếm ngược ở phố đi bộ Nguyễn Huệ, nhiều quán hơn |
 | Đường về | Gần, tự sắp xếp xe | Xa, phải tính cấm đường và xe đông |
 | Hợp với | Nhóm bạn cùng khu, người ngại đông | Nhóm muốn không khí lớn, chấp nhận về muộn |
 
@@ -95,7 +95,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 
 ### Bình Dương có countdown chào năm 2027 không?
 
-Theo kế hoạch của TP.HCM, công viên Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12, và khu này bắn pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ngày 01/01. Giờ có thể đổi, sáng 31/12 bạn xem lại tin.
+Theo kế hoạch của TP.HCM, công viên Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12, và khu này bắn pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ngày 01/01. Thành phố đã chốt giờ và điểm bắn pháo hoa ngày 27/12.
 
 ### Đặt bàn đêm 31/12 nên hỏi quán điều gì?
 

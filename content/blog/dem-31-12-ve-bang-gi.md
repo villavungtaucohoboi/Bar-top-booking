@@ -3,7 +3,7 @@ title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
 description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
 coverAlt: "Canalis Club Sài Gòn: sân khấu tròn dưới dàn laser nhiều màu, bàn khách vây quanh và bàn DJ phía sau"
 tags: [Đêm 31/12, Đi lại, An toàn]
@@ -16,7 +16,7 @@ Người đi chơi đêm countdown nên tính đường về từ lúc còn tỉ
 
 ## Đi tàu về được không?
 
-**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Tàu nghỉ sau chuyến cuối, trong khi pháo hoa dự kiến 0 giờ mới bắn.
+**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Tàu nghỉ sau chuyến cuối, trong khi 0 giờ pháo hoa mới bắn.
 
 Công ty metro có nói với HTV hồi đầu tháng là từ 0 giờ 30 đến 2 giờ sáng 01/01, tàu sẽ chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son để chở khách về. Năm ngoái cũng có 20 chuyến như vậy, đúng khung giờ đó. Có điều lịch chạy tàu chi tiết đăng hôm 24/12 lại không nhắc gì tới mấy chuyến khuya này, nên sáng 31/12 phải xem lại một lần nữa.
 
@@ -73,7 +73,7 @@ Quán có tiệc đêm đó, xem theo từng thành phố: [Hà Nội](/blog/cou
 
 ## Đường nào có thể bị cấm?
 
-Tới 27/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Hai nơi đã có thông báo là Nha Trang, cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), và Đà Nẵng, đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Riêng Hà Nội đã chốt chương trình đếm ngược, dự kiến từ 20 giờ, ở Quảng trường phía Đông hồ Hoàn Kiếm ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), nên quanh hồ nhiều khả năng khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+Tới sáng 28/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Hai nơi đã có thông báo là Nha Trang, cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), và Đà Nẵng, đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Riêng Hà Nội đã chốt chương trình đếm ngược, từ 20 giờ đến 0 giờ 10, ở Quảng trường phía Đông hồ Hoàn Kiếm ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), nên quanh hồ nhiều khả năng khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
 
 **Hà Nội** cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
 

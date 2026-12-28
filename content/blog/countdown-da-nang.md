@@ -3,7 +3,7 @@ title: "Countdown 2027 Đà Nẵng: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Đà Nẵng đêm 31/12/2026: lịch đếm ngược ở phố đi bộ Bạch Đằng và Quảng trường biển Tam Thanh, rooftop, club, lounge, beach club và cách đặt bàn."
 keyword: "countdown 2027 đà nẵng"
 date: 2026-12-11
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Brilliant Top Bar Đà Nẵng: bàn ghế dưới giàn cây sát lan can, nhìn xuống sông Hàn và cầu Rồng về đêm"
 tags: [Countdown, Giao thừa, Đà Nẵng]
@@ -28,7 +28,7 @@ Bạch Đằng là chỗ chính. Đếm ngược tới 23:00 mới bắt đầu,
 
 Giờ ở Công viên Biển Đông là chỗ các nguồn lệch nhau. Hai trang du lịch của thành phố ghi rõ 19:00, còn Báo Văn hóa viết "cùng thời điểm" với màn 22:00 và Vietnam.vn ghi 22:00. Đi vì Mỹ Tâm hay Lam Trường, cứ có mặt từ 19:00 cho chắc.
 
-Có tin mới về pháo hoa: thành phố vừa duyệt hai điểm bắn, một trên cầu Nguyễn Văn Trỗi, một ở phường Hội An ([cổng du lịch Đà Nẵng](https://danangfantasticity.com/tin-tuc/ban-phao-hoa-chao-mung-ky-niem-30-nam-ngay-thanh-pho-da-nang-truc-thuoc-trung-uong-01011997-01012027), dẫn công văn ngày 25/12, xem ngày 27/12). Bắn từ 0 giờ ngày 1/1, không quá 10 phút. Thông báo không nhắc gì tới màn pháo hoa không nổ dọc Bạch Đằng đã công bố trước đó, nên tạm hiểu là hai màn riêng. Thông báo chưa nói bắn tầm cao hay tầm thấp, nên đặt bàn ngắm pháo hoa thì hỏi quán chỗ ngồi có nhìn về phía cầu Nguyễn Văn Trỗi không. Đứng ngoài trời tối nhiều giờ, xem trước [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/).
+Có tin mới về pháo hoa: thành phố vừa duyệt hai điểm bắn, một trên cầu Nguyễn Văn Trỗi, một ở Vườn tượng An Hội bên sông Hoài, phường Hội An ([Tuổi Trẻ, đăng 27/12](https://tuoitre.vn/chao-nam-moi-2027-ban-phao-hoa-o-da-nang-hoi-an-100261227103520969.htm); [cổng du lịch Đà Nẵng](https://danangfantasticity.com/tin-tuc/ban-phao-hoa-chao-mung-ky-niem-30-nam-ngay-thanh-pho-da-nang-truc-thuoc-trung-uong-01011997-01012027), dẫn công văn ngày 25/12, xem ngày 27/12). Bắn từ 0 giờ ngày 1/1, không quá 10 phút. Thông báo không nhắc gì tới màn pháo hoa không nổ dọc Bạch Đằng đã công bố trước đó, nên tạm hiểu là hai màn riêng. Thông báo chưa nói bắn tầm cao hay tầm thấp, nên đặt bàn ngắm pháo hoa thì hỏi quán chỗ ngồi có nhìn về phía cầu Nguyễn Văn Trỗi không. Đứng ngoài trời tối nhiều giờ, xem trước [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/).
 
 Nguồn, xem ngày 25/12/2026: [Báo Văn hóa, "Đà Nẵng tổ chức Lễ hội Chào năm mới 2027 với chuỗi hoạt động đặc sắc bên sông Hàn", đăng 2/12](https://baovanhoa.vn/da-nang-to-chuc-le-hoi-chao-nam-moi-2027-voi-chuoi-hoat-dong-dac-sac-ben-song-han.html); [VietnamPlus, "Đà Nẵng công bố Lễ hội Chào năm mới 2027 và kích cầu du lịch", đăng 3/12](https://www.vietnamplus.vn/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-va-kich-cau-du-lich-post1152205.vnp); [Báo Đà Nẵng](https://baodanang.vn/nhieu-hoat-dong-dac-sac-dien-ra-tai-le-hoi-chao-nam-moi-da-nang-2027-3360275.html); [Vietnam.vn, giờ ở Công viên Biển Đông](https://www.vietnam.vn/da-nang-chao-nam-moi-2027-voi-le-hoi-da-sac-hut-khach-du-lich); [trang du lịch của thành phố, lịch sự kiện dịp Tết Dương lịch, đăng 11/12](https://danangfantasticity.com/tin-tuc/le-hoi-su-kien-dip-tet-duong-lich-2027-tai-da-nang-hen-nhau-giua-mua-le-hoi-ruc-ro) và [lịch hoạt động nổi bật, đăng 9/12](https://danangfantasticity.com/tin-tuc/lich-hoat-dong-noi-bat-le-hoi-chao-nam-moi-da-nang-2027-ruc-ro-sac-mau-bung-no-cam-xuc). Lễ hội Chào năm mới Đà Nẵng 2027 kéo dài từ 30/12/2026 đến 03/01/2027.
 
@@ -115,7 +115,7 @@ Cả nhóm nên chọn cách về trước khi uống; người đã uống rư�
 
 ### Đà Nẵng bắn pháo hoa đêm 31/12 ở đâu?
 
-Hai điểm: trên cầu Nguyễn Văn Trỗi và ở phường Hội An, từ 0 giờ ngày 1/1, không quá 10 phút. Cùng lúc đó phố đi bộ Bạch Đằng có pháo hoa không nổ, còn cầu Rồng phun lửa, phun nước.
+Hai điểm: trên cầu Nguyễn Văn Trỗi và ở Vườn tượng An Hội (phường Hội An), từ 0 giờ ngày 1/1, không quá 10 phút. Cùng lúc đó phố đi bộ Bạch Đằng có pháo hoa không nổ, còn cầu Rồng phun lửa, phun nước.
 
 ### Rooftop nào ở Đà Nẵng có tiệc countdown 2027?
 

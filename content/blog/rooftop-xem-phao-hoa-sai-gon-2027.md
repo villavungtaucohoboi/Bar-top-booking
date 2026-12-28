@@ -1,9 +1,9 @@
 ---
 title: "Rooftop xem pháo hoa Sài Gòn 2027: quán nào công bố?"
-description: "Rooftop xem pháo hoa Sài Gòn 2027: điểm bắn dự kiến, quán đã công bố tiệc đếm ngược có tầm nhìn pháo hoa, quán chưa công bố và 6 câu cần hỏi trước khi đặt."
+description: "Rooftop xem pháo hoa Sài Gòn 2027: 8 điểm bắn, quán đã công bố tiệc đếm ngược có tầm nhìn pháo hoa, quán chưa công bố và 6 câu cần hỏi trước khi đặt."
 keyword: "rooftop xem pháo hoa sài gòn 2027"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Social Club Rooftop Bar Sài Gòn: quầy bar gỗ dài, ghế đẩu mây dưới mái lam gỗ, bầu trời tím lúc hoàng hôn"
 tags: [Countdown, Rooftop, Sài Gòn]
@@ -34,7 +34,7 @@ Nguồn, xem ngày 27/12/2026: [Hôtel des Arts Saigon](https://www.hoteldesarts
 
 ## Social Club hay Chill Skybar?
 
-Mình sẽ hỏi Chill Skybar trước, vì vé chưa bằng một nửa bên kia. Lịch đêm 31/12 của quán có dòng "Spectacular fireworks views from four locations", tức là ngắm pháo hoa từ bốn điểm. Nghe thích thật, nhưng quán không nói bốn điểm nào, mà kế hoạch thành phố tới giờ mới nêu tên ba điểm. Chỗ này nhất định phải hỏi lại. Giờ bắt đầu cũng vậy, trên trang chỗ để 20:00, chỗ để 20:30.
+Mình sẽ hỏi Chill Skybar trước, vì vé chưa bằng một nửa bên kia. Lịch đêm 31/12 của quán có dòng "Spectacular fireworks views from four locations", tức là ngắm pháo hoa từ bốn điểm. Nghe thích thật, nhưng quán không nói bốn điểm nào, còn danh sách của thành phố có tới 8 điểm, nhiều điểm ở rất xa. Bạn nhất định phải hỏi lại chỗ này. Giờ bắt đầu cũng vậy, trên trang chỗ để 20:00, chỗ để 20:30.
 
 ![Chill Skybar Sài Gòn: quầy bar tròn viền sáng xanh giữa sàn đỏ, phố đêm và tháp Bitexco phía sau](/img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
@@ -48,9 +48,9 @@ Bên Social Club, khách sạn viết là "panoramic views of the city's New Yea
 
 ## Pháo hoa bắn ở đâu mà phải hỏi kỹ vậy?
 
-Vì ba điểm tầm cao năm nay nằm rất xa nhau: khu vực đầu hầm sông Sài Gòn ở phường An Khánh, Trung tâm thành phố mới ở phường Bình Dương, và quảng trường Tháp Tam Thắng ở phường Vũng Tàu. Hai điểm sau nằm ngoài nội thành cũ. Với rooftop trung tâm, điểm đáng hỏi nhất là đầu hầm sông Sài Gòn.
+Vì 8 điểm bắn năm nay nằm rất xa nhau. Bốn điểm tầm cao là đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm thành phố mới (phường Bình Dương), Quảng trường Tam Thắng (phường Vũng Tàu) và địa đạo Củ Chi. Bốn điểm tầm thấp là tòa tháp Saigon Marina IFC (phường Sài Gòn), công viên Đầm Sen, khu biệt thự Kim Long ở Nhà Bè và The Grand Hồ Tràm. Với rooftop trung tâm, hai điểm đáng hỏi nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC.
 
-Thành phố còn định bắn tầm thấp "tại một số địa điểm phù hợp", nhưng mình chưa thấy danh sách cụ thể. Giờ bắn dự kiến từ 0 giờ đến 0 giờ 15, tổng cộng 15 phút, sát ngày vẫn có thể đổi ([Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), [Đời sống & Pháp luật](https://doisongphapluat.com.vn/tet-duong-lich-2027-tp-hcm-ban-phao-hoa-tam-cao-tai-3-diem-a740022.html)).
+Pháo hoa tầm thấp dễ bị nhà cao tầng che, nên bàn ở xa Saigon Marina IFC có thể chỉ thấy phần bắn từ đầu hầm. Cả 8 điểm bắn cùng lúc, từ 0 giờ đến 0 giờ 15 ([Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm)). Các bài báo đầu tháng 12 mới ghi ba điểm, nên bạn đọc tin nào cũng nhìn ngày đăng trước.
 
 ## Hỏi quán những gì trước khi đặt?
 
@@ -100,7 +100,7 @@ Phố đi bộ Nguyễn Huệ có đếm ngược từ 28 đến 31/12, nên g�
 
 ### Đêm 31/12 nên tới rooftop Sài Gòn lúc mấy giờ?
 
-Nên tới trước 21 giờ. Năm ngoái từ giờ đó nhiều đường trung tâm Sài Gòn bắt đầu [cấm xe](/blog/dem-31-12-ve-bang-gi/), năm nay tới 27/12 chưa công bố. Riêng tiệc ở Social Club Rooftop 21:00 mới mở, nên bạn ăn tối quanh đó trước là vừa.
+Nên tới trước 21 giờ. Năm ngoái từ giờ đó nhiều đường trung tâm Sài Gòn bắt đầu [cấm xe](/blog/dem-31-12-ve-bang-gi/), năm nay tới sáng 28/12 chưa công bố. Riêng tiệc ở Social Club Rooftop 21:00 mới mở, nên bạn ăn tối quanh đó trước là vừa.
 
 ### Không đặt được rooftop thì đón giao thừa ở đâu tại Sài Gòn?
 

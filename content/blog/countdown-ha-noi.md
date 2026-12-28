@@ -1,9 +1,9 @@
 ---
 title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
-description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
+description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, 5 khu vực bắn pháo hoa, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng lúc chạng vạng với quầy bar và biển hiệu sáng đèn, trăng trên phố cổ"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội đêm 31/12/2026 có chương trình đếm ngược của thành phố ở Quảng trường phía Đông hồ Hoàn Kiếm, dự kiến từ 20 giờ. Khu đường đua F1 (phường Từ Liêm) có lễ hội đếm ngược riêng. Pháo hoa dự kiến bắn ở 4 điểm: hồ Hoàn Kiếm, hồ Tây, khu F1 và hồ Văn Quán, chưa có giờ bắn chi tiết. Muốn ngồi quán thì [Cloud Sky Bar](/bar/cloud-sky-bar/) (bàn ngoài trời đã hết, hỏi vé đứng) và [Angelina](/bar/angelina-sofitel-legend-metropole/) có tiệc đếm ngược, Lighthouse Sky Bar và Moonlight Sky Bar bán vé theo gói combo, [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge, [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) chỉ có buffet giao thừa. Muốn giữ bàn, gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Hà Nội đêm 31/12/2026 có chương trình đếm ngược của thành phố ở Quảng trường phía Đông hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10. Khu đường đua F1 (phường Từ Liêm) có đêm nhạc riêng từ 18 giờ. Đúng 0 giờ, pháo hoa bắn ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu F1, hồ Văn Quán và khu đô thị Mailand Hanoi City. Muốn ngồi quán thì [Cloud Sky Bar](/bar/cloud-sky-bar/) (bàn ngoài trời đã hết, hỏi vé đứng) và [Angelina](/bar/angelina-sofitel-legend-metropole/) có tiệc đếm ngược, Lighthouse Sky Bar và Moonlight Sky Bar bán vé theo gói combo, [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge, [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) chỉ có buffet giao thừa. Muốn giữ bàn, gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Đêm 31/12 chỉ còn mấy ngày, nên phần dưới xếp theo thứ tự bạn cần: quán nào có tiệc, giờ và giá bao nhiêu, rồi mới tới pháo hoa và đường đi. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -54,7 +54,7 @@ Sofitel còn có countdown tại Bamboo Bar bên hồ bơi, từ 22:30, cũng 6.
 
 ## The Summit và Vivu Sky Bar
 
-The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy sắc đỏ làm chủ đạo, nhạc nu-disco, lounge house và các bản hit. Gói gồm đồ uống không giới hạn (bia, whisky, rượu mạnh, cocktail, vang, vang sủi), một đĩa khai vị và bốc thăm may mắn. Báo viết khách có thể ngắm pháo hoa từ tầng 20, nhưng điểm và giờ bắn còn dự kiến, nên hỏi khách sạn chỗ ngồi hướng nào. Ai ăn buffet tối 31/12 ở nhà hàng Pacifica của khách sạn có thể mua gói nâng cấp 2.399.000++đ/người để lên The Summit trong 3 giờ, gồm đồ uống không giới hạn và một đĩa đồ ăn nhẹ.
+The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy sắc đỏ làm chủ đạo, nhạc nu-disco, lounge house và các bản hit. Gói gồm đồ uống không giới hạn (bia, whisky, rượu mạnh, cocktail, vang, vang sủi), một đĩa khai vị và bốc thăm may mắn. Báo viết khách có thể ngắm pháo hoa từ tầng 20, hồ Tây là một trong 5 khu vực bắn, nhưng trận địa đặt ở góc nào thì chưa rõ, nên hỏi khách sạn chỗ ngồi hướng nào. Ai ăn buffet tối 31/12 ở nhà hàng Pacifica của khách sạn có thể mua gói nâng cấp 2.399.000++đ/người để lên The Summit trong 3 giờ, gồm đồ uống không giới hạn và một đĩa đồ ăn nhẹ.
 
 ![The Summit Hà Nội: sân ngoài trời lúc hoàng hôn, bàn ghế cao sát lan can, khách ngồi nhìn ra mặt hồ](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-03-topchill.webp)
 
@@ -66,11 +66,11 @@ Vivu Sky Bar có giá vé thấp nhất trong bảng trên. Vé Vivu gồm DJ, b
 
 ## Pháo hoa và chương trình của thành phố
 
-Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ Hoàn Kiếm, kéo dài từ 31/12 đến 3/1 ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html), dẫn văn bản thành phố ký ngày 25/12). Phần nghệ thuật đếm ngược dự kiến mở màn lúc 20 giờ đêm 31/12 ở Quảng trường phía Đông hồ. Muốn có chỗ đứng thì nên vào sớm. Từ 1 đến 3/1, hoạt động chuyển sang Quảng trường Đông Kinh Nghĩa Thục.
+Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ Hoàn Kiếm, kéo dài từ 31/12 đến 3/1 ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html), dẫn văn bản thành phố ký ngày 25/12). Phần nghệ thuật đếm ngược chạy từ 20 giờ ngày 31/12 đến 0 giờ 10 ngày 1/1 ở Quảng trường phía Đông hồ, có Quang Hùng MasterD, Bảo Anh, Nguyễn Trần Trung Quân và Đông Hùng ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html), dẫn Sở Văn hóa, Thể thao và Du lịch, xem ngày 28/12). Ai muốn có chỗ đứng nên vào sớm. Từ 1 đến 3/1, hoạt động chuyển sang Quảng trường Đông Kinh Nghĩa Thục.
 
-Ở Mỹ Đình, Heineken Countdown Hanoi 2027 đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
+Ở Mỹ Đình, Heineken Countdown Hanoi 2027 diễn ra tại đường đua F1 từ 18 giờ ngày 31/12 đến 0 giờ 15 ngày 1/1, đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
 
-Pháo hoa dịp Tết Dương lịch vẫn là kế hoạch: 4 trận địa ở hồ Hoàn Kiếm, hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến 27/12 vẫn chưa có giờ bắn chi tiết, nên chưa thể nói quán nào nhìn được pháo hoa. Thành phố đã giao phường Hoàn Kiếm lo an toàn giao thông, công an lo an ninh, nhưng chưa thấy danh sách đường cấm. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
+Giờ bắn pháo hoa đã rõ: 0 giờ ngày 1/1. Thành phố bắn ở 5 khu vực là hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán (Hà Đông) và khu đô thị Mailand Hanoi City (xã Sơn Đồng). Vài báo giật tít "10 điểm", nhưng trong bài cũng chỉ kể đúng 5 khu vực này. Trận địa đặt ở góc nào của từng hồ thì chưa thấy báo nêu, nên bạn vẫn phải hỏi quán bàn của mình nhìn về đâu. Tới sáng 28/12, thành phố chưa công bố danh sách đường cấm; phường Hoàn Kiếm lo an toàn giao thông và công an lo an ninh. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
 
 Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm); [VOV, "Hà Nội tổ chức Lễ hội chào đón năm mới 2027 tại phố đi bộ hồ Hoàn Kiếm"](https://vov.vn/xa-hoi/ha-noi-to-chuc-le-hoi-chao-don-nam-moi-2027-tai-pho-di-bo-ho-hoan-kiem-post1801251.vov).
 
@@ -113,7 +113,7 @@ Cả nhóm cần thống nhất cách về nhà trước khi uống và uống c
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
-Dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Giờ bắn chi tiết chưa được công bố.
+Pháo hoa bắn lúc 0 giờ ngày 1/1/2027 ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 (phường Từ Liêm), hồ Văn Quán (Hà Đông) và khu đô thị Mailand Hanoi City (xã Sơn Đồng). Danh sách này theo Sở Văn hóa, Thể thao và Du lịch Hà Nội, xem ngày 28/12.
 
 ### Đặt bàn countdown ở Hà Nội có phải đặt cọc không?
 
