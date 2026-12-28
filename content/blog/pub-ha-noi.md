@@ -94,7 +94,7 @@ Gọi lager, loại này nhẹ và ít đắng. Quen rồi chuyển sang pale al
 
 ### Tap takeover ở quán bia thủ công là gì?
 
-Là buổi một xưởng bia khách mời mang bia của họ tới rót ở quán. Standing Bar bên hồ Trúc Bạch thường tổ chức những buổi như vậy. Muốn đi trúng hôm có thì hỏi lịch trước.
+Là buổi một xưởng bia khách mời mang bia của họ tới rót ở quán. Standing Bar bên hồ Trúc Bạch thường tổ chức những buổi như vậy. Muốn đi trúng hôm có thì hỏi lịch trước. Người mới nghe chữ taproom có thể đọc [taproom khác pub ở chỗ nào](/blog/taproom-bia-thu-cong-ha-noi/).
 
 ### Đặt bàn pub qua TopChill có cần cọc không?
 

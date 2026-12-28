@@ -4,8 +4,8 @@ description: "Đêm 31/12 đi đâu cho cặp đôi? So ba kiểu tối: ăn t�
 keyword: "đêm 31/12 đi đâu cho cặp đôi"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Cloud Sky Bar Hà Nội: sân thượng chạng vạng, quầy bar sáng đèn dưới biển hiệu và vầng trăng"
+cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-03-topchill.webp
+coverAlt: "Hai người ngồi trong khoang ghế tròn màu xanh cạnh hồ nước ở Horizon Bar, Đà Nẵng"
 tags: [Cặp đôi, Countdown, Giao thừa]
 bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang, the-haflington, workshop14, drinking-va-healing]
 author: "Ban biên tập TopChill"

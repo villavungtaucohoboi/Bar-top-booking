@@ -70,7 +70,7 @@ Theo [bản tin xu thế ra ngày 24/12 của Trung tâm Dự báo Khí tượng
 
 Quán tiếp theo cách vài trăm mét mà bạn chưa uống nhiều thì cứ đi bộ. Đi bộ giữa các quán mất bao lâu, mở bản đồ trên điện thoại xem cho chắc. Còn lại là gọi xe, và đặt từ lúc còn ngồi ở bàn, trước 00:00 nếu được. Sau pháo hoa ai cũng gọi cùng lúc, đường lại bị chặn nên điểm đón hay lệch xa quán.
 
-Đã uống thì không lái xe. Nghị định 168/2024/NĐ-CP phạt nặng khi có nồng độ cồn, bảng mức phạt ở [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Đã uống thì không lái xe. Nghị định 168/2024/NĐ-CP phạt nặng khi có nồng độ cồn, bảng mức phạt ở [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/). Ngủ một giấc dậy cũng chưa chắc hết cồn, lý do nằm ở bài [sáng 1/1 có lái xe được không](/blog/uong-dem-31-12-sang-1-1-lai-xe/).
 
 ## Nên về lúc mấy giờ
 

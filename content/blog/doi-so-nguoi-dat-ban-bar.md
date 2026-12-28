@@ -4,8 +4,8 @@ description: "Đổi số người đặt bàn bar khi nhóm tăng hoặc giảm
 keyword: "đổi số người đặt bàn bar"
 date: 2026-12-26
 updated: 2026-12-27
-cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Chữ Lighthouse Sky Bar trên tường cây nhìn ra mái nhà phố cổ Hà Nội lúc hoàng hôn, TopChill"
+cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp
+coverAlt: "Nhóm khách ngồi kín bàn dài dưới đèn vàng ở The Alchemist Cocktail Bar, Hà Nội"
 tags: [Đặt bàn, Nhóm bạn, Đổi lịch]
 city: hn
 bars: [the-alchemist-cocktail-bar, moonlight-sky-bar, lighthouse-sky-bar, polite-va-co]

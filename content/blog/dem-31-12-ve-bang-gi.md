@@ -34,7 +34,7 @@ Lúc tan pháo hoa rất nhiều người gọi xe cùng lúc. Vậy nên hoặc
 
 Trước ly đầu tiên, bạn nên làm xong năm việc này:
 
-1. **Chốt ai lái, hoặc về bằng gì.** Lỡ mang xe riêng thì tính luôn chuyện gửi lại qua đêm.
+1. **Chốt ai lái, hoặc về bằng gì.** Lỡ mang xe riêng thì tính luôn chuyện gửi lại qua đêm. Sáng hôm sau cần xe thì đọc trước [uống đêm 31/12, sáng 1/1 lái xe được không](/blog/uong-dem-31-12-sang-1-1-lai-xe/).
 2. **Hỏi quán chỗ gửi xe và mấy giờ trả xe.** Đặt bàn qua tổng đài, nhờ hỏi giúp luôn.
 3. **Đặt taxi hoặc xe công nghệ sớm**, đừng đợi pháo hoa tan.
 4. **Hẹn điểm đón cách quán một đoạn**, nhất là quán gần hồ Hoàn Kiếm hay Nguyễn Huệ, mấy chỗ xe có thể không vào được.

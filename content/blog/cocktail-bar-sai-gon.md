@@ -113,7 +113,7 @@ Nhiều quán cocktail ít chỗ. Gọi 0838 000 222 hoặc để lại số, t�
 ## Kinh nghiệm đi cocktail bar Sài Gòn
 
 1. **Đặt chỗ trước,** nhất là STIR, Firkin, Madam Kew, các quán ít chỗ.
-2. **Ngồi quầy bar** để trò chuyện với bartender và được gợi ý ly hợp khẩu vị.
+2. **Ngồi quầy bar** để trò chuyện với bartender và được gợi ý ly hợp khẩu vị. Người chưa biết mở lời ra sao thì xem [cách nói gu của mình với bartender](/blog/bar-pha-cocktail-theo-khau-vi-sai-gon/).
 3. **Thử cocktail vị Việt** như Nuoc Mia Highball ở STIR.
 4. **Đi một tối nhiều quán:** STIR, Snuffbox, Drinking & Healing, Madam Kew đều ở Quận 1, cách nhau không xa.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

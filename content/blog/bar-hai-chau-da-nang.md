@@ -41,7 +41,7 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 
 [The 1920's Lounge](/bar/the-1920-s-lounge/) và [On The Radio](/bar/on-the-radio-bar/) cùng một chủ nhưng hai kiểu tối khác nhau.
 
-The 1920's đi theo phong cách những năm 1920, tối nào cũng có nhạc jazz diễn trực tiếp, xen acoustic và ballad. Hợp cặp đôi hoặc nhóm muốn ngồi nghe là chính. Mức chi tham khảo khoảng 300.000–700.000 đồng một người.
+The 1920's đi theo phong cách những năm 1920, tối nào cũng có nhạc jazz diễn trực tiếp, xen acoustic và ballad. Hợp cặp đôi hoặc nhóm muốn ngồi nghe là chính. Mức chi tham khảo khoảng 300.000–700.000 đồng một người. Nhóm cần tính tiền kỹ hơn có thể đọc bài [bar giá mềm ở Đà Nẵng](/blog/bar-gia-mem-da-nang/).
 
 ![Khách ngồi dưới quả cầu disco ở The 1920's Lounge Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-01-topchill.webp)
 *The 1920's Lounge trong một tối đông khách.*

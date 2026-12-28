@@ -4,8 +4,8 @@ description: "Tất niên 2027 nên chọn ngày nào để nhóm dễ đủ m�
 keyword: "tất niên 2027 nên chọn ngày nào"
 date: 2026-12-24
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Sân thượng và cụm sofa tròn tại Cloud Sky Bar, Hà Nội lúc chiều tối"
+cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp
+coverAlt: "Quầy bar tròn sáng đèn và khách ngồi quanh trên sân thượng Moonlight Sky Bar, Hà Nội"
 tags: [Tất niên, Lịch Tết, Đặt bàn]
 city: hn
 bars: [cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang]

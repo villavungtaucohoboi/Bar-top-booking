@@ -4,8 +4,8 @@ description: "Giữ đồ uống an toàn ở bar: những thói quen nhỏ khi 
 keyword: "giữ đồ uống an toàn ở bar"
 date: 2026-12-27
 updated: 2026-12-27
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar sáng đèn với ghế cao bọc nhung xanh, TopChill"
+cover: /img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-04-topchill.webp
+coverAlt: "Khách ngồi thành hàng trước quầy gỗ và kệ rượu sáng đèn, ảnh minh họa"
 tags: [An toàn, Đi nhóm, Uống có trách nhiệm]
 bars: []
 author: "Ban biên tập TopChill"

@@ -139,7 +139,7 @@ Speakeasy thường ít chỗ. Gọi 0838 000 222 hoặc để lại số điệ
 1. **Đặt chỗ trước,** nhất là cuối tuần, vì quán thường dưới 50 chỗ.
 2. **Hỏi trước lối vào:** nhiều quán không biển hiệu, gọi tổng đài để được chỉ đường.
 3. **Đi nhóm nhỏ 2–4 người** để dễ có chỗ và trò chuyện.
-4. **Nói khẩu vị với bartender** (chua, ngọt, đắng, mạnh hay nhẹ) để được pha ly hợp ý.
+4. **Nói khẩu vị với bartender** (chua, ngọt, đắng, mạnh hay nhẹ) để được pha ly hợp ý. Mỗi gu nói thế nào đã có [câu mẫu trong bài về bar Sài Gòn](/blog/bar-pha-cocktail-theo-khau-vi-sai-gon/).
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
 Chưa quen gọi cocktail? Đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/) và [mocktail không cồn](/blog/mocktail-do-uong-khong-con-o-bar/).

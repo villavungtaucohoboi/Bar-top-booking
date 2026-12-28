@@ -4,8 +4,8 @@ description: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 �
 keyword: "đi bar đêm 31/12 hết bao nhiêu tiền"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
-coverAlt: "Cloud Sky Bar Hà Nội: sân thượng về đêm, pháo sáng phun trên quầy tròn dưới biển hiệu quán"
+cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-02-topchill.webp
+coverAlt: "Khách kín sân thượng Chill Skybar, Sài Gòn, pháo hoa nở phía sau các toà nhà"
 tags: [Giá, Countdown, Giao thừa]
 bars: [horizon-bar, cloud-sky-bar, ink-360-rooftop-bar, social-club-rooftop-bar, angelina-sofitel-legend-metropole, heart-of-darkness-craft-brewery, the-haflington, te-cocktail-bar, le-club-bar-sofitel-legend-metropole, skylight-nha-trang, oasky-restaurant-va-lounge, on-the-rocks]
 author: "Ban biên tập TopChill"
@@ -101,7 +101,7 @@ CINÉ Saigon ở Sài Gòn còn vé 850.000 đồng, hạng 550.000 đồng đã
 - Brilliant Top Bar, Đà Nẵng: 1.090.000 đồng/khách, có canapé buffet, champagne và vang không giới hạn; thuế phí hỏi khách sạn.
 - Horizon, Đà Nẵng: 1.500.000 đồng nett/khách, đồ uống không giới hạn.
 - Sky 21, Đà Nẵng: 1.500.000 đồng net/khách, đồ uống không giới hạn từ 21:00 đến 00:00.
-- Chill Skybar, Sài Gòn: 1.500.000 đồng/vé, đã gồm thuế và phí, kèm 1 ly champagne.
+- Chill Skybar, Sài Gòn: 1.500.000 đồng/vé, đã gồm thuế và phí, kèm 1 ly champagne. Hai chữ champagne và vang sủi trên vé khác nhau ra sao, xem [champagne hay vang sủi](/blog/champagne-hay-vang-sui-dem-giao-thua/).
 - INK 360, Phú Quốc: 2.200.000++ đồng/khách, chưa gồm phí và thuế.
 - Saigon Saigon Rooftop Bar, Sài Gòn: từ 2.588.000++ đồng/khách, có buffet hải sản.
 

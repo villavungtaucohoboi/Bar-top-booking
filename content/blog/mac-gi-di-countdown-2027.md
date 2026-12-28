@@ -4,8 +4,8 @@ description: "Mặc gì đi countdown đêm 31/12 để không lạnh khi đứn
 keyword: "mặc gì đi countdown"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Skylight Nha Trang: khách đứng kín quanh quầy bar đỏ về đêm, ngọn hải đăng và chùm sáng xanh phía trên"
+cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-03-topchill.webp
+coverAlt: "Nhân viên biểu diễn với chai rượu phụt lửa trước khách ở Chill Skybar, Sài Gòn"
 tags: [Countdown, Trang phục, Đêm 31/12]
 bars: [top-of-hanoi, chill-skybar, skylight-nha-trang, horizon-bar]
 author: "Ban biên tập TopChill"

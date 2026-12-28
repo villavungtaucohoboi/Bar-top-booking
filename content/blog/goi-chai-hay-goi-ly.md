@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Gọi chai hay gọi ly? Lấy tổng tiền chai chia cho giá một ly, ra số ly hòa vốn. Cả nhóm uống vượt số đó, gọi chai sẽ lợi hơn. Ví dụ giả định: chai trọn gói 2.400.000 đồng, ly 180.000 đồng, từ ly thứ 14 chai mới rẻ hơn, tức 7 người, mỗi người 2 ly. Ít hơn, cứ gọi ly.
 
-Dành cho khách từ 18 tuổi. Đếm số người uống đúng loại rượu đó, đừng đếm số người ngồi bàn. Bàn sáu người mà chỉ hai người uống whisky, gần như chắc chắn nên gọi ly.
+Dành cho khách từ 18 tuổi. Đếm số người uống đúng loại rượu đó, đừng đếm số người ngồi bàn. Bàn sáu người mà chỉ hai người uống whisky, gần như chắc chắn nên gọi ly. Chai nâng ly đêm giao thừa cũng tính như vậy, xem [chọn chai sủi cho cả bàn](/blog/champagne-hay-vang-sui-dem-giao-thua/).
 
 ## Cách tính trong một phút
 

@@ -4,8 +4,8 @@ description: "Bar mở cửa Tết Nguyên đán Hà Nội 2027: bảng ngày T�
 keyword: "bar mở cửa tết nguyên đán hà nội"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "TopChill: biển chữ Lighthouse Sky Bar trên sân thượng phố cổ, Hà Nội"
+cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp
+coverAlt: "Lối cầu thang xuống sân gỗ của Moonlight Sky Bar, mái nhà phố cổ Hà Nội bên dưới"
 tags: [Hà Nội, Tết 2027, Đặt bàn]
 city: hn
 bars: [lighthouse-sky-bar, top-of-hanoi, angelina-sofitel-legend-metropole]

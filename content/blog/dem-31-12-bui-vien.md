@@ -72,7 +72,7 @@ Metro đừng tính vội. [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuy
 
 ## Giữ đồ khi phố đông
 
-Bạn nên đeo túi chéo ra phía trước, để khoá kéo quay vào trong. Điện thoại đừng để mép bàn sát lối đi, và đừng cầm chìa ra lề đường khi gọi xe. Bạn chỉ nên mang tiền và giấy tờ cần dùng, còn giấy tờ chính thì để ở nơi lưu trú. Cả nhóm hẹn sẵn điểm gặp nếu lạc, vì sóng điện thoại có thể chập chờn khi đông. Gặp người say, đừng để họ đi một mình, xem thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/).
+Bạn nên đeo túi chéo ra phía trước, để khoá kéo quay vào trong. Điện thoại đừng để mép bàn sát lối đi, và đừng cầm chìa ra lề đường khi gọi xe. Bạn chỉ nên mang tiền và giấy tờ cần dùng, còn giấy tờ chính thì để ở nơi lưu trú. Cả nhóm hẹn sẵn điểm gặp nếu lạc, vì sóng điện thoại có thể chập chờn khi đông. Gặp người say, đừng để họ đi một mình, xem thêm [bạn say rượu ở bar phải làm gì](/blog/ban-say-ruou-o-bar/). Lỡ rời quán mới thấy thiếu đồ thì làm theo bài [để quên đồ ở bar](/blog/de-quen-do-o-bar/).
 
 :::cta
 Giữ bàn đêm 31/12 ở khu phố Tây
