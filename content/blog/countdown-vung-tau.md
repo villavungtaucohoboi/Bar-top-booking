@@ -81,7 +81,7 @@ Thích nhạc sàn, xem [club Vũng Tàu](/club-vung-tau/) và gọi hỏi quán
 
 ## Nên chọn kiểu nào?
 
-Cặp đôi nên chọn On The Top Bar hoặc Breeze và đến sớm để còn chỗ nhìn biển. Nhóm bạn có thể ăn ở khu ẩm thực Thùy Vân (đóng 22:00) rồi sang U.S Bar hoặc Déjà Vu, hai quán mở đến 02:00 vào ngày thường. Ai từ TP.HCM xuống nên nghĩ trước chuyện về hay ở lại, vì chương trình ở quảng trường kết thúc sau 01:00.
+Cặp đôi nên chọn On The Top Bar hoặc Breeze và đến sớm để còn chỗ nhìn biển. Nhóm bạn có thể ăn ở khu ẩm thực Thùy Vân (đóng 22:00) rồi sang U.S Bar hoặc Déjà Vu, hai quán mở đến 02:00 vào ngày thường. Ai từ TP.HCM xuống nên nghĩ trước chuyện về hay ở lại, vì chương trình ở quảng trường kết thúc sau 01:00. Nhóm quyết định ở lại thành phố thì xem [bar Sài Gòn theo khu và giờ mở](/bar-sai-gon/).
 
 Còn đang phân vân giữa các thành phố, đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Giá so với các thành phố khác nằm ở [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/); ngoài ra có bài [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/) và [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/). Hết bàn phút chót có [hết bàn thì làm gì](/blog/countdown-khong-dat-ban-truoc/), và đi tiếp đêm 1–3/1 thì có [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 

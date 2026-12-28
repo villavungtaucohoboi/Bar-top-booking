@@ -53,7 +53,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Kinh nghiệm đi rooftop Vũng Tàu
 
 1. **Lên trước hoàng hôn 30–45 phút** (thường khoảng 17h–17h30) để có chỗ sát lan can.
-2. **Cuối tuần khách Sài Gòn xuống đông,** nên đặt bàn trước.
+2. **Cuối tuần khách Sài Gòn xuống đông,** nên đặt bàn trước. Tuần nào hết bàn, bạn đổi sang [rooftop và bar ở Sài Gòn](/bar-sai-gon/) cũng được.
 3. **Định bơi ở Breeze hoặc On The Top Bar,** hỏi trước quy định hồ bơi với khách ngoài.
 4. **Gió biển về tối khá mạnh,** mang áo khoác mỏng.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

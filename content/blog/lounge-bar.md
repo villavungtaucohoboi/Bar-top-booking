@@ -119,7 +119,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Hỏi trước mức chi tối thiểu** cho bàn VIP hoặc khu riêng.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [bar Sài Gòn](/bar-sai-gon/), [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
+Xem thêm [bar Sài Gòn](/bar-sai-gon/), [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [cocktail bar Hà Nội](/cocktail-bar-ha-noi/). Nhóm ở Hà Nội mà chưa chắc muốn ngồi lounge thì xem [bar Hà Nội theo từng khu](/bar-ha-noi/).
 
 ## Câu hỏi thường gặp
 

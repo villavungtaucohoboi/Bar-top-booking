@@ -79,7 +79,7 @@ CICI Lounge, SOJE LOUNGE và Hybra Ultra Lounge đều thuộc Hoàn Kiếm, h�
 - Mức chi tham khảo: 450.000đ – 1.150.000đ/người
 - Đặt qua TopChill được giảm 5% bill
 
-Muốn đi nhiều quán trong một tối, đọc thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/).
+Muốn đi nhiều quán trong một tối, đọc thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/). Ai muốn so lounge với rooftop hay club thì xem [các bar Hà Nội theo nhu cầu](/bar-ha-noi/).
 
 
 
