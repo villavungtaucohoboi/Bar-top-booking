@@ -4,8 +4,8 @@ description: "Kịch bản tất niên ở bar trong 3 giờ: đón khách, phá
 keyword: "kịch bản tất niên ở bar"
 date: 2026-12-24
 updated: 2026-12-27
-cover: /img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Quầy dài sáng màu và cửa kính tại Altitude Rooftop Bar, Nha Trang"
+cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-03-topchill.webp
+coverAlt: "Sân thượng Top of Hanoi về đêm nhìn từ trên cao, các cụm ghế quanh chữ LOVE sáng đèn, Hà Nội"
 tags: [Tất niên, Kịch bản, Tổ chức]
 city: hn
 bars: [cloud-sky-bar, standing-bar, altitude-rooftop-bar]

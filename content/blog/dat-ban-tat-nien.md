@@ -64,7 +64,7 @@ Maxx Bar & Lounge, còn gọi là New Fame Bar, ở Hoàn Kiếm, gần hồ và
 
 Gallery Bespoke nằm phía sau một phòng trưng bày nghệ thuật nhỏ ở Hoàn Kiếm, quán anh em với Jigger. Sàn gỗ, tường gạch thô, sofa da êm nên không khí ấm. Nổi nhất là cocktail pha theo yêu cầu và Bespoke Bottles, ngoài ra còn cocktail signature, cổ điển, vang, bia thủ công và đồ uống không cồn. Gallery Bespoke hợp với nhóm nhỏ muốn ngồi nói chuyện, mỗi người một khẩu vị. Giờ mở cửa: gọi 0838 000 222 xác nhận giờ. Quán cùng loại xem ở [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
-![Gallery Bespoke Cocktail Bar Hoàn Kiếm: khách ngồi ghế da cạnh bàn tròn, tường gạch treo nhiều tranh](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Gallery Bespoke Cocktail Bar, Hoàn Kiếm, Hà Nội: khách ngồi ghế da cạnh bàn tròn, tường gạch treo nhiều tranh](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Standing Bar: bia thủ công bên hồ Trúc Bạch
 

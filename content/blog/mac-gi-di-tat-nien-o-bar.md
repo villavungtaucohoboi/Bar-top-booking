@@ -4,8 +4,8 @@ description: "Mặc gì đi tất niên ở bar để vừa hợp nhóm đồng 
 keyword: "mặc gì đi tất niên"
 date: 2026-12-27
 updated: 2026-12-27
-cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar tròn và ghế đỏ trên sân thượng Chill Skybar nhìn ra thành phố Sài Gòn về đêm"
+cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-04-topchill.webp
+coverAlt: "Khách đứng quanh bàn DJ dưới ánh đèn đỏ ở Fetti Social Club, Sài Gòn"
 tags: [Tất niên, Trang phục, Kinh nghiệm]
 bars: [chill-skybar, 2-lam-son, fetti-social-club, top-of-hanoi, aplus-hanoi, weeknd-hanoi]
 author: "Ban biên tập TopChill"

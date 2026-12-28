@@ -4,8 +4,8 @@ description: "Countdown 2027 Nha Trang đêm 31/12/2026: pháo hoa 23:59 ở Qu�
 keyword: "countdown 2027 nha trang"
 date: 2026-12-11
 updated: 2026-12-28
-cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp
-coverAlt: "Skylight Nha Trang: toàn bộ sân thượng nhìn từ trên cao, ngọn hải đăng phát sáng giữa thành phố đêm"
+cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-04-topchill.webp
+coverAlt: "Vũ công cạnh hồ bơi, khách đứng kín sân thượng Skylight Nha Trang về đêm"
 tags: [Countdown, Giao thừa, Nha Trang]
 city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]

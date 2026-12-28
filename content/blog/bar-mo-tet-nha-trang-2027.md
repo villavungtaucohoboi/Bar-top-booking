@@ -4,8 +4,8 @@ description: "Bar mở Tết Nha Trang 2027: Skylight mở Thứ Ba–Chủ nh�
 keyword: "bar mở Tết Nha Trang 2027"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Không gian Skylight Nha Trang, rooftop ở Nha Trang"
+cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-03-topchill.webp
+coverAlt: "Khách đứng ở lan can Skylight nhìn xuống bờ biển và thành phố Nha Trang lúc chiều"
 tags: [Nha Trang, Tết 2027, Đặt bàn]
 city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, sailing-club-nha-trang, louisiane-brewhouse]

@@ -4,8 +4,8 @@ description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem 
 keyword: "đi countdown không đặt bàn trước"
 date: 2026-12-23
 updated: 2026-12-28
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Cloud Sky Bar Hà Nội: quầy bar ngoài trời và biển hiệu lên đèn lúc chạng vạng, trăng trên cao"
+cover: /img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-04-topchill.webp
+coverAlt: "Sân thượng OASKY sáng đèn nhìn từ trên cao về đêm, phố xá Vũng Tàu phía dưới"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, social-club-rooftop-bar, horizon-bar, skylight-nha-trang, on-the-rocks]
 author: "Ban biên tập TopChill"

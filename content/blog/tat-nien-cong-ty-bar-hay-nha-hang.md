@@ -4,8 +4,8 @@ description: "Tất niên công ty nên chọn bar hay nhà hàng? So theo số 
 keyword: "tất niên công ty ở bar hay nhà hàng"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Cloud Sky Bar, rooftop bar ở phố cổ Hoàn Kiếm, Hà Nội"
+cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Quầy gỗ dài, kệ rượu cao và dãy ghế ở The Alchemist Cocktail Bar, Hà Nội"
 tags: [Tất niên, Công ty, Đặt bàn]
 bars: [cloud-sky-bar, social-club-rooftop-bar, workshop14, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"

@@ -4,8 +4,8 @@ description: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 �
 keyword: "đi bar đêm 31/12 hết bao nhiêu tiền"
 date: 2026-12-23
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
-coverAlt: "Cloud Sky Bar Hà Nội: sân thượng về đêm, pháo sáng phun trên quầy tròn dưới biển hiệu quán"
+cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-02-topchill.webp
+coverAlt: "Khách kín sân thượng Chill Skybar, Sài Gòn, pháo hoa nở phía sau các toà nhà"
 tags: [Giá, Countdown, Giao thừa]
 bars: [horizon-bar, cloud-sky-bar, ink-360-rooftop-bar, social-club-rooftop-bar, angelina-sofitel-legend-metropole, heart-of-darkness-craft-brewery, the-haflington, te-cocktail-bar, le-club-bar-sofitel-legend-metropole, skylight-nha-trang, oasky-restaurant-va-lounge, on-the-rocks]
 author: "Ban biên tập TopChill"

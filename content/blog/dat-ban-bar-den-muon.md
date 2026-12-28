@@ -4,8 +4,8 @@ description: "Đặt bàn bar đến muộn có mất chỗ không? Cách báo g
 keyword: "đặt bàn bar đến muộn"
 date: 2026-12-24
 updated: 2026-12-25
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy và bàn ngoài trời Cloud Sky Bar, Hà Nội lúc chiều tà"
+cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Sân thượng Top of Hanoi lúc hoàng hôn, chữ LOVE lớn và ghế trắng đệm cam, Hà Nội"
 tags: [Đặt bàn, Đến muộn, Countdown 2027]
 city: hn
 bars: [cloud-sky-bar, top-of-hanoi, social-club-rooftop-bar]

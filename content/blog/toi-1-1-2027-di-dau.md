@@ -4,8 +4,8 @@ description: "Tối 1/1/2027 đi đâu ở Hà Nội, Sài Gòn, Đà Nẵng? Ch
 keyword: "tối 1/1/2027 đi đâu"
 date: 2026-12-24
 updated: 2026-12-27
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Cloud Sky Bar Hà Nội: quầy bar và biển hiệu sáng đèn trên sân thượng lúc chạng vạng, trăng phía trên"
+cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-05-topchill.webp
+coverAlt: "Ca sĩ hát trên sân khấu nhỏ ngập ánh đèn hồng, khách ngồi bàn bên dưới ở Carmen Bar, Sài Gòn"
 tags: [Tết Dương lịch 2027, Rooftop, Nhạc sống]
 bars: [cloud-sky-bar, carmen-bar, sky-21-bar-va-bistro]
 author: "Ban biên tập TopChill"
