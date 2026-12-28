@@ -86,7 +86,7 @@ Có. [United Bar Đà Nẵng](/bar/united-bar-danang/) ẩn sau mặt tiền nh�
 
 ### Đi cocktail bar Đà Nẵng hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ – 1.100.000đ mỗi người tuỳ quán và số ly.
+Mức chi tham khảo khoảng 300.000đ – 1.100.000đ mỗi người tuỳ quán và số ly. Nhóm muốn giữ hoá đơn thấp nên so trước [mức trần của từng quán ở Đà Nẵng](/blog/bar-gia-mem-da-nang/).
 
 ### Đặt bàn cocktail bar qua TopChill có cần cọc không?
 

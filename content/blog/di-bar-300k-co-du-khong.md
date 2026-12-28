@@ -78,7 +78,7 @@ Xem thêm các quán ở thành phố này trên trang [bar Sài Gòn](/bar-sai-
 - Hỏi giá đã gồm thuế và phí dịch vụ chưa trước khi gọi ly đầu.
 - Gọi đồ ăn chung thay vì mỗi người một phần.
 - Tránh bàn có mức chi tối thiểu. Với nhóm, bạn có thể tính trước theo cách ở bài [chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/).
-- Nếu ngân sách rộng hơn, mức 1 triệu cho hai người được tính ở bài [1 triệu đi bar hai người](/blog/1-trieu-di-bar-hai-nguoi/).
+- Nếu ngân sách rộng hơn, mức 1 triệu cho hai người được tính ở bài [1 triệu đi bar hai người](/blog/1-trieu-di-bar-hai-nguoi/). Ai đi chơi Đà Nẵng có thể xem [sáu quán Đà Nẵng xếp theo mức chi](/blog/bar-gia-mem-da-nang/).
 
 :::cta
 Giữ bàn cho tối nay

@@ -103,7 +103,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Lộ trình một tối quanh Hồ Tây
 
 1. **17h30–19h:** ngắm hoàng hôn trên The Summit hoặc Top of Hanoi.
-2. **19h–21h:** ăn tối, uống cocktail ở Workshop14 hoặc bia thủ công ở Standing Bar, Turtle Lake.
+2. **19h–21h:** ăn tối, uống cocktail ở Workshop14 hoặc bia thủ công ở Standing Bar, Turtle Lake. Nhóm chỉ đi vì bia nên xem riêng bài [chọn taproom theo số người](/blog/taproom-bia-thu-cong-ha-noi/).
 3. **Sau 22h:** sang phố Yên Phụ quẩy ở [APLUS Club](/bar/aplus-hanoi/), Hero Club hoặc Track 42.
 
 **Lưu ý:** Hồ Tây buổi tối mùa đông khá lạnh và gió, mang áo khoác nếu ngồi ngoài trời. Không lái xe sau khi uống rượu bia, gọi taxi hoặc xe công nghệ.

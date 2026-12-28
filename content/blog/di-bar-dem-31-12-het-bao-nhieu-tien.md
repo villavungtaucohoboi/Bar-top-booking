@@ -101,7 +101,7 @@ CINÉ Saigon ở Sài Gòn còn vé 850.000 đồng, hạng 550.000 đồng đã
 - Brilliant Top Bar, Đà Nẵng: 1.090.000 đồng/khách, có canapé buffet, champagne và vang không giới hạn; thuế phí hỏi khách sạn.
 - Horizon, Đà Nẵng: 1.500.000 đồng nett/khách, đồ uống không giới hạn.
 - Sky 21, Đà Nẵng: 1.500.000 đồng net/khách, đồ uống không giới hạn từ 21:00 đến 00:00.
-- Chill Skybar, Sài Gòn: 1.500.000 đồng/vé, đã gồm thuế và phí, kèm 1 ly champagne.
+- Chill Skybar, Sài Gòn: 1.500.000 đồng/vé, đã gồm thuế và phí, kèm 1 ly champagne. Hai chữ champagne và vang sủi trên vé khác nhau ra sao, xem [champagne hay vang sủi](/blog/champagne-hay-vang-sui-dem-giao-thua/).
 - INK 360, Phú Quốc: 2.200.000++ đồng/khách, chưa gồm phí và thuế.
 - Saigon Saigon Rooftop Bar, Sài Gòn: từ 2.588.000++ đồng/khách, có buffet hải sản.
 

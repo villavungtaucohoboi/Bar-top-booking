@@ -86,7 +86,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi quán c�
 2. **Không rời mắt khỏi ly đồ uống,** không nhận đồ uống từ người lạ. Bài [giữ đồ uống an toàn ở bar](/blog/giu-do-uong-an-toan-o-bar/) có dấu hiệu cần để ý và việc nên làm ngay.
 3. **Đặt giới hạn số ly** trước khi đi và uống nước lọc xen kẽ.
 4. **Về bằng taxi hoặc xe công nghệ,** không tự lái xe sau khi uống rượu bia.
-5. **Mang CCCD,** nhiều quán chỉ phục vụ khách từ 18 tuổi.
+5. **Mang CCCD,** nhiều quán chỉ phục vụ khách từ 18 tuổi. Trước khi đứng dậy, bạn nhìn lại ghế và gầm bàn; có quên gì thì xem [cách tìm lại đồ để quên](/blog/de-quen-do-o-bar/).
 
 ## Câu hỏi thường gặp
 

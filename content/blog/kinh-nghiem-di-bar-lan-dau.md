@@ -91,7 +91,7 @@ Sau đó chờ xác nhận có đủ tên quán, địa chỉ, giờ đến, s�
 - Biết điều kiện vào cửa, giấy tờ cần mang, trang phục.
 - Hiểu mức chi, các khoản tính thêm, cách chia hóa đơn.
 - Biết báo ai khi đến trễ, đổi người hoặc hủy.
-- Hẹn sẵn điểm gặp và cách về. Ai không muốn uống rượu bia cứ chọn đồ uống không cồn.
+- Biết [phải báo ai khi để quên đồ](/blog/de-quen-do-o-bar/), và hẹn sẵn điểm gặp, cách về. Ai không muốn uống rượu bia cứ chọn đồ uống không cồn.
 
 :::cta
 Đặt bàn lần đầu qua TopChill

@@ -29,7 +29,7 @@ Lần đầu đi, mình sẽ chọn một ly chua ngọt như Mojito hoặc Daiq
 
 ## Chọn theo loại bar bạn đang ngồi
 
-- **Cocktail bar, speakeasy:** nơi đáng gọi cocktail nhất. Cứ nói vị mình thích, bartender sẽ gợi ý ly hợp. [Dram Bar](/bar/dram-bar/) ở Thảo Điền lấy whisky làm trọng tâm và làm mới công thức cổ điển. [The Haflington](/bar/the-haflington/) ở phố cổ Hà Nội là quán cocktail kiểu speakeasy trên tầng trên của một ngôi nhà cũ.
+- **Cocktail bar, speakeasy:** nơi đáng gọi cocktail nhất. Cứ nói vị mình thích, bartender sẽ gợi ý ly hợp. [Dram Bar](/bar/dram-bar/) ở Thảo Điền lấy whisky làm trọng tâm và làm mới công thức cổ điển. [The Haflington](/bar/the-haflington/) ở phố cổ Hà Nội là quán cocktail kiểu speakeasy trên tầng trên của một ngôi nhà cũ. Ở Sài Gòn, bạn có thể mang theo [mẫu câu tả khẩu vị cho bartender](/blog/bar-pha-cocktail-theo-khau-vi-sai-gon/).
 - **Rooftop:** hợp đồ uống nhẹ, mát để ngồi lâu ngắm cảnh, như spritz, gin tonic, mojito hoặc một ly vang.
 - **Club:** thường gọi theo chai để chia nhóm, hoặc bia và đồ pha với nước ngọt. Hỏi trước mức chi tối thiểu của bàn.
 - **Pub, quán bia:** gọi bia theo ly, đi nhóm thì gọi theo tháp. Quán bia thủ công như [Standing Bar](/bar/standing-bar/) có gần 20 vòi bia để thử, đọc thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).

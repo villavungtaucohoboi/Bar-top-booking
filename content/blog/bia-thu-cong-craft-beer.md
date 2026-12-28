@@ -43,7 +43,7 @@ Mẹo nhỏ: nếu bạn chưa quen vị đắng, bắt đầu với **lager, wh
 Trước khi đi, gọi tổng đài hỏi giờ mở cửa và đặt bàn luôn.
 
 **Hà Nội**
-- [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
+- [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas. Nhóm đông hay ít người chọn quán khác nhau, mình so ở bài [taproom Hà Nội](/blog/taproom-bia-thu-cong-ha-noi/).
 - [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, hợp nhóm đông.
 
 ![Dãy vòi bia và bảng menu bia ở quầy Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
