@@ -74,7 +74,7 @@ Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục v
 3. **Đi nhóm** nên thống nhất trang phục, một người mặc sai cả nhóm phải chờ. Nếu bạn đi với công ty dịp cuối năm, bài [mặc gì đi tất niên ở bar](/blog/mac-gi-di-tat-nien-o-bar/) có gợi ý theo từng kiểu quán.
 4. **Đặt bàn VIP** không miễn dress code, bảo vệ vẫn kiểm tra.
 
-Xem thêm [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/), [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/) và [club Hà Nội](/club-ha-noi/). Người chưa chọn được quán có thể xem [quán bar Hà Nội](/bar-ha-noi/) và [quán bar Sài Gòn](/bar-sai-gon/), mỗi nơi đều chia theo kiểu đi.
+Xem thêm [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/), [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/) và [club Hà Nội](/club-ha-noi/). Nếu chưa chọn được quán, bạn xem [quán bar Hà Nội](/bar-ha-noi/) hoặc [quán bar Sài Gòn](/bar-sai-gon/), hai trang đều chia sẵn theo khu, nhu cầu và loại quán.
 
 ## Câu hỏi thường gặp
 
