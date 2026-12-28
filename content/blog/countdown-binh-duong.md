@@ -3,7 +3,7 @@ title: "Countdown 2027 ở Bình Dương: ở lại hay lên Sài Gòn?"
 description: "Countdown 2027 Bình Dương: pháo hoa dự kiến 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Carmen Bar Sài Gòn: ban nhạc và ca sĩ trên sân khấu nhỏ, tường gạch, ô cửa sắt giăng đèn"
 tags: [Bình Dương, Đêm 31/12, Countdown]
@@ -20,9 +20,9 @@ author: "Ban biên tập TopChill"
 Đã có kế hoạch. Theo kế hoạch đón Tết Dương lịch của UBND TP.HCM ([Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), đăng 03/12), khu Trung tâm thành phố mới, phường Bình Dương, có hai hoạt động:
 
 - **19 giờ 30 ngày 31/12:** chương trình nghệ thuật ngoài trời tại công viên Trung tâm thành phố mới.
-- **0 giờ đến 0 giờ 15 ngày 01/01/2027:** pháo hoa tầm cao, một trong ba điểm bắn tầm cao của TP.HCM.
+- **0 giờ đến 0 giờ 15 ngày 01/01/2027:** pháo hoa tầm cao kết hợp tầm thấp, một trong 8 điểm bắn thành phố vừa công bố ([Tuổi Trẻ](https://tuoitre.vn/tphcm-ban-phao-hoa-8-diem-don-tet-duong-lich-2027-100261227204342085.htm), đăng 27/12).
 
-Đây là kế hoạch, giờ có thể đổi sát ngày. Tính đến 27/12/2026, mình chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An, và cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, nên sáng 31/12 bạn xem lại tin địa phương. Chuyện về nhà sau khi uống nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Đây là kế hoạch, giờ có thể đổi sát ngày. Tính đến 28/12/2026, mình chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An, và cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, nên sáng 31/12 bạn xem lại tin địa phương. Chuyện về nhà sau khi uống nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 Bình Dương ở đây gồm cả Thủ Dầu Một, Thuận An, Dĩ An, như trang [bar Bình Dương](/bar-binh-duong/). Phường Bình Dương nói ở trên nay thuộc TP.HCM.
 

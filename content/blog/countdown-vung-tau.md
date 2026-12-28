@@ -1,9 +1,9 @@
 ---
 title: "Countdown 2027 Vũng Tàu: đi bar đêm 31/12, đặt bàn"
-description: "Countdown 2027 Vũng Tàu đêm 31/12/2026: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa dự kiến 0 giờ, rooftop, bar có DJ, cocktail bar và cách đặt bàn."
+description: "Countdown 2027 Vũng Tàu đêm 31/12/2026: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa lúc 0 giờ, rooftop, bar có DJ, cocktail bar và cách đặt bàn."
 keyword: "countdown 2027 vũng tàu"
 date: 2026-12-11
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/vt/195-breeze-rooftop-bar/breeze-rooftop-bar-rooftop-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Breeze Rooftop Bar Vũng Tàu: chòi sofa giữa hồ bơi vô cực, trời tím hoàng hôn trên mặt biển"
 tags: [Countdown, Giao thừa, Vũng Tàu]
@@ -11,22 +11,23 @@ city: vt
 bars: [on-the-top-bar-ibis-styles, breeze-rooftop-bar, oasky-restaurant-va-lounge, u-s-bar-the-art-of-mixology, deja-vu-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra ở Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12 đến 01:00 ngày 01/01/2027, pháo hoa dự kiến bắn đúng 0 giờ. Đó là kế hoạch của UBND TP.HCM nên giờ giấc còn có thể chỉnh sát ngày. Tiệc countdown đã công bố giá mới thấy một nơi: khách sạn The IMPERIAL, vé từ 450.000 đồng. Với bar và rooftop, gọi 0838 000 222 hỏi lịch đêm 31/12 trước khi chốt.
+> **Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra ở Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12 đến 01:00 ngày 01/01/2027, pháo hoa bắn từ 0 giờ đến 0 giờ 15. Đó là kế hoạch của UBND TP.HCM nên giờ giấc còn có thể chỉnh sát ngày. Tiệc countdown đã công bố giá mới thấy một nơi: khách sạn The IMPERIAL, vé từ 450.000 đồng. Với bar và rooftop, gọi 0838 000 222 hỏi lịch đêm 31/12 trước khi chốt.
 
 Đêm đó rơi vào thứ Năm, không phải cuối tuần, nên quán nào có DJ hay không cũng phải hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Quảng trường Tháp Tam Thắng mấy giờ, pháo hoa lúc nào?
 
-Chương trình nghệ thuật "Khơi sóng bình minh" chạy từ 20:00 đến 01:00, có âm nhạc, ánh sáng và nghi thức đếm ngược. Pháo hoa dự kiến nổ đúng 0 giờ. Đây là đêm mở màn của lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01.
+Chương trình nghệ thuật "Khơi sóng bình minh" chạy từ 20:00 đến 01:00, có âm nhạc, ánh sáng và nghi thức đếm ngược. Pháo hoa bắn từ 0 giờ đến 0 giờ 15. Đây là đêm mở màn của lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01.
 
 | Nội dung | Ở đâu | Giờ |
 |---|---|---|
 | Chương trình nghệ thuật, đếm ngược | Quảng trường Tháp Tam Thắng | 20:00 ngày 31/12 đến 01:00 ngày 01/01 |
-| Pháo hoa | Quảng trường Tháp Tam Thắng | Dự kiến 0 giờ ngày 01/01 |
+| Pháo hoa tầm cao và tầm thấp | Quảng trường Tháp Tam Thắng | 0 giờ đến 0 giờ 15 ngày 01/01 |
+| Pháo hoa tầm thấp | The Grand Hồ Tràm, xã Hồ Tràm | 0 giờ đến 0 giờ 15 ngày 01/01 |
 | Khu ẩm thực 50 đến 60 gian hàng: món vùng miền, hàng quốc tế, sản phẩm OCOP | Công viên Thùy Vân, đối diện khách sạn Victoria | 09:00 đến 22:00, từ 31/12 đến 03/01 |
 | Giải chạy "Coastal Sunrise Run" 21 km, 10 km, 5 km, dự kiến 3.000 đến 4.000 người | Xuất phát và về đích ở Quảng trường Tháp Tam Thắng | 01:00 đến 08:00 ngày 03/01 |
 
-Nguồn, xem ngày 27/12: [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html) và [VietNamNet Global, đăng 09/12, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html). Cả hai dẫn kế hoạch của UBND TP.HCM, nên đều là giờ dự kiến.
+Nguồn, xem ngày 27/12: [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html) và [VietNamNet Global, đăng 09/12, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html). Cả hai dẫn kế hoạch của UBND TP.HCM, nên đều là giờ dự kiến. Điểm và giờ bắn pháo hoa lấy từ [Tuổi Trẻ, đăng 27/12](https://tuoitre.vn/tphcm-ban-phao-hoa-8-diem-don-tet-duong-lich-2027-100261227204342085.htm).
 
 Quảng trường có chương trình đến 01:00 nên đường quanh đó dễ đông. Tới 27/12 chưa thấy thông báo cấm đường cho đêm này. Nên chừa thêm thời gian đi lại và xem tin chính thức sáng 31/12.
 
@@ -105,7 +106,7 @@ Trang quán ghi "đặt bàn không cần cọc" và "giảm đến 15% bill", m
 
 ### Vũng Tàu bắn pháo hoa đêm 31/12/2026 ở đâu?
 
-Theo kế hoạch báo Công lý và VietNamNet dẫn lại, pháo hoa dự kiến bắn lúc 0 giờ ngày 01/01 tại Quảng trường Tháp Tam Thắng. Giờ và các điểm còn lại có thể điều chỉnh.
+Pháo hoa bắn ở Quảng trường Tháp Tam Thắng, từ 0 giờ đến 0 giờ 15 ngày 01/01, gồm cả tầm cao và tầm thấp. Người ở phía Hồ Tràm có thêm một điểm tầm thấp tại The Grand Hồ Tràm, cùng giờ. Cả hai nằm trong danh sách 8 điểm bắn TP.HCM vừa công bố.
 
 ### Chương trình countdown Vũng Tàu 2027 bắt đầu lúc mấy giờ?
 

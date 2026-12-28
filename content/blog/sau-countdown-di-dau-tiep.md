@@ -3,7 +3,7 @@ title: "Sau countdown đi đâu tiếp: quán mở khuya đến 2–3h sáng"
 description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya ở Hà Nội, Sài Gòn, Đà Nẵng kèm giờ mở cửa, cách di chuyển và lúc nào nên về nhà."
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
@@ -54,7 +54,7 @@ Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi.
 
 *Sân khấu giữa sàn của Canalis Club, laser nhiều màu quét qua đầu khách.*
 
-Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm bắn tầm cao. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Pháo hoa Sài Gòn bắn 00:00–00:15 ngày 01/01/2027 ở 8 điểm, trong đó đầu hầm sông Sài Gòn và tòa tháp Saigon Marina IFC gần khu trung tâm nhất ([Tuổi Trẻ](https://tuoitre.vn/tphcm-ban-phao-hoa-8-diem-don-tet-duong-lich-2027-100261227204342085.htm)). Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Hồ bơi và sân thượng Social Club Rooftop buổi tối nhìn ra các tòa nhà cao tầng, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
 

@@ -1,9 +1,9 @@
 ---
 title: "Countdown 2027 Sài Gòn: đi bar đêm 31/12, đặt bàn"
-description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa dự kiến, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
+description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, 8 điểm bắn pháo hoa, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Social Club Rooftop Bar Sài Gòn: sân thượng khách sạn ban ngày, bàn ghế mây cạnh hồ bơi, nhà cao tầng phía xa"
 tags: [Countdown, Giao thừa, Sài Gòn]
@@ -77,11 +77,18 @@ Nếu chỉ cần một buổi ngồi rooftop chứ không cần đúng đêm gi
 
 Chương trình đếm ngược của thành phố diễn ra ngay trên phố đi bộ Nguyễn Huệ, đoạn từ Tôn Đức Thắng tới Lê Lợi. Riêng tối 31/12 dự kiến còn trình chiếu ánh sáng và đồ họa 3D trước trụ sở UBND thành phố, khách sạn Rex và Nhà hát Thành phố.
 
-Pháo hoa theo kế hoạch bắn từ 0 giờ đến 0 giờ 15, có ba điểm tầm cao: đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương) và Quảng trường Tháp Tam Thắng (phường Vũng Tàu). Gần trung tâm nhất là điểm đầu hầm. Pháo hoa tầm thấp cũng có, nhưng thành phố mới nói "tại các địa điểm phù hợp" chứ chưa nêu chỗ nào.
+Thành phố vừa công bố 8 điểm bắn pháo hoa, tất cả bắn từ 0 giờ đến 0 giờ 15:
 
-Đường cấm quanh khu trung tâm thì tới 27/12 thành phố chưa công bố. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
+| Loại | Điểm bắn |
+|---|---|
+| Tầm cao kết hợp tầm thấp | Đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương), Quảng trường Tam Thắng (phường Vũng Tàu), Địa đạo Củ Chi (xã An Nhơn Tây) |
+| Tầm thấp | Công viên Đầm Sen (phường Bình Thới), tòa tháp Saigon Marina IFC (phường Sài Gòn), khu Kim Long gần cầu Rạch Đỉa (xã Nhà Bè), The Grand Hồ Tràm (xã Hồ Tràm) |
 
-Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html), [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), [Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm).
+Người đi chơi khu trung tâm nên để ý hai điểm: đầu hầm sông Sài Gòn có nhiều pháo tầm cao nhất, còn Saigon Marina IFC nằm ngay phường Sài Gòn nhưng chỉ bắn tầm thấp.
+
+Đường cấm quanh khu trung tâm thì tới 28/12 thành phố chưa công bố danh sách. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
+
+Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html), [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), [Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), [Tuổi Trẻ về 8 điểm bắn, đăng 27/12](https://tuoitre.vn/tphcm-ban-phao-hoa-8-diem-don-tet-duong-lich-2027-100261227204342085.htm).
 
 ## Đặt chỗ sao cho chắc?
 
