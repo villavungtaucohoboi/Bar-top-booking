@@ -88,7 +88,7 @@ Bạn nhớ uống có trách nhiệm; người đã uống không được lái
 
 ### Đêm 31/12 năm nay có cấm đường quanh Tạ Hiện không?
 
-Tới sáng 28/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm, dự kiến từ 20 giờ ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), mà năm ngoái đã cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
+Tới sáng 28/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10 ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), mà năm ngoái đã cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
 
 ### Quán nào ở phố cổ có tiệc đêm 31/12?
 

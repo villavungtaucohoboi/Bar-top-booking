@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, cosmos-club, aplus-hanoi, weeknd-hanoi, canalis-club, drinking-va-healing, social-club-rooftop-bar, sky36]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** **Sau countdown đi đâu** là chuyện phải quyết đúng lúc 00:15, khi pháo hoa Sài Gòn dự kiến vừa tắt. Muốn quẩy tiếp thì chọn club mở đến 2–3h sáng, muốn ngồi thêm một lúc thì ở lại quán đang có tiệc. Giờ mở cửa ngày thường không phải giờ đêm 31/12, nên trước khi đi nhớ gọi hỏi.
+> **Trả lời nhanh:** **Sau countdown đi đâu** là chuyện phải quyết đúng lúc 00:15, khi pháo hoa Sài Gòn vừa tắt. Muốn quẩy tiếp thì chọn club mở đến 2–3h sáng, muốn ngồi thêm một lúc thì ở lại quán đang có tiệc. Giờ mở cửa ngày thường không phải giờ đêm 31/12, nên trước khi đi nhớ gọi hỏi.
 
 Hầu hết mọi người kẹt đúng 00:15: đứng giữa đường, chưa có xe, chưa biết đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -36,7 +36,7 @@ Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong l�
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ từ 20 giờ đến 0 giờ 10, đường cấm thì tới sáng 28/12 chưa công bố. Nếu quán nằm trong vùng đó, bạn nên hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội dự kiến bắn pháo hoa ở 4 điểm, chưa có giờ chi tiết.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ từ 20 giờ đến 0 giờ 10, đường cấm thì tới sáng 28/12 chưa công bố. Nếu quán nằm trong vùng đó, bạn nên hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội bắn pháo hoa lúc 0 giờ ngày 1/1 ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán và khu đô thị Mailand Hanoi City.
 
 ## Sài Gòn
 
@@ -54,7 +54,7 @@ Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi.
 
 *Sân khấu giữa sàn của Canalis Club, laser nhiều màu quét qua đầu khách.*
 
-Pháo hoa Sài Gòn bắn từ 00:00 đến 00:15 ngày 01/01/2027 ở 8 điểm, gần trung tâm nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Pháo hoa Sài Gòn bắn từ 00:00 đến 00:15 ngày 01/01/2027 ở 8 điểm. Nhìn trên bản đồ, gần trung tâm nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Hồ bơi và sân thượng Social Club Rooftop buổi tối nhìn ra các tòa nhà cao tầng, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
 

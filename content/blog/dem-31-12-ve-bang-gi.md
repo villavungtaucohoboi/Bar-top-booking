@@ -73,7 +73,7 @@ Quán có tiệc đêm đó, xem theo từng thành phố: [Hà Nội](/blog/cou
 
 ## Đường nào có thể bị cấm?
 
-Tới sáng 28/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Hai nơi đã có thông báo là Nha Trang, cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), và Đà Nẵng, đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Riêng Hà Nội đã chốt chương trình đếm ngược, từ 20 giờ đến 0 giờ 10, ở Quảng trường phía Đông hồ Hoàn Kiếm ([Đời sống và Pháp luật](https://doisongphapluat.com.vn/ha-noi-cong-bo-thoi-gian-dia-diem-to-chuc-countdown-2027-a741848.html)), nên quanh hồ nhiều khả năng khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+Tới sáng 28/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Hai nơi đã có thông báo là Nha Trang, cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), và Đà Nẵng, đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Riêng Hà Nội đã chốt chương trình đếm ngược, từ 20 giờ đến 0 giờ 10, ở Quảng trường phía Đông hồ Hoàn Kiếm ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), nên quanh hồ nhiều khả năng khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
 
 **Hà Nội** cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
 

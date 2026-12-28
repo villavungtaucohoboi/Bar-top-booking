@@ -90,7 +90,7 @@ Thành phố đã chốt 8 điểm bắn pháo hoa, cùng từ 0 giờ đến 0 
 | Quảng trường Tam Thắng, phường Vũng Tàu | Tầm cao kết hợp tầm thấp |
 | The Grand Hồ Tràm, xã Hồ Tràm | Tầm thấp |
 
-Gần Nguyễn Huệ nhất là hai điểm bên sông: đầu hầm và Saigon Marina IFC. Tàu thuyền quanh các điểm bắn phải tạm dừng từ 23 giờ 30 đến 1 giờ, nên nhóm nào định đi du thuyền cần hỏi lại lịch chạy.
+Nhìn trên bản đồ, gần Nguyễn Huệ nhất là hai điểm bên sông: đầu hầm sông Sài Gòn và Saigon Marina IFC. Tàu thuyền quanh các điểm bắn phải tạm dừng từ 23 giờ 30 đến 1 giờ, nên nhóm nào định đi du thuyền cần hỏi lại lịch chạy.
 
 Đường cấm quanh khu trung tâm thì tới sáng 28/12 thành phố chưa công bố. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
 

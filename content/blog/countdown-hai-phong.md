@@ -19,7 +19,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 
 Mình khuyên đừng làm cả hai trong một đêm giao thừa. Đồ Sơn là khu biển, tách hẳn Lê Chân và Hồng Bàng, nơi có bốn quán bar ở phần dưới.
 
-Nhóm muốn vừa ngồi quán vừa xem pháo hoa nên ở lại nội thành, vì đại nhạc hội năm nay diễn ra ngay Quảng trường Nhà hát thành phố. Nhóm thích sân khấu bên biển thì ra Đồi Rồng, đến từ đầu tối và tính trước đường về. Nhớ hỏi giờ đóng cửa đêm 31/12 trước khi đặt.
+Nhóm muốn vừa ngồi quán vừa ra xem pháo hoa thì nên ở lại nội thành, vì đại nhạc hội năm nay diễn ra ở Quảng trường Nhà hát thành phố. Mình chưa biết quán nào nhìn thấy pháo hoa từ bàn, nên bạn phải hỏi quán. Nhóm thích sân khấu bên biển thì ra Đồi Rồng, đến từ đầu tối và tính trước đường về. Nhớ hỏi giờ đóng cửa đêm 31/12 trước khi đặt.
 
 Tìm **countdown Hải Phòng 2027** thường ra lẫn cả chương trình của mùa trước. Đọc tin nào cũng nên xem ngày đăng trước.
 
@@ -27,7 +27,7 @@ Tìm **countdown Hải Phòng 2027** thường ra lẫn cả chương trình c�
 
 Đại nhạc hội Countdown 2027 của thành phố mở màn lúc 20:00 tại Quảng trường Nhà hát thành phố, và được truyền hình trực tiếp từ 22:00. Sân khấu có Hà Lê, Dương Trường Giang, Đoàn Thúy Trang, Sao Mai Huy Quyết cùng nhiều nghệ sĩ khác. Sau màn đếm ngược là 8 phút pháo hoa, rồi DJ chơi tiếp ([Vietnam.vn](https://www.vietnam.vn/don-nam-moi-tai-hai-phong-voi-dai-nhac-hoi-countdown-2027), [Báo Văn hóa, đăng 27/12](https://baovanhoa.vn/hai-phong-san-sang-bung-no-voi-dai-nhac-hoi-countdown-2027.html), xem ngày 28/12).
 
-Hai bài báo không nói rõ pháo hoa đặt ở vị trí nào quanh quảng trường. Các đường quanh đó sẽ được phân luồng và có thêm điểm gửi xe, nhưng tới sáng 28/12 thành phố chưa đăng danh sách đường cấm. Người đi xe máy nên gửi xe cách quảng trường vài con phố rồi đi bộ vào.
+Hai bài báo không nói rõ pháo hoa đặt ở vị trí nào quanh quảng trường. Các đường quanh đó sẽ được phân luồng và có thêm điểm gửi xe, nhưng tới sáng 28/12 thành phố chưa đăng danh sách đường cấm. Chỗ gửi xe nằm ở đâu thì báo chưa nêu, nên mình khuyên người đi xe máy tìm chỗ gửi từ trước rồi đi bộ vào.
 
 ## Đồi Rồng: miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ
 
