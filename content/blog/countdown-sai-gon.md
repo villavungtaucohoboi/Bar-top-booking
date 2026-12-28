@@ -1,9 +1,9 @@
 ---
 title: "Countdown 2027 Sài Gòn: đi bar đêm 31/12, đặt bàn"
-description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa dự kiến, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
+description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, 8 điểm bắn pháo hoa, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Social Club Rooftop Bar Sài Gòn: sân thượng khách sạn ban ngày, bàn ghế mây cạnh hồ bơi, nhà cao tầng phía xa"
 tags: [Countdown, Giao thừa, Sài Gòn]
@@ -77,9 +77,22 @@ Nếu chỉ cần một buổi ngồi rooftop chứ không cần đúng đêm gi
 
 Chương trình đếm ngược của thành phố diễn ra ngay trên phố đi bộ Nguyễn Huệ, đoạn từ Tôn Đức Thắng tới Lê Lợi. Riêng tối 31/12 dự kiến còn trình chiếu ánh sáng và đồ họa 3D trước trụ sở UBND thành phố, khách sạn Rex và Nhà hát Thành phố.
 
-Pháo hoa theo kế hoạch bắn từ 0 giờ đến 0 giờ 15, có ba điểm tầm cao: đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương) và Quảng trường Tháp Tam Thắng (phường Vũng Tàu). Gần trung tâm nhất là điểm đầu hầm. Pháo hoa tầm thấp cũng có, nhưng thành phố mới nói "tại các địa điểm phù hợp" chứ chưa nêu chỗ nào.
+Thành phố đã chốt 8 điểm bắn pháo hoa, cùng từ 0 giờ đến 0 giờ 15 ngày 1/1 ([Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm)):
 
-Đường cấm quanh khu trung tâm thì tới 27/12 thành phố chưa công bố. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
+| Điểm bắn | Loại pháo hoa |
+|---|---|
+| Đầu đường hầm sông Sài Gòn, phường An Khánh | Tầm cao kết hợp tầm thấp |
+| Tòa tháp Saigon Marina IFC, phường Sài Gòn | Tầm thấp |
+| Công viên văn hóa Đầm Sen, phường Bình Thới | Tầm thấp |
+| Khu biệt thự Kim Long, cầu Rạch Đỉa, xã Nhà Bè | Tầm thấp |
+| Địa đạo Củ Chi, xã An Nhơn Tây | Tầm cao kết hợp tầm thấp |
+| Trung tâm Thành phố mới, phường Bình Dương | Tầm cao kết hợp tầm thấp |
+| Quảng trường Tam Thắng, phường Vũng Tàu | Tầm cao kết hợp tầm thấp |
+| The Grand Hồ Tràm, xã Hồ Tràm | Tầm thấp |
+
+Nhìn trên bản đồ, gần Nguyễn Huệ nhất là hai điểm bên sông: đầu hầm sông Sài Gòn và Saigon Marina IFC. Tàu thuyền quanh các điểm bắn phải tạm dừng từ 23 giờ 30 đến 1 giờ, nên nhóm nào định đi du thuyền cần hỏi lại lịch chạy.
+
+Đường cấm quanh khu trung tâm thì tới sáng 28/12 thành phố chưa công bố. Gần nửa đêm khu này có thể rất đông, nên đừng tính đứng xem xong mới chạy qua quán. Chọn một chỗ rồi ở yên đó. Định ngồi trên cao canh pháo hoa thì đọc [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/) trước đã, vì chưa chắc sân thượng nào cũng thấy.
 
 Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html), [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), [Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm).
 
@@ -101,7 +114,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Cả nhóm cần tính đường về trước khi uống và uống có trách nhiệm. Người đã uống rượu bia không được lái xe. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html). Sau pháo hoa, công ty metro dự kiến có tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son, theo [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm). Mới là dự kiến, nên sát ngày xem lại.
 
-Thành phố chưa công bố sẽ cấm những đường nào. Cách hẹn xe đón nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Tới sáng 28/12, thành phố chưa công bố sẽ cấm những đường nào. Cách hẹn xe đón nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ## Câu hỏi thường gặp
 

@@ -1,9 +1,9 @@
 ---
 title: "Countdown Hải Phòng 2027: pháo hoa Đồi Rồng và bar đêm 31/12"
-description: "Countdown Hải Phòng 2027: đêm nhạc miễn phí và pháo hoa tại Đồi Rồng, Đồ Sơn từ 19:00 ngày 31/12/2026, cùng 4 quán bar nội thành và cách hỏi bàn."
+description: "Countdown Hải Phòng 2027: đại nhạc hội và 8 phút pháo hoa ở Nhà hát thành phố từ 20:00, đêm nhạc Đồi Rồng từ 19:00, cùng 4 quán bar nội thành và cách hỏi bàn."
 keyword: "countdown Hải Phòng 2027"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-28
 cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Atelier Cocktail Bar Hải Phòng: ly cocktail màu vàng đào chụp cận trên nền đen, cụm hoa trắng đặt cạnh chân ly"
 tags: [Countdown, Giao thừa, Hải Phòng]
@@ -11,25 +11,29 @@ city: hp
 bars: [atelier-cocktail-bar, people-cocktail, eyeconic-cocktail-club, insider-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Hải Phòng 2027 đã công bố là đêm nhạc FLY HIGH tại Quảng trường Dragon Beach, Khu Du lịch Quốc tế Đồi Rồng, phường Đồ Sơn: mở cửa miễn phí từ 19:00 ngày 31/12/2026, pháo hoa dự kiến lúc 0 giờ. Bốn quán bar nội thành ở dưới mình chưa tìm thấy chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
+> **Trả lời nhanh:** Countdown Hải Phòng 2027 có hai nơi. Trong nội thành, đại nhạc hội của thành phố diễn ra ở Quảng trường Nhà hát thành phố từ 20:00 ngày 31/12/2026, có 8 phút pháo hoa sau màn đếm ngược. Ngoài Đồ Sơn, đêm nhạc FLY HIGH ở Khu Du lịch Quốc tế Đồi Rồng mở cửa miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ. Bốn quán bar nội thành ở dưới mình chưa tìm thấy chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
-## Ra Đồ Sơn xem pháo hoa hay ngồi quán trong thành phố?
+## Ra Đồ Sơn hay ở lại nội thành?
 
 Mình khuyên đừng làm cả hai trong một đêm giao thừa. Đồ Sơn là khu biển, tách hẳn Lê Chân và Hồng Bàng, nơi có bốn quán bar ở phần dưới.
 
-Ai muốn nhạc hội, pháo hoa, đông vui thì ra Đồi Rồng, đến từ đầu tối và tính trước đường về. Còn chỉ cần ngồi nói chuyện, uống cocktail thôi, một quán nội thành là đủ. Nhớ hỏi giờ đóng cửa đêm 31/12 trước khi đặt.
+Nhóm muốn vừa ngồi quán vừa ra xem pháo hoa thì nên ở lại nội thành, vì đại nhạc hội năm nay diễn ra ở Quảng trường Nhà hát thành phố. Mình chưa biết quán nào nhìn thấy pháo hoa từ bàn, nên bạn phải hỏi quán. Nhóm thích sân khấu bên biển thì ra Đồi Rồng, đến từ đầu tối và tính trước đường về. Nhớ hỏi giờ đóng cửa đêm 31/12 trước khi đặt.
 
 Tìm **countdown Hải Phòng 2027** thường ra lẫn cả chương trình của mùa trước. Đọc tin nào cũng nên xem ngày đăng trước.
+
+## Nhà hát thành phố: nhạc từ 20:00, pháo hoa 8 phút
+
+Đại nhạc hội Countdown 2027 của thành phố mở màn lúc 20:00 tại Quảng trường Nhà hát thành phố, và được truyền hình trực tiếp từ 22:00. Sân khấu có Hà Lê, Dương Trường Giang, Đoàn Thúy Trang, Sao Mai Huy Quyết cùng nhiều nghệ sĩ khác. Sau màn đếm ngược là 8 phút pháo hoa, rồi DJ chơi tiếp ([Vietnam.vn](https://www.vietnam.vn/don-nam-moi-tai-hai-phong-voi-dai-nhac-hoi-countdown-2027), [Báo Văn hóa, đăng 27/12](https://baovanhoa.vn/hai-phong-san-sang-bung-no-voi-dai-nhac-hoi-countdown-2027.html), xem ngày 28/12).
+
+Hai bài báo không nói rõ pháo hoa đặt ở vị trí nào quanh quảng trường. Các đường quanh đó sẽ được phân luồng và có thêm điểm gửi xe, nhưng tới sáng 28/12 thành phố chưa đăng danh sách đường cấm. Chỗ gửi xe nằm ở đâu thì báo chưa nêu, nên mình khuyên người đi xe máy tìm chỗ gửi từ trước rồi đi bộ vào.
 
 ## Đồi Rồng: miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ
 
 Theo [Báo Công Thương](https://congthuong.vn/countdown-fly-high-2027-hoa-nhip-phao-hoa-ben-bien-doi-rong-485849.html) đăng ngày 19/12, Countdown 2027 – FLY HIGH mở cửa miễn phí từ 19:00 tại Quảng trường Dragon Beach. Trên sân khấu có Đạt G, Thu Hằng, Hùng Min, Đông Chull, vũ đoàn We Dare và các set EDM. Pháo hoa nghệ thuật dự kiến bắn đúng 0 giờ, sau đó nhạc còn chạy đến 0:50.
 
 Chủ đầu tư khu du lịch là bên tổ chức. TopChill không giữ chỗ cho sự kiện này.
-
-Pháo hoa trong nội thành thì mình chưa thấy thành phố thông báo gì cho đêm này. Mấy tin nhắc khu Nhà hát thành phố mình gặp đều là của mùa trước, đừng lấy làm mốc. Gần ngày bạn xem lại thông báo của thành phố.
 
 Khách sạn nào có tiệc đêm đó thì tự bán vé và giữ chỗ, hỏi thẳng khách sạn.
 
@@ -74,12 +78,12 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Cả nhóm cần chốt cách về trước khi đi và uống có trách nhiệm; người đã uống rượu bia không được lái xe.
 
-Nguồn pháo hoa và chương trình Đồi Rồng mở lại ngày 27/12. Tới hôm đó chưa thấy thành phố báo cấm đường hay bắn pháo hoa trong nội thành. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
+Thông tin về Nhà hát thành phố xem ngày 28/12, chương trình Đồi Rồng xem ngày 27/12. Tới sáng 28/12 chưa thấy thành phố báo cấm đường. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
 
 ## Câu hỏi thường gặp
 
 ### Countdown Hải Phòng 2027 có pháo hoa ở đâu?
-Theo Báo Công Thương, Countdown 2027 – FLY HIGH tại Đồi Rồng, phường Đồ Sơn dự kiến bắn pháo hoa nghệ thuật đúng 0 giờ ngày 1/1. Mình chưa tìm thấy thông báo của thành phố về điểm bắn ở khu nội thành.
+Có hai nơi. Đại nhạc hội ở Quảng trường Nhà hát thành phố có 8 phút pháo hoa sau màn đếm ngược. Đêm nhạc FLY HIGH tại Đồi Rồng, phường Đồ Sơn dự kiến bắn pháo hoa nghệ thuật đúng 0 giờ ngày 1/1, theo Báo Công Thương.
 
 ### Đồi Rồng bao giờ mở cửa và có mất phí không?
 Mở cửa từ 19:00 ngày 31/12/2026, miễn phí theo Báo Công Thương. Pháo hoa dự kiến 0 giờ, nhạc EDM chạy tiếp đến 0:50.

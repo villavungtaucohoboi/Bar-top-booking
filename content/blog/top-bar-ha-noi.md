@@ -3,7 +3,7 @@ title: "Đi bar nào ở Hà Nội? 6 quán theo ba kiểu tối: ngắm, uống
 description: "Top bar Hà Nội theo kiểu đi: Cloud Sky Bar ngắm phố cổ, Workshop14 và The Haflington uống cocktail, ba club để nhảy. Mức chi, giờ mở, đặt bàn không cần cọc."
 keyword: "đi bar nào ở hà nội"
 date: 2026-11-07
-updated: 2026-12-26
+updated: 2026-12-28
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "Ly cocktail màu cam trên sân thượng Cloud Sky Bar, phía sau là mái nhà phố cổ Hà Nội"
 tags: [Hà Nội, Top bar, Rooftop, Cocktail bar]
@@ -17,7 +17,7 @@ Hỏi "bar nào ngon nhất Hà Nội" thì khó, vì còn tuỳ tối đó bạ
 
 Thứ tự do TopChill tự chọn, ưu tiên quán dễ tìm, dễ đặt bàn, không phải bảng xếp hạng theo bình chọn. Chỉ định đi club thì đọc thẳng bài [6 club Hà Nội](/blog/club-ha-noi/), có thêm Hero Club, Track 42 và Maxx.
 
-**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa bắn lúc 0 giờ ở 5 khu vực, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 
 ## Bảng tóm tắt top 6 bar Hà Nội
 

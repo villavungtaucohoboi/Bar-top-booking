@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi rooftop Hà Nội: phố cổ hay Hồ Tây, so 5 quá
 description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Ba Đình kèm khu vực, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "kinh nghiệm đi rooftop hà nội"
 date: 2026-11-04
-updated: 2026-12-25
+updated: 2026-12-28
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Hà Nội nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Rooftop]
@@ -15,7 +15,7 @@ Ly cocktail trên tay, thành phố lên đèn bên dưới: đó là lý do ng�
 
 Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/). Hôm nào mưa hoặc lạnh quá thì đổi sang [cocktail bar ngồi trong nhà](/cocktail-bar-ha-noi/).
 
-**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa bắn lúc 0 giờ ở 5 khu vực, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 
 ## Rooftop bar Hà Nội tập trung ở đâu?
 
