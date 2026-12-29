@@ -3,7 +3,7 @@ title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
 description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
-updated: 2026-12-28
+updated: 2026-12-29
 cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
 coverAlt: "Canalis Club Sài Gòn: sân khấu tròn dưới dàn laser nhiều màu, bàn khách vây quanh và bàn DJ phía sau"
 tags: [Đêm 31/12, Đi lại, An toàn]
@@ -73,9 +73,11 @@ Quán có tiệc đêm đó, xem theo từng thành phố: [Hà Nội](/blog/cou
 
 ## Đường nào có thể bị cấm?
 
-Tới sáng 28/12, cả Hà Nội lẫn Sài Gòn đều chưa công bố đường cấm. Hai nơi đã có thông báo là Nha Trang, cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), và Đà Nẵng, đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Riêng Hà Nội đã chốt chương trình đếm ngược, từ 20 giờ đến 0 giờ 10, ở Quảng trường phía Đông hồ Hoàn Kiếm ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), nên quanh hồ nhiều khả năng khó đi xe. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+**Hà Nội đã có danh sách đầu tiên để phục vụ bắn pháo hoa.** Theo Kế hoạch 515/KH-UBND, nửa đường Đinh Tiên Hoàng giáp hồ (giữa Lê Thạch và Đinh Lễ) bị rào chắn, hạn chế lưu thông từ 6 giờ ngày 29/12. Đường Đinh Tiên Hoàng từ Trần Nguyên Hãn đến Tràng Tiền cấm lưu thông từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong. Bên Hồ Tây, phố Quảng Khánh (từ lối vào Phủ Tây Hồ đến khu vực số 47) bị rào chắn và cấm lưu thông từ 6 giờ ngày 29/12 đến khi bắn pháo hoa xong (Báo Lâm Đồng qua [Vietnam.vn, đăng 28/12](https://www.vietnam.vn/chi-tiet-lich-ban-phao-hoa-tet-duong-lich-2027-tai-ha-noi-5-diem-ban-dong-loat-luc-0h-ngay-1-1)). Bạn đừng hẹn xe đón ở các đoạn này.
 
-**Hà Nội** cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
+Tới trưa 29/12, mình chưa thấy Sài Gòn công bố đường cấm. Riêng Nha Trang đã cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), còn Đà Nẵng đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Chương trình đếm ngược của Hà Nội diễn ra từ 20 giờ đến 0 giờ 10 ở Quảng trường phía Đông hồ Hoàn Kiếm ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), nên quanh hồ có thể còn cấm thêm đường khác. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+
+**Hà Nội** năm ngoái cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
 
 **Sài Gòn** muộn hơn nhưng rộng hơn: từ 21 giờ đến 1 giờ sáng, hơn 20 tuyến đường trung tâm cấm toàn bộ xe, trong đó có các đoạn Lê Lợi, Nguyễn Huệ, Đồng Khởi, Tôn Đức Thắng và Hàm Nghi ([VnExpress](https://vnexpress.net/cam-xe-hon-20-duong-trung-tam-tp-hcm-de-ban-phao-hoa-5000269.html)).
 

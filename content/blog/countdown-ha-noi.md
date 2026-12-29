@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, 5 khu vực bắn pháo hoa, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-28
+updated: 2026-12-29
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng lúc chạng vạng với quầy bar và biển hiệu sáng đèn, trăng trên phố cổ"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -54,7 +54,7 @@ Sofitel còn có countdown tại Bamboo Bar bên hồ bơi, từ 22:30, cũng 6.
 
 ## The Summit và Vivu Sky Bar
 
-The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy sắc đỏ làm chủ đạo, nhạc nu-disco, lounge house và các bản hit. Gói gồm đồ uống không giới hạn (bia, whisky, rượu mạnh, cocktail, vang, vang sủi), một đĩa khai vị và bốc thăm may mắn. Báo viết khách có thể ngắm pháo hoa từ tầng 20, hồ Tây là một trong 5 khu vực bắn, nhưng trận địa đặt ở góc nào thì chưa rõ, nên hỏi khách sạn chỗ ngồi hướng nào. Ai ăn buffet tối 31/12 ở nhà hàng Pacifica của khách sạn có thể mua gói nâng cấp 2.399.000++đ/người để lên The Summit trong 3 giờ, gồm đồ uống không giới hạn và một đĩa đồ ăn nhẹ.
+The Summit ở tầng 20 khách sạn Pan Pacific bên hồ Tây, tiệc lấy sắc đỏ làm chủ đạo, nhạc nu-disco, lounge house và các bản hit. Gói gồm đồ uống không giới hạn (bia, whisky, rượu mạnh, cocktail, vang, vang sủi), một đĩa khai vị và bốc thăm may mắn. Báo viết khách có thể ngắm pháo hoa từ tầng 20, còn trận địa ở hồ Tây đặt tại phố Quảng Khánh, sát mặt hồ. Bạn vẫn cần hỏi khách sạn bàn của mình có nhìn về phía đó không. Ai ăn buffet tối 31/12 ở nhà hàng Pacifica của khách sạn có thể mua gói nâng cấp 2.399.000++đ/người để lên The Summit trong 3 giờ, gồm đồ uống không giới hạn và một đĩa đồ ăn nhẹ.
 
 ![The Summit Hà Nội: sân ngoài trời lúc hoàng hôn, bàn ghế cao sát lan can, khách ngồi nhìn ra mặt hồ](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-03-topchill.webp)
 
@@ -70,7 +70,17 @@ Hà Nội vừa chốt lễ hội Hanoi Countdown 2027 ở phố đi bộ hồ H
 
 Ở Mỹ Đình, Heineken Countdown Hanoi 2027 diễn ra tại đường đua F1 từ 18 giờ ngày 31/12 đến 0 giờ 15 ngày 1/1, đã công bố Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định ngồi quán trong nội thành sau khi xem ở đó thì báo quán giờ bạn đến muộn.
 
-Giờ bắn pháo hoa đã rõ: 0 giờ ngày 1/1. Thành phố bắn ở 5 khu vực là hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán (Hà Đông) và khu đô thị Mailand Hanoi City (xã Sơn Đồng). Tít "10 điểm" trên Tiền Phong gộp cả 5 chương trình nghệ thuật, còn pháo hoa chỉ có 5 khu vực này. Trận địa đặt ở góc nào của từng hồ thì chưa thấy báo nêu, nên bạn vẫn phải hỏi quán bàn của mình nhìn về đâu. Tới sáng 28/12, thành phố chưa công bố danh sách đường cấm; phường Hoàn Kiếm lo an toàn giao thông và công an lo an ninh. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
+Giờ bắn pháo hoa đã rõ: 0 giờ ngày 1/1. Thành phố bắn ở 5 khu vực là hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán (Hà Đông) và khu đô thị Mailand Hanoi City (xã Sơn Đồng). Tít "10 điểm" trên Tiền Phong gộp cả 5 chương trình nghệ thuật, còn pháo hoa chỉ có 5 khu vực này. Ở hồ Hoàn Kiếm, trận địa đặt trước Bưu điện Hà Nội; ở hồ Tây là phố Quảng Khánh, sát mặt hồ. Bạn vẫn phải hỏi quán bàn của mình nhìn về đâu.
+
+Kế hoạch 515/KH-UBND của thành phố, ký ngày 26/12, đã nêu những đoạn bị rào hoặc cấm để bắn pháo hoa (Báo Lâm Đồng qua [Vietnam.vn, đăng 28/12](https://www.vietnam.vn/chi-tiet-lich-ban-phao-hoa-tet-duong-lich-2027-tai-ha-noi-5-diem-ban-dong-loat-luc-0h-ngay-1-1), xem ngày 29/12):
+
+| Đoạn đường | Từ lúc nào | Mức hạn chế |
+|---|---|---|
+| Đinh Tiên Hoàng, nửa đường giáp hồ, giữa Lê Thạch và Đinh Lễ | 6 giờ ngày 29/12 | Rào chắn, hạn chế đi lại |
+| Đinh Tiên Hoàng, từ Trần Nguyên Hãn đến Tràng Tiền | 22 giờ 30 ngày 31/12 đến khi bắn xong | Cấm lưu thông |
+| Quảng Khánh, từ lối vào Phủ Tây Hồ đến khu vực số 47 | 6 giờ ngày 29/12 đến khi bắn xong | Rào chắn, cấm lưu thông |
+
+Đây mới là phần phục vụ bắn pháo hoa. Tới trưa 29/12, mình chưa thấy công an công bố phân luồng cho cả khu phố đi bộ và khu đường đua F1, nên sáng 31/12 bạn cần xem lại tin. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
 
 Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm); [VOV, "Hà Nội tổ chức Lễ hội chào đón năm mới 2027 tại phố đi bộ hồ Hoàn Kiếm"](https://vov.vn/xa-hoi/ha-noi-to-chuc-le-hoi-chao-don-nam-moi-2027-tai-pho-di-bo-ho-hoan-kiem-post1801251.vov).
 
@@ -114,6 +124,10 @@ Cả nhóm cần thống nhất cách về nhà trước khi uống và uống c
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
 Pháo hoa bắn lúc 0 giờ ngày 1/1/2027 ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 (phường Từ Liêm), hồ Văn Quán (Hà Đông) và khu đô thị Mailand Hanoi City (xã Sơn Đồng). Danh sách này theo Sở Văn hóa, Thể thao và Du lịch Hà Nội, xem ngày 28/12.
+
+### Đêm 31/12 đường nào quanh Hồ Gươm và Hồ Tây bị cấm?
+
+Đường Đinh Tiên Hoàng có hai mốc. Nửa đường giáp hồ giữa Lê Thạch và Đinh Lễ bị rào chắn, hạn chế đi lại từ 6 giờ ngày 29/12. Đoạn từ Trần Nguyên Hãn đến Tràng Tiền cấm lưu thông từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong. Bên Hồ Tây, phố Quảng Khánh (từ lối vào Phủ Tây Hồ đến khu vực số 47) bị rào chắn và cấm lưu thông từ 6 giờ ngày 29/12 đến khi bắn pháo hoa xong. Danh sách này theo Kế hoạch 515/KH-UBND và có thể thêm đường khi công an ra thông báo phân luồng.
 
 ### Đặt bàn countdown ở Hà Nội có phải đặt cọc không?
 

@@ -29,6 +29,9 @@ Một chai 75 cl rót vào ly flute 12,5 cl thì trung bình được khoảng 6
 
 Nhóm còn phân vân giữa hai cách gọi có thể xem [vang theo ly hay chai ở bar](/blog/vang-theo-ly-hay-chai-o-bar/). Trước khi chia chai, cả nhóm hỏi quán dùng ly cỡ nào để khỏi chia theo số ly trung bình rồi đến lượt cuối lại thiếu.
 
+![Bàn đá phát sáng bày các chai thắt nơ và ly flute cao, hẹp trong phòng tường đỏ ở Blank Lounge And Bar, Đà Nẵng](/img/bars/dn/246-blank-lounge-va-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-09-topchill.webp)
+*Ly flute cao và hẹp đặt cạnh các chai thắt nơ ở Blank Lounge And Bar, Đà Nẵng.*
+
 ## Đi mấy người, gọi kiểu nào?
 
 | Bạn đi | Nên | Vì sao |
