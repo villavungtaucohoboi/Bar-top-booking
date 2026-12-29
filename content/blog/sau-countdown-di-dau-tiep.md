@@ -3,7 +3,7 @@ title: "Sau countdown đi đâu tiếp: quán mở khuya đến 2–3h sáng"
 description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya ở Hà Nội, Sài Gòn, Đà Nẵng kèm giờ mở cửa, cách di chuyển và lúc nào nên về nhà."
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
 coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
@@ -36,7 +36,7 @@ Weeknd mở Thứ Năm đến Chủ nhật nên đêm 31/12 vẫn nằm trong l�
 
 *Sàn nhảy Cosmos Club lúc đông khách, đèn tím và xanh.*
 
-Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ từ 20 giờ đến 0 giờ 10, đường cấm thì tới sáng 28/12 chưa công bố. Nếu quán nằm trong vùng đó, bạn nên hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội bắn pháo hoa lúc 0 giờ ngày 1/1 ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán và khu đô thị Mailand Hanoi City.
+Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, vài phố cấm mọi loại xe (VnExpress). Năm nay thành phố tổ chức đếm ngược bên hồ từ 20 giờ đến 0 giờ 10, và cấm xe trên đường Đinh Tiên Hoàng, đoạn Trần Nguyên Hãn đến Tràng Tiền, từ 22 giờ 30 đến khi bắn pháo hoa xong. Nếu quán nằm trong vùng đó, bạn nên hỏi quán chỗ xe đón gần nhất. Từ 1/1, xe ôm công nghệ chạy xăng cũng không được vào vùng phát thải thấp ở Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên chuyển quán sau 0 giờ thì gọi ô tô hoặc xe máy điện. Hà Nội bắn pháo hoa lúc 0 giờ ngày 1/1 ở 5 khu vực: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1, hồ Văn Quán và khu đô thị Mailand Hanoi City.
 
 ## Sài Gòn
 

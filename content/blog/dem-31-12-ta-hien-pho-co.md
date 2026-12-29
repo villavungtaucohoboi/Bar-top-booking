@@ -3,7 +3,7 @@ title: "Tạ Hiện đêm 31/12: vào phố cổ lúc nào, ngồi đâu, về s
 description: "Đêm 31/12 Tạ Hiện và phố cổ Hà Nội: vào lúc nào, ngồi vỉa hè, rooftop hay cocktail bar, gửi xe thế nào, ra về ra sao. Có mốc năm ngoái làm tham khảo."
 keyword: "đêm 31/12 tạ hiện"
 date: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Sofa kẻ sọc và bàn tròn trên sân thượng Cloud Sky Bar, Hà Nội"
 tags: [Đêm 31/12, Hà Nội, Phố cổ]
@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, cloud-sky-bar, binh-minh-jazz-club, cosmos-club, moonlight-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, polite-va-co]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược bên hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10, pháo hoa bắn lúc 0 giờ, còn đường cấm thì tới sáng 28/12 chưa công bố, sáng 31/12 bạn xem lại tin.
+> **Trả lời nhanh:** Đêm 31/12 Tạ Hiện năm ngoái rất đông từ sau 18 giờ, nên bạn vào phố cổ trước giờ đó. Nhớ đặt bàn trước, lúc về hẹn xe đón cách quán một đoạn. Quanh hồ Hoàn Kiếm năm ngoái cấm xe từ 13 giờ. Năm nay thành phố đã chốt chương trình đếm ngược bên hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10, pháo hoa bắn lúc 0 giờ, đường Đinh Tiên Hoàng cấm xe từ 22 giờ 30. Công an có thể cấm thêm, nên sáng 31/12 bạn xem lại tin.
 
 Ai muốn đêm 31/12 ở Tạ Hiện không biến thành buổi đứng chờ cần quyết trước ba việc: vào lúc nào, ngồi đâu, về bằng gì. Chương trình từng quán xem ở [countdown Hà Nội](/blog/countdown-ha-noi/). Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -88,7 +88,7 @@ Bạn nhớ uống có trách nhiệm; người đã uống không được lái
 
 ### Đêm 31/12 năm nay có cấm đường quanh Tạ Hiện không?
 
-Tới sáng 28/12 chưa có danh sách đường cấm. Có điều chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10 ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), mà năm ngoái đã cấm, nên mình khuyên cứ tính như năm nay cấm, rồi sáng 31/12 xem lại tin.
+Kế hoạch của thành phố mới nêu một đoạn cấm hẳn gần phố cổ: đường Đinh Tiên Hoàng từ Trần Nguyên Hãn đến Tràng Tiền, từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong ([Vietnam.vn, đăng 28/12](https://www.vietnam.vn/chi-tiet-lich-ban-phao-hoa-tet-duong-lich-2027-tai-ha-noi-5-diem-ban-dong-loat-luc-0h-ngay-1-1)). Tới trưa 29/12, mình chưa thấy thông báo phân luồng cho Tạ Hiện và các phố quanh đó. Chương trình đếm ngược của thành phố diễn ra ngay bên hồ Hoàn Kiếm, từ 20 giờ đến 0 giờ 10 ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), mà năm ngoái cả khu bị cấm xe, nên mình khuyên cứ tính như năm nay cũng cấm, rồi sáng 31/12 xem lại tin.
 
 ### Quán nào ở phố cổ có tiệc đêm 31/12?
 
