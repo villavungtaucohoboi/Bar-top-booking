@@ -27,7 +27,7 @@ Mình tính ngược từ giờ đếm ngược, chỉ là gợi ý:
 | Rời chỗ ăn | khoảng 20:00, chừa dư 45–60 phút cho đường đông |
 | Bắt đầu bữa tối | khoảng 18:45–19:00 |
 
-Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay chương trình đếm ngược bên hồ bắt đầu từ 20 giờ, còn đường Đinh Tiên Hoàng cấm xe từ 22 giờ 30, đoạn Trần Nguyên Hãn đến Tràng Tiền. Công an có thể cấm thêm đường khác, nên sát ngày bạn xem lại [tin cấm đường](/blog/dem-31-12-ve-bang-gi/) rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
+Đường là chỗ dễ trễ nhất. Năm ngoái Hà Nội cấm xe quanh Hồ Gươm từ 13:00, nhiều phố cấm hẳn từ 18:00 (VnExpress). Năm nay chương trình đếm ngược bên hồ bắt đầu từ 20 giờ. Để phục vụ bắn pháo hoa, nửa đường Đinh Tiên Hoàng giáp hồ (giữa Lê Thạch và Đinh Lễ) đã rào chắn từ 6 giờ ngày 29/12, còn đoạn từ Trần Nguyên Hãn đến Tràng Tiền cấm xe từ 22 giờ 30 ngày 31/12 đến khi bắn xong. Công an có thể cấm thêm đường khác, nên sát ngày bạn xem lại [tin cấm đường](/blog/dem-31-12-ve-bang-gi/) rồi hẵng chốt chỗ ăn. Metro Hà Nội chạy 5:30–22:00 theo lịch thường, đừng tính đi tàu về khuya.
 
 ## Ăn luôn trong quán cho đỡ lo đường
 
