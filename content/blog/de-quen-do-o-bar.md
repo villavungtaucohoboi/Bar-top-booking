@@ -37,7 +37,12 @@ Chỗ ngồi là phần cần tả kỹ để nhân viên khoanh đúng khu vự
 ![Quầy gỗ dài thắp nến, đèn chùm và kệ rượu ở Stir, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 *Quầy của Stir ở Quận 1, Sài Gòn. Ngồi quầy, đồ hay rơi ngay dưới chân ghế.*
 
-Khách ngồi sofa nên nhờ nhân viên tìm cả khe nệm vì điện thoại có thể trượt vào đó. Với phòng tối như [2 Lam Son](/bar/2-lam-son/), người báo mất đồ cần nhờ quán rọi đèn dưới gầm bàn.
+Khách ngồi sofa nên nhờ nhân viên tìm cả khe nệm vì điện thoại có thể trượt vào đó.
+
+![Dãy sofa da nâu dài, bàn tròn gỗ và tường xanh treo tranh ở Firkin Bar, Sài Gòn](/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-02-topchill.webp)
+*Dãy sofa ở Firkin Bar, Sài Gòn. Khe giữa lưng và nệm ghế là chỗ điện thoại dễ lọt vào.*
+
+Với phòng tối như [2 Lam Son](/bar/2-lam-son/), người báo mất đồ cần nhờ quán rọi đèn dưới gầm bàn.
 
 ![Chùm đèn tròn thả trên khu quầy tối, khách ngồi quanh quầy ở 2 Lam Son, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp)
 *Khu quầy ở 2 Lam Son, Quận 1, Sài Gòn: đèn thả lấp lánh nhưng bên dưới khá tối.*

@@ -87,7 +87,7 @@ Xem thêm [quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) và [speakeasy 
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Sàn nhảy 1900 Le Théâtre ở phố cổ Hà Nội](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
+![Sàn nhảy 1900 Le Théâtre ở phố cổ Hà Nội kín khách, nhìn từ sau bàn DJ, đèn lồng đỏ hai bên và cầu gương trên trần](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-10-topchill.webp)
 
 ### Cosmos Club
 
