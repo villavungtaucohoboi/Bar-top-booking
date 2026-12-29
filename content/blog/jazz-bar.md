@@ -1,19 +1,19 @@
 ---
-title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 9 quán để nghe nhạc sống"
+title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 8 quán để nghe nhạc sống"
 seoTitle: "Jazz bar Hà Nội, Sài Gòn: 8 quán, giờ nhạc sống và phụ thu"
-description: "Jazz bar, club jazz nào có nhạc sống? 9 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
+description: "Jazz bar, club jazz nào có nhạc sống? 8 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
 keyword: "jazz bar"
 date: 2026-11-20
 updated: 2026-12-29
 cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Ban nhạc chơi saxophone, piano, contrabass trên sân khấu jazz bar Binh Minh, Hà Nội"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
-bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, tadioto, sax-n-art-jazz-club, carmen-bar, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
+bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, tadioto, sax-n-art-jazz-club, carmen-bar, snuffbox-speakeasy, the-1920-s-lounge, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Jazz bar nên thử đầu tiên ở Hà Nội là Binh Minh Jazz Club, tối nào cũng có nhạc sống từ 21:00. Sài Gòn có Sax n' Art Jazz Club ở Thảo Điền, còn Carmen Bar thiên về nhạc Latin. Đà Nẵng có The 1920's Lounge. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
 
-**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng [các quầy bar khách sạn cổ](/blog/bar-khach-san-ha-noi/) có jazz và swing. Dưới đây là 9 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
+**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng [các quầy bar khách sạn cổ](/blog/bar-khach-san-ha-noi/) có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
 
@@ -77,11 +77,7 @@ Phần lớn quán nằm ở Quận 1, riêng Sax n' Art đã chuyển sang Th�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### Rooftop Garden Bar – Rex Hotel
-
-[Rooftop Garden Bar](/bar/rooftop-garden-bar-rex-hotel/) là khu vườn trên tầng 5 khách sạn Rex, ngay trung tâm Quận 1. Nhạc sống hằng đêm, thường là nhạc xưa, đôi khi có jazz hoặc acoustic.
-
-- Mức chi tham khảo: từ 350.000đ/người
+Bạn thích nhạc xưa hơn jazz thì có thêm [Rooftop Garden Bar](/bar/rooftop-garden-bar-rex-hotel/) trên tầng 5 khách sạn Rex, Quận 1. Ở đây tối nào cũng có nhạc sống, lâu lâu mới có đêm jazz, mức chi tham khảo từ 350.000đ/người.
 
 ## Jazz ở Đà Nẵng và Đà Lạt
 

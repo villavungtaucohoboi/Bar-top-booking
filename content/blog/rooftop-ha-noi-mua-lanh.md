@@ -3,7 +3,7 @@ title: "Rooftop Hà Nội mùa lạnh: ngồi trong hay ngoài, mặc gì"
 description: "Rooftop Hà Nội mùa lạnh có ngồi ngoài được không? Cách chọn chỗ trong nhà hay ngoài trời, quán nào có khu trong nhà, và nên mặc gì."
 keyword: "rooftop hà nội mùa lạnh"
 date: 2026-12-30
-updated: 2026-12-29
+updated: 2026-12-30
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Hai người ngồi quay lưng nhìn ra mái nhà phố lúc hoàng hôn từ lan can Lighthouse Sky Bar, rooftop bar Hà Nội, TopChill"
 tags: [Rooftop, Mùa lạnh, Hà Nội, Mặc gì]
