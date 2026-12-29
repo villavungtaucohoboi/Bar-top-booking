@@ -1,19 +1,19 @@
 ---
-title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 8 quán để nghe nhạc sống"
+title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 9 quán để nghe nhạc sống"
 seoTitle: "Jazz bar Hà Nội, Sài Gòn: 8 quán, giờ nhạc sống và phụ thu"
-description: "Jazz bar, club jazz nào có nhạc sống? 8 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
+description: "Jazz bar, club jazz nào có nhạc sống? 9 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
 keyword: "jazz bar"
 date: 2026-11-20
-updated: 2026-12-25
+updated: 2026-12-29
 cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Ban nhạc chơi saxophone, piano, contrabass trên sân khấu jazz bar Binh Minh, Hà Nội"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
-bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, tadioto, carmen-bar, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
+bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, tadioto, sax-n-art-jazz-club, carmen-bar, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Jazz bar nên thử đầu tiên ở Hà Nội là Binh Minh Jazz Club, tối nào cũng có nhạc sống từ 21:00. Sài Gòn có Carmen Bar, thiên về nhạc Latin. Đà Nẵng có The 1920's Lounge. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
+> **Trả lời nhanh:** Jazz bar nên thử đầu tiên ở Hà Nội là Binh Minh Jazz Club, tối nào cũng có nhạc sống từ 21:00. Sài Gòn có Sax n' Art Jazz Club ở Thảo Điền, còn Carmen Bar thiên về nhạc Latin. Đà Nẵng có The 1920's Lounge. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
 
-**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng [các quầy bar khách sạn cổ](/blog/bar-khach-san-ha-noi/) có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
+**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng [các quầy bar khách sạn cổ](/blog/bar-khach-san-ha-noi/) có jazz và swing. Dưới đây là 9 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
 
@@ -50,7 +50,15 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe 
 
 ## Jazz bar Sài Gòn
 
-Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/). Cả nhóm nhiều gu nhạc thì chọn trong [danh sách bar Sài Gòn](/bar-sai-gon/).
+Phần lớn quán nằm ở Quận 1, riêng Sax n' Art đã chuyển sang Thảo Điền. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/). Cả nhóm nhiều gu nhạc thì chọn trong [danh sách bar Sài Gòn](/bar-sai-gon/).
+
+### Sax n' Art Jazz Club
+
+[Sax n' Art Jazz Club](/bar/sax-n-art-jazz-club/) là câu lạc bộ jazz của nghệ sĩ saxophone **Trần Mạnh Tuấn**, nay ở khu Thảo Điền. Quán chơi từ jazz truyền thống tới fusion, có đêm pha với âm nhạc Việt Nam. Ba đêm 25–27/12 vừa rồi đều diễn từ 21:00 đến 23:00 theo [lịch quán đăng](https://saxnartclub.com/su-kien/). Quán không diễn mọi tối, nên bạn xem poster đúng ngày rồi hãy hẹn.
+
+- Nhạc: jazz sống theo từng đêm diễn
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Mức chi tham khảo: từ 300.000đ/người, chưa rõ tiền nghe nhạc
 
 ### Carmen Bar
 
@@ -79,9 +87,9 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/). C�
 
 ### The 1920's Lounge (Đà Nẵng)
 
-[The 1920's Lounge](/bar/the-1920-s-lounge/) ở Hải Châu, phong cách thập niên 1920, gắn với **đêm nhạc jazz biểu diễn trực tiếp mỗi tối**, xen acoustic và ballad.
+[The 1920's Lounge](/bar/the-1920-s-lounge/) ở Hải Châu, phong cách thập niên 1920, có **nhạc sống mỗi đêm một chương trình khác nhau**: jazz, ballad, pop, funk hoặc R&B, theo [trang của quán](https://the1920s.vn/). Bạn chỉ muốn nghe jazz thì hỏi đêm đó ban nào chơi.
 
-- Giờ mở cửa: 18:30 – 01:30
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: từ 300.000đ/người
 
 ![Ban nhạc biểu diễn dưới ánh đèn vàng tại The 1920's Lounge, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-04-topchill.webp)
@@ -100,8 +108,9 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/). C�
 |---|---|---|---|
 | Binh Minh Jazz Club | Hoàn Kiếm, Hà Nội | Mỗi tối từ ~21:00 | Từ 300k/người |
 | Le Club Bar (Metropole) | Hoàn Kiếm, Hà Nội | Thứ Ba – CN, từ 20:00 | Từ 350k/người |
+| Sax n' Art Jazz Club | Thảo Điền, Sài Gòn | Theo đêm diễn, thường 21:00–23:00 | Từ 300k/người |
 | Carmen Bar | Quận 1, Sài Gòn | Nhạc sống Latin, Flamenco, từ ~21:00 | Từ 300k/người |
-| The 1920's Lounge | Hải Châu, Đà Nẵng | Mỗi tối | Từ 300k/người |
+| The 1920's Lounge | Hải Châu, Đà Nẵng | Mỗi tối, thể loại đổi theo đêm | Từ 300k/người |
 
 Lịch nhạc có thể thay đổi, nên gọi 0838 000 222 xác nhận tối nay có ban nhạc trước khi đi.
 
@@ -125,6 +134,14 @@ Thích quán ẩn mình? Đọc thêm [speakeasy Việt Nam](/blog/speakeasy-vie
 ### Club jazz và jazz bar khác nhau thế nào?
 
 Ở club jazz, ban nhạc là chính: quán có sân khấu, có giờ diễn và khách ngồi nghe trọn buổi, như Binh Minh Jazz Club. Còn bar jazz là quán uống có mở nhạc jazz, và chỉ một số tối mới có người chơi, như Snuffbox Speakeasy ở Sài Gòn. Bạn muốn chắc chắn được nghe nhạc sống thì nên chọn club jazz.
+
+### Sax n' Art ở Sài Gòn giờ nằm ở đâu?
+
+Quán đã rời địa điểm cũ ở Quận 1 và chuyển sang khu Thảo Điền. Bạn hẹn bạn bè thì gửi kèm tên khu, vì nhiều bài cũ trên mạng vẫn chỉ về Quận 1. Gọi 0838 000 222 để nhận địa chỉ chính xác.
+
+### Muốn nghe Trần Mạnh Tuấn thổi saxophone thì đi tối nào?
+
+Bạn chọn đêm có tên ông trên poster của Sax n' Art, vì ông không diễn mọi tối. Tiền nghe nhạc có thể tính riêng với đồ uống, nên bạn hỏi tổng tiền trước khi đặt.
 
 ### Vào Binh Minh Jazz Club có mất tiền vé không?
 
