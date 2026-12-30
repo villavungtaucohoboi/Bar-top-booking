@@ -3,7 +3,7 @@ title: "Countdown 2027 Vũng Tàu: pháo hoa 0h ở đâu, tiệc giá bao nhiê
 description: "Countdown 2027 Vũng Tàu: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa 0:00–0:15. Vé tiệc khách sạn từ 450.000đ; 2 bar ngày thường mở tới 02:00."
 keyword: "countdown 2027 vũng tàu"
 date: 2026-12-11
-updated: 2026-12-29
+updated: 2026-12-30
 cover: /img/bars/vt/195-breeze-rooftop-bar/breeze-rooftop-bar-rooftop-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Breeze Rooftop Bar Vũng Tàu: chòi sofa giữa hồ bơi vô cực, trời tím hoàng hôn trên mặt biển"
 tags: [Countdown, Giao thừa, Vũng Tàu]
@@ -28,7 +28,7 @@ Chương trình nghệ thuật "Khơi sóng bình minh" chạy từ 20:00 đến
 
 Nguồn, xem ngày 27/12: [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html) và [VietNamNet Global, đăng 09/12, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html). Giờ và điểm bắn pháo hoa theo [Thanh Niên, đăng 27/12](https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm), dẫn văn bản mới của UBND TP.HCM, xem ngày 28/12. Ở xã Hồ Tràm còn một điểm bắn tầm thấp tại The Grand Hồ Tràm, cùng giờ.
 
-Quảng trường có chương trình đến 01:00 nên đường quanh đó dễ đông. Tới trưa 29/12, mình chưa thấy thông báo cấm đường cho đêm này. Bạn nên chừa thêm thời gian đi lại và xem tin chính thức sáng 31/12.
+Quảng trường có chương trình đến 01:00 nên đường quanh đó dễ đông. Tới trưa 30/12, mình chưa thấy thông báo cấm đường cho đêm này. Kế hoạch có bố trí bãi giữ xe phục vụ sự kiện, nhưng báo chưa ghi bãi nằm ở đâu ([Dân Việt, đăng 29/12](https://danviet.vn/dem-nguoc-nam-moi-2027-o-vung-tau-lich-4-ngay-hoi-va-diem-ngam-phao-hoa-ngay-bo-bien-d1486316.html)). Bạn nên chừa thêm thời gian đi lại và xem tin chính thức sáng 31/12.
 
 ## Tiệc có giá công bố rõ nhất: The IMPERIAL, Bãi Sau
 
@@ -113,7 +113,7 @@ Chương trình "Khơi sóng bình minh" chạy từ 20:00 ngày 31/12 đến 01
 
 ### Có ca sĩ nào diễn ở countdown Vũng Tàu 2027?
 
-Tới trưa 29/12, các báo mình xem chưa đăng danh sách nghệ sĩ cho đêm 31/12 ở Quảng trường Tháp Tam Thắng. Báo mới nói chương trình có âm nhạc, ánh sáng và nghi thức đếm ngược. Một vài trang lịch sự kiện đã liệt kê tên ca sĩ, nên bạn kiểm lại trang của ban tổ chức trước giờ đi.
+Tới trưa 30/12, các báo mình xem chưa đăng danh sách nghệ sĩ cho đêm 31/12 ở Quảng trường Tháp Tam Thắng. Báo mới nói chương trình có âm nhạc, ánh sáng và nghi thức đếm ngược. Một vài trang lịch sự kiện đã liệt kê tên ca sĩ, nên bạn kiểm lại trang của ban tổ chức trước giờ đi.
 
 ### Bar nào ở Vũng Tàu có tiệc countdown đêm 31/12?
 
