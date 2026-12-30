@@ -54,7 +54,7 @@ Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi.
 
 *Sân khấu giữa sàn của Canalis Club, laser nhiều màu quét qua đầu khách.*
 
-Pháo hoa Sài Gòn bắn từ 00:00 đến 00:15 ngày 01/01/2027 ở 8 điểm. Nhìn trên bản đồ, gần trung tâm nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), rồi chạy thêm 21 lượt từ 00:30 đến 02:00 ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Nhóm nào ngồi quán quá 02:00 thì phải gọi xe; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Pháo hoa Sài Gòn bắn từ 00:00 đến 00:15 ngày 01/01/2027 ở 8 điểm. Nhìn trên bản đồ, gần trung tâm nhất là đầu hầm sông Sài Gòn và Saigon Marina IFC. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), rồi chạy thêm 21 lượt từ 00:30 đến 02:00 ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Nhóm nào rời quán trong khoảng 23:00–00:30 hoặc sau 02:00 thì phải gọi xe, còn nếu đi tàu khuya thì bạn hỏi nhân viên ga xem tàu dừng ở đâu; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Hồ bơi và sân thượng Social Club Rooftop buổi tối nhìn ra các tòa nhà cao tầng, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
 

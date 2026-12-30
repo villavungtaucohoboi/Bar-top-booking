@@ -112,9 +112,9 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 ## Khuya đó về bằng gì?
 
-Cả nhóm cần tính đường về trước khi uống và uống có trách nhiệm. Người đã uống rượu bia không được lái xe. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html). Sau pháo hoa, metro chạy thêm 21 lượt từ 0 giờ 30 đến 2 giờ sáng, cách nhau 5 đến 7 phút, và miễn vé cả ngày 1/1 ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Cách lấy vé miễn phí nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Cả nhóm cần tính đường về trước khi uống và uống có trách nhiệm. Người đã uống rượu bia không được lái xe. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html). Trong khoảng 23 giờ đến 0 giờ 30, tuyến này không có chuyến theo lịch. Sau pháo hoa, metro chạy thêm 21 lượt từ 0 giờ 30 đến 2 giờ sáng ngày 1/1, cách nhau 5 đến 7 phút, và miễn vé cả ngày 1/1 ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Các báo mới chưa ghi tàu khuya dừng ở những ga nào, nên bạn hỏi nhân viên ga hoặc gọi tổng đài metro 1900 638 885 ([Báo Tin tức](https://baotintuc.vn/metro-so-1-hoat-dong-xuyen-dem-mien-phi-ve-dip-tet-duong-lich-post1414906.html)) trước khi tính đường về. Cách lấy vé miễn phí nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
-Tới sáng 28/12, thành phố chưa công bố sẽ cấm những đường nào. Cách hẹn xe đón nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Tới sáng 30/12, thành phố chưa công bố sẽ cấm những đường nào. Cách hẹn xe đón nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ## Câu hỏi thường gặp
 
