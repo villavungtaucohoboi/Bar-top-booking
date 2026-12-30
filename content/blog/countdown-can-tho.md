@@ -3,7 +3,7 @@ title: "Countdown Cần Thơ 2027: pháo hoa sông Hậu và bar đêm 31/12"
 description: "Countdown Cần Thơ 2027: đại nhạc hội 20:00 ngày 31/12/2026 và pháo hoa lúc 0 giờ tại Công viên Sông Hậu, kèm rooftop, cocktail bar và cách hỏi bàn."
 keyword: "countdown Cần Thơ 2027"
 date: 2026-12-23
-updated: 2026-12-28
+updated: 2026-12-30
 cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp
 coverAlt: "Iris Sky Bar Cần Thơ: sân thượng về đêm giăng đèn dây, khách ngồi sát lan can nhìn ra thành phố"
 tags: [Countdown, Giao thừa, Cần Thơ]
@@ -66,7 +66,16 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 ## Lỡ 31/12 thì còn mấy đêm liền kề
 
-Theo [Báo Cần Thơ](https://baocantho.com.vn/nhieu-hoat-dong-trinh-dien-dac-sac-dip-le-hoi-van-hoa-song-nuoc-can-tho-va-chao-nam-moi-2027-a225069.html) (tin họp chuẩn bị ngày 22/12, mở lại ngày 27/12), tối 30/12 khai mạc Lễ hội Văn hóa Sông nước Cần Thơ lần thứ II, có 1.000 drone trình diễn ở rạch Khai Luông, gần cầu đi bộ Ninh Kiều. Hai tối 1 và 2/1 có văn nghệ từ 19:00, rồi 3D Mapping lúc 20:00 kéo dài khoảng 15 phút, tại trụ sở UBND thành phố. Tất cả mới là kế hoạch trong cuộc họp chuẩn bị.
+Theo [Báo Cần Thơ](https://baocantho.com.vn/nhieu-hoat-dong-trinh-dien-dac-sac-dip-le-hoi-van-hoa-song-nuoc-can-tho-va-chao-nam-moi-2027-a225069.html) (tin họp chuẩn bị ngày 22/12, mở lại ngày 27/12), tối 30/12 khai mạc Lễ hội Văn hóa Sông nước Cần Thơ lần thứ II, có 1.000 drone trình diễn ở rạch Khai Luông, gần cầu đi bộ Ninh Kiều. Hai tối 1 và 2/1 có văn nghệ từ 19:00, rồi 3D Mapping lúc 20:00 kéo dài khoảng 15 phút, tại trụ sở UBND thành phố. Đây là lịch trong cuộc họp chuẩn bị, giờ diễn có thể đổi.
+
+Thành phố đã báo cấm xe cho mấy tối này, bạn đi quán ở Ninh Kiều thì để ý:
+
+| Tối | Giờ cấm xe | Chỗ cấm |
+|---|---|---|
+| 30/12 | Từ 18:00 | Vòng xoay UBND thành phố – Ngô Gia Tự và 11 ngã ba, ngã tư quanh đó, phần lớn trên đường Phan Đình Phùng |
+| 1/1 và 2/1 | 18:30 đến 20:30 | Ngô Gia Tự (Nguyễn Đình Chiểu đến Bà Triệu), đại lộ Hòa Bình (Ngô Gia Tự đến Ngô Hữu Hạnh), Nguyễn Trãi (từ nút Ngô Gia Tự đến đèn xanh đỏ) |
+
+Nguồn là hai bài của Thanh Niên: [cấm xe tối 30/12, đăng 30/12](https://thanhnien.vn/khai-mac-le-hoi-van-hoa-song-nuoc-can-tho-duong-nao-bi-cam-gui-xe-o-dau-185261230093122771.htm) và [cấm xe tối 1 và 2/1, đăng 29/12](https://thanhnien.vn/can-tho-cam-xe-vao-3-tuyen-duong-trong-2-ngay-dau-nam-2027-185261229081406708.htm). Riêng đêm 31/12 ở Công viên Sông Hậu, tới trưa 30/12 mình chưa thấy danh sách đường cấm.
 
 ## Câu hỏi thường gặp
 
@@ -74,7 +83,7 @@ Theo [Báo Cần Thơ](https://baocantho.com.vn/nhieu-hoat-dong-trinh-dien-dac-s
 Tại Công viên Sông Hậu, phường Cái Khế, từ 20:00 tối 31/12, theo Báo Cần Thơ.
 
 ### Cần Thơ có bắn pháo hoa Tết dương lịch 2027 không?
-Có kế hoạch. Báo Cần Thơ ghi thành phố bắn pháo hoa nổ tầm cao tại Công viên Sông Hậu lúc 0 giờ ngày 1/1. Mình chưa thấy công bố bắn trong bao lâu, cũng chưa thấy thông báo cấm đường (xem ngày 27/12).
+Có kế hoạch. Báo Cần Thơ ghi thành phố bắn pháo hoa nổ tầm cao tại Công viên Sông Hậu lúc 0 giờ ngày 1/1. Mình chưa thấy công bố bắn trong bao lâu. Đường cấm cho đêm 31/12 cũng chưa thấy, thành phố mới báo cấm xe các tối 30/12, 1/1 và 2/1 (xem ngày 30/12).
 
 ### TopChill có bán vé countdown của khách sạn không?
 Không. Bạn liên hệ trực tiếp khách sạn.
