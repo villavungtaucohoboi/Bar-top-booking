@@ -1,6 +1,6 @@
 ---
 title: "Kinh nghiệm đi club Hà Nội: Trúc Bạch hay phố cổ, so 6 quán"
-description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm khu vực Trúc Bạch, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
+description: "Bạn nên đi club ở Hà Nội tại Trúc Bạch hay phố cổ? Mình so sánh 6 quán theo gu nhạc, khu vực, giờ mở cửa và hướng dẫn đặt bàn không cần cọc."
 keyword: "kinh nghiệm đi club hà nội"
 date: 2026-11-18
 updated: 2026-12-28
@@ -10,6 +10,7 @@ tags: [Hà Nội, Club, Ba Đình]
 city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
 author: "Ban biên tập TopChill"
+seoTitle: "Club ở Hà Nội: so sánh 6 quán quanh Trúc Bạch và phố cổ"
 ---
 > **Trả lời nhanh:** Club Hà Nội tập trung ở hai khu: ven hồ Trúc Bạch (Ba Đình) có APLUS HANOI, Hero Club, Track 42 nằm sát nhau, còn trung tâm và phố cổ Hoàn Kiếm có 1900 Le Théâtre, Cosmos Club, Maxx Bar & Lounge. APLUS HANOI mở 21:00–03:00, giờ có thể đổi theo ngày; Cosmos Club thường mở 21:00–04:00, nên gọi hỏi lại. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên cho 2–3 đồ uống, bàn VIP cao hơn; gọi 0838 000 222 để giữ bàn, không cần cọc.
 

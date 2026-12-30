@@ -1,14 +1,14 @@
 {
   "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi slug, tên quán trong JSON-LD. h1 (tuỳ chọn): thay chữ thẻ H1, breadcrumb và các tiêu đề H2 vẫn dùng tên quán. mo (tuỳ chọn): đoạn mở 30–55 chữ hiện ngay dưới H1. Chữ thường, không HTML; trang quán đã đóng hoặc tạm ngừng không dùng h1, mo. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
   "aplus-hanoi": {
-    "title": "APLUS Club Hà Nội: giá, vé vào cửa, đặt bàn giảm 5%",
-    "desc": "APLUS Club ở Ba Đình: ngày thường không cần vé vào cửa, chi cỡ 300k–1 triệu/người, 18+ mang giấy tờ gốc. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
+    "title": "APLUS Club Hà Nội: giá tham khảo và quy định vào cửa",
+    "desc": "APLUS Club ở Ba Đình mở từ 21:00 đến 03:00, miễn vé ngày thường cho khách từ 18 tuổi. Bạn đặt qua TopChill được giảm 5%, giờ vàng giảm thêm 5%.",
     "h1": "APLUS Club Hà Nội (APLUS HANOI) ở Ba Đình",
     "mo": "APLUS Club, tên đầy đủ APLUS HANOI, là super club nhạc điện tử ở Ba Đình, Hà Nội, mở 21:00 – 03:00. Ngày thường vào cửa không mất vé, từ 18 tuổi. Giá bàn quán chưa công bố, TopChill ước tính 300.000đ–1.000.000đ mỗi người. Kiểm ngày 26/12/2026."
   },
   "dram-bar": {
-    "title": "Dram Bar Thảo Điền, Sài Gòn: speakeasy whisky, từ 300k/người",
-    "desc": "Dram Bar Thảo Điền: cocktail và whisky trên lầu Stoker, lối vào nhỏ cạnh nhà hàng. Xem cách tìm quán, giờ mở, cách chọn ly và mức chi 300k–1200k/người.",
+    "title": "Dram Bar Thảo Điền: quán whisky và cocktail trên lầu Stoker",
+    "desc": "Dram Bar có lối vào nhỏ cạnh nhà hàng Stoker, hợp với buổi hẹn hai người hoặc nhóm nhỏ. Mức chi tham khảo tại quán là 300k–1200k/người.",
     "mo": "Dram Bar là quán cocktail và whisky ở Thảo Điền, Sài Gòn, nằm trên lầu nhà hàng Stoker. Quán hợp với buổi hẹn hai người hoặc nhóm nhỏ thích ngồi uống chậm. TopChill ước tính mỗi người chi 300.000–1.200.000đ. Kiểm ngày 29/12/2026."
   },
   "anora-cocktail-bar": {
@@ -16,13 +16,13 @@
     "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail, DJ tối thứ Sáu – Chủ nhật, mức chi tham khảo 100k–300k/người. Gọi 0838 000 222 giữ bàn."
   },
   "no-21-eatery-va-bar": {
-    "title": "No 21 Eatery & Bar Vũng Tàu: cocktail, đồ ăn, giá 100k–500k",
-    "desc": "No 21 Eatery & Bar ở Phường 1, Vũng Tàu: quán nhỏ có ly tên Canh chua, Quất, đồ ăn nhẹ, có hôm nhạc sống. 100k–500k/người. Mở 18:30 – 02:00.",
+    "title": "No 21 Eatery & Bar Vũng Tàu: quán cocktail gần Bãi Trước",
+    "desc": "No 21 Eatery & Bar mở từ 18:30 đến 02:00 mỗi ngày. Quán có cocktail Canh chua, Quất và đồ ăn nhẹ. Mức chi tham khảo là 100k–500k/người.",
     "mo": "No 21 Eatery & Bar là quán cocktail nhỏ ở Phường 1, Vũng Tàu, gần Bãi Trước, mở 18:30 – 02:00 mỗi ngày. Quán có đồ ăn nhẹ, vài ly đặt tên theo vị Việt như Canh chua, Quất, và ban công rộng nhìn về phía Bãi Trước."
   },
   "turtle-lake-brewing-company": {
-    "title": "Turtle Lake Brewing Company Hà Nội: bia thủ công, từ 350k/người",
-    "desc": "Turtle Lake Brewing Company ở Tây Hồ, Hà Nội: bia tự nấu như IPA, pilsner, kèm cánh gà, burger. 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn."
+    "title": "Turtle Lake Brewing Company: bia thủ công ở Tây Hồ, Hà Nội",
+    "desc": "Turtle Lake Brewing Company có bia IPA và pilsner tự nấu, kèm cánh gà và burger. Mức chi tham khảo tại quán là 350k–650k/người."
   },
   "drinking-va-healing": {
     "title": "Drinking & Healing Sài Gòn: cocktail bar Quận 1, giá, đặt bàn",
@@ -415,8 +415,8 @@
     "mo": "Sunset Beach Bar & Restaurant là bar kiêm nhà hàng sát biển ở Dương Đông, Phú Quốc, mở 09:00 – 01:00. Mỗi người chi khoảng 500.000đ – 900.000đ. Ban ngày có nhạc sống, tối có DJ và múa lửa, nên ghé từ lúc hoàng hôn rồi ngồi luôn tới khuya là hợp nhất."
   },
   "track-42": {
-    "title": "Track 42 Hà Nội: club EDM Ba Đình, từ 500k, đặt bàn giảm 5%",
-    "desc": "Track 42 là club ở Ba Đình, Hà Nội, nhạc mainstream và EDM, có bàn quầy, bàn đứng và SVIP. Mức chi 500k–1200k/người. Đặt qua TopChill giảm 5%.",
+    "title": "Track 42 Hà Nội: club nhạc EDM gần hồ Trúc Bạch",
+    "desc": "Track 42 chơi nhạc mainstream và EDM, có bàn quầy, bàn đứng và bàn SVIP. Mức chi tham khảo là 500k–1200k/người. Bạn đặt qua TopChill được giảm 5%.",
     "mo": "Track 42 là club ở Ba Đình, Hà Nội, khu hồ Trúc Bạch, chơi nhạc mainstream và EDM. Google Maps ghi mở từ 20:30, đóng 01:30 đến 03:30 tuỳ đêm. Cocktail riêng 340.000đ–420.000đ một ly, đã gồm VAT; giá bàn quán chưa công bố. Kiểm ngày 26/12/2026."
   },
   "standing-bar": {

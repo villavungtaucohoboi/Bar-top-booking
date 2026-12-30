@@ -1,7 +1,7 @@
 ---
 title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 8 quán để nghe nhạc sống"
-seoTitle: "Jazz bar Hà Nội, Sài Gòn: 8 quán, giờ nhạc sống và phụ thu"
-description: "Jazz bar, club jazz nào có nhạc sống? 8 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
+seoTitle: "Jazz bar: 8 quán có nhạc sống, giờ diễn và phụ thu"
+description: "Binh Minh Jazz Club ở Hà Nội có nhạc sống từ 21:00 mỗi tối. Bạn có thể so sánh giờ diễn, phụ thu và mức chi tham khảo tại 8 quán jazz."
 keyword: "jazz bar"
 date: 2026-11-20
 updated: 2026-12-29
