@@ -68,14 +68,20 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Theo [Báo Cần Thơ](https://baocantho.com.vn/nhieu-hoat-dong-trinh-dien-dac-sac-dip-le-hoi-van-hoa-song-nuoc-can-tho-va-chao-nam-moi-2027-a225069.html) (tin họp chuẩn bị ngày 22/12, mở lại ngày 27/12), tối 30/12 khai mạc Lễ hội Văn hóa Sông nước Cần Thơ lần thứ II, có 1.000 drone trình diễn ở rạch Khai Luông, gần cầu đi bộ Ninh Kiều. Hai tối 1 và 2/1 có văn nghệ từ 19:00, rồi 3D Mapping lúc 20:00 kéo dài khoảng 15 phút, tại trụ sở UBND thành phố. Đây là lịch trong cuộc họp chuẩn bị, giờ diễn có thể đổi.
 
-Thành phố đã báo cấm xe cho mấy tối này, bạn đi quán ở Ninh Kiều thì để ý:
+## Đường nào ở Cần Thơ bị cấm, gửi xe ở đâu?
+
+Thành phố đã báo cấm xe cho cả bốn tối, bạn đi quán ở Ninh Kiều hay ra Công viên Sông Hậu thì để ý:
 
 | Tối | Giờ cấm xe | Chỗ cấm |
 |---|---|---|
 | 30/12 | Từ 18:00 | Vòng xoay UBND thành phố – Ngô Gia Tự và 11 ngã ba, ngã tư quanh đó, phần lớn trên đường Phan Đình Phùng |
+| 31/12, ô tô | Từ 19:00 | Các hướng vào cầu Ninh Kiều, đường Trần Văn Khéo, Nguyễn Bỉnh Khiêm, Trần Quang Khải, Trần Phú |
+| 31/12, xe máy | Từ 19:00 | Từ Trần Phú vào Lê Lợi; từ ngã tư Trần Văn Khéo – Lê Lợi vào Trần Văn Khéo, hướng Công viên Sông Hậu; từ đường Sông Hậu vào điểm tổ chức (Nhà hàng Lúa Nếp); hướng vào Lê Lợi, trước khách sạn Mường Thanh |
 | 1/1 và 2/1 | 18:30 đến 20:30 | Ngô Gia Tự (Nguyễn Đình Chiểu đến Bà Triệu), đại lộ Hòa Bình (Ngô Gia Tự đến Ngô Hữu Hạnh), Nguyễn Trãi (từ nút Ngô Gia Tự đến đèn xanh đỏ) |
 
-Nguồn là hai bài của Thanh Niên: [cấm xe tối 30/12, đăng 30/12](https://thanhnien.vn/khai-mac-le-hoi-van-hoa-song-nuoc-can-tho-duong-nao-bi-cam-gui-xe-o-dau-185261230093122771.htm) và [cấm xe tối 1 và 2/1, đăng 29/12](https://thanhnien.vn/can-tho-cam-xe-vao-3-tuyen-duong-trong-2-ngay-dau-nam-2027-185261229081406708.htm). Riêng đêm 31/12 ở Công viên Sông Hậu, tới trưa 30/12 mình chưa thấy danh sách đường cấm.
+Đêm 31/12, thông báo không ghi giờ mở đường lại, nên bạn đừng hẹn xe đón trong khu cấm. Người đi xe máy gửi ở khu Sân vận động Cần Thơ (Cổng A, sau Cổng B), Nhà thi đấu Đa năng hoặc trước Trường Năng khiếu cũ. Ô tô gửi ở đường cạnh khách sạn Mường Thanh (Dân trí ghi là đối diện khách sạn), trong và sau Nhà thi đấu Đa năng.
+
+Nguồn đêm 31/12: [Báo Cần Thơ](https://baocantho.com.vn/thong-tin-ve-giao-thong-can-luu-y-khi-tham-gia-le-hoi-van-hoa-song-nuoc-can-tho-va-countdown-chao-na-a225855.html) và [Dân trí](https://dantri.com.vn/thoi-su/can-tho-cam-nhieu-tuyen-duong-bo-tri-diem-giu-xe-dip-le-hoi-song-nuoc-20261230125727329.htm), cùng đăng 30/12. Các tối còn lại theo Thanh Niên: [cấm xe tối 30/12, đăng 30/12](https://thanhnien.vn/khai-mac-le-hoi-van-hoa-song-nuoc-can-tho-duong-nao-bi-cam-gui-xe-o-dau-185261230093122771.htm) và [cấm xe tối 1 và 2/1, đăng 29/12](https://thanhnien.vn/can-tho-cam-xe-vao-3-tuyen-duong-trong-2-ngay-dau-nam-2027-185261229081406708.htm).
 
 ## Câu hỏi thường gặp
 
@@ -83,7 +89,10 @@ Nguồn là hai bài của Thanh Niên: [cấm xe tối 30/12, đăng 30/12](htt
 Tại Công viên Sông Hậu, phường Cái Khế, từ 20:00 tối 31/12, theo Báo Cần Thơ.
 
 ### Cần Thơ có bắn pháo hoa Tết dương lịch 2027 không?
-Có kế hoạch. Báo Cần Thơ ghi thành phố bắn pháo hoa nổ tầm cao tại Công viên Sông Hậu lúc 0 giờ ngày 1/1. Mình chưa thấy công bố bắn trong bao lâu. Đường cấm cho đêm 31/12 cũng chưa thấy, thành phố mới báo cấm xe các tối 30/12, 1/1 và 2/1 (xem ngày 30/12).
+Có kế hoạch. Báo Cần Thơ ghi thành phố bắn pháo hoa nổ tầm cao tại Công viên Sông Hậu lúc 0 giờ ngày 1/1. Mình chưa thấy công bố bắn trong bao lâu.
+
+### Đêm 31/12 Cần Thơ cấm xe đường nào, từ mấy giờ?
+Từ 19:00 ngày 31/12. Ô tô không được đi các hướng vào cầu Ninh Kiều, đường Trần Văn Khéo, Nguyễn Bỉnh Khiêm, Trần Quang Khải và Trần Phú. Xe máy không được đi từ Trần Phú vào Lê Lợi, từ ngã tư Trần Văn Khéo – Lê Lợi vào Trần Văn Khéo, từ đường Sông Hậu vào điểm tổ chức, và hướng vào Lê Lợi trước khách sạn Mường Thanh. Báo Cần Thơ và Dân trí đăng tin này ngày 30/12, không ghi giờ hết cấm.
 
 ### TopChill có bán vé countdown của khách sạn không?
 Không. Bạn liên hệ trực tiếp khách sạn.
