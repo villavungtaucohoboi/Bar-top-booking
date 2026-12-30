@@ -3,7 +3,7 @@ title: "Ăn tối trước countdown: mấy giờ ăn, ăn đâu cho kịp bàn"
 description: "Ăn tối trước countdown đêm 31/12: mốc giờ tính ngược từ 00:00, lúc nào nên ăn ở bếp quán, khách sạn nào có set tối kèm giá ở Hà Nội và Sài Gòn."
 keyword: "ăn tối trước countdown"
 date: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-05-topchill.webp
 coverAlt: "Quầy bar và bàn cao của Cloud Sky Bar về tối, rooftop bar Hoàn Kiếm, Hà Nội, TopChill"
 tags: [Countdown, Ăn tối, Đêm 31/12]
@@ -53,7 +53,7 @@ Hay ở chỗ ăn xong khỏi đi đâu: set 18:00 của Angelina còn dư thờ
 
 *Le Club Bar, Hoàn Kiếm, Hà Nội.*
 
-Sang Sài Gòn, Hôtel des Arts Saigon mở Countdown Party 2027 từ 21:00 tại [Social Club Rooftop](/bar/social-club-rooftop-bar/), tầng 24. Vé vào cửa 3.500.000 đồng mỗi khách, gồm 2 đồ uống; bàn tối thiểu 20.000.000++ đồng, chưa gồm thuế và phí. Ngay tầng 2 có nhà hàng Saigon Kitchen làm buffet tối 31/12, mở 19:00–23:00, từ 2.780.000 đồng mỗi người lớn (giá ++, chưa gồm thuế VAT và phí dịch vụ). Gọn nhất là ăn ở tầng 2 từ 19:00, khoảng 21:00 lên tầng 24. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), đi tàu đến được, còn về sau nửa đêm phải gọi xe.
+Sang Sài Gòn, Hôtel des Arts Saigon mở Countdown Party 2027 từ 21:00 tại [Social Club Rooftop](/bar/social-club-rooftop-bar/), tầng 24. Vé vào cửa 3.500.000 đồng mỗi khách, gồm 2 đồ uống; bàn tối thiểu 20.000.000++ đồng, chưa gồm thuế và phí. Ngay tầng 2 có nhà hàng Saigon Kitchen làm buffet tối 31/12, mở 19:00–23:00, từ 2.780.000 đồng mỗi người lớn (giá ++, chưa gồm thuế VAT và phí dịch vụ). Gọn nhất là ăn ở tầng 2 từ 19:00, khoảng 21:00 lên tầng 24. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), đi tàu đến được. Lượt về có thêm 21 lượt tàu từ 00:30 đến 02:00 ngày 01/01 ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)), nhưng báo chưa ghi tàu khuya dừng ở ga nào nên bạn hỏi nhân viên ga; ngoài hai khung chạy tàu thì nhóm phải gọi xe.
 
 ![Quầy bar dưới mái lam gỗ với ghế mây lúc hoàng hôn tại Social Club Rooftop, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp)
 

@@ -3,7 +3,7 @@ title: "Đêm 31/12 ở Bùi Viện: đi lúc nào, ngồi đâu, về lối nà
 description: "Đêm 31/12 Bùi Viện: nên vào lúc nào, ngồi mặt phố, trong hẻm hay rooftop, ra về lối nào, giữ đồ ra sao. Có bốn quán quanh phố Tây, chưa có thông báo cấm đường."
 keyword: "đêm 31/12 bùi viện"
 date: 2026-12-24
-updated: 2026-12-28
+updated: 2026-12-30
 cover: /img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "The View Rooftop Bar Sài Gòn: dãy đèn lồng kiểu Hội An thắp sáng trên sân thượng lúc chạng vạng"
 tags: [Đêm 31/12, Bùi Viện, Phố Tây]
@@ -68,7 +68,7 @@ Trên tầng 10 một tòa nhà ở Phạm Ngũ Lão là [Banana Mama Rooftop Ba
 
 Điểm đón xe nên cách quán một đoạn, ở đường rộng, đừng đứng giữa lòng phố đông. Bạn nên đặt xe sớm hơn dự định vì quanh nửa đêm cả khu cùng gọi; nếu ngại chờ, bạn có thể ngồi thêm một lúc cho phố thưa. Đi bộ về khách sạn, nhớ đi theo nhóm, chọn đường sáng, nhắn người thân điểm đến. Đã uống rượu bia là không lái xe: để xe qua đêm và hỏi quán chỗ gửi.
 
-Metro đừng tính vội. [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) đăng 01/12: tuyến số 1 chạy đến 23 giờ ngày 31/12. Còn [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm) đăng 07/12 lại nói từ 0 giờ 30 đến 2 giờ sáng, tàu dự kiến chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son. Hai tin không khớp nhau, và chưa nơi nào nói rõ có chở khách sau nửa đêm hay không. Muốn biết, sáng 31/12 xem thông báo của Metro số 1 hoặc hỏi nhân viên ga Bến Thành.
+Metro số 1 có thể dùng cho cả lượt về nếu bạn đi đúng khung giờ chạy và tàu khuya dừng ở ga bạn cần. [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) ghi tàu chạy đến 23 giờ ngày 31/12. Sau đó tàu chạy thêm 21 lượt từ 0 giờ 30 đến 2 giờ sáng 1/1, và cả ngày 1/1 khách được miễn vé ([Tuổi Trẻ, đăng 29/12](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Ga gần Bùi Viện nhất là Bến Thành. Từ 23 giờ đến 0 giờ 30 không có chuyến nào, và báo chưa ghi tàu khuya dừng ở những ga nào, nên bạn hỏi nhân viên ga trước khi lên tàu.
 
 ## Giữ đồ khi phố đông
 
