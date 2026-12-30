@@ -1,24 +1,26 @@
 ---
 title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
-description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
+description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 có thêm 21 lượt tàu từ 0 giờ 30 đến 2 giờ sáng, đường nào bị cấm, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
 coverAlt: "Canalis Club Sài Gòn: sân khấu tròn dưới dàn laser nhiều màu, bàn khách vây quanh và bàn DJ phía sau"
 tags: [Đêm 31/12, Đi lại, An toàn]
 bars: [cosmos-club, canalis-club, top-of-hanoi, lighthouse-sky-bar, social-club-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đêm 31/12 về bằng gì tuỳ bạn rời quán lúc nào. Ở Sài Gòn, trước 23 giờ vẫn còn Metro số 1. Qua nửa đêm, dự kiến có tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga trung tâm, nhưng sáng 31/12 phải xem lại lịch. Ngoài mấy khung đó, và ở Hà Nội sau 22 giờ, taxi hoặc xe công nghệ là chắc nhất. Đã uống thì không lái xe.
+> **Trả lời nhanh:** Đêm 31/12 về bằng gì tuỳ bạn rời quán lúc nào. Ở Sài Gòn, Metro số 1 chạy đến 23 giờ, rồi chạy thêm 21 lượt từ 0 giờ 30 đến 2 giờ sáng 1/1. Ngoài hai khung đó, và ở Hà Nội sau 22 giờ, taxi hoặc xe công nghệ là chắc nhất. Đã uống thì không lái xe.
 
 Người đi chơi đêm countdown nên tính đường về từ lúc còn tỉnh táo, trước khi vào quán, vì phố có thể bị cấm xe mà ai cũng gọi xe cùng một lúc. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Đi tàu về được không?
 
-**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Tàu nghỉ sau chuyến cuối, trong khi 0 giờ pháo hoa mới bắn.
+**Ở Sài Gòn có, nhưng phải canh giờ.** Metro số 1 (Bến Thành – Suối Tiên) ngày 31/12 chạy từ 5 giờ đến 23 giờ, cả ngày 264 lượt. Tàu nghỉ sau chuyến cuối rồi chạy lại lúc 0 giờ 30, khi pháo hoa đã bắn xong.
 
-Công ty metro có nói với HTV hồi đầu tháng là từ 0 giờ 30 đến 2 giờ sáng 01/01, tàu sẽ chờ sẵn ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son để chở khách về. Năm ngoái cũng có 20 chuyến như vậy, đúng khung giờ đó. Có điều lịch chạy tàu chi tiết đăng hôm 24/12 lại không nhắc gì tới mấy chuyến khuya này, nên sáng 31/12 phải xem lại một lần nữa.
+Tối 29/12, công ty metro đã chốt lịch chạy khuya: 21 lượt tàu từ 0 giờ 30 đến 2 giờ sáng 1/1, cách nhau 5 đến 7 phút ([Tuổi Trẻ](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm)). Hồi đầu tháng, công ty nói tàu sẽ chờ khách ở ba ga Bến Thành, Nhà hát Thành phố và Ba Son. Các báo mới chưa ghi tàu khuya dừng ở những ga nào, nên bạn hỏi nhân viên ga hoặc gọi tổng đài metro 1900 638 885 trước khi tính về ga gần nhà.
+
+Cả ngày 1/1, khách đi Metro số 1 được miễn vé. Bạn có thể quét căn cước gắn chip ở cổng soát vé, hoặc lấy vé giấy tại máy bán vé trong ga. Mã đi tàu miễn phí trên ứng dụng chỉ hiện từ ngày 1/1 và chỉ dùng trong ngày.
 
 Nhà ở dọc tuyến Bến Thành – Suối Tiên, mình thấy tàu là cách về đáng tính nhất, khỏi lo đường cấm. Bạn vẫn nên có phương án hai, nhất là khi định rời quán trong khoảng 23 giờ đến 0 giờ 30, vì theo lịch, lúc đó không có chuyến nào.
 
@@ -26,7 +28,7 @@ Nhà ở dọc tuyến Bến Thành – Suối Tiên, mình thấy tàu là các
 
 Sang ngày 1/1 thì đi tàu lại có lợi: từ 1/1 đến hết 3/1, Hà Nội miễn vé tuyến Cát Linh – Hà Đông, đoạn trên cao của tuyến Nhổn – ga Hà Nội và các tuyến xe buýt có trợ giá. Đêm 31/12 chưa nằm trong đợt miễn vé.
 
-Nguồn, xem lại ngày 27/12/2026: [HTV về tàu sau nửa đêm](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm), [HTV về lịch tàu 31/12](https://htv.vn/chi-tiet-lich-chay-tau-metro-so-1-tp-ho-chi-minh-dip-giang-sinh-va-tet-duong-lich-2027-222261224103035775.htm), [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html), [CafeF về 20 chuyến năm ngoái](https://cafef.vn/tin-vui-cho-hang-nghin-nguoi-dan-tphcm-di-xem-phao-hoa-dem-31-12-188251231072826949.chn), [Thanh Niên về metro Hà Nội](https://thanhnien.vn/lich-chay-tau-tet-2027-hai-tuyen-metro-ha-noi-185261222115357123.htm), [VTV về miễn vé ở Hà Nội, đăng 26/12](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm).
+Nguồn, xem ngày 30/12/2026: [Tuổi Trẻ](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm) và [Nhân Dân](https://nhandan.vn/metro-so-1-tang-chuyen-mien-phi-ve-phuc-vu-nguoi-dan-don-nam-moi-2027-post1014230.html) về 21 lượt tàu khuya và miễn vé ngày 1/1. Các nguồn còn lại xem ngày 27/12: [HTV về tàu sau nửa đêm](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm), [HTV về lịch tàu 31/12](https://htv.vn/chi-tiet-lich-chay-tau-metro-so-1-tp-ho-chi-minh-dip-giang-sinh-va-tet-duong-lich-2027-222261224103035775.htm), [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html), [CafeF về 20 chuyến năm ngoái](https://cafef.vn/tin-vui-cho-hang-nghin-nguoi-dan-tphcm-di-xem-phao-hoa-dem-31-12-188251231072826949.chn), [Thanh Niên về metro Hà Nội](https://thanhnien.vn/lich-chay-tau-tet-2027-hai-tuyen-metro-ha-noi-185261222115357123.htm), [VTV về miễn vé ở Hà Nội, đăng 26/12](https://vtv.vn/ha-noi-mien-ve-xe-buyt-tau-dien-trong-dip-nghi-le-tet-nam-2027-10026122607003529.htm).
 
 ## Gọi xe thế nào cho khỏi đứng chờ?
 
@@ -75,7 +77,7 @@ Quán có tiệc đêm đó, xem theo từng thành phố: [Hà Nội](/blog/cou
 
 **Hà Nội đã có danh sách đầu tiên để phục vụ bắn pháo hoa.** Theo Kế hoạch 515/KH-UBND, nửa đường Đinh Tiên Hoàng giáp hồ (giữa Lê Thạch và Đinh Lễ) bị rào chắn, hạn chế lưu thông từ 6 giờ ngày 29/12. Đường Đinh Tiên Hoàng từ Trần Nguyên Hãn đến Tràng Tiền cấm lưu thông từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong. Bên Hồ Tây, phố Quảng Khánh (từ lối vào Phủ Tây Hồ đến khu vực số 47) bị rào chắn và cấm lưu thông từ 6 giờ ngày 29/12 đến khi bắn pháo hoa xong (Báo Lâm Đồng qua [Vietnam.vn, đăng 28/12](https://www.vietnam.vn/chi-tiet-lich-ban-phao-hoa-tet-duong-lich-2027-tai-ha-noi-5-diem-ban-dong-loat-luc-0h-ngay-1-1)). Bạn đừng hẹn xe đón ở các đoạn này.
 
-Tới trưa 29/12, mình chưa thấy Sài Gòn công bố đường cấm. Riêng Nha Trang đã cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), còn Đà Nẵng đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Chương trình đếm ngược của Hà Nội diễn ra từ 20 giờ đến 0 giờ 10 ở Quảng trường phía Đông hồ Hoàn Kiếm ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), nên quanh hồ có thể còn cấm thêm đường khác. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
+Tới sáng 30/12, mình chưa thấy Sài Gòn công bố đường cấm. Riêng Nha Trang đã cấm nhiều đoạn quanh Quảng trường 2 Tháng 4 ([lịch cấm Nha Trang](/blog/countdown-nha-trang/)), còn Đà Nẵng đóng đoạn Bạch Đằng ([đường chặn ở Đà Nẵng](/blog/countdown-da-nang/)). Chương trình đếm ngược của Hà Nội diễn ra từ 20 giờ đến 0 giờ 10 ở Quảng trường phía Đông hồ Hoàn Kiếm ([Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html)), nên quanh hồ có thể còn cấm thêm đường khác. Dưới đây là chuyện của đêm 31/12 năm ngoái, xem để biết khu nào nên tránh.
 
 **Hà Nội** năm ngoái cấm từ rất sớm. 13 giờ là xe hết vào được khu phố đi bộ quanh hồ Hoàn Kiếm. Đến 18 giờ, ô tô không được vào Hai Bà Trưng và Hàng Bài, còn Hàng Trống, Hàng Hòm, Hàng Gai, Lý Thái Tổ cấm mọi loại xe tới rạng sáng ([VnExpress](https://vnexpress.net/ha-noi-cam-duong-quanh-ho-hoan-kiem-to-chuc-chao-nam-moi-2026-5000649.html)).
 

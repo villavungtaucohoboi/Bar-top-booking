@@ -3,7 +3,7 @@ title: "Countdown 2027 ở Bình Dương: ở lại hay lên Sài Gòn?"
 description: "Countdown 2027 Bình Dương: pháo hoa 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
-updated: 2026-12-28
+updated: 2026-12-30
 cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Carmen Bar Sài Gòn: ban nhạc và ca sĩ trên sân khấu nhỏ, tường gạch, ô cửa sắt giăng đèn"
 tags: [Bình Dương, Đêm 31/12, Countdown]
@@ -11,7 +11,7 @@ city: bd
 bars: [social-club-rooftop-bar, carmen-bar, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Với **countdown 2027 Bình Dương**, kế hoạch hiện có là chương trình nghệ thuật 19 giờ 30 ngày 31/12 và pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ở Trung tâm thành phố mới (phường Bình Dương). Ở lại thì gọi quán xác nhận giờ mở. Lên Sài Gòn, nhớ tính đường về trước, vì metro chạy đến 23 giờ.
+> **Trả lời nhanh:** Với **countdown 2027 Bình Dương**, kế hoạch hiện có là chương trình nghệ thuật 19 giờ 30 ngày 31/12 và pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ở Trung tâm thành phố mới (phường Bình Dương). Ở lại thì gọi quán xác nhận giờ mở. Lên Sài Gòn, nhớ tính đường về trước: metro chạy đến 23 giờ, rồi có thêm chuyến từ 0 giờ 30 đến 2 giờ sáng.
 
 Ở lại gần nhà, hay chạy lên Sài Gòn cho có không khí? Đó là câu hỏi của nhiều người ở khu này mỗi cuối năm. Dưới đây là cách chọn cho từng kiểu nhóm, các câu cần hỏi quán và đường về. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -58,9 +58,9 @@ Bạn nên hỏi thẳng cho chắc, đừng đoán thay quán:
 
 ## Lên Sài Gòn: metro và đường về
 
-Tuyến metro số một Bến Thành – Suối Tiên chạy từ 5 giờ đến 23 giờ ngày 31/12/2026, theo biểu đồ chạy tàu áp dụng từ 02/12 ([Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) đăng 01/12, [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html) đăng 02/12). Hai báo không nhắc chuyến chạy thêm sau nửa đêm.
+Tuyến metro số một Bến Thành – Suối Tiên chạy từ 5 giờ đến 23 giờ ngày 31/12/2026, theo biểu đồ chạy tàu áp dụng từ 02/12 ([Sài Gòn Giải Phóng](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html) đăng 01/12, [VOH](https://voh.com.vn/giao-thong/metro-so-1-tphcm-tang-chuyen-keo-dai-gio-chay-den-23h-683742.html) đăng 02/12).
 
-Có một tin khác ngày 07/12: theo [HTV](https://htv.vn/metro-so-1-tang-chuyen-giam-thoi-gian-cho-dip-tet-duong-lich-2027-222261207103152794.htm), ngày 01/01 tàu dự kiến chờ khách từ 0 giờ 30 đến 2 giờ sáng ở ba ga Bến Thành, Nhà hát Thành phố, Ba Son. Tin chưa nói tàu chạy tới ga nào, và lịch chạy tàu chi tiết HTV đăng 24/12 cũng không nhắc chuyến khuya, nên đừng tính tàu là đường về muộn. Tàu chỉ chắc cho lượt đi hoặc nhóm về trước 23 giờ; ai ở lại muộn hơn cần phương án khác. Xem lại tin sát ngày.
+Sau pháo hoa, công ty metro chạy thêm 21 lượt tàu từ 0 giờ 30 đến 2 giờ sáng 01/01, và miễn vé cả ngày hôm đó ([Tuổi Trẻ](https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm) đăng 29/12). Báo chưa ghi tàu khuya dừng ở những ga nào. Tuyến này cũng không chạy vào Thủ Dầu Một hay Thuận An, nên nhóm ở Bình Dương vẫn phải gọi xe cho chặng cuối. Bạn hẹn xe trước, đừng đợi ra khỏi ga mới tìm.
 
 Ba quán ở Sài Gòn dưới đây cho bạn hình dung các kiểu không khí khác nhau, còn giờ và giá đêm 31/12 cần hỏi lại trước khi đi.
 
@@ -107,6 +107,6 @@ Không. Bạn gọi 0838 000 222 hoặc để lại số, tổng đài giữ bà
 
 ### Từ Bình Dương lên Sài Gòn bằng metro được không?
 
-Được cho lượt đi. Metro số một Bến Thành – Suối Tiên chạy đến 23 giờ ngày 31/12 theo biểu đồ đã duyệt. Tin tàu chờ khách từ 0 giờ 30 đến 2 giờ sáng ngày 01/01 ở ba ga trung tâm chưa nói tàu đi tới đâu, nên đừng tính tàu là đường về muộn.
+Được cho lượt đi. Metro số một Bến Thành – Suối Tiên chạy đến 23 giờ ngày 31/12 theo biểu đồ đã duyệt. Lượt về sau nửa đêm có thêm 21 lượt tàu từ 0 giờ 30 đến 2 giờ sáng 01/01, nhưng báo chưa ghi tàu dừng ở những ga nào, nên bạn hỏi nhân viên ga và chuẩn bị xe cho chặng cuối.
 
 Uống có trách nhiệm, đã uống thì không lái xe, và nội dung này chỉ dành cho người đủ 18 tuổi.
