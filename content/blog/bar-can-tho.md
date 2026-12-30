@@ -1,6 +1,6 @@
 ---
 title: "Kinh nghiệm đi bar Cần Thơ: chọn quán, chi từ 300k/người"
-description: "8 bar Cần Thơ ở Ninh Kiều: Déjà Vu pha cocktail, Iris Sky Bar ngắm phố, 777 Club có DJ. Khu vực, mức chi từ 300k/người và cách đặt bàn không cần cọc."
+description: "Bạn có thể uống cocktail ở Déjà Vu, ngắm phố tại Iris Sky Bar hoặc nghe DJ ở 777 Club. Mức chi tham khảo từ 300k/người, đặt bàn không cần cọc."
 keyword: "kinh nghiệm đi bar cần thơ"
 date: 2026-11-12
 updated: 2026-12-25
@@ -10,6 +10,7 @@ tags: [Cần Thơ, Club, Cocktail bar]
 city: ct
 bars: [777-club, xk-club, knight-beer-club, thon-yang-ky, iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar, tiem-bia-nha-an]
 author: "Ban biên tập TopChill"
+seoTitle: "Bar Cần Thơ: kinh nghiệm chọn 8 quán ở Ninh Kiều"
 ---
 > **Trả lời nhanh:** Bar Cần Thơ gần như đều ở quận Ninh Kiều: club và beer club ở phường Cái Khế, sky bar có Iris Sky Bar ở phường Xuân Khánh, quán cocktail yên tĩnh Déjà Vu nằm bên hồ Xáng Thổi. Đi quẩy, bạn hỏi 777 Club trước. XK Club, Knight Beer Club và Holiday One Sky Bar phải gọi hỏi còn nhận khách không rồi hẵng đi. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
 

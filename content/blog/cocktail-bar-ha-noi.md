@@ -1,6 +1,6 @@
 ---
 title: "Cách chọn cocktail bar Hà Nội: so 7 quán và giá mỗi ly"
-description: "Cocktail bar Hà Nội nào ngon? 7 quán cocktail ở phố cổ và Tây Hồ: Nê, Workshop14, The Haflington, Polite & Co… kèm ly nên gọi, giá mỗi ly, mức chi."
+description: "Bạn có thể thử cocktail Phở tại Nê ở phố cổ hoặc ghé Workshop14 ở Tây Hồ. Mình gợi ý món nên gọi và giá tham khảo từng ly tại 7 quán."
 keyword: "cách chọn cocktail bar hà nội"
 date: 2026-11-21
 updated: 2026-12-26
@@ -10,6 +10,7 @@ tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
 bars: [ne-cocktail-bar, workshop14, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
+seoTitle: "Cocktail bar Hà Nội: 7 quán ở phố cổ và Tây Hồ, giá mỗi ly"
 ---
 > **Trả lời nhanh:** Cocktail bar Hà Nội nên thử trước là Nê ở phố cổ, có ly cocktail Phở, và Workshop14 ở Tây Hồ, hạng 34 Asia's 50 Best Bars 2026. Gallery Bespoke pha theo khẩu vị từng khách. Mỗi người chi từ 300.000–400.000đ cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
 
