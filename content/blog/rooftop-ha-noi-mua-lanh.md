@@ -39,6 +39,9 @@ Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) có bàn trong nhà bên cạnh bàn ngoài trời. Quán mở từ 16:00 đến 24:00, món ăn nhận đến 21:30, đồ uống đến 23:30.
 
+![Sân thượng Cloud Sky Bar lúc hoàng hôn, ghế sofa vòng sọc đen trắng ngoài trời và quầy bar dưới mái, rooftop bar Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+*Cloud Sky Bar, rooftop ở Hà Nội: quầy bar nằm dưới mái, sofa vòng và bàn cao kê ngoài trời.*
+
 Solar Sky Bar và Sunset Sky Bar cũng có khu trong nhà lẫn chỗ có mái che. Nếu định đổi bàn khi trở gió, nhóm nên hỏi quán trước vì chỗ ngồi còn tùy tình hình.
 
 [The Summit](/bar/the-summit-pan-pacific-hanoi/) có phòng lounge trong nhà và một sân hiên ngoài trời ngắm hồ, theo The Rooftop Guide.
