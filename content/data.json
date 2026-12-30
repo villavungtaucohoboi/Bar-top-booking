@@ -8069,7 +8069,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Standing Bar là quán bia thủ công bên hồ Trúc Bạch, số 170 Trấn Vũ, Ba Đình, với ban công nhìn ra mặt hồ. Quán có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam và thường tổ chức những buổi tap takeover với các xưởng bia khách mời. Đồ ăn đi kèm chủ yếu là xiên nướng kiểu yakitori và tapas, hợp với nhóm bạn yêu bia thủ công muốn ngồi chill bên hồ.",
+      "desc": "Standing Bar là quán bia thủ công bên hồ Trúc Bạch, Ba Đình, có ban công nhìn ra mặt hồ. Tên quán lấy ý từ tachinomiya, kiểu quán uống đứng của Nhật. Dàn vòi có 19 loại bia của các nhà nấu trong nước và đổi liên tục, nên bạn xem bảng vòi hôm đó thay vì tìm đúng loại đã thấy trong ảnh cũ. Bếp làm tapas, món nhậu Việt và xiên nướng để cả nhóm ăn chung. Mình thấy quán hợp với nhóm bạn đi sau giờ làm, tới sớm để ngắm hoàng hôn trên hồ. Bạn mới uống bia thủ công thì nói mình thích vị nhẹ hay đắng để quán gợi ý.",
       "cauLink": "Bạn còn phân vân giữa quán này và Turtle Lake thì xem bài [chọn taproom bia thủ công Hà Nội](/blog/taproom-bia-thu-cong-ha-noi/).",
       "rating": null,
       "reviews": 0,
@@ -8134,6 +8134,40 @@
         "ld": [
           "Mo-Fr 15:00-00:00",
           "Sa-Su 12:00-00:00"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-29",
+        "notes": [
+          "Tối thứ Sáu quán có đêm Strictly Vinyl: DJ chơi đĩa than với funk, soul, disco, afrobeats và hip-hop.",
+          "Ban nhạc và đêm hài độc thoại có lịch riêng, quán đăng ở trang sự kiện.",
+          "Tủ đồ uống ngoài bia có cider, rượu mật ong, kombucha và bia thủ công không cồn, nên người không uống bia vẫn có thứ để gọi.",
+          "Quán nhận tiệc riêng như sinh nhật, liên hoan công ty. Chỗ này có sân khấu, loa, máy chiếu và màn hình."
+        ],
+        "price": "Khoảng 400.000đ–1.300.000đ mỗi người là ước tính của TopChill, không phải bảng giá của quán.",
+        "src": [
+          {
+            "n": "Standing Bar, trang chính thức",
+            "u": "https://standingbarhanoi.com/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Standing Bar mở cửa mấy giờ?",
+            "a": "Quán mở 15:00–00:00 từ thứ Hai đến thứ Sáu, thứ Bảy và Chủ nhật mở sớm hơn, từ 12:00. Muốn ngắm hoàng hôn trên hồ Trúc Bạch thì bạn nên tới trước giờ mặt trời lặn."
+          },
+          {
+            "q": "Người không uống bia có đi Standing Bar được không?",
+            "a": "Được. Quán có cider, kombucha, bia thủ công không cồn và rượu mạnh làm trong nước. Bạn cần đồ hoàn toàn không cồn thì hỏi rõ nồng độ, vì nhóm đồ ít cồn của quán gồm nhiều loại khác nhau."
+          },
+          {
+            "q": "Standing Bar có món chay không?",
+            "a": "Có. Quán ghi bếp phục vụ người ăn chay, thuần chay và người phải kiêng món. Bạn báo món cần tránh khi đặt bàn, tới nơi nhắc lại với nhân viên."
+          },
+          {
+            "q": "Standing Bar có nhạc vào tối nào?",
+            "a": "Thứ Sáu hằng tuần có DJ chơi đĩa than. Ban nhạc sống và hài độc thoại diễn theo sự kiện, bạn xem lịch của quán hoặc gọi 0838 000 222 để hỏi giúp."
+          }
         ]
       }
     },
@@ -8628,7 +8662,6 @@
       "menu": [],
       "images": [
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-04-topchill.webp",
-        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
       ],
@@ -8646,14 +8679,6 @@
           "caption": "Khay đèn phát sáng xếp nhiều ly shot vàng, đĩa trái cây tỉa hoa, đậu phộng và nến trong chén thủy tinh – People Cocktail, Hải Phòng",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/People+Cocktail/data=!4m6!3m5!1s0x314a7b2c24859ae9:0x1947f25dabcdb8e8!8m2!3d20.83385!4d106.6924254!16s%2Fg%2F11trtggdyx"
-        },
-        {
-          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "Cocktail bar về đêm – ảnh minh họa cho People Cocktail tại Hải Phòng",
-          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/cocktail%20bar"
         },
         {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
@@ -17558,7 +17583,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Dram Bar là cocktail bar phong cách speakeasy tại 2 Đặng Hữu Phổ, Thảo Điền, nằm phía trên nhà hàng Stoker và vào qua một cánh cửa ẩn. Quán lấy whisky làm trọng tâm và chú trọng làm mới các công thức cocktail cổ điển. Không gian nhỏ, ấm cúng, phù hợp cho buổi hẹn hoặc nhóm bạn muốn thưởng thức đồ uống tinh tế ở khu Thảo Điền.",
+      "desc": "Dram Bar là quán cocktail và whisky ở Thảo Điền, nằm trên lầu nhà hàng Stoker. Lối lên là một lối đi nhỏ cạnh nhà hàng, nên lần đầu tới bạn cứ tìm Stoker trước rồi hỏi nhân viên. Bên trong dùng sàn gỗ tối và tường xanh đậm theo phong cách Art Deco. Ngoài khu quầy chính, quán có phòng bi-a và một phòng riêng mang tên The Macallan. Mình thấy quán hợp với buổi hẹn hai người hoặc nhóm nhỏ thích ngồi uống chậm. Bạn không rành whisky thì nói mình thích chua hay đắng, muốn chi bao nhiêu một ly, rồi nhờ bartender gợi ý.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -17621,11 +17646,12 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "Vietcetera (2022) và Wanderlog đều ghi 18:00–00:00, TopChill chưa xác nhận được với quán",
+        "checked": "2026-12-29",
+        "hoursNote": "PinGuide, Vietcetera (2022) và Wanderlog đều ghi 18:00–00:00, TopChill chưa xác nhận được với quán",
         "notes": [
-          "Dram nằm phía trên nhà hàng Stoker, vào qua một cánh cửa kín cạnh nhà hàng. Tên quán lấy từ từ chỉ một ly whisky; thực đơn nghiêng về cocktail cổ điển.",
-          "Khách trên Wanderlog hay khen khoai tây chiên nấm truffle. Có khách lưu ý giá trên thực đơn chưa gồm thuế và phí phục vụ, bạn nên hỏi tổng trước khi gọi món."
+          "Tên quán lấy từ chữ \"dram\", nghĩa là một ly whisky. Thực đơn có cocktail kinh điển, những công thức cũ ít nơi còn pha và ly pha riêng theo gu khách.",
+          "Có những đêm quán mời ban nhạc jazz chơi sống, nhưng không phải tối nào cũng có. Bạn muốn nghe nhạc thì hỏi lịch trước.",
+          "Quán có đồ ăn nhẹ để gọi kèm. Vài khách nhắc giá trên thực đơn chưa gồm thuế và phí phục vụ, nên bạn hỏi tổng tiền trước khi gọi."
         ],
         "price": "Khoảng 300.000đ–1.200.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
@@ -17636,6 +17662,32 @@
           {
             "n": "Wanderlog",
             "u": "https://wanderlog.com/place/details/2580871/dram"
+          },
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/dram-bar"
+          },
+          {
+            "n": "PinGuide",
+            "u": "https://pinguide.city/places/dram-bar/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Dram Bar ở đâu?",
+            "a": "Dram Bar ở khu Thảo Điền, trên lầu nhà hàng Stoker Woodfired Grill & Bar. Lối lên là lối đi nhỏ cạnh nhà hàng, khá kín nên bạn cứ hỏi nhân viên Stoker. Bạn gọi 0838 000 222 để nhận địa chỉ chính xác."
+          },
+          {
+            "q": "Dram Bar mở cửa mấy giờ?",
+            "a": "PinGuide và Wanderlog ghi quán mở 18:00–00:00 mỗi ngày, còn Vietnam Nightlife ghi tới 01:00. TopChill chưa xác nhận được với quán, nên bạn định tới sau 23:00 thì gọi 0838 000 222 hỏi trước."
+          },
+          {
+            "q": "Dram Bar có nhạc jazz mỗi tối không?",
+            "a": "Không phải tối nào cũng có. Tatler ghi quán có jazz sống vào những đêm đặc biệt, còn lịch từng tuần thì mình chưa thấy quán đăng. Bạn chủ yếu muốn nghe nhạc thì xem thêm các quán jazz ở Sài Gòn."
+          },
+          {
+            "q": "Không biết uống whisky thì gọi gì ở Dram Bar?",
+            "a": "Bạn gọi cocktail là được, vì quán pha cả ly kinh điển lẫn ly theo gu khách. Bạn nói vị mình thích, loại rượu muốn tránh và khoảng tiền cho một ly, rồi hỏi rõ thành phần trước khi quán pha."
           }
         ]
       }
@@ -19809,7 +19861,6 @@
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-05-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-06-topchill.webp",
-        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -19824,12 +19875,6 @@
         "https://www.gpsmycity.com/attractions/carmen-bar-25187.html"
       ],
       "pin": 4,
-      "stockImage": {
-        "sourceId": "1786924186542-7c84689aa9ce",
-        "source": "https://unsplash.com/s/photos/jazz%20bar",
-        "credit": "Unsplash",
-        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
         {
           "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp",
@@ -19854,14 +19899,6 @@
           "caption": "Ban nhạc Latin chơi trống conga trước bức tường gạch có chữ neon Carmen và khung cửa sổ đèn nháy – Carmen Bar, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/Carmen+Bar/@10.7822867,106.7047354,17z/data=!4m6!3m5!1s0x31752f4946b98cc5:0x12e33fbeafc2e42e!8m2!3d10.7822867!4d106.7047354"
-        },
-        {
-          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Jazz bar về đêm – ảnh minh họa cho Carmen Bar tại Sài Gòn",
-          "title": "Carmen Bar – Jazz bar Sài Gòn | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/jazz%20bar"
         },
         {
           "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp",
@@ -38980,28 +39017,13 @@
         "https://karaokesunny.com/he-thong-karaoke-sunny-royal-tai-ha-noi/"
       ],
       "images": [
-        "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi-topchill.webp",
         "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-02-topchill.webp",
         "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-03-topchill.webp",
         "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-04-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
-      "stockImage": {
-        "sourceId": "photo-1741594347991-4ad8bb863eb5",
-        "source": "https://unsplash.com/photos/bJnJO4DTczw",
-        "credit": "Singa Karaoke / Unsplash",
-        "notice": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
-        {
-          "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi-topchill.webp",
-          "alt": "Người hát karaoke cầm micro trước màn hình, minh họa Sunny Royal Karaoke Xã Đàn",
-          "title": "Sunny Royal Karaoke - Xã Đàn – karaoke Đống Đa, Hà Nội",
-          "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
-          "credit": "Singa Karaoke / Unsplash",
-          "source": "https://unsplash.com/photos/bJnJO4DTczw"
-        },
         {
           "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-02-topchill.webp",
           "alt": "Phòng VIP Sunny Royal Karaoke Xã Đàn với họa tiết mạ vàng, đèn LED xanh",

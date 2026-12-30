@@ -466,6 +466,8 @@
           "the-summit-pan-pacific-hanoi"
         ]
       },
+      { "q": "Lounge là quán gì, khác pub và cocktail bar ra sao?", "a": "Lounge là quán đồ uống để ngồi lâu, có ghế êm và nhạc vừa phải. Pub thường gắn với bia và không khí ồn hơn, còn cocktail bar tập trung vào ly pha chế ở quầy. Mỗi quán làm một kiểu, nên bạn xem ảnh và hỏi nhạc hôm đó trước khi chọn." },
+      { "q": "Đi lounge gọi gì, một ly có ngồi cả tối được không?", "a": "Bạn gọi cocktail, vang, whisky hoặc đồ không cồn tuỳ thực đơn từng quán. Đừng mặc định một ly giữ được bàn cả tối: khi đặt, bạn hỏi quán có giới hạn giờ ngồi hay mức gọi tối thiểu không." },
       {
         "q": "Lounge khác club ở điểm nào?",
         "a": "Lounge thường có ghế ngồi thoải mái và nhạc vừa phải để còn nói chuyện. Club có sàn nhảy, DJ và nhạc lớn hơn. Một số quán ở Hà Nội như Maxx Bar & Lounge ghép cả hai kiểu, nên bạn hỏi trước đêm mình đi nhạc thế nào.",

@@ -3,7 +3,7 @@ title: "Listening bar Hà Nội: chọn đêm nghe nhạc hợp ý bạn"
 description: "Listening bar là gì, khác club và bar nhạc sống ra sao, Hà Nội có chỗ nào nghe đĩa than, băng cassette, cách đọc lịch nhạc và hỏi chỗ ngồi, âm lượng."
 keyword: "listening bar hà nội"
 date: 2026-12-23
-updated: 2026-12-25
+updated: 2026-12-29
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Workshop14, cocktail bar Hà Nội: phòng ốp gỗ, bàn ghế gỗ và đèn bàn ánh vàng"
 tags: [Hà Nội, Âm nhạc, Cocktail bar]
@@ -36,7 +36,7 @@ Cùng là đi nghe nhạc nhưng ba kiểu quán này cho ba buổi tối khác 
 | Nên hỏi trước | Tối nay ai chọn nhạc, mở thể loại gì | Mấy giờ ban nhạc lên sân khấu | Mấy giờ đông, ngồi bàn ở đâu |
 | Đi với ai | Một mình, cặp đôi, nhóm nhỏ | Nhóm bạn muốn có "show" để xem | Nhóm muốn nhảy |
 
-Theo mình, đi với người cần nói chuyện nhiều thì listening bar chưa phải chỗ nên chọn đầu tiên. Nếu thích xem người ta chơi nhạc trước mặt, bạn đọc bài [bar nhạc sống](/blog/bar-nhac-song/). Riêng ai mê jazz có bài [jazz bar](/blog/jazz-bar/).
+Theo mình, đi với người cần nói chuyện nhiều thì listening bar chưa phải chỗ nên chọn đầu tiên. Buổi đó bạn xem [các quán lounge ở Hà Nội](/lounge-ha-noi/) sẽ hợp hơn. Nếu thích xem người ta chơi nhạc trước mặt, bạn đọc bài [bar nhạc sống](/blog/bar-nhac-song/). Riêng ai mê jazz có bài [jazz bar](/blog/jazz-bar/).
 
 ![The Player Cocktail Bar, Hà Nội: quầy ánh vàng, đèn lồng đỏ, ghế đệm tròn sát quầy](/img/bars/hn/359-the-player-cocktail-bar/the-player-cocktail-bar-cocktail-bar-ha-noi-khong-gian-12-topchill.webp)
 *The Player là cocktail bar, ảnh để bạn hình dung kiểu ngồi sát quầy.*

@@ -3,7 +3,7 @@ title: "Bar có đồ ăn tối Hà Nội: chọn quán, canh giờ bếp"
 description: "Tìm bar có đồ ăn tối Hà Nội với bốn lựa chọn có thực đơn hoặc giờ bếp chính thức; so giờ nhận món, cách chọn bữa và mẫu tin nhắn đặt bàn."
 keyword: "bar có đồ ăn tối Hà Nội"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-29
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar với ghế xanh và tủ rượu cao ở Angelina, Hà Nội"
 tags: [Ăn tối, Hà Nội, Đặt bàn]
@@ -64,7 +64,7 @@ Bữa tối phục vụ 18:00–22:30, sau đó là menu bar khuya đến 00:30.
 
 ## Chốt món trước khi giữ bàn
 
-Gửi cùng lúc giờ tới, số khách, nhu cầu ăn no và món cần tránh. Xin thực đơn đang áp dụng, hỏi món chính còn nhận không và tổng tiền dự kiến gồm cả đồ uống. Muốn xem thêm lựa chọn, mở [bar Hà Nội](/bar-ha-noi/). Cân nhắc không gian thì đọc [bar khách sạn Hà Nội](/blog/bar-khach-san-ha-noi/); chọn đồ uống xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Gửi cùng lúc giờ tới, số khách, nhu cầu ăn no và món cần tránh. Ăn xong còn muốn ngồi trò chuyện thì cả nhóm xem [danh sách lounge Hà Nội](/lounge-ha-noi/). Xin thực đơn đang áp dụng, hỏi món chính còn nhận không và tổng tiền dự kiến gồm cả đồ uống. Muốn xem thêm lựa chọn, mở [bar Hà Nội](/bar-ha-noi/). Cân nhắc không gian thì đọc [bar khách sạn Hà Nội](/blog/bar-khach-san-ha-noi/); chọn đồ uống xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
 
 ## Mẫu tin nhắn đặt bàn
 

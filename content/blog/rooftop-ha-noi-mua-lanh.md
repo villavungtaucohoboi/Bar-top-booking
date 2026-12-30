@@ -30,7 +30,7 @@ Sân thượng trống trải có thể khiến người ngồi thấy lạnh h�
 | Đi cùng người lớn tuổi | Trong nhà | Dễ chịu hơn nhiều |
 | Ngày rét đậm | Trong nhà, hoặc dời sang hôm khác | Ngoài trời có thể không ngồi nổi |
 
-Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong nhà để đỡ gió. Cặp đôi muốn ngắm hoàng hôn có thể ngồi ngoài, nhưng cần hỏi quán trước về việc đổi vào trong. Bàn có mái che chưa chắc đã kín gió, nên cả nhóm cần phân biệt mái che với phòng trong nhà khi đặt chỗ.
+Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong nhà để đỡ gió. Cặp đôi muốn ngắm hoàng hôn có thể ngồi ngoài, nhưng cần hỏi quán trước về việc đổi vào trong. Bàn có mái che chưa chắc đã kín gió, nên cả nhóm cần phân biệt mái che với phòng trong nhà khi đặt chỗ. Nhóm muốn ngồi hẳn trong nhà thì tìm thêm ở [lounge Hà Nội](/lounge-ha-noi/).
 
 ## Quán nào có khu trong nhà hoặc mái che?
 
@@ -38,6 +38,9 @@ Nhóm từ bốn người định ngồi quá hai tiếng nên chọn bàn trong
 *Lighthouse Sky Bar, rooftop ở Hà Nội: cầu thang đèn vàng nối các tầng sân thượng.*
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) có bàn trong nhà bên cạnh bàn ngoài trời. Quán mở từ 16:00 đến 24:00, món ăn nhận đến 21:30, đồ uống đến 23:30.
+
+![Sân thượng Cloud Sky Bar lúc hoàng hôn, ghế sofa vòng sọc đen trắng ngoài trời và quầy bar dưới mái, rooftop bar Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+*Cloud Sky Bar, rooftop ở Hà Nội: quầy bar nằm dưới mái, sofa vòng và bàn cao kê ngoài trời.*
 
 Solar Sky Bar và Sunset Sky Bar cũng có khu trong nhà lẫn chỗ có mái che. Nếu định đổi bàn khi trở gió, nhóm nên hỏi quán trước vì chỗ ngồi còn tùy tình hình.
 
