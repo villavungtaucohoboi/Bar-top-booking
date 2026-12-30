@@ -1,9 +1,9 @@
 ---
 title: "Countdown Hải Phòng 2027: pháo hoa Đồi Rồng và bar đêm 31/12"
-description: "Countdown Hải Phòng 2027: đại nhạc hội và 8 phút pháo hoa ở Nhà hát thành phố từ 20:00, đêm nhạc Đồi Rồng từ 19:00, cùng 4 quán bar nội thành và cách hỏi bàn."
+description: "Countdown Hải Phòng 2027: Nhà hát thành phố mở màn 20:00, chương trình chính 22:00, 8 phút pháo hoa. Đồi Rồng từ 19:00, kèm 4 quán bar nội thành."
 keyword: "countdown Hải Phòng 2027"
 date: 2026-12-23
-updated: 2026-12-28
+updated: 2026-12-30
 cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Atelier Cocktail Bar Hải Phòng: ly cocktail màu vàng đào chụp cận trên nền đen, cụm hoa trắng đặt cạnh chân ly"
 tags: [Countdown, Giao thừa, Hải Phòng]
@@ -11,7 +11,7 @@ city: hp
 bars: [atelier-cocktail-bar, people-cocktail, eyeconic-cocktail-club, insider-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Hải Phòng 2027 có hai nơi. Trong nội thành, đại nhạc hội của thành phố diễn ra ở Quảng trường Nhà hát thành phố từ 20:00 ngày 31/12/2026, có 8 phút pháo hoa sau màn đếm ngược. Ngoài Đồ Sơn, đêm nhạc FLY HIGH ở Khu Du lịch Quốc tế Đồi Rồng mở cửa miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ. Bốn quán bar nội thành ở dưới mình chưa tìm thấy chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
+> **Trả lời nhanh:** Countdown Hải Phòng 2027 có hai nơi. Trong nội thành, Quảng trường Nhà hát thành phố có tiết mục mở màn từ 20:00 ngày 31/12/2026, chương trình chính từ 22:00, rồi 8 phút pháo hoa sau màn đếm ngược. Ngoài Đồ Sơn, đêm nhạc FLY HIGH ở Khu Du lịch Quốc tế Đồi Rồng mở cửa miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ. Bốn quán bar nội thành ở dưới mình chưa tìm thấy chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -23,11 +23,11 @@ Nhóm muốn vừa ngồi quán vừa ra xem pháo hoa thì nên ở lại nội
 
 Tìm **countdown Hải Phòng 2027** thường ra lẫn cả chương trình của mùa trước. Đọc tin nào cũng nên xem ngày đăng trước.
 
-## Nhà hát thành phố: nhạc từ 20:00, pháo hoa 8 phút
+## Nhà hát thành phố: mở màn 20:00, chương trình chính 22:00
 
-Đại nhạc hội Countdown 2027 của thành phố mở màn lúc 20:00 tại Quảng trường Nhà hát thành phố, và được truyền hình trực tiếp từ 22:00. Sân khấu có Hà Lê, Dương Trường Giang, Đoàn Thúy Trang, Sao Mai Huy Quyết cùng nhiều nghệ sĩ khác. Sau màn đếm ngược là 8 phút pháo hoa, rồi DJ chơi tiếp ([Vietnam.vn](https://www.vietnam.vn/don-nam-moi-tai-hai-phong-voi-dai-nhac-hoi-countdown-2027), [Báo Văn hóa, đăng 27/12](https://baovanhoa.vn/hai-phong-san-sang-bung-no-voi-dai-nhac-hoi-countdown-2027.html), xem ngày 28/12).
+Đêm Countdown 2027 của thành phố có các tiết mục mở màn từ 20:00 tại Quảng trường Nhà hát thành phố. Chương trình chính bắt đầu lúc 22:00 ([An ninh Hải Phòng, đăng 29/12](https://anhp.vn/tong-duyet-chuong-trinh-nghe-thuat-chao-don-nam-moi-countdown-hai-phong-chao-don-nam-moi-2027-tai-quang-truong-nha-hat-thanh-pho-d83413.html)), cũng là giờ truyền hình trực tiếp ([Vietnam.vn](https://www.vietnam.vn/don-nam-moi-tai-hai-phong-voi-dai-nhac-hoi-countdown-2027), dẫn Báo Hải Phòng 26/12). Ai chỉ muốn xem ca sĩ và đếm ngược thì ra quảng trường trước 22:00 là kịp, còn muốn đứng gần sân khấu thì nên ra sớm hơn. Sân khấu có Hà Lê, Dương Trường Giang, Đoàn Thúy Trang, Sao Mai Huy Quyết cùng nhiều nghệ sĩ khác. Sau màn đếm ngược là 8 phút pháo hoa, rồi DJ chơi tiếp ([Báo Văn hóa, đăng 27/12](https://baovanhoa.vn/hai-phong-san-sang-bung-no-voi-dai-nhac-hoi-countdown-2027.html), xem ngày 28/12).
 
-Hai bài báo không nói rõ pháo hoa đặt ở vị trí nào quanh quảng trường. Các đường quanh đó sẽ được phân luồng và có thêm điểm gửi xe, nhưng tới sáng 28/12 thành phố chưa đăng danh sách đường cấm. Chỗ gửi xe nằm ở đâu thì báo chưa nêu, nên mình khuyên người đi xe máy tìm chỗ gửi từ trước rồi đi bộ vào.
+Các báo trên không nói rõ pháo hoa đặt ở vị trí nào quanh quảng trường. Các đường quanh đó sẽ được phân luồng và có thêm điểm gửi xe, nhưng tới trưa 30/12 mình chưa thấy thành phố đăng danh sách đường cấm. Chỗ gửi xe nằm ở đâu thì báo chưa nêu, nên mình khuyên người đi xe máy tìm chỗ gửi từ trước rồi đi bộ vào.
 
 ## Đồi Rồng: miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ
 
@@ -78,7 +78,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi
 
 Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Cả nhóm cần chốt cách về trước khi đi và uống có trách nhiệm; người đã uống rượu bia không được lái xe.
 
-Thông tin về Nhà hát thành phố xem ngày 28/12, chương trình Đồi Rồng xem ngày 27/12. Tới sáng 28/12 chưa thấy thành phố báo cấm đường. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
+Thông tin về Nhà hát thành phố và đường cấm xem ngày 30/12, chương trình Đồi Rồng xem ngày 27/12. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
 
 ## Câu hỏi thường gặp
 

@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, 5 khu vực bắn pháo hoa, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-29
+updated: 2026-12-30
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Cloud Sky Bar Hà Nội: sân thượng lúc chạng vạng với quầy bar và biển hiệu sáng đèn, trăng trên phố cổ"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -80,7 +80,7 @@ Kế hoạch 515/KH-UBND của thành phố, ký ngày 26/12, đã nêu những 
 | Đinh Tiên Hoàng, từ Trần Nguyên Hãn đến Tràng Tiền | 22 giờ 30 ngày 31/12 đến khi bắn xong | Cấm lưu thông |
 | Quảng Khánh, từ lối vào Phủ Tây Hồ đến khu vực số 47 | 6 giờ ngày 29/12 đến khi bắn xong | Rào chắn, cấm lưu thông |
 
-Đây mới là phần phục vụ bắn pháo hoa. Tới trưa 29/12, mình chưa thấy công an công bố phân luồng cho cả khu phố đi bộ và khu đường đua F1, nên sáng 31/12 bạn cần xem lại tin. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
+Đây mới là phần phục vụ bắn pháo hoa. Tới trưa 30/12, mình chưa thấy công an công bố phân luồng cho cả khu phố đi bộ và khu đường đua F1, nên sáng 31/12 bạn cần xem lại tin. Từ 1/1 còn có quy định mới: xe ôm công nghệ chạy xăng không được vào vùng phát thải thấp ở phường Hoàn Kiếm và Cửa Nam ([VnExpress](https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html)), nên về sau 0 giờ từ phố cổ thì gọi ô tô hoặc xe máy điện.
 
 Nguồn: [Báo điện tử Chính phủ](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); [Tạp chí Người Hà Nội](https://nguoihanoi.vn/don-nam-moi-2027-ha-noi-lan-toa-gia-tri-di-san-va-quang-ba-du-lich-103894.html); [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm); [VOV, "Hà Nội tổ chức Lễ hội chào đón năm mới 2027 tại phố đi bộ hồ Hoàn Kiếm"](https://vov.vn/xa-hoi/ha-noi-to-chuc-le-hoi-chao-don-nam-moi-2027-tai-pho-di-bo-ho-hoan-kiem-post1801251.vov).
 
@@ -127,7 +127,7 @@ Pháo hoa bắn lúc 0 giờ ngày 1/1/2027 ở 5 khu vực: hồ Hoàn Kiếm, 
 
 ### Đêm 31/12 đường nào quanh Hồ Gươm và Hồ Tây bị cấm?
 
-Đường Đinh Tiên Hoàng có hai mốc. Nửa đường giáp hồ giữa Lê Thạch và Đinh Lễ bị rào chắn, hạn chế đi lại từ 6 giờ ngày 29/12. Đoạn từ Trần Nguyên Hãn đến Tràng Tiền cấm lưu thông từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong. Bên Hồ Tây, phố Quảng Khánh (từ lối vào Phủ Tây Hồ đến khu vực số 47) bị rào chắn và cấm lưu thông từ 6 giờ ngày 29/12 đến khi bắn pháo hoa xong. Danh sách này theo Kế hoạch 515/KH-UBND và có thể thêm đường khi công an ra thông báo phân luồng.
+Đường Đinh Tiên Hoàng có hai mốc. Nửa đường giáp hồ giữa Lê Thạch và Đinh Lễ bị rào chắn, hạn chế đi lại từ 6 giờ ngày 29/12. Đoạn từ Trần Nguyên Hãn đến Tràng Tiền cấm lưu thông từ 22 giờ 30 ngày 31/12 đến khi bắn pháo hoa xong. Bên Hồ Tây, phố Quảng Khánh (từ lối vào Phủ Tây Hồ đến khu vực số 47) bị rào chắn và cấm lưu thông từ 6 giờ ngày 29/12 đến khi bắn pháo hoa xong. Danh sách này do Báo Lâm Đồng đăng ngày 28/12, dẫn Kế hoạch 515/KH-UBND. Công an có thể cấm thêm đường khi ra thông báo phân luồng.
 
 ### Đặt bàn countdown ở Hà Nội có phải đặt cọc không?
 
