@@ -3,7 +3,7 @@ title: "Countdown Đà Lạt 2027: đêm 31/12 đi đâu, quán nào mở khuya"
 description: "Countdown Đà Lạt 2027: chương trình chào năm mới ở Quảng trường Lâm Viên, pháo hoa chưa xác nhận, quán nhạc nhẹ và quán mở khuya theo giờ ngày thường."
 keyword: "countdown đà lạt 2027"
 date: 2026-12-23
-updated: 2026-12-27
+updated: 2026-12-30
 cover: /img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp
 coverAlt: "Rain Night Club Đà Lạt: sân khấu dưới giàn đèn và đèn chùm, khách ngồi kín các bàn phía trước"
 tags: [Countdown, Giao thừa, Đà Lạt]
@@ -21,9 +21,19 @@ Nếu pháo hoa là lý do bạn đi, hãy đợi thông báo của ban tổ ch�
 
 Vì vậy, pháo hoa đêm 31/12 mới là dự kiến, chưa chắc có. Hai bài mới hơn, Tuổi Trẻ ngày 16/12 và báo Pháp luật Việt Nam ngày 24/12, tả đêm bế mạc mà không nhắc pháo hoa. Giờ bắn, kể cả khi có, cũng chưa ai công bố.
 
-Đường xá cũng cùng tình trạng. Tạp chí Hàng không (19/12) cho biết CSGT tỉnh Lâm Đồng đã có phương án phân luồng từ xa cho cả đêm 20/12 và đêm bế mạc 31/12. Khung giờ cấm đường cụ thể cho đêm 31/12 thì tới 27/12 chưa thấy công bố, nên đi sớm và chừa thời gian để đi bộ.
+Nguồn pháo hoa: [Thanh Niên](https://thanhnien.vn/di-dau-choi-gi-trong-festival-hoa-da-lat-2026-185261208125124137.htm); [Tạp chí Hàng không](https://tapchihangkhong.vn/di-festival-hoa-da-lat-2026-can-luu-y-gi-d16034.html).
 
-Nguồn: [Thanh Niên](https://thanhnien.vn/di-dau-choi-gi-trong-festival-hoa-da-lat-2026-185261208125124137.htm); [Tạp chí Hàng không](https://tapchihangkhong.vn/di-festival-hoa-da-lat-2026-can-luu-y-gi-d16034.html).
+## Đường nào quanh Quảng trường Lâm Viên bị cấm?
+
+Từ 17:00 ngày 31/12 đến 1:00 ngày 1/1, Sở Xây dựng Lâm Đồng cấm xe ở ba đoạn quanh quảng trường, theo Thông báo 1521/TB-SXD:
+
+- Trần Quốc Toản, từ nút Yersin đến nút Hồ Tùng Mậu.
+- Trần Quốc Toản, từ nút Trần Nhân Tông đến nút Đinh Tiên Hoàng.
+- Bà Huyện Thanh Quan, từ cổng gửi xe siêu thị GO! Đà Lạt đến Trần Quốc Toản.
+
+Bạn nên tới trước 17:00 nếu định gửi xe gần quảng trường, còn tới sau giờ đó thì chừa thời gian đi bộ. Lúc về, cả nhóm hẹn xe đón ở ngoài ba đoạn này.
+
+Nguồn đường cấm, cùng đăng 30/12: [VietnamPlus](https://www.vietnamplus.vn/phan-luong-giao-thong-trung-tam-da-lat-tu-chieu-3112-phuc-vu-festival-hoa-post1157545.vnp) và [Dân trí](https://dantri.com.vn/thoi-su/tam-cam-mot-so-tuyen-pho-trung-tam-da-lat-dem-be-mac-festival-hoa-20261230154752381.htm).
 
 ## Chương trình ở Quảng trường Lâm Viên
 
@@ -84,6 +94,9 @@ Mới là kế hoạch, chưa chắc có và chưa thấy công bố giờ bắn
 
 ### Chương trình countdown Đà Lạt bắt đầu mấy giờ?
 Báo Pháp luật Việt Nam ngày 24/12 ghi 18:30 tối 31/12 tại Quảng trường Lâm Viên, còn Lâm Đồng Tours ghi 20:00. Tuổi Trẻ ghi hoạt động ở quảng trường kéo từ 18:00 đến 24:00. Lịch còn có thể đổi.
+
+### Đêm 31/12 Đà Lạt cấm đường nào, mấy giờ?
+Từ 17:00 ngày 31/12 đến 1:00 ngày 1/1. Xe không được vào đường Trần Quốc Toản ở hai đoạn: từ nút Yersin đến nút Hồ Tùng Mậu, và từ nút Trần Nhân Tông đến nút Đinh Tiên Hoàng. Đường Bà Huyện Thanh Quan cấm đoạn từ cổng gửi xe siêu thị GO! Đà Lạt đến Trần Quốc Toản. Đây là Thông báo 1521/TB-SXD của Sở Xây dựng Lâm Đồng.
 
 ### Đà Lạt quán bar nào mở khuya?
 Theo giờ ngày thường, Rain Night Club mở đến 02:00, Fox's Den đến 00:00. Giờ đêm 31/12 chưa có, bạn gọi 0838 000 222 để hỏi.
