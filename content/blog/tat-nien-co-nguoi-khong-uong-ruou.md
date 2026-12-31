@@ -3,7 +3,7 @@ title: "Tất niên không uống rượu: chọn quán, gọi món, chia tiền
 description: "Tất niên có người lái xe, mang thai hay kiêng cồn? Cách chọn quán có đồ không cồn, gọi món, nâng ly và chia tiền để không ai bị ép uống hay trả dư."
 keyword: "tất niên không uống rượu"
 date: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-31
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Ghế mây bên cửa kính nhìn sông Hàn về đêm ở Brilliant Top Bar, Đà Nẵng"
 tags: [Tất niên, Không cồn, Đi nhóm]
@@ -97,3 +97,9 @@ Theo CDC, chưa có mức rượu nào được biết là an toàn khi mang tha
 Nhóm có người không uống thì nên chọn Breeze Rooftop Bar: có cà phê, có đồ ăn nhẹ, ngày thường mở từ 07:30 nên ai về sớm cũng tiện. U.S Bar thì hợp khi phần đông vẫn uống cocktail, còn đồ ăn phải hỏi trước.
 
 Uống có trách nhiệm, đã uống thì không lái xe, nội dung dành cho người đủ 18 tuổi.
+
+## Quá nửa nhóm không uống thì thuê villa có hợp hơn?
+
+Có, nếu cả nhóm ở lại qua đêm được. Ở villa, nhóm tự nấu hoặc nướng đồ ăn, ai thích gì uống nấy, không ai phải gọi ly cho có. Người có uống thì ngủ lại, khỏi lái xe. Đổi lại, nhóm phải tính trước chuyện nấu nướng, dọn dẹp, hoặc hỏi chủ villa có thuê người nấu được không. Nhớ hỏi luôn giờ phải tắt nhạc trước khi đặt cọc.
+
+Số khách ghi trên trang villa là số người ngủ, chưa chắc đủ chỗ ngồi ăn chung. Thuê Villa khuyên nhóm 25 người tìm căn ghi tối đa 30–32 người. Nhóm ở Hà Nội xem thêm [cách chọn villa cho nhóm 10 đến 50 người](https://thuevilla.vn/tin-tuc/villa-cho-nhom-1050-nguoi-gan-ha-noi), trong đó có sẵn các câu cần hỏi chủ villa. Còn nếu chỉ ngồi với nhau vài tiếng buổi tối, đặt bàn ở quán vẫn gọn hơn.
