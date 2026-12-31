@@ -3,7 +3,7 @@ title: "Louisiane hay Sailing Club Nha Trang: chọn quán nào?"
 description: "Louisiane hay Sailing Club Nha Trang: bia thủ công cạnh biển hay beach club có DJ? So sánh giờ mở cửa, đồ ăn, nhạc, nhóm đi và mẫu tin nhắn đặt bàn."
 keyword: "Louisiane hay Sailing Club Nha Trang"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-31
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-02-topchill.webp
 coverAlt: "Bàn ăn ngoài trời trên cát lúc chiều tối ở Sailing Club Nha Trang"
 tags: [Nha Trang, Beach club, Bia thủ công, Đặt bàn]
@@ -87,3 +87,9 @@ Không. Rượu bia chỉ dành cho người từ 18 tuổi trở lên.
 Uống có trách nhiệm và không lái xe sau khi uống.
 
 Muốn giữ chỗ tối nay? Gọi 0838 000 222 hoặc gửi yêu cầu đặt bàn trên trang của quán bạn chọn.
+
+## Nghỉ ở khu nào để tối đi bộ về?
+
+Trước khi đặt phòng, bạn mở bản đồ đo từ khách sạn tới quán. Đi bộ được thì uống xong đỡ phải lo xe. Nghỉ ở Bãi Dài, Cam Ranh hay Hòn Tre thì tối về phải tính xe hoặc tàu. Ngồi Sailing Club tới 02:00 thì càng nên tính trước cách về.
+
+Chưa có phòng, bạn xem [khách sạn Nha Trang trên Vivatrip](https://vivatrip.vn/khach-san/nha-trang). Trang này tách riêng dải biển Trần Phú, khu gần chợ Xóm Mới và khu Hòn Chồng. Đi chơi khuya thì xem dải Trần Phú trước. Đi cùng người cần ngủ sớm thì xem Hòn Chồng, khu này yên hơn.
