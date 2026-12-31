@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi club Sài Gòn: chọn quán theo dòng nhạc, giờ 
 description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, đặt bàn không cọc."
 keyword: "kinh nghiệm đi club sài gòn"
 date: 2026-11-17
-updated: 2026-12-25
+updated: 2026-12-31
 cover: /img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian D-Rave Club SGN, Sài Gòn"
 tags: [Sài Gòn, Club, Quận 1]
@@ -182,3 +182,25 @@ Mức chi tham khảo khoảng 300.000đ–550.000đ mỗi người trở lên c
 ### Đặt bàn club Sài Gòn qua TopChill có cần cọc không?
 
 Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+
+## Vé vào cửa và mức chi tối thiểu từng club Sài Gòn
+
+Fetti Social Club, District K, Khu 13 Sài Gòn và Weeknd SGN không thu tiền thuê bàn riêng, mà áp mức chi tối thiểu hoặc vé đứng. Giá dưới đây là giá tham khảo theo website chính thức của từng quán (xem ngày 03/12/2026), chưa gồm VAT và phí dịch vụ:
+
+- Fetti Social Club: Zone C 0đ (Chủ nhật đến thứ Năm) và 3 triệu (thứ Sáu, thứ Bảy); Sofa V 3 triệu/6 triệu, Sofa SVIP sát sân khấu 6 triệu/12 triệu (ngày thường/cuối tuần).
+- District K: chỗ ngồi quầy bar 300.000đ, Sofa Standard 1,5 triệu, Sofa Premium 4,5 triệu, phòng kín VIP Private 10 triệu (VAT 10% và phí dịch vụ 5% tính riêng).
+- Khu 13 Sài Gòn: vé đứng Standing 759.000đ, Stage Area 2.399.000đ, VIP Sofa 5.399.000đ, Ultra VIP 12.999.000đ; khu VIP là bàn sofa mở, không phải phòng kín.
+- Weeknd SGN: Sofa 5.990.000đ (1–4 khách), Premium 10.990.000đ (1–8 khách), VIP 19.900.000đ (1–10 khách).
+- CINÉ Saigon (khoảng 800 khách) và D-Rave Club SGN: có khu VIP Sofa, không công bố trước giá bàn vì đổi theo DJ khách mời.
+
+Nhóm ít người muốn gọn tiền nên chọn Zone C ngày thường ở Fetti, chỗ ngồi quầy bar District K hoặc vé đứng Khu 13. Nhóm đặt tiệc cần không gian kín nên ưu tiên VIP Private ở District K, đừng nhầm hạng VIP ở Khu 13 là phòng riêng. Weeknd SGN không hợp ngân sách nhỏ vì hạng bàn thấp nhất đã ở mức 5.990.000đ.
+
+## Câu hỏi khác khi đi club Sài Gòn
+
+### Mức chi tối thiểu khác vé vào cửa ở điểm nào?
+
+Mức chi tối thiểu (minimum spend) là tổng tiền đồ uống hoặc đồ ăn cả bàn phải gọi, không phải tiền vé hay phí thuê chỗ ngồi. Nếu nhóm gọi ít hơn định mức thì vẫn trả đủ số tối thiểu. Khi vượt số khách tối đa của hạng bàn, quán thường yêu cầu nâng lên hạng cao hơn. Thuế và phí thường chưa nằm trong giá niêm yết, chẳng hạn District K tính riêng VAT 10% và phí dịch vụ 5%. Bạn có thể xem thêm danh sách [bar có bàn VIP Sài Gòn](/bar-vip-sai-gon/) để so nhiều kiểu bàn hơn.
+
+### Những club Quận 1 nào chỉ nhận khách từ 18 tuổi trở lên?
+
+Weeknd SGN, Khu 13 Sài Gòn, Fetti Social Club, District K, CINÉ Saigon và D-Rave Club SGN đều chỉ nhận khách từ 18 tuổi trở lên. Nhóm có người dưới 18 tuổi nên hỏi trực tiếp quán trước khi đặt nếu chọn địa điểm khác trong danh sách [club Sài Gòn](/club-sai-gon/).
