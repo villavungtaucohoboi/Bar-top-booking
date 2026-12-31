@@ -3,7 +3,7 @@ title: "Bar Sơn Trà Đà Nẵng: chọn rooftop hay beach club?"
 description: "Bar Sơn Trà Đà Nẵng: cách chọn giữa rooftop khách sạn, beach club và club, khác gì bar Hải Châu, kèm bảng so sánh, mức chi và mẫu tin nhắn đặt bàn."
 keyword: "bar Sơn Trà Đà Nẵng"
 date: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-31
 cover: /img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Sân hiên rooftop Sky 21 Bar & Bistro nhìn ra biển, Sơn Trà, Đà Nẵng"
 tags: [Đà Nẵng, Sơn Trà, Rooftop, Đặt bàn]
@@ -91,3 +91,9 @@ Không. Rượu bia chỉ dành cho người từ 18 tuổi trở lên.
 Uống có trách nhiệm và không lái xe sau khi uống.
 
 Muốn giữ chỗ tối nay? Gọi 0838 000 222 hoặc gửi yêu cầu đặt bàn trên trang của quán bạn chọn.
+
+## Nghỉ ở đâu để tối khỏi đi xa?
+
+Các rooftop trong bài nằm phía biển Mỹ Khê, nên nghỉ bên này là tiện nhất. Sky 21, Horizon Bar và The Top Bar đều nằm trong khách sạn. Bạn đặt phòng ngay khách sạn có quán mình thích thì uống xong khỏi phải đi đâu xa. Nghỉ bên Hải Châu vẫn sang chơi được, nhưng nhớ tính tiền xe lượt về và đừng tự lái sau khi uống.
+
+Chưa đặt phòng, bạn xem [khách sạn Đà Nẵng trên Vivatrip](https://vivatrip.vn/khach-san/da-nang). Trong đó có Four Points by Sheraton, nơi có Horizon Bar, và À La Carte, nơi có The Top Bar. Giá phòng đổi theo ngày, nên bạn chọn ngày đi rồi hãy so.
