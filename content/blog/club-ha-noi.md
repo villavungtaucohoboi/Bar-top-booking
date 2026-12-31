@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi club Hà Nội: Trúc Bạch hay phố cổ, so 6 quá
 description: "Bạn nên đi club ở Hà Nội tại Trúc Bạch hay phố cổ? Mình so sánh 6 quán theo gu nhạc, khu vực, giờ mở cửa và hướng dẫn đặt bàn không cần cọc."
 keyword: "kinh nghiệm đi club hà nội"
 date: 2026-11-18
-updated: 2026-12-28
+updated: 2026-12-31
 cover: /img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-07-topchill.webp
 coverAlt: "Hero Club Hà Nội: quầy bar với kệ rượu đèn cam, biển neon hồng trên trần và logo Hero Club neon trên quầy"
 tags: [Hà Nội, Club, Ba Đình]
@@ -125,3 +125,29 @@ Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên c
 ### Đặt bàn club Hà Nội qua TopChill có cần cọc không?
 
 Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+
+## Giờ mở cửa từng club ở Hà Nội
+
+Khung giờ của các club ở Hà Nội không giống nhau giữa từng quán và từng ngày trong tuần. Bạn nên đối chiếu lịch riêng dưới đây trước khi hẹn nhóm, tránh đến sớm khi quán chưa mở hoặc đi đúng ngày quán nghỉ.
+
+- **Hero Club (Ba Đình):** quán mở 21:00 đến 03:00 hằng ngày; vào đêm lễ hoặc tối có sự kiện, bạn gọi 0838 000 222 để hỏi lại.
+- **1900 Le Théâtre (Hoàn Kiếm):** quán hoạt động từ 21:00 đến 03:00; nếu đi giữa tuần, bạn nên xác nhận lại lịch với quán hoặc tổng đài.
+- **Track 42 (Ba Đình):** quán đón khách từ 20:30 và đóng trong khoảng 01:30 đến 03:30 tùy đêm.
+- **Weeknd Hanoi (phường Cửa Nam, Hoàn Kiếm):** quán mở thứ Năm đến Chủ nhật, từ 21:30 đến 02:30; riêng thứ Năm quán đóng lúc 01:30.
+- **Bauhaus (phường Hàng Bạc, Hoàn Kiếm) và Block (phường Hàng Buồm, Hoàn Kiếm):** hai quán mở tối đến khuya, bạn nên gọi xác nhận giờ trước khi đi.
+
+Mẹo: nếu nhóm đi từ thứ Hai đến thứ Tư, mình khuyên bạn chọn quán khác vì Weeknd Hanoi nghỉ ba ngày đầu tuần. Bạn có thể mở trang [lounge Hà Nội](/lounge-ha-noi/) nếu muốn ngồi sớm hơn trước khi vào club.
+
+## Câu hỏi thêm khi chọn giờ đi club Hà Nội
+
+### Club Hà Nội nào hợp nhóm thích nghe hip-hop, R&B?
+
+Bạn nên ghé Weeknd Hanoi ở phường Cửa Nam, Hoàn Kiếm nếu nhóm thích hip-hop, R&B và trap. Mức chi tham khảo của quán từ 500.000đ đến 1.100.000đ mỗi người, và bạn được giảm 5% bill khi đặt qua TopChill. Quán này không liên quan đến ca sĩ The Weeknd. Nếu nhóm muốn nghe xen kẽ giữa hip-hop và EDM, bạn có thể cân nhắc thêm Bauhaus ở phường Hàng Bạc, Hoàn Kiếm.
+
+### Muốn ngồi từ 18:00 trước khi vào club thì ghé đâu?
+
+Bạn có thể bắt đầu tại Zodiac - Mixology And Wine ở phường Quán Thánh, quận Ba Đình vì quán mở cửa từ 18:00 đến 01:00. Quán chuyên cocktail và rượu vang, mức chi tham khảo 500.000đ đến 1.100.000đ mỗi người. Nếu đặt qua TopChill, bạn được giảm 5% bill. Zodiac nằm cùng quận Ba Đình với APLUS HANOI và Hero Club, nên bạn gọi tổng đài hỏi địa chỉ trước nếu định đổi quán trong tối.
+
+### Có dùng giờ mở ngày thường để đi club dịp Tết 2027 được không?
+
+Bạn không nên dùng giờ mở ngày thường cho dịp Tết, vì quán có thể nghỉ, đổi giờ hoặc áp dụng menu riêng. Mùng Một Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027, và tính đến ngày 25/12/2026, TopChill chưa thấy quán nào ở Hà Nội báo lịch Tết. Bạn nên đọc hướng dẫn [kiểm lịch bar mở cửa Tết Hà Nội 2027](/blog/bar-mo-cua-tet-ha-noi-2027-kiem-lich/) để hỏi đúng ngày và chuẩn bị sẵn một ngày dự phòng. Nếu ngại tự hỏi, bạn gọi 0838 000 222 để tổng đài kiểm tra giúp.
