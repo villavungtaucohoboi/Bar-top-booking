@@ -25,14 +25,14 @@
     "desc": "Turtle Lake Brewing Company có bia IPA và pilsner tự nấu, kèm cánh gà và burger. Mức chi tham khảo tại quán là 350k–650k/người."
   },
   "drinking-va-healing": {
-    "title": "Drinking & Healing Sài Gòn: cocktail bar Quận 1, giá, đặt bàn",
-    "desc": "Drinking & Healing (Drinking and Healing) là cocktail bar trên tầng 2 nhà Pháp cổ ở Quận 1, Sài Gòn. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
+    "title": "Drinking & Healing: cocktail bar trong nhà Pháp cổ Quận 1",
+    "desc": "Drinking & Healing nằm trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, Sài Gòn. Mức chi tham khảo tại quán từ 300.000đ đến 1.000.000đ/người.",
     "h1": "Drinking & Healing, cocktail bar Quận 1",
     "mo": "Drinking & Healing, còn viết là Drinking and Healing, là cocktail bar trên tầng 2 một toà nhà Pháp cổ ở Quận 1, Sài Gòn. Mỗi người chi khoảng 300.000–1.000.000đ. Quán có cả cocktail cổ điển lẫn ly riêng dùng nguyên liệu nhiều vùng miền Việt Nam."
   },
   "the-view-rooftop-bar": {
-    "title": "The View Rooftop Bar phố Tây Quận 1: view, giá, đặt bàn",
-    "desc": "The View Rooftop Bar tầng 8–9 khách sạn Đức Vượng, phố Tây Quận 1, Sài Gòn: đèn lồng Hội An, view Bitexco. 500k–900k/người. Gọi 0838 000 222 giữ bàn.",
+    "title": "The View Rooftop Bar Quận 1: ngắm Bitexco từ tầng 8–9",
+    "desc": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng ở phố Tây Quận 1. Quán treo đèn lồng Hội An và có tầm nhìn ra Bitexco.",
     "h1": "The View Rooftop Bar, phố Tây Quận 1",
     "mo": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng ở phố Tây Quận 1, Sài Gòn. Mỗi người chi khoảng 500.000–900.000đ. Quán treo đèn lồng kiểu Hội An, nhìn về phía tháp Bitexco và yên hơn hẳn dưới phố."
   },
@@ -174,7 +174,8 @@
     "title": "The Cheeky Traveller English Pub & Bar Phú Quốc: giá, đặt bàn"
   },
   "the-summit-pan-pacific-hanoi": {
-    "title": "The Summit (Pan Pacific Hanoi): giá, địa chỉ, đặt bàn"
+    "title": "The Summit: lounge tầng 20 khách sạn Pan Pacific Hanoi",
+    "desc": "The Summit là lounge trên tầng 20 khách sạn Pan Pacific Hanoi ở Ba Đình. Quán có DJ chơi nhạc soft house trực tiếp và mở cửa từ 14:00 đến 00:00."
   },
   "the-top-bar-a-la-carte-da-nang-beach": {
     "title": "The Top Bar – A La Carte Da Nang Beach: giá, địa chỉ, đặt bàn"
@@ -319,8 +320,8 @@
     "desc": "Volume Club, club ở Quận Nam Từ Liêm, Hà Nội: thông tin hiện có; gọi 0838 000 222 kiểm tra quán còn mở, giờ và menu. Đặt qua TopChill giảm 5%."
   },
   "1900-le-theatre": {
-    "title": "1900 Le Théâtre Hà Nội: giá, menu, đặt bàn giảm 5%",
-    "desc": "1900 Le Théâtre, club phố cổ Hoàn Kiếm trong nhà hát Quảng Lạc cũ, Top 100 Clubs 2024 của DJ Mag. 600k–1,1 triệu/người. Đặt qua TopChill giảm 5%.",
+    "title": "1900 Le Théâtre Hà Nội: club phố cổ, đặt bàn giảm 5%",
+    "desc": "1900 Le Théâtre là club trong nhà hát Quảng Lạc cũ ở phố cổ Hoàn Kiếm. Mức chi tham khảo từ 600.000đ đến 1.100.000đ/người. Đặt qua TopChill giảm 5%.",
     "mo": "1900 Le Théâtre là club ở phố cổ Hoàn Kiếm, Hà Nội, mở 21:00 – 03:00 theo Google Maps. Giá bàn quán chưa công bố, TopChill ước tính 600.000đ–1.100.000đ mỗi người. Vé vào cửa đổi theo đêm, bạn hỏi trước khi chốt ngày. Kiểm ngày 26/12/2026."
   },
   "hero-club": {
@@ -334,8 +335,8 @@
     "desc": "Canalis Club ở Quận 3 cũ, Sài Gòn: Vinahouse, sân khấu giữa phòng, bàn nhóm theo chai. 500k–1,2 triệu/người, gọi 0838 000 222. Đặt qua TopChill giảm 5%."
   },
   "omega": {
-    "title": "Omega Đà Lạt: club EDM, Vinahouse, đặt bàn giảm 5%",
-    "desc": "Omega Đà Lạt là club thuộc WinGroup, nổi với sân khấu DJ lớn, màn hình LED và nhạc EDM, Vinahouse ở khu trung tâm. Đặt qua TopChill giảm 5%."
+    "title": "Omega Đà Lạt: club nhạc EDM và Vinahouse, đặt bàn giảm 5%",
+    "desc": "Omega là club ở trung tâm Đà Lạt với sân khấu DJ lớn, màn hình LED và nhạc EDM, Vinahouse. Bạn được giảm 5% khi đặt bàn qua TopChill."
   },
   "blank-lounge": {
     "title": "Blank Lounge Landmark 81: ngắm Sài Gòn từ tầng 75",
@@ -428,10 +429,14 @@
     "mo": "Eyeconic Cocktail Club là quán cocktail kiểu club ở khu Hồng Bàng, trung tâm Hải Phòng. Quán mở muộn, 21:30 – 02:30, có đêm ladies night. Mức chi tham khảo 400.000đ–800.000đ mỗi người, hợp nhóm bạn đi sau bữa tối."
   },
   "gemination-eatery-va-bar": {
-    "mo": "Gemination là quán cocktail lấy cảm hứng từ rừng Đà Lạt, ngay trung tâm thành phố. Quán mở 18:00 – 02:00, cocktail trên thực đơn từ 189.000đ, có pha riêng theo gu. Nên giữ chỗ trước nếu đi tối cuối tuần."
+    "mo": "Gemination là quán cocktail lấy cảm hứng từ rừng Đà Lạt, ngay trung tâm thành phố. Quán mở 18:00 – 02:00, cocktail trên thực đơn từ 189.000đ, có pha riêng theo gu. Nên giữ chỗ trước nếu đi tối cuối tuần.",
+    "title": "Gemination Eatery & Bar Đà Lạt: cocktail, đặt bàn giảm 5%",
+    "desc": "Gemination Eatery & Bar lấy cảm hứng từ rừng Đà Lạt. Cocktail trên thực đơn có giá tham khảo từ 189.000đ. Bạn đặt bàn qua TopChill được giảm 5%."
   },
   "tadioto": {
-    "mo": "Tadioto là bar kiêm cafe kiểu bohemian gần Nhà hát Lớn, Hà Nội, mở 07:00 – 23:45 theo Google Maps. Ban ngày ngồi cafe, tối uống whisky, vang, cocktail, nghe đĩa than vài hôm trong tuần. Mức chi buổi tối tham khảo 450.000đ–1.150.000đ mỗi người."
+    "mo": "Tadioto là bar kiêm cafe kiểu bohemian gần Nhà hát Lớn, Hà Nội, mở 07:00 – 23:45 theo Google Maps. Ban ngày ngồi cafe, tối uống whisky, vang, cocktail, nghe đĩa than vài hôm trong tuần. Mức chi buổi tối tham khảo 450.000đ–1.150.000đ mỗi người.",
+    "title": "Tadioto Hà Nội: bar cafe kiểu bohemian gần Nhà hát Lớn",
+    "desc": "Tadioto nằm gần Nhà hát Lớn ở Hoàn Kiếm, Hà Nội. Bạn có thể uống cafe ban ngày, thưởng thức whisky, vang và cocktail vào buổi tối."
   },
   "people-cocktail": {
     "mo": "People Cocktail là quán cocktail đèn neon ở Lê Chân, Hải Phòng, hợp nhóm bạn trẻ thích chụp ảnh. Google Maps ghi quán mở 20:30 – 00:00, nên đừng tới quá muộn. Mức chi tham khảo 400.000đ–900.000đ mỗi người."
@@ -454,5 +459,21 @@
   },
   "top-beach-club": {
     "desc": "TOP BEACH Club ở phường Mỹ An, Ngũ Hành Sơn, Đà Nẵng, chưa xác nhận còn mở. Gọi 0838 000 222 hỏi trước khi đi. Đặt qua TopChill giảm 5%."
+  },
+  "thon-yang-ky": {
+    "title": "Thôn Yang Kỳ Cần Thơ: quán bia phong cách làng quê",
+    "desc": "Thôn Yang Kỳ là quán bia mang phong cách làng quê ở phường Cái Khế, quận Ninh Kiều, Cần Thơ. Mức chi tham khảo là 300k–800k/người."
+  },
+  "noah-beer": {
+    "title": "NOAh BEER Hà Nội: club ở Đống Đa, đặt bàn giảm 5%",
+    "desc": "NOAh BEER là club có sảnh rộng ở quận Đống Đa, Hà Nội. Mức chi tham khảo là 500k–1100k/người. Bạn được giảm 5% khi đặt bàn qua TopChill."
+  },
+  "workshop14": {
+    "title": "Workshop14 Tây Hồ: quán cocktail nhỏ, giờ mở cửa và giá",
+    "desc": "Workshop14 là quán cocktail nhỏ ở Tây Hồ, Hà Nội. Quán mở từ 16:00 đến 00:30 và kéo dài giờ phục vụ đến 01:00 từ thứ Năm đến Chủ nhật."
+  },
+  "the-haflington": {
+    "title": "The Haflington Hà Nội: cocktail bar kiểu speakeasy",
+    "desc": "The Haflington là quán cocktail kiểu speakeasy ở Hoàn Kiếm, Hà Nội. Quán mở từ 15:00 đến 00:00 với mức chi tham khảo 300k–700k/người."
   }
 }
