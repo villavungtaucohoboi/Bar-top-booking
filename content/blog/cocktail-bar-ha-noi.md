@@ -3,7 +3,7 @@ title: "Cách chọn cocktail bar Hà Nội: so 7 quán và giá mỗi ly"
 description: "Bạn có thể thử cocktail Phở tại Nê ở phố cổ hoặc ghé Workshop14 ở Tây Hồ. Mình gợi ý món nên gọi và giá tham khảo từng ly tại 7 quán."
 keyword: "cách chọn cocktail bar hà nội"
 date: 2026-11-21
-updated: 2026-12-26
+updated: 2027-01-01
 cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
@@ -135,3 +135,35 @@ Bạn chọn Polite & Co hoặc The Alchemist. Polite & Co mạnh về cocktail 
 ### Đặt chỗ cocktail bar qua TopChill có cần cọc không?
 
 Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận chỗ.
+
+## Giờ mở cửa và khung chi đầy đủ theo từng quán
+
+Trong 7 quán dưới đây, 6 quán có khoảng chi tham khảo trong [danh sách cocktail bar Hà Nội](/cocktail-bar-ha-noi/) dao động 300.000đ–1.100.000đ mỗi người, còn Angelina chỉ có mức chi tối thiểu tham khảo từ 400.000đ mỗi người. Các con số này thay đổi theo số ly và loại rượu bạn gọi.
+
+- **Polite & Co** (Hoàn Kiếm): mở 17:00 – 00:00, khoảng 400.000đ–1.100.000đ/người.
+- **Workshop14**: thứ Năm đến Chủ nhật kéo dài tới 01:00; khoảng 350.000đ–1.050.000đ/người.
+- **The Alchemist Cocktail Bar** (Hoàn Kiếm): mở 19:00 – 01:00, khoảng 350.000đ–750.000đ/người.
+- **Angelina** (Hoàn Kiếm): ngày thường mở 11:00 – 01:00 (cập nhật 27/12/2026), chỉ có mức chi tối thiểu tham khảo từ 400.000đ/người.
+- **The Haflington**: khoảng 300.000đ–700.000đ/người.
+- **Nê Cocktail Bar** (Hoàn Kiếm): chưa rõ giờ cố định, cần hỏi trước; khoảng 300.000đ–800.000đ/người.
+- **Gallery Bespoke Cocktail Bar** (Hoàn Kiếm): cần hỏi giờ trước; khoảng 300.000đ–700.000đ/người.
+
+Với nhóm muốn dễ kiểm soát ngân sách, The Haflington và Gallery Bespoke giữ trần tham khảo ở mức 700.000đ mỗi người. Ngược lại, Polite & Co và Workshop14 có trần chi tham khảo lên tới 1.050.000đ–1.100.000đ mỗi người, nên bạn cần cân nhắc trước khi gọi nếu chưa chốt số ly.
+
+Nếu muốn ngồi từ sớm, Angelina đón khách từ 11:00 ngày thường. Về giờ đóng cửa, Workshop14 (thứ Năm đến Chủ nhật), The Alchemist và Angelina đều đóng cửa lúc 01:00. The Alchemist tới 19:00 mới đón khách, không hợp nếu bạn định ngồi từ chiều.
+
+## Hỏi đáp thêm trước khi chọn quán
+
+### Ngoài Hoàn Kiếm và Tây Hồ, Hà Nội còn cocktail bar nào đáng ghé?
+
+Ba Đình, Đống Đa và Thanh Xuân đều có quán riêng, khung chi tham khảo khoảng 300.000đ–800.000đ mỗi người và cần gọi hỏi giờ trước khi đi. [The Astro](/bar/the-astro-ha-noi-whisky-va-cocktail-bar/) ở phường Cống Vị (Ba Đình) có góc tối cho hai người trò chuyện hoặc dãy ghế da ngồi quầy nhấp whisky. La Chambre Cocktail Bar trong ngõ ở phường Ô Chợ Dừa (Đống Đa) hợp hai người ngồi sát quầy xem pha, còn Gatsby Cocktail & Wine Pub ở phường Nhân Chính (Thanh Xuân) có ghế cao bên cửa sổ vòm cho khách đi một mình. Cả ba quán đều giảm 5% bill khi đặt qua TopChill.
+
+![The Astro - Ha Noi Whisky & Cocktail Bar Hà Nội: quầy bar dài với dãy ghế da nâu](/img/bars/hn/356-the-astro-whisky-va-cocktail-bar/the-astro-ha-noi-whisky-va-cocktail-bar-cocktail-bar-ha-noi-khong-gian-09-topchill.webp)
+
+### Tối nào trong tuần có cocktail bar ở Hà Nội chơi nhạc sống hoặc DJ?
+
+Lịch nhạc chia theo từng tối để bạn chọn đúng gu ngồi nghe. Nê Cocktail Bar có jazz sống tối thứ Ba, nên không hợp nếu bạn chỉ muốn nói chuyện thật yên. Polite & Co có jazz cuối tuần, Angelina có DJ từ thứ Ba đến thứ Bảy, còn Gallery Bespoke Cocktail Bar có nhạc sống và DJ ở tầng trên.
+
+### Dịp Tết 2027 có dùng giờ mở cửa ngày thường để đi cocktail bar được không?
+
+Không nên. Giờ ngày thường chỉ dùng để tham khảo cho dịp Tết Đinh Mùi 2027 (mùng Một rơi vào thứ Bảy 06/02/2027), vì quán có thể nghỉ, mở khác giờ hoặc áp dụng thực đơn riêng. Với quán nằm trong khách sạn như Angelina, lịch mở còn có thể theo lịch chung của khách sạn. Bạn nên xem [cách kiểm lịch bar mở cửa Tết Hà Nội 2027](/blog/bar-mo-cua-tet-ha-noi-2027-kiem-lich/) rồi xác nhận đúng ngày định đi trước khi hẹn cả nhóm.
