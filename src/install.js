@@ -61,8 +61,8 @@
     if (go.hidden && fs.hidden) return;
     bar.hidden = false;
   }
-  /* Trang nội dung: đặt gợi ý thành một dòng ngay trên chân trang, không treo đè menu và dải ưu đãi. Trang chủ/app giữ như cũ. */
-  function attach() { var ft = document.querySelector('footer.foot'); if (ft) { bar.classList.add('flow'); ft.parentNode.insertBefore(bar, ft); } else document.body.appendChild(bar); document.body.appendChild(sheet); setTimeout(show, 2500); }
+  /* Trang nội dung: đặt gợi ý thành một dòng ngay trên chân trang, không treo đè menu và dải ưu đãi. Trang chủ cũng vậy. */
+  function attach() { var ft = document.querySelector('footer.foot') || document.querySelector('body footer'); if (ft) { bar.classList.add('flow'); ft.parentNode.insertBefore(bar, ft); } else document.body.appendChild(bar); document.body.appendChild(sheet); setTimeout(show, 2500); }
   if (document.body) attach(); else document.addEventListener('DOMContentLoaded', attach);
 
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; if (!bar.hidden || document.body.contains(bar)) show(); });
