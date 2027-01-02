@@ -357,6 +357,7 @@ p{margin:0}
 .gb-mine{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:#7c3aed;color:#fff;font-size:11.5px}
 .gb-card.own{border-color:#a78bfa;box-shadow:0 0 16px rgba(167,139,250,.35)}
 .gb-join{min-height:48px;border-radius:14px;border:1.5px solid #ff4fb8;background:rgba(255,79,184,.12);color:#ffe3f4;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-shadow:0 0 6px #ff4fb8;box-shadow:0 0 10px rgba(255,79,184,.35)}
+.gb-jf[hidden]{display:none!important}
 .gb-jf{display:flex;flex-direction:column;gap:8px}.gb-jf label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:13.5px}
 .gb-jf input{min-height:44px;padding:0 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg,#0f0a14);color:inherit;font:inherit;width:100%;box-sizing:border-box;min-width:0}
 .gb-jf .gb-chk{flex-direction:row;align-items:center;gap:8px;font-weight:500}.gb-jf .gb-chk input{width:20px;height:20px;min-height:0;flex:none}
